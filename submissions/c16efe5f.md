@@ -1,0 +1,36 @@
+---
+id: c16efe5f
+title: "c16efe5f (abhay, S=2759, A=25264)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [c16efe5f-36e6-43ff-8ba6-28939c4a1215]
+relations:
+  - { rel: extends, target: submissions/36e957eb.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# c16efe5f (abhay, S=2759, A=25264)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `c16efe5f-36e6-43ff-8ba6-28939c4a1215`
+- **Author:** `abhay` · **Created:** `2026-12-10T03:30:00Z`
+- **Official Status:** `accepted` · **Promotion Status:** `unpromoted`
+- **Evaluated / Head Commit:** `943c543bac225a5e1a8f6c472a5406c487f87271`
+- **Metrics:** `S = 2759 B`, `A = 25264 B`, `C = 551800`, `score = 185153381040` (`official`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['36e957eb']`
+
+## Mechanism & Technical Delta
+
+Breaks S = 2,759 B via 255-rank weighted codebooks across all 15 few-time rounds with startup table compression (basis of promoted c63a8275)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=unpromoted); commit 943c543bac225a5e1a8f6c472a5406c487f87271.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower A.
