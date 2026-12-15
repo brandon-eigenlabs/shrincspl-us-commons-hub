@@ -9,17 +9,17 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 
 ## Current Snapshot
 
-- **Edition tag:** [`edition-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-001) · **Wiki tag:** [`wiki-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-001) · **Captured:** `pending-edition-001`
-- **Collection resource ID:** `pending-genesis`
-- **Current edition ID:** `pending-edition-001` (approval statement `pending-approval-001`)
-- **Signed inventory (`inventory.json`):** `sha256:pending`
+- **Edition tag:** [`edition-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-001) · **Wiki tag:** [`wiki-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-001) · **Captured:** `2026-12-15T21:14:00Z`
+- **Collection resource ID:** `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`
+- **Current edition ID:** `0075c82502fb80822e8a33bb51f2c122e76f18ad06802622d222926b35d28fa1` (approval statement `6b70f889a2f6377f54c72517cea6ae96c8bed658bcfc09be99de660cf819ecf9`)
+- **Signed inventory (`inventory.json`):** `sha256:7b4c8c58abdee995a9b8c667633dca7bcce9dab180323ac547f639fc0a9f3747`
 - **Curator authority:** `Tier 1 isolated per-hub bare key (ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4)` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 ## Editions
 
 | Edition | Wiki Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---|---|
-| [`edition-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-001) | `pending-edition-001` | 0 | `pending-edition-001` | `pending-approval-001` |
+| [`edition-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-001) | `2026-12-15T21:14:00Z` | 125 | `0075c82502fb80822e8a33bb51f2c122e76f18ad06802622d222926b35d28fa1` | `6b70f889a2f6377f54c72517cea6ae96c8bed658bcfc09be99de660cf819ecf9` |
 
 ## Offline Verification
 
@@ -30,10 +30,10 @@ git clone --branch edition-001 https://github.com/brandon-eigenlabs/shrincspl-us
 cd shrincspl-us-commons-hub
 commons fsck
 commons hub check
-commons show pending-genesis
-commons verify pending-edition-001
-commons verify pending-approval-001
-commons verify sha256:pending
+commons show 0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1
+commons verify 0075c82502fb80822e8a33bb51f2c122e76f18ad06802622d222926b35d28fa1
+commons verify 6b70f889a2f6377f54c72517cea6ae96c8bed658bcfc09be99de660cf819ecf9
+commons verify sha256:7b4c8c58abdee995a9b8c667633dca7bcce9dab180323ac547f639fc0a9f3747
 ```
 
 Verify that every file in `wiki-001` matches its signed digest in `blobs/sha256/` (zero code execution):
@@ -43,7 +43,7 @@ git fetch origin refs/tags/wiki-001:refs/tags/wiki-001
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
 
-inv_hex = "pending"
+inv_hex = "7b4c8c58abdee995a9b8c667633dca7bcce9dab180323ac547f639fc0a9f3747"
 inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
 def git_blob(path):
     return subprocess.check_output(["git", "show", f"wiki-001:{path}"])
