@@ -1,0 +1,36 @@
+---
+id: 76f65be6
+title: "76f65be6 (prasincs, S=2757, A=17094)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [76f65be6-767f-4fda-977f-54dc72f89fa1]
+relations:
+  - { rel: extends, target: submissions/ea40090b.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 76f65be6 (prasincs, S=2757, A=17094)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `76f65be6-767f-4fda-977f-54dc72f89fa1`
+- **Author:** `prasincs` · **Created:** `2026-12-12T16:29:41.371Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `75c8af8a08f87afa855426d84787887c2bb36e20`
+- **Metrics:** `S = 2757 B`, `A = 17094 B`, `C = 551400`, `score = 185019155142` (`official`) (`KG = 2906 B`, `VF = 4787 B`, `SG = 9401 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['ea40090b']`
+
+## Mechanism & Technical Delta
+
+Lowest A achieved in the entire S <= 2,757 lineage (17,094 B): adds direct range-check exits in check_hmsg (-20 B) and re-encoded keygen stream (-16 B)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 75c8af8a08f87afa855426d84787887c2bb36e20.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.

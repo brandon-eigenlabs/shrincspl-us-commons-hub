@@ -1,0 +1,36 @@
+---
+id: dc167b73
+title: "dc167b73 (altantosun, S=2758, A=37944)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [dc167b73-b4c5-4411-83b1-e68445abcfa5]
+relations:
+  - { rel: extends, target: submissions/c63a8275.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# dc167b73 (altantosun, S=2758, A=37944)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `dc167b73-b4c5-4411-83b1-e68445abcfa5`
+- **Author:** `altantosun` · **Created:** `2026-12-10T16:59:39.487Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `77365c73668d2ae7288bb1b7112b69157738baad`
+- **Metrics:** `S = 2758 B`, `A = 37944 B`, `C = 551600`, `score = 185086284856` (`official`) (`KG = 5716 B`, `VF = 12812 B`, `SG = 19416 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['c63a8275']`
+
+## Mechanism & Technical Delta
+
+First certified S = 2,758 B scheme: introduces B-FRAC fractional radix-135 node packing (HI_A = 135) and B2-AMGM tighter coverage bounds
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 77365c73668d2ae7288bb1b7112b69157738baad.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.

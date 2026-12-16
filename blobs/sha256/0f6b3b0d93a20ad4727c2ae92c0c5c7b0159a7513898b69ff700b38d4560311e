@@ -1,0 +1,41 @@
+---
+id: 746a44d7
+title: "746a44d7 (suredesigntshirts, S=2762, A=31072)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [746a44d7-3d38-4b47-bfc2-1c1f0e443e80]
+relations:
+  - { rel: extends, target: submissions/b5e8e3c8.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: implements, target: concepts/matched-sparse-trees.md }
+  - { rel: implements, target: concepts/shared-octet-merges-bbo.md }
+  - { rel: implements, target: concepts/cyclic-3chain-folding.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 746a44d7 (suredesigntshirts, S=2762, A=31072)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `746a44d7-3d38-4b47-bfc2-1c1f0e443e80`
+- **Author:** `suredesigntshirts` · **Created:** `2026-12-09T01:30:49.836Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `717265a6f14290c18a60cbd96e591e47cb477032`
+- **Metrics:** `S = 2762 B`, `A = 31072 B`, `C = 552400`, `score = 185354713440` (`official`) (`KG = 5724 B`, `VF = 7200 B`, `SG = 18148 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['b5e8e3c8']`
+
+## Mechanism & Technical Delta
+
+Massive -40 B leap (2,802 -> 2,762 B): introduces matched siblings (mBits low-bit sibling matching), folded leaves, and 3 unsent hypertree counters with no-examined-twin proofs
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 717265a6f14290c18a60cbd96e591e47cb477032.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.

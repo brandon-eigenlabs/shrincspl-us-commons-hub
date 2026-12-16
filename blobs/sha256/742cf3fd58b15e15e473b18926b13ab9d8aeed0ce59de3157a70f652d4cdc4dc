@@ -1,0 +1,36 @@
+---
+id: b5e8e3c8
+title: "b5e8e3c8 (suredesigntshirts, S=2803, A=18346)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [b5e8e3c8-8de6-437b-8b80-6c6784cfba5b]
+relations:
+  - { rel: extends, target: submissions/6a59849e.md }
+  - { rel: implements, target: concepts/matched-sparse-trees.md }
+  - { rel: implements, target: concepts/shared-octet-merges-bbo.md }
+  - { rel: implements, target: concepts/cyclic-3chain-folding.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# b5e8e3c8 (suredesigntshirts, S=2803, A=18346)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `b5e8e3c8-8de6-437b-8b80-6c6784cfba5b`
+- **Author:** `suredesigntshirts` · **Created:** `2026-12-08T03:51:58.22Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `be1a028e038309cca3e100bcf431539e0c8e6542`
+- **Metrics:** `S = 2803 B`, `A = 18346 B`, `C = 560600`, `score = 188106164138` (`official`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['6a59849e']`
+
+## Mechanism & Technical Delta
+
+Doubled Merkle nodes (chained second-preimage hardening), merged 2-into-1 few-time calls across 11 rounds, and compressed startup read-only tables (653 B stream)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit be1a028e038309cca3e100bcf431539e0c8e6542.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.
