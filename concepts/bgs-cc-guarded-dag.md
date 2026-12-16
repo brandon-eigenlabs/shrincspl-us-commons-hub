@@ -17,7 +17,7 @@ relations:
 
 ## Core Claim & Parameters
 
-Deploys a 15-round weighted few-time DAG (`CodeW` / `SmallCw`) with route-dependent round-0 owner counts `U in {16, 32, 64}`, step-1 radix `HI_1 = 143`, load-0/1 pair bounds (`CodeW.PairSmall.one_owner`), and 14 bounded-composition `DP < 48` tables (extended in `#974` with `lambda=0.65`, `T=111,237` clipped weights and 512-rank lane splits).
+Deploys a 15-round weighted few-time DAG (`CodeW` / `SmallCw`) with route-dependent round-0 owner counts `U in {16, 32, 64}`, step-1 radix `HI_1 = 143`, load-0/1 pair bounds (`CodeW.PairSmall.one_owner`), and 14 bounded-composition `DP < 48` tables (extended in accepted `#974` with `lambda=0.65`, `T=111,237` clipped weights and 512-rank lane splits).
 
 ## Anchored Citations & Submissions
 

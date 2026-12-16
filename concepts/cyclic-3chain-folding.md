@@ -17,7 +17,7 @@ relations:
 
 ## Core Claim & Parameters
 
-`FoldSpec.lean` folds `htL - 3` ordinary chain ends into three staggered absorbing chains (`RunFoldLow`/`RunFoldHigh`), ruling out 3-chain collisions via `BudCode.foldBad`. PR `#974` (`1b4e4930`) introduces a three-tier coset-NTT leaf fold over `135*2^121 - 2^21 + 1` (`S54F`) to cut 1 byte (`2,755 -> 2,754 B`).
+`FoldSpec.lean` folds `htL - 3` ordinary chain ends into three staggered absorbing chains (`RunFoldLow`/`RunFoldHigh`), ruling out 3-chain collisions via `BudCode.foldBad`. Accepted PR `#974` (`1b4e4930`) introduces a three-tier coset-NTT leaf fold over `135*2^121 - 2^21 + 1` (`S54F`) to cut 1 signature byte (`2,755 -> 2,754 B`).
 
 ## Anchored Citations & Submissions
 

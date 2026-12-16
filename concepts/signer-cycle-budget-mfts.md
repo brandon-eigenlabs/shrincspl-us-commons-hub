@@ -17,7 +17,7 @@ relations:
 
 ## Core Claim & Parameters
 
-Formal `CYCLE_LIMIT = 2^36 = 68,719,476,736` worst-case proof budget (`26` attempts + `M_FTS` salt trials). Lowering `M_FTS` from `66M` -> `37,277,696` (`#933`, `+7.47B` cyc) or `37,748,736` (`#959`/`#968`/`#973`, re-proving `NumSheet.fuel` >= 210 / 340 and `UnsentCapTab`) pays for cold VM demotion of `seed_d_loop` + `bgs_climb` (`SG -> 10,400 B` in `#973`).
+Formal `CYCLE_LIMIT = 2^36 = 68,719,476,736` worst-case proof budget (`26` attempts + `M_FTS` salt trials). Lowering `M_FTS` from `66M` -> `37,277,696` (`#933`, `+7.47B` cyc) or `37,748,736` (`#959`/`#968`/`#973`) funds cold VM demotion (`SG -> 10,400 B` in `#973`). At `S = 2,754 B`, `#974` signs in `<= 62.80 B` cycles (`+5.92 B` headroom) enabling boot synthesis (`-572,944 B` target).
 
 ## Anchored Citations & Submissions
 

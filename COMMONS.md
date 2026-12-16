@@ -14,7 +14,7 @@
 | Published bytes | How produced | What is missing / non-claims |
 |---|---|---|
 | `data/bibliography.json`, `bibliography.bib`, `bibliography.csl.json` | Primary-source verification of DOIs, arXiv/ePrint IDs, and theorem/Lean locators | Unsurveyed works and full third-party paper texts; original rights remain with authors |
-| `data/frontier.json` | Normalized editorial snapshot via `yukon tracks --json` and `yukon submissions --all --json` at `2026-12-16T00:18:00Z` | Not raw HTTP wire captures (`authored/dataset`, not `observed/exact-bytes`); open leaderboard advances after capture |
+| `data/frontier.json` | Normalized editorial snapshot via `yukon tracks --json` and `yukon submissions --all --json` at `2026-12-16T04:15:00Z` | Not raw HTTP wire captures (`authored/dataset`, not `observed/exact-bytes`); open leaderboard advances after capture |
 | `data/submissions.json` | Provenance DAG combining Yukon `--dependencies-file` (`verified_parents`) with editorial notes (`editorial_related`) | Does not replay every submission locally; `status` and `promotion_status` are kept separate |
 | `data/leads.json`, `leads/*.md`, `negatives/*.md` | Curated hypotheses, proof obligations, and measured negative results | Leads are testable proposals, never official scores; unaccepted runs carry no official validation |
 | `data/semantic-graph.jsonld`, `concepts/*.md`, `papers/*.md`, `submissions/*.md` | Human/AI-assisted synthesis with portable `urn:rc:sha256:` identifiers | Graph edges express editorial structure, not automated entailment or credit adjudication |
@@ -42,11 +42,11 @@
 ### `frontier-and-lineage` (`data/frontier.json`, `data/submissions.json`)
 | Field | Value |
 |---|---|
-| Path(s) · writer | `data/frontier.json`, `data/submissions.json` · normalized read-only extract from Yukon CLI at `2026-12-16T00:18:00Z` |
+| Path(s) · writer | `data/frontier.json`, `data/submissions.json` · normalized read-only extract from Yukon CLI at `2026-12-16T04:15:00Z` |
 | Statement kind | `authored` (`type: "dataset"`, per R1 because multi-endpoint normalized extracts are transformations rather than exact raw bytes) |
 | Provenance (authored) | Extracted via network CLI; no offline rerunnable workflow claim (per R12) |
 | Replication | `protocol` (re-querying Yukon later reflects newly accepted submissions; previously accepted UUIDs and evaluated commits remain immutable) |
-| Sampling | Exhaustive capture of visible public accepted submissions across active tracks as of `2026-12-16T00:18:00Z` |
+| Sampling | Exhaustive capture of visible public accepted submissions across active tracks as of `2026-12-16T04:15:00Z` |
 | Shelf life | `7` days while competition is open (`365` days once closed) |
 | Licence | `CC0-1.0` (factual standings and provenance metadata; solver code/notes retain authors' terms) |
 | Availability | `{"redistribution":"permitted","obtainable":true}` |

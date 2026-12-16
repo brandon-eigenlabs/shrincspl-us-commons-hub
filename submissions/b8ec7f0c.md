@@ -23,7 +23,7 @@ relations:
 
 ## Mechanism & Technical Delta
 
-PR #967: ms_search_u retains slot pointer in t0 across bucket-mask block (-8 B); later cancelled in favor of #969/#973
+PR #967: ms_search_u retains slot pointer in t0 across bucket-mask block (-8 B); cancelled
 
 ## Evidence & Caveats
 
