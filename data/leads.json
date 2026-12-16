@@ -1,17 +1,40 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-16T04:15:00Z",
+  "as_of": "2026-12-16T09:46:00Z",
   "licence": "CC0-1.0",
   "leads": [
     {
-      "id": "s2754-prime-salt-3tier-fold",
-      "title": "S = 2,754 Boot-Synthesizer & De-NOP Compression (969,064 -> 396,120 B, -572,944 B)",
+      "id": "s2754-under-60kb-compression",
+      "title": "Pushing S = 2,754 B Below A < 60,000 B via LZSS Boot, 8x DP Synth, Rolled Verify, & 6x Leaf-Fold Dedup",
       "state": "active-lead",
-      "hypothesis": "PR #974 (1b4e4930, accepted & queued, S=2,754, A=969,064 B, C=550,800) leaves 572,944 B of flat unrolled tables and NOP padding in Keygen (120,840 B) and Sign (576,376 B). Applying verified boot synthesis + De-NOP cuts A by -572,944 B to 396,120 B while leaving Verify (271,848 B, 544,857 proved cyc, +5,943 headroom) untouched: 64-bit Barrett coset-NTT table synthesis (199w, -108,480 B on KG 120,840 -> 12,360 B, 953,615 boot cyc), 47-row palindromic DP synthesis (309w combined boot, -300,684 B on Sign, 1,060,576 boot cyc), and zero-cycle Blocks.tail NOP compaction (-163,780 B on Sign 576,376 -> 111,912 B).",
-      "test_protocol": "Emit 199w Barrett KG boot + 309w combined DP/coset-NTT Sign boot + Blocks.tail De-NOP in S54 machine layer; verify keygen (+68.45B cyc headroom vs 265.67M baseline), sign (+5.92B cyc headroom vs 62.80B baseline), and replay full Lean solution inside 24 GiB comparator.",
-      "proof_or_resource_obligation": "Maintain J9.ideal_secure_j9 (91-bit p=2^91-45 stride salt, 3-tier coset-NTT leaf fold, clipped lambda=0.65/T=111,237 weights), verify C <= 200*S = 550,800 (544,857 cyc, <= 2,259 comps), < 2^36 keygen/sign cycles, and < 24 GiB comparator RSS.",
-      "stop_criteria": "Stop if boot synthesis pushes sign worst-case cycles above 2^36 (-5.92B headroom remaining) or if Verify coset-NTT/DP decompression pushes verify cycles above 550,800 (+5,943 headroom).",
+      "hypothesis": "PR #979 (d06f160d, S=2,754 B, A=159,068 B) still retains 39,184 B of uncompressed .data plus unrolled Verify & 6x duplicated fold_leafCode. Three follow-on cuts target A < 60,000 B: (a) LZSS/RLE boot unpacker for the remaining 39,184 B .data (~-17,000 B); (b) 8x-unrolled DP synth (38.7k cycles) + loop-rolling Verify's unrolled CODE_unpack_suffix / pathRouteCode / wireChainCode (~-42,000 B); and (c) deduplicating 6x stamped fold_leafCode + CtxRC-v5 Hybrid-VM demotion in Sign (~-25,000 B).",
+      "test_protocol": "Stage each cut independently on top of #979 S54BootLift/BootNtt/BootDp, verify rv_emu cycles <= 550,800 (currently [502,507, 505,745] / 546,721 worst-case), check <= 6.26 GiB per-module RSS with debug.skipKernelTC false, and run standalone comparator.",
+      "proof_or_resource_obligation": "Keep C <= 550,800 verify cycles, < 2^36 keygen/sign cycles, <= 1,000 entries under submission/, and comparator replay inside 24 GiB.",
+      "stop_criteria": "Stop any rolling/VM pass if Verify worst-case cycles exceed 550,800 or per-module elaboration RSS approaches 20 GiB.",
+      "cites": [
+        "ren2026bgscc",
+        "lekatsas1999samc",
+        "demoura2021lean4"
+      ],
+      "submissions": [
+        "d06f160d-672d-42b9-8d25-8821b984cf3c",
+        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ]
+    },
+    {
+      "id": "s2754-prime-salt-3tier-fold",
+      "title": "S = 2,754 Barrett Coset-NTT, DP Boot Synthesis, Cycle Unlock & De-NOP (Realized 159,068 B in PR #979)",
+      "state": "active-lead",
+      "hypothesis": "Delivered in validating PR #979 (d06f160d, -809,996 B / -83.59% vs #974): 64-bit Barrett coset-NTT boot synth (S54BootNtt 199w, NTT_RECIP=0xf2b9d6480f2b9d64, -108,480 B KG / -109,408 B raw Sign), CodeTailEq post-0x1000 lifting (S54BootLift), +115,831 verify cycle unlock (VF_OWN 251,187->135,356) + 65w 47-row DP boot (-192,136 B Verify, 546,721<=550,800), and Blocks.tail/gap De-NOP (-208,696 B raw Sign).",
+      "test_protocol": "Monitor PR #979 remote Benchmark & promotion over master #976 (378,568 B) and #978 (304,488 B), then compose with s2754-under-60kb-compression.",
+      "proof_or_resource_obligation": "Maintain J9.ideal_secure_j9, verify C <= 550,800, < 2^36 keygen/sign cycles, and comparator PASS ('Your solution is okay!', 17.1-20.5 GiB).",
+      "stop_criteria": "Close once #979 is promoted and follow-on sub-60 KB cuts supersede 159,068 B.",
       "cites": [
         "ren2026bgscc",
         "solinas1999generalized",
@@ -19,8 +42,9 @@
         "demoura2021lean4"
       ],
       "submissions": [
+        "d06f160d-672d-42b9-8d25-8821b984cf3c",
         "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec"
+        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5"
       ],
       "concepts": [
         "s2755-saturation-bounds",
@@ -32,10 +56,10 @@
       "id": "absorbed-state-64bit-rans",
       "title": "64-Bit Absorbed-State rANS Replacing 40-Limb FracCodec",
       "state": "active-lead",
-      "hypothesis": "Replacing 40-limb FracCodec in Bind2Codec (OFF_MID/OFF_SMALL) with 64-bit absorbed-state rANS (B=2^32, L_0=2^24 absorbing 32 bits of mid, <0.002-bit loss inside 0.0063-bit slack) cuts -150 to -280 B directly and frees ~52,000+ verify cycles.",
-      "test_protocol": "Python exhaustive bijection + overflow check (max_state < 2^57) followed by RV64IM sign/verify round-trip and Lean Bind2Codec.encode_decode isomorphism.",
-      "proof_or_resource_obligation": "Re-prove Bind2Codec encode/decode canonical bijection over the absorbed 160 B suffix and stay <= 551,000 verify cycles.",
-      "stop_criteria": "Stop if rANS decoder + canonical check exceeds FracCodec verify cycles or fails 0.006296-bit smallRad packing bound.",
+      "hypothesis": "Replacing 40-limb FracCodec in Bind2Codec with 64-bit absorbed-state rANS (B=2^32, L_0=2^24) cuts -150 to -280 B and frees ~52,000+ verify cycles \u2014 now potentially doubly valuable if portable onto S = 2,754 B verify to fund even deeper Verify loop rolling.",
+      "test_protocol": "Python exhaustive bijection + overflow check followed by RV64IM sign/verify round-trip and Lean Bind2Codec.encode_decode isomorphism.",
+      "proof_or_resource_obligation": "Re-prove Bind2Codec encode/decode canonical bijection over absorbed suffix and stay <= C = 200 * S.",
+      "stop_criteria": "Stop if rANS decoder + canonical check exceeds FracCodec verify cycles on S = 2,754.",
       "cites": [
         "duda2009ans",
         "duda2013ans"
@@ -53,10 +77,10 @@
       "id": "code-coefs-seed-d-vm-demotion",
       "title": "M_FTS=37.28M Cold Demotion of NAT_coefs (81w) and seed_d_emit (34w)",
       "state": "benchmark-ready",
-      "hypothesis": "Using #933 M_FTS = 37,277,696 (+5.64B to +6.65B HybRun spare cycles in b4_sign clean-rc-v2) to demote NAT_coefs (81w = 324 B, 1.92B worst-case VM delta) and seed_d_emit (34w = 136 B, runs in once) into CtxRC-v5 saves -280 to -340 B net.",
-      "test_protocol": "Rebuild sign_clean_rc_v2 with keep_whole_coefs=False and demoted seed_d_emit; run test_sign.py (16/16 golden + tamper checks) and static HybRun cycle bound.",
-      "proof_or_resource_obligation": "Maintain total HybRun worst-case cycles strictly < 68,719,476,736 (2^36) and preserve Match/SkelParams M_FTS = 37277696 soundness.",
-      "stop_criteria": "Stop if total HybRun worst-case bound exceeds 2^36 or net CtxRC-v5 blob growth offsets >50% of saved native words.",
+      "hypothesis": "Using #933 M_FTS = 37,277,696 (+5.64B to +6.65B HybRun spare cycles in b4_sign clean-rc-v2) to demote NAT_coefs (81w) and seed_d_emit (34w) into CtxRC-v5 saves -280 to -340 B net on the S=2,755 branch (historical technique transferable to S=2,754 VM).",
+      "test_protocol": "Rebuild sign_clean_rc_v2 with keep_whole_coefs=False and demoted seed_d_emit; run test_sign.py and static HybRun cycle bound.",
+      "proof_or_resource_obligation": "Maintain total HybRun worst-case cycles strictly < 68,719,476,736 (2^36).",
+      "stop_criteria": "Stop on S=2,755 since S=2,754 merged; apply CtxRC-v5 demotion on S=2,754 under s2754-under-60kb-compression instead.",
       "cites": [
         "demoura2021lean4"
       ],
@@ -71,12 +95,12 @@
     },
     {
       "id": "ctxrc-v5-compacted-signer",
-      "title": "Compacted Config B CtxRC-v5 Signer and vmSgCode Reduction (10,597 B -> ~10,150 B)",
+      "title": "Compacted Config B CtxRC-v5 Signer and vmSgCode Reduction",
       "state": "proof-obligation",
-      "hypothesis": "Compacting dead guest slots (Config B: 3,108 uops, 6,064 B CtxRC-v5, 10,597 B total) and trimming vmSgCode (297w toward #975 207w v5 / #973 10,400 B SG) cuts SG below 10,200 B.",
+      "hypothesis": "CtxRC-v5 adaptive range coding (11-bit EMA) + Sign VM v5 overlap ideas shrink uncompacted RV64IM signers once transferred onto #979's 66,996 B S=2,754 Sign image.",
       "test_protocol": "Build compacted CtxRC-v5 guest + thinned RcDec + SgOptRcBoot chunked PTree decode proofs inside 24 GiB comparator RAM.",
-      "proof_or_resource_obligation": "Prove all chunked sgDecodePart theorems under Elab.async false within 24 GiB CI cgroup and maintain HybRun < 2^36.",
-      "stop_criteria": "Stop if chunked RcDec elaboration exceeds 18 GiB comparator RSS or 1,000-file submission cap.",
+      "proof_or_resource_obligation": "Prove chunked sgDecodePart theorems under <= 24 GiB comparator and HybRun < 2^36.",
+      "stop_criteria": "Stop if chunked RcDec elaboration exceeds 18 GiB comparator RSS.",
       "cites": [
         "lekatsas1999samc",
         "pavlov1999lzma",
@@ -86,7 +110,7 @@
       "submissions": [
         "96230b51-e969-4ab6-9348-de56b9ba9522",
         "c5cea5eb-c3f9-45d7-bbeb-904a61eda3f8",
-        "7725f64b-897e-4843-9a72-7d7149f7382a"
+        "d06f160d-672d-42b9-8d25-8821b984cf3c"
       ],
       "concepts": [
         "ctxrc-v5-adaptive-range-coder",
@@ -98,44 +122,21 @@
       "id": "build-dp0-deunroll-runtime-cw",
       "title": "1x De-Unrolling of CODE_build_dp0_only and Runtime cw DP Generation",
       "state": "proof-obligation",
-      "hypothesis": "Once Wave-2 rANS frees ~52,000+ verify cycles, collapsing 4x unrolled CODE_build_dp0_only to 1x (-120 B across sign+verify) and computing CodeW SmallCw DP tables dynamically (-80 to -140 B) yields -200 to -260 B.",
-      "test_protocol": "Verify non-verify first on signer (cycles free vs 2^36, -60 B immediate), then port 1x dp0 + runtime cw DP onto verify under freed rANS cycle headroom.",
-      "proof_or_resource_obligation": "Prove loop-rolled WotsDp and runtime SmallCw equivalence inside <= 551,000 verify cycles.",
-      "stop_criteria": "Stop if unrolled-to-rolled verify cycle cost exceeds freed cycle budget after rANS.",
+      "hypothesis": "Runtime DP generation (proven on S=2,754 at 47 rows in #979 S54BootDp 65w) combined with 8x-unrolled DP synth & 1x de-unrolling targets -42,000 B across S=2,754 Verify.",
+      "test_protocol": "Verify non-verify first on signer, then port rolled/runtime DP onto Verify inside C <= 550,800.",
+      "proof_or_resource_obligation": "Prove loop-rolled WotsDp equivalence inside <= C = 200 * S.",
+      "stop_criteria": "Stop if rolled DP synthesis exceeds remaining verify cycle headroom.",
       "cites": [
         "cover1973enumerative",
         "zambonin2026iwoca"
       ],
       "submissions": [
-        "6d5b009a-9613-4423-a012-04b2e3189fa8"
+        "6d5b009a-9613-4423-a012-04b2e3189fa8",
+        "d06f160d-672d-42b9-8d25-8821b984cf3c"
       ],
       "concepts": [
         "wots-plus-c-zero-counters",
         "bgs-cc-guarded-dag"
-      ]
-    },
-    {
-      "id": "b2-verify-b3-keygen-cuts",
-      "title": "Stacking #975 Sub-18K Images (VF 4,585 B / KG 2,924 B) + #968 Signer + 2,550 B b3_keygen",
-      "state": "proof-obligation",
-      "hypothesis": "PR #975 (c5cea5eb, A=17,961 B) pushed VF down to 4,585 B (1,046w + 401 B 59w Rodec boot, branchless vf_lr_ord -> RootInput, inline pk_hash_loop, 250,237 own cyc) and KG to 2,924 B (byte-16 MAX_HLEN=10 overlap); grafting #975 KG (2,924 B) & VF (4,585 B) onto #973 SG (10,400 B) yields ~17,909 B, or ~17,535 B with 2,550 B b3_keygen.",
-      "test_protocol": "Verify image-level module independence across KeygenTopOk / SgHybTop / VerifyOk, check <= 1,000 files, and run full comparator <= 24 GiB replay.",
-      "proof_or_resource_obligation": "Keep submission/ directory <= 1,000 entries, C <= 551,000 verify cycles (currently +5,112 headroom), and comparator RSS < 24 GiB.",
-      "stop_criteria": "Stop if S=2,754 (PR #974, accepted) renders S=2,755 program-byte reductions strictly dominated on the global leaderboard.",
-      "cites": [
-        "massalin1987superoptimizer",
-        "solinas1999generalized",
-        "demoura2021lean4"
-      ],
-      "submissions": [
-        "c5cea5eb-c3f9-45d7-bbeb-904a61eda3f8",
-        "7725f64b-897e-4843-9a72-7d7149f7382a",
-        "4812213d-9e6d-40a0-bdc6-3eac07c830b2"
-      ],
-      "concepts": [
-        "rv64im-superoptimization-catalog",
-        "harvard-kgvm-sgvm-architecture",
-        "lean4-kernel-replay-hygiene"
       ]
     }
   ]

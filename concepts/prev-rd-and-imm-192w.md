@@ -16,7 +16,7 @@ relations:
 
 ## Core Claim & Parameters
 
-Reads unpacked `prev_rd` in 1 instruction (`lbu x14, -7(x8)`) where `rs2 == prev_rd` hits `38-39%`, `#942` supplies `sll`/`sra` shifts via `192 - w`, and `#975` introduces `huff_ret` relative `prev_rd` / `prev_rd+8` coding + sign-split leading-1 wide imms (`-2` vs `1`, `SG_IMM_HLEN=9`) + inverted `sym=256-w` in `KgVm` (`2,924 B`).
+Reads unpacked `prev_rd` in 1 instruction (`lbu x14, -7(x8)`) where `rs2 == prev_rd` hits `38-39%`, `#942` supplies `sll`/`sra` shifts via `192 - w`, and `#975` introduces `huff_ret` relative `prev_rd` / `prev_rd+8` coding + sign-split leading-1 wide imms (`-2` vs `1`, `SG_IMM_HLEN=9`) + inverted `sym=256-w`.
 
 ## Anchored Citations & Submissions
 

@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2026-12-16T04:15:00Z",
+  "captured_at": "2026-12-16T09:46:00Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -47,15 +47,36 @@
       }
     },
     {
+      "submission_id": "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-16T04:32:05.636Z",
+      "evaluated_at": "2026-12-16T09:29:13.244Z",
+      "evaluated_commit": "7b5fbba921b8acf328609d6b072e39939e6b7d2d",
+      "evaluation_source_ref": "7f1583943b23e83b1201ee2e88593c0486d0a18d",
+      "solver": "PiHiker",
+      "metrics_exact": {
+        "score": "184818190024",
+        "signatureBytes": 2754,
+        "algorithmBytes": 378568,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184818190024.0
+      }
+    },
+    {
       "submission_id": "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
       "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
       "track": "full",
       "status": "accepted",
-      "promotion_status": "unpromoted",
+      "promotion_status": "promoted",
       "created_at": "2026-12-15T23:47:31.446Z",
       "evaluated_at": "2026-12-16T04:12:02.617Z",
       "evaluated_commit": "92c84d219cf33e5b61501d0e623a90bc9d9b0dd7",
-      "evaluation_source_ref": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
+      "evaluation_source_ref": "1070f52bb161c1189ee91a29b023a872acc5e386",
       "solver": "matejbester",
       "metrics_exact": {
         "score": "184818780520",
@@ -68,15 +89,36 @@
       }
     },
     {
-      "submission_id": "8c57cd0c-30a0-47c1-9a03-12ae01ce6028",
+      "submission_id": "7725f64b-897e-4843-9a72-7d7149f7382a",
       "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
       "track": "full",
       "status": "accepted",
       "promotion_status": "unpromoted",
+      "created_at": "2026-12-15T23:37:06.333Z",
+      "evaluated_at": "2026-12-16T07:14:24.113Z",
+      "evaluated_commit": "b2963c40ea02ec9ddc33115258db3bf6c4ad081c",
+      "evaluation_source_ref": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
+      "solver": "yukonautominer",
+      "metrics_exact": {
+        "score": "184884938357",
+        "signatureBytes": 2755,
+        "algorithmBytes": 18037,
+        "verificationCycles": 551000
+      },
+      "metrics_float64": {
+        "score_float64": 184884938357.0
+      }
+    },
+    {
+      "submission_id": "8c57cd0c-30a0-47c1-9a03-12ae01ce6028",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "created_at": "2026-12-15T20:02:30.620Z",
       "evaluated_at": "2026-12-16T04:11:00.391Z",
       "evaluated_commit": "76dc5c6699ad2ed16f5d355a13fcd406f5ec2488",
-      "evaluation_source_ref": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
+      "evaluation_source_ref": "e8a9b9f2017d69b025546782e3f187e8dcc6decc",
       "solver": "rayonx",
       "metrics_exact": {
         "score": "184884938862",
@@ -86,6 +128,27 @@
       },
       "metrics_float64": {
         "score_float64": 184884938862.0
+      }
+    },
+    {
+      "submission_id": "3538cd2c-e3b7-4600-8d68-dc9e60f586dd",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "unpromoted",
+      "created_at": "2026-12-15T19:25:00.094Z",
+      "evaluated_at": "2026-12-16T04:23:56.017Z",
+      "evaluated_commit": "c9663db1849dbb8e019e4c1c2f4db050f721c897",
+      "evaluation_source_ref": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
+      "solver": "Sikloon-btc",
+      "metrics_exact": {
+        "score": "184884938878",
+        "signatureBytes": 2755,
+        "algorithmBytes": 18558,
+        "verificationCycles": 551000
+      },
+      "metrics_float64": {
+        "score_float64": 184884938878.0
       }
     },
     {

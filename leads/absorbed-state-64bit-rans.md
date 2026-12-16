@@ -19,13 +19,13 @@ relations:
 
 ## Hypothesis
 
-Replacing 40-limb FracCodec in Bind2Codec (OFF_MID/OFF_SMALL) with 64-bit absorbed-state rANS (B=2^32, L_0=2^24 absorbing 32 bits of mid, <0.002-bit loss inside 0.0063-bit slack) cuts -150 to -280 B directly and frees ~52,000+ verify cycles.
+Replacing 40-limb FracCodec in Bind2Codec with 64-bit absorbed-state rANS (B=2^32, L_0=2^24) cuts -150 to -280 B and frees ~52,000+ verify cycles — now potentially doubly valuable if portable onto S = 2,754 B verify to fund even deeper Verify loop rolling.
 
 ## Test Protocol & Proof Obligation
 
-- **Test:** Python exhaustive bijection + overflow check (max_state < 2^57) followed by RV64IM sign/verify round-trip and Lean Bind2Codec.encode_decode isomorphism.
-- **Obligation:** Re-prove Bind2Codec encode/decode canonical bijection over the absorbed 160 B suffix and stay <= 551,000 verify cycles.
+- **Test:** Python exhaustive bijection + overflow check followed by RV64IM sign/verify round-trip and Lean Bind2Codec.encode_decode isomorphism.
+- **Obligation:** Re-prove Bind2Codec encode/decode canonical bijection over absorbed suffix and stay <= C = 200 * S.
 
 ## Stop Criteria
 
-Stop if rANS decoder + canonical check exceeds FracCodec verify cycles or fails 0.006296-bit smallRad packing bound.
+Stop if rANS decoder + canonical check exceeds FracCodec verify cycles on S = 2,754.
