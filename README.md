@@ -1,6 +1,6 @@
 # SHRINCS+ on RV64IM (`shrincspl-us`) — Research Commons Hub
 
-[**Search the Research Library (GitHub Pages)**](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/) · [**Read the wiki**](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki) · [Contract & Thresholds](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) · [Bibliography](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/data/bibliography.json) · [Frontier](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/data/frontier.json) · [Leads](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/data/leads.json) · [Evidence (`COMMONS.md`)](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) · [Editions](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tags)
+[**Search the Research Library (GitHub Pages)**](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/) · [**Read the wiki**](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki) · [Contract & Thresholds](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/overview/00-contract-and-thresholds.md) · [Frontier Chronicle](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/overview/01-frontier-chronicle.md) · [Bibliography](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/data/bibliography.json) · [Frontier](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/data/frontier.json) · [Leads](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/data/leads.json) · [Evidence (`COMMONS.md`)](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) · [Editions](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tags)
 
 A self-certifying [Research Commons](https://github.com/research-common/research-commons/tree/next) (`rc-store/1`, `v1.0.0-rc.1`) hub curating primary literature, Yukon standings, submission provenance, benchmarked negative results, and testable research leads for **`eigenlabs/shrincspl-us/full`** ([source repository](https://github.com/Layr-Labs/shrincs.golf)).
 
@@ -8,18 +8,20 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 - **Rendered reading mirror (`wiki` branch):** Byte-identical projection of the current edition's endorsed blobs mapped by signed `inventory.json`.
 - **Standalone offline library (`gh-pages` branch):** CSP-locked, single-file searchable reader at [`https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/).
 
-## Current Snapshot
+## Current Snapshot (`edition-003`)
 
-- **Edition tag:** [`edition-002`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-002) · **Wiki tag:** [`wiki-002`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-002) · **Reader tag:** [`reader-002`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-002) · **Captured:** `2026-12-16T00:18:00Z`
+- **Edition tag:** [`edition-003`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-003) · **Wiki tag:** [`wiki-003`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-003) · **Reader tag:** [`reader-003`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-003) · **Captured:** `2026-12-16T04:15:00Z`
 - **Collection resource ID:** `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`
-- **Current edition ID:** `40f6661ef93563b7e90b976ff54f136e60d2af6a770dcc41c095dfd8867875b0` (approval statement `1456eb1ef4541ef919a6ea5db98e41d9b9de5f3432944f75949244f37e1bc54a`)
-- **Signed inventory (`inventory.json`):** `sha256:cbdab2efea7677571fa88565b0c13b08dd0899ca0e448c50e974035687d0b0e5`
+- **Current edition ID:** `bcea322eef04213e6443db84e4f332faa8a46fc97f780199f2200365fc2f4c20` (approval statement `fe41f3f4c02ef1c567095dd1c65749805cc173281628295d389051e17d875e7d`)
+- **Signed inventory (`inventory.json`):** `sha256:637dbd6881aaf208fedf3f99a3269be06df2df2643ab475bdcbf5bfdafdbd241`
+- **Frontier alert:** `1b4e4930` (`#974`, `S = 2,754 B`, `A = 969,064 B`) is officially `accepted (queued)` (`verified = true`), `c5cea5eb` (`#975`, `S = 2,755 B`, `A = 17,961 B`) is the first sub-18K bundle validating, and `leads/s2754-prime-salt-3tier-fold.md` cuts `S = 2,754` programs `969,064 -> 396,120 B` via boot synthesis + `De-NOP`.
 - **Curator authority:** `Tier 1 isolated per-hub bare key (ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4)` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 ## Editions
 
 | Edition | Wiki Tag | Reader Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
-|---|---|---|---|---:|---|---|
+|---|---|---|---:|---:|---|---|
+| [`edition-003`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-003) | [`wiki-003`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-003) | [`reader-003`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-003) | `2026-12-16T04:15:00Z` | 131 | `bcea322eef04213e6443db84e4f332faa8a46fc97f780199f2200365fc2f4c20` | `fe41f3f4c02ef1c567095dd1c65749805cc173281628295d389051e17d875e7d` |
 | [`edition-002`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-002) | [`wiki-002`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-002) | [`reader-002`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-002) | `2026-12-16T00:18:00Z` | 130 | `40f6661ef93563b7e90b976ff54f136e60d2af6a770dcc41c095dfd8867875b0` | `1456eb1ef4541ef919a6ea5db98e41d9b9de5f3432944f75949244f37e1bc54a` |
 | [`edition-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-001) | [`reader-001`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-001) | `2026-12-15T21:14:00Z` | 125 | `0075c82502fb80822e8a33bb51f2c122e76f18ad06802622d222926b35d28fa1` | `6b70f889a2f6377f54c72517cea6ae96c8bed658bcfc09be99de660cf819ecf9` |
 
@@ -28,27 +30,27 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
 ```sh
-git clone --branch edition-002 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
+git clone --branch edition-003 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
 cd shrincspl-us-commons-hub
 commons fsck
 commons hub check
 commons show 0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1
-commons verify 40f6661ef93563b7e90b976ff54f136e60d2af6a770dcc41c095dfd8867875b0
-commons verify 1456eb1ef4541ef919a6ea5db98e41d9b9de5f3432944f75949244f37e1bc54a
-commons verify sha256:cbdab2efea7677571fa88565b0c13b08dd0899ca0e448c50e974035687d0b0e5
+commons verify bcea322eef04213e6443db84e4f332faa8a46fc97f780199f2200365fc2f4c20
+commons verify fe41f3f4c02ef1c567095dd1c65749805cc173281628295d389051e17d875e7d
+commons verify sha256:637dbd6881aaf208fedf3f99a3269be06df2df2643ab475bdcbf5bfdafdbd241
 ```
 
-Verify that every file in `wiki-002` matches its signed digest in `blobs/sha256/` (zero code execution):
+Verify that every file in `wiki-003` matches its signed digest in `blobs/sha256/` (zero code execution):
 
 ```sh
-git fetch origin refs/tags/wiki-002:refs/tags/wiki-002
+git fetch origin refs/tags/wiki-003:refs/tags/wiki-003
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
 
-inv_hex = "cbdab2efea7677571fa88565b0c13b08dd0899ca0e448c50e974035687d0b0e5"
+inv_hex = "637dbd6881aaf208fedf3f99a3269be06df2df2643ab475bdcbf5bfdafdbd241"
 inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
 def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-002:{path}"])
+    return subprocess.check_output(["git", "show", f"wiki-003:{path}"])
 
 assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
 inv = json.loads(inv_bytes)
