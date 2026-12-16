@@ -1,0 +1,35 @@
+---
+id: 1b4e4930
+title: "1b4e4930 (matejbester, S=2754, A=969064)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed]
+relations:
+  - { rel: derives-from, target: submissions/b4382b37.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/cyclic-3chain-folding.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 1b4e4930 (matejbester, S=2754, A=969064)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `1b4e4930-2b30-4717-b799-b5c2f9ff13ed`
+- **Author:** `matejbester` · **Created:** `2026-12-15T23:47:31.446Z`
+- **Official Status:** `accepted` · **Promotion Status:** `unpromoted`
+- **Evaluated / Head Commit:** `92c84d219cf33e5b61501d0e623a90bc9d9b0dd7`
+- **Metrics:** `S = 2754 B`, `A = 969064 B`, `C = 550800`, `score = 184818780520` (`official`) (`KG = 120840 B`, `VF = 271848 B`, `SG = 576376 B`)
+- **Verified Yukon Parents:** `['b4382b37-95ed-41c8-afff-bd5ab87206ec', 'ef663a31-2f58-4dba-ab4b-d1972285521c']`
+- **Editorial Related Ancestors:** `[]`
+
+## Mechanism & Technical Delta
+
+PR #974 (OFFICIALLY ACCEPTED, queued for master promotion; FIRST S = 2,754 B / 22,032-bit signature, score 184,818,780,520): Test PR (49677320747 @ 04:06:29Z) & official Benchmark (49677317983 @ 04:11:54Z) both completed verified=true; 91-bit secret prime-step salt (p = 2^91 - 45) across 9 stride windows (J9Sec / S54/Stride*); 3-tier coset-NTT leaf fold over 135*2^121 - 2^21 + 1 (S54F); clipped weights (lambda=0.65, T=111,237, 512-rank lane splits); Exact contract margins: C <= 200*S = 550,800 (544,857 proved verify cycles, +5,943 headroom; <= 2,259 comps); 265,671,779 kg cycles (+68.45B headroom); 62,799,649,980 sign cycles (+5.92B headroom)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=unpromoted); commit 92c84d219cf33e5b61501d0e623a90bc9d9b0dd7.
+- **Caveats:** Officially accepted on eigenlabs/shrincspl-us/full (promotionStatus=queued, verified=true @ 92c84d21); awaits master merge over cdb2e9f8. Uncompacted A=969,064 B (~572 KB shrinkable via boot synthesis + De-NOP).

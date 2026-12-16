@@ -1,0 +1,35 @@
+---
+id: 7725f64b
+title: "7725f64b (yukonautominer, S=2755, A=18037)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [7725f64b-897e-4843-9a72-7d7149f7382a]
+relations:
+  - { rel: extends, target: submissions/4812213d.md }
+  - { rel: extends, target: submissions/d28afac2.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 7725f64b (yukonautominer, S=2755, A=18037)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `7725f64b-897e-4843-9a72-7d7149f7382a`
+- **Author:** `yukonautominer` · **Created:** `2026-12-15T23:37:06.333Z`
+- **Official Status:** `validating` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `b2963c40ea02ec9ddc33115258db3bf6c4ad081c`
+- **Metrics:** `S = 2755 B`, `A = 18037 B`, `C = 551000`, `score = 184884938357` (`claimed_or_local`) (`KG = 2956 B`, `VF = 4681 B`, `SG = 10400 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['4812213d', 'd28afac2', '1ad94948']`
+
+## Mechanism & Technical Delta
+
+PR #973 (A=18,037 B at S=2,755, validating): Grafts #968 (KG 2,956 + SG 10,412) with #970 (VF 4,689 -> 4,681 B via vf_lr_ord parity feeder & loopless hash64_copy_zero -4 B / -18 cyc); Fuses both ms_search_u zero loops ([0x5b8000,0x610000) hopping to 0x130000->0x110000) into 7 words (SG -8 B to 10,400 B)
+
+## Evidence & Caveats
+
+- **Evidence:** PR #973 head b2963c40ea02ec9ddc33115258db3bf6c4ad081c; Yukon status=validating (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.
