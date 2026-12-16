@@ -1,0 +1,35 @@
+---
+id: 1b4e4930
+title: "1b4e4930 (matejbester, S=2754, A=969064)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed]
+relations:
+  - { rel: derives-from, target: submissions/b4382b37.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/cyclic-3chain-folding.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 1b4e4930 (matejbester, S=2754, A=969064)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `1b4e4930-2b30-4717-b799-b5c2f9ff13ed`
+- **Author:** `matejbester` · **Created:** `2026-12-15T23:47:31.446Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `92c84d219cf33e5b61501d0e623a90bc9d9b0dd7`
+- **Metrics:** `S = 2754 B`, `A = 969064 B`, `C = 550800`, `score = 184818780520` (`official`) (`KG = 120840 B`, `VF = 271848 B`, `SG = 576376 B`)
+- **Verified Yukon Parents:** `['b4382b37-95ed-41c8-afff-bd5ab87206ec', 'ef663a31-2f58-4dba-ab4b-d1972285521c']`
+- **Editorial Related Ancestors:** `[]`
+
+## Mechanism & Technical Delta
+
+PR #974 (PROMOTED to master @ 1070f52bb161c1189ee91a29b023a872acc5e386 at 2026-12-16T07:14:38Z; FIRST S = 2,754 B / 22,032-bit signature, score 184,818,780,520): Test PR (49677320747) & official Benchmark (49677317983) verified=true; 91-bit secret prime-step salt (p = 2^91 - 45) across 9 stride windows (J9Sec / S54/Stride*); 3-tier coset-NTT leaf fold over 135*2^121 - 2^21 + 1 (S54F); clipped weights (lambda=0.65, T=111,237, 512-rank lane splits); 544,857 verify cycles (+5,943 headroom)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 92c84d219cf33e5b61501d0e623a90bc9d9b0dd7.
+- **Caveats:** Promoted S=2,754 milestone (1070f52b, A=969,064 B); superseded on master by cb7fce3f (#976, 378,568 B) and outperformed in validation by #978 (304,488 B) and #979 (159,068 B).
