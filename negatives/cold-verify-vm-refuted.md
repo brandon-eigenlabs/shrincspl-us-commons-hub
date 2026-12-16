@@ -16,4 +16,4 @@ relations:
 
 ## Quantitative Diagnosis & Counterexample
 
-Disassembly of `3e1b5f06` shows only `~372` cold verify words (`~744 B` gross LZ gain vs `640-840 B` interpreter+header cost) while `~28x` interpreted execution + boot decompression blows the strict `257,330` non-hash verification cycle budget (`C <= 551,000`). Native RV64IM + compressed `bootData` (`464 B` in `b2_verify`) strictly dominates.
+Disassembly of `3e1b5f06` shows only `~372` cold verify words (`~744 B` gross LZ gain vs `640-840 B` interpreter+header cost) while `~28x` interpreted execution + boot decompression blows the strict `257,330` non-hash verification cycle budget (`C <= 551,000`). Native RV64IM + compressed `bootData` (`464 B` in `b2_verify` or `401 B` `Rodec` in `#970`) strictly dominates.

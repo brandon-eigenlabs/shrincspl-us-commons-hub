@@ -32,4 +32,4 @@ Overlaps SgVm Huffman header tables (zero-padding overlap) + reparses stream (-1
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4.
-- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower A.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.

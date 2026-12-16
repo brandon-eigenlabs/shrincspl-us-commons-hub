@@ -5,7 +5,7 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [fraser1999automatic, ernst1997code]
-submissions: [af0327b7, 8c57cd0c]
+submissions: [af0327b7, 8c57cd0c, d28afac2]
 relations:
   - { rel: extends, target: concepts/ordonly-huffman-biased-lz.md }
 ---
@@ -16,9 +16,9 @@ relations:
 
 ## Core Claim & Parameters
 
-Reads unpacked `prev_rd` in 1 instruction (`lbu x14, -7(x8)`) where `rs2 == prev_rd` hits `38-39%` (`-5.8 to -18 B` without MTF RAM state), while `#942`'s `192 - w` (`-64 - w` signed) raw-width immediate encoding supplies the `sll`/`sra` shift in `a0` directly (`-4 B` `SgVm`).
+Reads unpacked `prev_rd` in 1 instruction (`lbu x14, -7(x8)`) where `rs2 == prev_rd` hits `38-39%`, `#942` supplies `sll`/`sra` shifts via `192 - w`, and `#970` applies inverted `sym = 256 - w` width encoding + bottom-tested unpacker to `KgVm` (`-8 B`).
 
 ## Anchored Citations & Submissions
 
 - **Primary Citations:** [`fraser1999automatic`](../papers/fraser1999automatic.md), [`ernst1997code`](../papers/ernst1997code.md)
-- **Anchored Submissions:** [`af0327b7`](../submissions/af0327b7.md), [`8c57cd0c`](../submissions/8c57cd0c.md)
+- **Anchored Submissions:** [`af0327b7`](../submissions/af0327b7.md), [`8c57cd0c`](../submissions/8c57cd0c.md), [`d28afac2`](../submissions/d28afac2.md)

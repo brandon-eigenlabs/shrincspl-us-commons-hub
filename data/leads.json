@@ -1,9 +1,31 @@
 {
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-15T21:14:00Z",
+  "as_of": "2026-12-16T00:18:00Z",
   "licence": "CC0-1.0",
   "leads": [
+    {
+      "id": "s2754-prime-salt-3tier-fold",
+      "title": "S = 2,754 Scheme (91-bit Secret-Step Salt + 3-Tier Coset-NTT Fold) on Compact RV64IM Images",
+      "state": "active-lead",
+      "hypothesis": "PR #974 (1b4e4930, S=2,754, A=969,064 B) shows 22,032-bit signatures are Lean-feasible via a 91-bit salt mod p=2^91-45 (9 stride windows), 3-tier coset-NTT leaf fold mod 135*2^121-2^21+1, and clipped weights (lambda=0.65, T=111,237). Porting #974 onto a compact Hybrid-VM/Rodec RV64IM codebase targets A ~ 20,000-40,000 B instead of 969 KB.",
+      "test_protocol": "Monitor #974 (benchmark 49677317983); isolate S54/{Stride,S54F,S54W} parameter/security bundle and port b2_verify/Rodec + KgVm + CtxRC-v5 SgVm incrementally under 24 GiB comparator.",
+      "proof_or_resource_obligation": "Maintain J9.ideal_secure_j9 (no open hypotheses), N_verify <= 2,259, C <= 550,800, < 2^36 signing cycles, and 24 GiB CI replay.",
+      "stop_criteria": "Stop if #974 fails remote Yukon grading or if 3-tier coset-NTT verifier overhead exceeds C = 550,800 on compact RV64IM without heavy unrolling.",
+      "cites": [
+        "ren2026bgscc",
+        "solinas1999generalized",
+        "huelsing2022recovering"
+      ],
+      "submissions": [
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "b4382b37-95ed-41c8-afff-bd5ab87206ec"
+      ],
+      "concepts": [
+        "s2755-saturation-bounds",
+        "cyclic-3chain-folding"
+      ]
+    },
     {
       "id": "absorbed-state-64bit-rans",
       "title": "64-Bit Absorbed-State rANS Replacing 40-Limb FracCodec",
@@ -38,7 +60,7 @@
       ],
       "submissions": [
         "fbacfd10-352b-4f4e-81e0-8bc1484c002b",
-        "3538cd2c-e3b7-4600-8d68-dc9e60f586dd"
+        "4812213d-9e6d-40a0-bdc6-3eac07c830b2"
       ],
       "concepts": [
         "signer-cycle-budget-mfts",
@@ -49,7 +71,7 @@
       "id": "ctxrc-v5-compacted-signer",
       "title": "Compacted Config B CtxRC-v5 Signer and vmSgCode Reduction (10,597 B -> ~10,150 B)",
       "state": "proof-obligation",
-      "hypothesis": "Compacting dead guest slots (Config B: 3,108 uops, 6,064 B CtxRC-v5, 10,597 B total) and trimming vmSgCode (297w toward #953 194w / #959 199w, plus sgData 693 -> 656 B and #940 natSgCode cuts) cuts SG below 10,300 B.",
+      "hypothesis": "Compacting dead guest slots (Config B: 3,108 uops, 6,064 B CtxRC-v5, 10,597 B total) and trimming vmSgCode (297w toward #970 192w / #973 10,400 B SG) cuts SG below 10,200 B.",
       "test_protocol": "Build compacted CtxRC-v5 guest + thinned RcDec + SgOptRcBoot chunked PTree decode proofs inside 24 GiB comparator RAM.",
       "proof_or_resource_obligation": "Prove all chunked sgDecodePart theorems under Elab.async false within 24 GiB CI cgroup and maintain HybRun < 2^36.",
       "stop_criteria": "Stop if chunked RcDec elaboration exceeds 18 GiB comparator RSS or 1,000-file submission cap.",
@@ -61,8 +83,8 @@
       ],
       "submissions": [
         "96230b51-e969-4ab6-9348-de56b9ba9522",
-        "4fb0a7a7-0582-4842-8d2b-72fbccc29724",
-        "8c57cd0c-30a0-47c1-9a03-12ae01ce6028"
+        "d28afac2-2703-4669-89f7-29fb8f063195",
+        "7725f64b-897e-4843-9a72-7d7149f7382a"
       ],
       "concepts": [
         "ctxrc-v5-adaptive-range-coder",
@@ -92,20 +114,21 @@
     },
     {
       "id": "b2-verify-b3-keygen-cuts",
-      "title": "Stacking Sub-4.8 KB b2_verify (#945 -4 B -> 4,764 B) and 2,550 B b3_keygen",
+      "title": "Stacking #970 Rodec Verifier (4,681 B) + #968 Bias-96 Packing + 2,550 B b3_keygen",
       "state": "proof-obligation",
-      "hypothesis": "Integrating b2_verify (4,768 -> 4,764 B with #945 vf_sib_ord/vf_lr_ord fusion) and 150w Tier-2 b3_keygen (2,550 B) with b4_sign pushes total A down to ~18,244-18,416 B (or < 17,600 B with Config B).",
-      "test_protocol": "Port Lean modules KgOpt* and VfOpt* into submission tree, verify 16/16 emulator parity + tampered checks, and run full comparator <= 24 GiB replay.",
-      "proof_or_resource_obligation": "Keep submission/ directory <= 1,000 entries and comparator peak RSS < 24 GiB.",
-      "stop_criteria": "Stop if combined module count exceeds 1,000 entries or comparator peak RSS exceeds 22 GiB.",
+      "hypothesis": "PR #970/#973 pushed VF down to 4,681 B (1,070w + 401 B Rodec boot + divu loop) without yet applying #968's bias-96 packing on roWords[65]/[71]; stacking bias-96 onto Rodec + 150w b3_keygen (2,550 B) targets VF ~ 4,665 B & KG ~ 2,550 B.",
+      "test_protocol": "Apply bias-96 roWords[65]/[71] omission inside Rodec unpacker and integrate KgOpt* (2,550 B) with full comparator <= 24 GiB replay.",
+      "proof_or_resource_obligation": "Keep submission/ directory <= 1,000 entries, C <= 551,000 verify cycles (currently 249,144 own cyc <= 255,350), and comparator RSS < 24 GiB.",
+      "stop_criteria": "Stop if bias-96 unpacker overhead inside Rodec exceeds saved rodata bytes or comparator RSS exceeds 22 GiB.",
       "cites": [
         "massalin1987superoptimizer",
         "solinas1999generalized",
         "demoura2021lean4"
       ],
       "submissions": [
-        "8c57cd0c-30a0-47c1-9a03-12ae01ce6028",
-        "4fb0a7a7-0582-4842-8d2b-72fbccc29724"
+        "d28afac2-2703-4669-89f7-29fb8f063195",
+        "7725f64b-897e-4843-9a72-7d7149f7382a",
+        "4812213d-9e6d-40a0-bdc6-3eac07c830b2"
       ],
       "concepts": [
         "rv64im-superoptimization-catalog",

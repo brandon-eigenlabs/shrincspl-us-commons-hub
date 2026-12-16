@@ -5,7 +5,7 @@ role: lead
 status: proof-obligation
 licence: CC-BY-4.0
 cites: [lekatsas1999samc, pavlov1999lzma, christensen2013shrinkler, demoura2021lean4]
-submissions: [96230b51, 4fb0a7a7, 8c57cd0c]
+submissions: [96230b51, d28afac2, 7725f64b]
 relations:
   - { rel: motivates, target: concepts/ctxrc-v5-adaptive-range-coder.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
@@ -20,7 +20,7 @@ relations:
 
 ## Hypothesis
 
-Compacting dead guest slots (Config B: 3,108 uops, 6,064 B CtxRC-v5, 10,597 B total) and trimming vmSgCode (297w toward #953 194w / #959 199w, plus sgData 693 -> 656 B and #940 natSgCode cuts) cuts SG below 10,300 B.
+Compacting dead guest slots (Config B: 3,108 uops, 6,064 B CtxRC-v5, 10,597 B total) and trimming vmSgCode (297w toward #970 192w / #973 10,400 B SG) cuts SG below 10,200 B.
 
 ## Test Protocol & Proof Obligation
 

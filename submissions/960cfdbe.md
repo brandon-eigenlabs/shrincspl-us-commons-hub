@@ -31,4 +31,4 @@ Promoted native S = 2,755 B merge (-640 B vs 6d5b009a): number-aware three-way m
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb.
-- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower A.
+- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.

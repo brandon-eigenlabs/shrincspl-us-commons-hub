@@ -5,7 +5,7 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [huelsing2022recovering, koelbl2022note, fluhrer2024smaller]
-submissions: [fbacfd10, 3538cd2c, 8c57cd0c]
+submissions: [fbacfd10, 3538cd2c, 4812213d, 7725f64b]
 relations:
   - { rel: bounds, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: leads/code-coefs-seed-d-vm-demotion.md }
@@ -17,9 +17,9 @@ relations:
 
 ## Core Claim & Parameters
 
-Formal `CYCLE_LIMIT = 2^36 = 68,719,476,736` worst-case proof budget (`26` attempts + `M_FTS` salt trials). Lowering `M_FTS` from `66M` -> `37,277,696` (`#933`, `+7.47B` cyc) or `37,748,736` (`#959`/`#962`, `+1.38B` margin at `38.71B` steps) pays for cold VM demotion of warm signer loops (`seed_d_loop` + `bgs_climb` in `#959`; `NAT_coefs` + `seed_d_emit` in `b4_sign`).
+Formal `CYCLE_LIMIT = 2^36 = 68,719,476,736` worst-case proof budget (`26` attempts + `M_FTS` salt trials). Lowering `M_FTS` from `66M` -> `37,277,696` (`#933`, `+7.47B` cyc) or `37,748,736` (`#959`/`#968`/`#973`, re-proving `NumSheet.fuel` >= 210 / 340 and `UnsentCapTab`) pays for cold VM demotion of `seed_d_loop` + `bgs_climb` (`SG -> 10,400 B` in `#973`).
 
 ## Anchored Citations & Submissions
 
 - **Primary Citations:** [`huelsing2022recovering`](../papers/huelsing2022recovering.md), [`koelbl2022note`](../papers/koelbl2022note.md), [`fluhrer2024smaller`](../papers/fluhrer2024smaller.md)
-- **Anchored Submissions:** [`fbacfd10`](../submissions/fbacfd10.md), [`3538cd2c`](../submissions/3538cd2c.md), [`8c57cd0c`](../submissions/8c57cd0c.md)
+- **Anchored Submissions:** [`fbacfd10`](../submissions/fbacfd10.md), [`3538cd2c`](../submissions/3538cd2c.md), [`4812213d`](../submissions/4812213d.md), [`7725f64b`](../submissions/7725f64b.md)

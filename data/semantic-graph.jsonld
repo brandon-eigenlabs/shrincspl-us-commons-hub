@@ -9,7 +9,7 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:f8c0f2a95d021737dd43407046441d95e7982535be06f3d916037071773fd8aa",
+      "@id": "urn:rc:sha256:44ea05904b7441a159267b0d72b057490bc78a9f5a9d4d22fd257d7cc8464b7f",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "COMMONS.md: SHRINCS+ on RV64IM (`eigenlabs/shrincspl-us/full`)",
@@ -19,7 +19,7 @@
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:1f931c2cbd22b1ebcb5e9a5aca39a5ec2ac1d261a8c6a8a75d4ace4d49b072b3",
+      "@id": "urn:rc:sha256:4eac834a04db885a82694689103a09cf677565a1c79bd0eb155d2377270c653a",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "SHRINCS+ on RV64IM (`shrincspl-us`) Research Commons Wiki",
@@ -30,19 +30,22 @@
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb",
+      "@id": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "BGS-CC Guarded-Sharing DAG, CodeW, and SmallCw",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:3b02e6e1af45e7b3749b00e1cee340778941711d758e73e7c4b69f374f3d7141"
+          "@id": "urn:rc:sha256:e4e1a8705a313ac76868787f37276a88ac87382bcfd899a46541f5f70de74353"
         },
         {
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
+        },
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -51,7 +54,7 @@
       "rc:relations": [
         {
           "rel": "depends-on",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
@@ -91,7 +94,7 @@
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -100,7 +103,7 @@
       "rc:relations": [
         {
           "rel": "depends-on",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -122,13 +125,13 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689",
+      "@id": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "CtxRC-v5 Adaptive Context Range Coding Above N* ≈ 2,200 Uops",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:5b5e40ac29a27b09cc4eebd1ee1bc20e45d83b8df0aab5d6d0836ff7146d20d5"
+          "@id": "urn:rc:sha256:10c4eae0f1b8f80c3524e6b815f76c4f382bd350e0a1b80ca4a5f8a7f6ab0bec"
         },
         {
           "@id": "urn:rc:sha256:3c2796672b22a360c43524a2c259928d3c4c4cf92241072e8c6be3089bb256d6"
@@ -140,11 +143,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:2a36ef32d4ba35238a6cc85dcf117994227ea3e84110f46c7ae676028404063b"
+          "target": "urn:rc:sha256:70ca6b54866783c0d84d64e375f740ece0e978fc9c0c8a15ba27fca25a42a3c3"
         }
       ],
       "rc:role": "concept",
@@ -165,19 +168,22 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:56003c5dcf505b9f65355f01779ec758e183cefda96e65fca225d8f2d661f0c1",
+      "@id": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Staggered 3-Chain Cyclic WOTS Folding (RunFold / FoldOK)",
+      "dct:title": "Staggered 3-Chain Cyclic WOTS Folding & Three-Tier Coset-NTT Leaf Fold",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:83dc9f8973be7c72d3647d77816aeef1705aa9dd66b044ca147535ecce7b267a"
+          "@id": "urn:rc:sha256:0f6b3b0d93a20ad4727c2ae92c0c5c7b0159a7513898b69ff700b38d4560311e"
         },
         {
           "@id": "urn:rc:sha256:b352f25f4bb2eacd1af89641aa2ec5f079fc31d265067dcadec557f26112f573"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
+        },
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -201,32 +207,35 @@
         },
         {
           "@id": "urn:rc:sha256:7c565cf3c326738f69da26763433c8b6c6063915af603a60d65df7ac306e9f0e"
+        },
+        {
+          "@id": "urn:rc:sha256:2f90ad52585aa376d7e8bb95f14a90d612c5c8aca433f28664641b3d9c726e55"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3",
+      "@id": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Harvard KgVm and Hybrid SgVm Callback Trampoline",
+      "dct:title": "Harvard KgVm, Hybrid SgVm, and Cross-Author Image Grafting",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "@id": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "@id": "urn:rc:sha256:3c2796672b22a360c43524a2c259928d3c4c4cf92241072e8c6be3089bb256d6"
         },
         {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
-          "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
         },
         {
-          "@id": "urn:rc:sha256:efb43512beaf48b02b9193a5e68648bbcfa7bdaa3a7e3d0dcb749c2d002f297d"
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         },
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -235,11 +244,11 @@
       "rc:relations": [
         {
           "rel": "depends-on",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:23b7fe0a585d6095f3de494b0dd6558b9defb0b17c09020ada0a1e4db32de6b8"
+          "target": "urn:rc:sha256:cf3eb5b33f6c80cb76eca7e2615a0257c293d64a33696735e137f5fd16dcdf72"
         }
       ],
       "rc:role": "concept",
@@ -257,28 +266,22 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2",
+      "@id": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Lean 4 Kernel Replay Memory Hygiene (28.46 -> 16.91 GiB)",
+      "dct:title": "Lean 4 Kernel Replay Memory Hygiene (28.46 -> 14.4 GiB)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "@id": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         },
         {
-          "@id": "urn:rc:sha256:5b5e40ac29a27b09cc4eebd1ee1bc20e45d83b8df0aab5d6d0836ff7146d20d5"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
-          "@id": "urn:rc:sha256:3c2796672b22a360c43524a2c259928d3c4c4cf92241072e8c6be3089bb256d6"
-        },
-        {
-          "@id": "urn:rc:sha256:8646a4f7756349109fdd44acf6d1eea6623b4656077bdc0a3f0fd67da7c8aa06"
-        },
-        {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -287,7 +290,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -309,13 +312,13 @@
       "dct:title": "Matched Sparse Trees (mBits) and Single-Hash 7b-Nonce Leaves",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:83dc9f8973be7c72d3647d77816aeef1705aa9dd66b044ca147535ecce7b267a"
+          "@id": "urn:rc:sha256:0f6b3b0d93a20ad4727c2ae92c0c5c7b0159a7513898b69ff700b38d4560311e"
         },
         {
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -324,7 +327,7 @@
       "rc:relations": [
         {
           "rel": "depends-on",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "concept",
@@ -342,28 +345,22 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a",
+      "@id": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "ordOnly Canonical Huffman, Biased-LZ, Package-Merge, and vmSlot",
+      "dct:title": "ordOnly Canonical Huffman, MRU Biased-LZ, Package-Merge, and vmSlot",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
-        },
-        {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
-        },
-        {
-          "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
-        },
-        {
-          "@id": "urn:rc:sha256:42342d8d537e4983e0dd809d1abc223d7f646937501eb9c6e67d51de3a4e3264"
-        },
-        {
-          "@id": "urn:rc:sha256:f0102a5701dd81ddc93371fd9a8de858a7db4756e68bae748ffa4299f9ac4a52"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
           "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+        },
+        {
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
+        },
+        {
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -372,7 +369,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
@@ -397,7 +394,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9",
+      "@id": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Zero-Cache prev_rd Shortcut and 192 - w Immediate Decoding",
@@ -407,6 +404,9 @@
         },
         {
           "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+        },
+        {
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -415,7 +415,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         }
       ],
       "rc:role": "concept",
@@ -430,28 +430,22 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743",
+      "@id": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "RV64IM Superoptimization, Solinas Arithmetic, and Micro-Golf Catalog",
+      "dct:title": "RV64IM Superoptimization, Rodec Verifier Boot, and Micro-Golf Catalog",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:af686a4f22acd8c0fdbf297aada2bbb10ec5426702030588c52bea0d4e2869a4"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
-          "@id": "urn:rc:sha256:4f37c8b0bec91c8aa546be94c5607a6c640486c372eba800a9958ff4138f6992"
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
         },
         {
-          "@id": "urn:rc:sha256:42342d8d537e4983e0dd809d1abc223d7f646937501eb9c6e67d51de3a4e3264"
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         },
         {
-          "@id": "urn:rc:sha256:efb43512beaf48b02b9193a5e68648bbcfa7bdaa3a7e3d0dcb749c2d002f297d"
-        },
-        {
-          "@id": "urn:rc:sha256:f0102a5701dd81ddc93371fd9a8de858a7db4756e68bae748ffa4299f9ac4a52"
-        },
-        {
-          "@id": "urn:rc:sha256:fd8775c1061be587feb3eed6ea2f887e8cfa3b8eb99f9e696519f0c74bc44e38"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -460,11 +454,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:a504d99702b59bd8aee965b234b4087f6f818813b605280dcbf3b0cd551b8514"
+          "target": "urn:rc:sha256:cf0d2c88e519be0e74dae1ee28f2e8e928a6776567c28ca05d1f3b3f88ba1ea1"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:0fa2ecc81971af86316c947fe3a735340de6475ea343382143bc0ffc3fc6131d"
+          "target": "urn:rc:sha256:86d9c340f5b2e2af1292e512f2bbe19600e3c806ca7ae5d948bc38a0dc3315f4"
         }
       ],
       "rc:role": "concept",
@@ -485,19 +479,22 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260",
+      "@id": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "S = 2,755 Quantitative Four-Boundary Saturation",
+      "dct:title": "S = 2,755 Saturation Bounds vs. S = 2,754 Coset-NTT Salt-Walk",
       "prov:wasDerivedFrom": [
         {
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
+        },
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -506,11 +503,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:a504d99702b59bd8aee965b234b4087f6f818813b605280dcbf3b0cd551b8514"
+          "target": "urn:rc:sha256:cf0d2c88e519be0e74dae1ee28f2e8e928a6776567c28ca05d1f3b3f88ba1ea1"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:329c5fc08fe5958a5e3e45cf73115da12540e83e8cc935f79807db1eb56d68a0"
+          "target": "urn:rc:sha256:05171179b895f4b7e6d2466326718814d104fda6abf1740c924e2ad5b94dcc2e"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:f6d4ba1bc2ffed993e7406b702d7e3bb01281c0b2657d286f9bd008e06aee978"
         }
       ],
       "rc:role": "concept",
@@ -540,13 +541,13 @@
       "dct:title": "Shared-Octet Merges (SmMerge r=1) and Owner Tree (Bbo) Splits",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:c24ee25cf36264361033eaebd3b496eaf514daff3d871ff4191fca6d63071e8e"
+          "@id": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
         },
         {
           "@id": "urn:rc:sha256:b352f25f4bb2eacd1af89641aa2ec5f079fc31d265067dcadec557f26112f573"
         },
         {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "@id": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -573,7 +574,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258",
+      "@id": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:title": "< 2^36 Signer Cycle Ceiling and M_FTS Cycle Conversion",
@@ -585,7 +586,10 @@
           "@id": "urn:rc:sha256:f0102a5701dd81ddc93371fd9a8de858a7db4756e68bae748ffa4299f9ac4a52"
         },
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
+        },
+        {
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -594,11 +598,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:ab7074f5f13b272d3bbb4975dc581dd9954b5b1031ea53f69c5add12ad72ff3e"
+          "target": "urn:rc:sha256:f2f9c6fc139d8874ead0bd8c200421048b84c116230a209c4c24a552168ec5f7"
         }
       ],
       "rc:role": "concept",
@@ -622,13 +626,13 @@
       "dct:title": "UnsentTab60 Rational Moment Hulls and BudCode DP",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:3c4c93d1e70e71369e991802d755465d7dc7a257b6a7875e62897660f64ea3df"
+          "@id": "urn:rc:sha256:0497564b0a8fa3f85b011a1608d58d3d6f2479393d506000f1d1bdc436f49afa"
         },
         {
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "@id": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         },
         {
           "@id": "urn:rc:sha256:3c2796672b22a360c43524a2c259928d3c4c4cf92241072e8c6be3089bb256d6"
@@ -640,11 +644,11 @@
       "rc:relations": [
         {
           "rel": "depends-on",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "concept",
@@ -668,13 +672,13 @@
       "dct:title": "Zero-Checksum WOTS+C Grinding and 1-Level Unranking",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:47944acbcded122154b3b2d94f8fb62cbfce8642a0f6936482c49909e62ba366"
+          "@id": "urn:rc:sha256:24e771df3f9eb8efa588c1b0a1af356234a2f219b7a9fcbaddd076b0d8d923d2"
         },
         {
-          "@id": "urn:rc:sha256:6167f31a4eefcd151c4dcfb391c56065de953785785814bb9a3722864ea034a8"
+          "@id": "urn:rc:sha256:a9631ec46273a7dc48d9ae2a4e867bf4528216e8288bebe00bb785943ede6d31"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -683,7 +687,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:a504d99702b59bd8aee965b234b4087f6f818813b605280dcbf3b0cd551b8514"
+          "target": "urn:rc:sha256:cf0d2c88e519be0e74dae1ee28f2e8e928a6776567c28ca05d1f3b3f88ba1ea1"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
@@ -744,7 +748,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:f0188b2ef931410a0b0843bdb9513a9c3175f07d2840c0507d58acc5e0742ac3",
+      "@id": "urn:rc:sha256:27c72d3d168817e41524c33b4f0274d6b81b0a386917f9aa1277634e6d9b1c1b",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -754,7 +758,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:a463d665b34ee4683f494c43451ea1668cb892d2b09a5139451ddc2d83a95e2b",
+      "@id": "urn:rc:sha256:b3bf80f016e9eb198e25b223b6e316c0f4e6227a75afef15deaf33c885f6d938",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -764,7 +768,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:f1e5309cfa175cc4a14333b5b5c49f2de62cceb4e404363cce7b20a17c8e92ac",
+      "@id": "urn:rc:sha256:f612f5fa7191f41bff3f1d88e8b4c10c243d3261035f0365fa2512d34dc218a9",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
@@ -780,10 +784,10 @@
       "dct:title": "64-Bit Absorbed-State rANS Replacing 40-Limb FracCodec",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
-          "@id": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
+          "@id": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -796,7 +800,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "lead",
@@ -811,16 +815,19 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:0fa2ecc81971af86316c947fe3a735340de6475ea343382143bc0ffc3fc6131d",
+      "@id": "urn:rc:sha256:86d9c340f5b2e2af1292e512f2bbe19600e3c806ca7ae5d948bc38a0dc3315f4",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Stacking Sub-4.8 KB b2_verify (#945 -4 B -> 4,764 B) and 2,550 B b3_keygen",
+      "dct:title": "Stacking #970 Rodec Verifier (4,681 B) + #968 Bias-96 Packing + 2,550 B b3_keygen",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         },
         {
-          "@id": "urn:rc:sha256:efb43512beaf48b02b9193a5e68648bbcfa7bdaa3a7e3d0dcb749c2d002f297d"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
+        },
+        {
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -829,15 +836,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "lead",
@@ -861,7 +868,7 @@
       "dct:title": "1x De-Unrolling of CODE_build_dp0_only and Runtime cw DP Generation",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -874,7 +881,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         }
       ],
       "rc:role": "lead",
@@ -889,7 +896,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:ab7074f5f13b272d3bbb4975dc581dd9954b5b1031ea53f69c5add12ad72ff3e",
+      "@id": "urn:rc:sha256:f2f9c6fc139d8874ead0bd8c200421048b84c116230a209c4c24a552168ec5f7",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "M_FTS=37.28M Cold Demotion of NAT_coefs (81w) and seed_d_emit (34w)",
@@ -898,7 +905,7 @@
           "@id": "urn:rc:sha256:d9046076271f1a55d9bd6ce7c91f7235ac3b1d5c75638ab11bf5f1fcd5759469"
         },
         {
-          "@id": "urn:rc:sha256:f0102a5701dd81ddc93371fd9a8de858a7db4756e68bae748ffa4299f9ac4a52"
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -907,11 +914,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "lead",
@@ -923,7 +930,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:2a36ef32d4ba35238a6cc85dcf117994227ea3e84110f46c7ae676028404063b",
+      "@id": "urn:rc:sha256:70ca6b54866783c0d84d64e375f740ece0e978fc9c0c8a15ba27fca25a42a3c3",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Compacted Config B CtxRC-v5 Signer and vmSgCode Reduction (10,597 B -> ~10,150 B)",
@@ -932,10 +939,10 @@
           "@id": "urn:rc:sha256:3c2796672b22a360c43524a2c259928d3c4c4cf92241072e8c6be3089bb256d6"
         },
         {
-          "@id": "urn:rc:sha256:efb43512beaf48b02b9193a5e68648bbcfa7bdaa3a7e3d0dcb749c2d002f297d"
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         },
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -944,15 +951,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "lead",
@@ -973,6 +980,46 @@
       ]
     },
     {
+      "@id": "urn:rc:sha256:f6d4ba1bc2ffed993e7406b702d7e3bb01281c0b2657d286f9bd008e06aee978",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "S = 2,754 Scheme (91-bit Secret-Step Salt + 3-Tier Coset-NTT Fold) on Compact RV64IM Images",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
+        },
+        {
+          "@id": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
+        }
+      ],
+      "rc:challenge": "eigenlabs/shrincspl-us/full",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/s2754-prime-salt-3tier-fold.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "active-lead",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:5dcc46761b6e192678e0829ffaed8f9914463a482ac4bcaef4eb09928e57994a"
+        },
+        {
+          "@id": "urn:rc:sha256:2f90ad52585aa376d7e8bb95f14a90d612c5c8aca433f28664641b3d9c726e55"
+        },
+        {
+          "@id": "urn:rc:sha256:3559601b84670e0609d8e78a39e3efed4cdda1fa33bbd979b88e41e8a7dc5669"
+        }
+      ]
+    },
+    {
       "@id": "urn:rc:sha256:9ddfb4861945af8fa07bdba8127c1b58ace1fd1f4d36a93abe45073f3ebeeead",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
@@ -985,7 +1032,7 @@
           "@id": "urn:rc:sha256:8646a4f7756349109fdd44acf6d1eea6623b4656077bdc0a3f0fd67da7c8aa06"
         },
         {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "@id": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -994,7 +1041,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "negative-result",
@@ -1024,11 +1071,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
-          "target": "urn:rc:sha256:ab7074f5f13b272d3bbb4975dc581dd9954b5b1031ea53f69c5add12ad72ff3e"
+          "target": "urn:rc:sha256:f2f9c6fc139d8874ead0bd8c200421048b84c116230a209c4c24a552168ec5f7"
         }
       ],
       "rc:role": "negative-result",
@@ -1040,13 +1087,13 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:23b7fe0a585d6095f3de494b0dd6558b9defb0b17c09020ada0a1e4db32de6b8",
+      "@id": "urn:rc:sha256:cf3eb5b33f6c80cb76eca7e2615a0257c293d64a33696735e137f5fd16dcdf72",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Cold Verifier Bytecode VM Is Net-Negative and Violates C <= 551,000",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
           "@id": "urn:rc:sha256:3c2796672b22a360c43524a2c259928d3c4c4cf92241072e8c6be3089bb256d6"
@@ -1058,7 +1105,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "negative-result",
@@ -1076,7 +1123,7 @@
       "dct:title": "Entropy Coding of 256-Byte Inverse-CDF Tables (mtPacked) Is Net-Negative",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -1097,16 +1144,19 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:329c5fc08fe5958a5e3e45cf73115da12540e83e8cc935f79807db1eb56d68a0",
+      "@id": "urn:rc:sha256:05171179b895f4b7e6d2466326718814d104fda6abf1740c924e2ad5b94dcc2e",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Quantitative Impossibility of S <= 2,754 Without Breaking Security, Moment, or Cycle Bounds",
+      "dct:title": "Local Knobs at S <= 2,754 Fail Without Secret-Step Salt & 3-Tier Coset-NTT Fold",
       "prov:wasDerivedFrom": [
         {
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
           "@id": "urn:rc:sha256:d9046076271f1a55d9bd6ce7c91f7235ac3b1d5c75638ab11bf5f1fcd5759469"
+        },
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -1115,7 +1165,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/motivates",
+          "target": "urn:rc:sha256:f6d4ba1bc2ffed993e7406b702d7e3bb01281c0b2657d286f9bd008e06aee978"
         }
       ],
       "rc:role": "negative-result",
@@ -1136,10 +1190,10 @@
       "dct:title": "Refuted Classical Code Compression Families Below Crossover N* ≈ 2,200-2,400 Uops",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
+          "@id": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
         },
         {
-          "@id": "urn:rc:sha256:5b5e40ac29a27b09cc4eebd1ee1bc20e45d83b8df0aab5d6d0836ff7146d20d5"
+          "@id": "urn:rc:sha256:10c4eae0f1b8f80c3524e6b815f76c4f382bd350e0a1b80ca4a5f8a7f6ab0bec"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -1148,11 +1202,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/refutes",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "negative-result",
@@ -1182,7 +1236,7 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:a504d99702b59bd8aee965b234b4087f6f818813b605280dcbf3b0cd551b8514",
+      "@id": "urn:rc:sha256:cf0d2c88e519be0e74dae1ee28f2e8e928a6776567c28ca05d1f3b3f88ba1ea1",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "Benchmark Contract, Resource Thresholds, and Exact Margin Sheet",
@@ -1194,10 +1248,13 @@
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
+        },
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -1206,11 +1263,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/bounds",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "overview",
@@ -1231,10 +1288,10 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:02d893150c26fcefab144c99afda1b03d4c8a5c54557477d998055ce683875bd",
+      "@id": "urn:rc:sha256:c5adc80f04c3db01adebf7d301d9bee0ab87bfad48905bc5966057b17b46e1c6",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Chronicle of the S and A Pareto Frontier (5,776 B -> S = 2,755, A = 19,062 B master / 18,542 B validating)",
+      "dct:title": "Chronicle of the S and A Pareto Frontier (5,776 B -> master 18,822 B / validating 18,037 B & S=2,754)",
       "prov:wasDerivedFrom": [
         {
           "@id": "urn:rc:sha256:0cef2840d145905eb1acfba8553d4cd6feb7849d3d240e02cd667d55aa7f24de"
@@ -1243,28 +1300,28 @@
           "@id": "urn:rc:sha256:d0bc5b9f1d7e1032f464fdf6b2432ddb389558ac6acbba8fd6de9fdd0f052558"
         },
         {
-          "@id": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "@id": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         },
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         },
         {
-          "@id": "urn:rc:sha256:5b5e40ac29a27b09cc4eebd1ee1bc20e45d83b8df0aab5d6d0836ff7146d20d5"
+          "@id": "urn:rc:sha256:0b347fafc8a53205a76acd46a2bc783991d324afaae5aff4df24fd9a1346be91"
         },
         {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
-          "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
         },
         {
-          "@id": "urn:rc:sha256:f0102a5701dd81ddc93371fd9a8de858a7db4756e68bae748ffa4299f9ac4a52"
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
         },
         {
-          "@id": "urn:rc:sha256:d31d8403fc5103207679f0c18cc13d83d7f00c8a2ade5e052c0969424e8b0e62"
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
         },
         {
-          "@id": "urn:rc:sha256:fd8775c1061be587feb3eed6ea2f887e8cfa3b8eb99f9e696519f0c74bc44e38"
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -1273,7 +1330,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:a504d99702b59bd8aee965b234b4087f6f818813b605280dcbf3b0cd551b8514"
+          "target": "urn:rc:sha256:cf0d2c88e519be0e74dae1ee28f2e8e928a6776567c28ca05d1f3b3f88ba1ea1"
         }
       ],
       "rc:role": "overview",
@@ -1301,11 +1358,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1325,7 +1382,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56003c5dcf505b9f65355f01779ec758e183cefda96e65fca225d8f2d661f0c1"
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
         }
       ],
       "rc:role": "paper-note",
@@ -1355,15 +1412,15 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56003c5dcf505b9f65355f01779ec758e183cefda96e65fca225d8f2d661f0c1"
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -1385,11 +1442,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -1411,7 +1468,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1423,11 +1480,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56003c5dcf505b9f65355f01779ec758e183cefda96e65fca225d8f2d661f0c1"
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -1449,7 +1506,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1465,7 +1522,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -1487,7 +1544,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1509,11 +1566,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1543,11 +1600,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1569,7 +1626,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1585,7 +1642,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -1607,11 +1664,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "paper-note",
@@ -1633,7 +1690,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1641,7 +1698,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -1667,7 +1724,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1693,7 +1750,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1715,15 +1772,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1745,11 +1802,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -1771,15 +1828,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1801,7 +1858,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "paper-note",
@@ -1823,7 +1880,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1831,7 +1888,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -1853,7 +1910,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1861,7 +1918,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -1883,7 +1940,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1891,11 +1948,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -1917,15 +1974,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -1947,11 +2004,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -1973,7 +2030,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -1981,7 +2038,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -2003,11 +2060,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -2029,15 +2086,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2059,7 +2116,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2081,19 +2138,19 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2115,7 +2172,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2137,7 +2194,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2159,11 +2216,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "paper-note",
@@ -2185,15 +2242,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2215,11 +2272,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -2241,7 +2298,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2267,11 +2324,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "paper-note",
@@ -2293,11 +2350,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2319,7 +2376,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2327,7 +2384,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -2349,11 +2406,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2365,7 +2422,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -2387,11 +2444,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2421,7 +2478,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "paper-note",
@@ -2443,7 +2500,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2465,7 +2522,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2481,7 +2538,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -2503,7 +2560,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "paper-note",
@@ -2525,11 +2582,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2559,7 +2616,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "paper-note",
@@ -2581,15 +2638,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:2a4511c9464642ca97e753b26d2ed874eef6ee4dc66de2e49d1f01338bd32689"
+          "target": "urn:rc:sha256:0a3a2823d7d668753c1d3776a1a7373d592085e6cefc37a71b7535e18c71fdf4"
         }
       ],
       "rc:role": "paper-note",
@@ -2615,7 +2672,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2623,7 +2680,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "paper-note",
@@ -2649,15 +2706,15 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "paper-note",
@@ -2679,7 +2736,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
@@ -2687,7 +2744,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/cites",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         }
       ],
       "rc:role": "paper-note",
@@ -2699,13 +2756,13 @@
       ]
     },
     {
-      "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a",
+      "@id": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "1770d4f4 (PiHiker, S=2755, A=19190)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "@id": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -2714,43 +2771,43 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "target": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:69779c6f69f4973aee101d30f0edc92f3e65dbe52e880bc5379bb047c69089ea"
+          "target": "urn:rc:sha256:0bbed2f6c2c99bb4f3d1260bd46c40c9e020b30af978d12f2ec9d1d27af42478"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
+          "target": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:4f37c8b0bec91c8aa546be94c5607a6c640486c372eba800a9958ff4138f6992"
+          "target": "urn:rc:sha256:976b6a717b49aaae5f256bf96bf120731e788f7e454021055171a36636112455"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "target": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:c24ee25cf36264361033eaebd3b496eaf514daff3d871ff4191fca6d63071e8e"
+          "target": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:c41810b6b9b17b7dfe0771ba49a0ec18bb5fef7644be342cb39dba417884b99e"
+          "target": "urn:rc:sha256:6aa282f0c052b22180fc973a5aee9259ae42d4e418c9b73eaf067f62f1346ebb"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:3a3b6943d4db31a21401ddbf5026cb367b638f22b14313d7bc339b6243b562d2"
+          "target": "urn:rc:sha256:063837b6e14f4283e887c9d1f9f78ce0079c82427d80982ff9a601f0c98790fe"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:9f6d85944a8507fbc4b49b99cd44c7360af63dd1deb6caa11d90ee34dc8d2599"
+          "target": "urn:rc:sha256:9cc2759fc35d7731333049d9ba93fe3c60aeadefaf46971463bee382c544f363"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "target": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
@@ -2758,36 +2815,74 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:3c4c93d1e70e71369e991802d755465d7dc7a257b6a7875e62897660f64ea3df",
+      "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "1b4e4930 (matejbester, S=2754, A=969064)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:0a2f2a15b87f3a5860ffa798ea7d1fa2bd2d0c13a9eaa3171deeb0785de021bd"
+        }
+      ],
+      "rc:challenge": "eigenlabs/shrincspl-us/full",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/1b4e4930.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "unaccepted-lead"
+    },
+    {
+      "@id": "urn:rc:sha256:0497564b0a8fa3f85b011a1608d58d3d6f2479393d506000f1d1bdc436f49afa",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "1e313cd5 (GordoAR, S=3599, A=5372)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:3c4c93d1e70e71369e991802d755465d7dc7a257b6a7875e62897660f64ea3df"
+          "@id": "urn:rc:sha256:0497564b0a8fa3f85b011a1608d58d3d6f2479393d506000f1d1bdc436f49afa"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -2796,7 +2891,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -2812,28 +2907,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51",
+      "@id": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "271e22c9 (yukonautominer, S=2755, A=39684)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "@id": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -2846,11 +2941,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -2862,24 +2957,24 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:69779c6f69f4973aee101d30f0edc92f3e65dbe52e880bc5379bb047c69089ea",
+      "@id": "urn:rc:sha256:0bbed2f6c2c99bb4f3d1260bd46c40c9e020b30af978d12f2ec9d1d27af42478",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "334b4b6a (jackylee0424, S=2756, A=21797)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:69779c6f69f4973aee101d30f0edc92f3e65dbe52e880bc5379bb047c69089ea"
+          "@id": "urn:rc:sha256:0bbed2f6c2c99bb4f3d1260bd46c40c9e020b30af978d12f2ec9d1d27af42478"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -2888,31 +2983,31 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:c24ee25cf36264361033eaebd3b496eaf514daff3d871ff4191fca6d63071e8e"
+          "target": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "target": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
@@ -2934,7 +3029,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:42342d8d537e4983e0dd809d1abc223d7f646937501eb9c6e67d51de3a4e3264"
+          "target": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
@@ -2942,7 +3037,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -2950,36 +3045,36 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:6167f31a4eefcd151c4dcfb391c56065de953785785814bb9a3722864ea034a8",
+      "@id": "urn:rc:sha256:a9631ec46273a7dc48d9ae2a4e867bf4528216e8288bebe00bb785943ede6d31",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "36e957eb (suredesigntshirts, S=2760, A=31804)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:6167f31a4eefcd151c4dcfb391c56065de953785785814bb9a3722864ea034a8"
+          "@id": "urn:rc:sha256:a9631ec46273a7dc48d9ae2a4e867bf4528216e8288bebe00bb785943ede6d31"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -2988,11 +3083,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:83dc9f8973be7c72d3647d77816aeef1705aa9dd66b044ca147535ecce7b267a"
+          "target": "urn:rc:sha256:0f6b3b0d93a20ad4727c2ae92c0c5c7b0159a7513898b69ff700b38d4560311e"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3008,28 +3103,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a",
+      "@id": "urn:rc:sha256:0b347fafc8a53205a76acd46a2bc783991d324afaae5aff4df24fd9a1346be91",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "38b26240 (Sikloon-btc, S=2755, A=19062)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "@id": "urn:rc:sha256:0b347fafc8a53205a76acd46a2bc783991d324afaae5aff4df24fd9a1346be91"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3038,7 +3133,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "target": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
@@ -3046,7 +3141,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "target": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
@@ -3054,40 +3149,40 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
-          "target": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "target": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "target": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d",
+      "@id": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "3f24492b (prasincs, S=2756, A=19357)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
+          "@id": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3096,40 +3191,82 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:4f37c8b0bec91c8aa546be94c5607a6c640486c372eba800a9958ff4138f6992"
+          "target": "urn:rc:sha256:976b6a717b49aaae5f256bf96bf120731e788f7e454021055171a36636112455"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:efb43512beaf48b02b9193a5e68648bbcfa7bdaa3a7e3d0dcb749c2d002f297d",
+      "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "4812213d (PiHiker, S=2755, A=18352)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
+        }
+      ],
+      "rc:challenge": "eigenlabs/shrincspl-us/full",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/4812213d.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:5b69479dddeb6b40bbf208665a89c86a2ef6431fc7123bc1c8d6b24d6fa3849b"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:f0102a5701dd81ddc93371fd9a8de858a7db4756e68bae748ffa4299f9ac4a52"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:b696aa8fdd76f44b6ff1f8915d0ce8925ce5068ccc345904fab9cf6ce82ca4ee"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "unaccepted-lead"
+    },
+    {
+      "@id": "urn:rc:sha256:b696aa8fdd76f44b6ff1f8915d0ce8925ce5068ccc345904fab9cf6ce82ca4ee",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "4fb0a7a7 (ArtSabintsev, S=2755, A=18790)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:efb43512beaf48b02b9193a5e68648bbcfa7bdaa3a7e3d0dcb749c2d002f297d"
+          "@id": "urn:rc:sha256:b696aa8fdd76f44b6ff1f8915d0ce8925ce5068ccc345904fab9cf6ce82ca4ee"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3138,23 +3275,23 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "target": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
@@ -3176,15 +3313,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:c24ee25cf36264361033eaebd3b496eaf514daff3d871ff4191fca6d63071e8e"
+          "target": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3196,24 +3333,24 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "refuted-negative"
     },
     {
-      "@id": "urn:rc:sha256:1922cdff3a1821414fdbc9cf8aaa4127724d34224e2d9a85f9e9eb65c492e1c4",
+      "@id": "urn:rc:sha256:a14ed22539b5bae1308d3da0ff147d880a8f78fcccea60ee6560afdb9eee3c65",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "60b5dd80 (ArthurOstapenko, S=2846, A=156643)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:1922cdff3a1821414fdbc9cf8aaa4127724d34224e2d9a85f9e9eb65c492e1c4"
+          "@id": "urn:rc:sha256:a14ed22539b5bae1308d3da0ff147d880a8f78fcccea60ee6560afdb9eee3c65"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3222,7 +3359,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3238,28 +3375,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:4f37c8b0bec91c8aa546be94c5607a6c640486c372eba800a9958ff4138f6992",
+      "@id": "urn:rc:sha256:976b6a717b49aaae5f256bf96bf120731e788f7e454021055171a36636112455",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "62df3d92 (yukonautominer, S=2756, A=19373)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:4f37c8b0bec91c8aa546be94c5607a6c640486c372eba800a9958ff4138f6992"
+          "@id": "urn:rc:sha256:976b6a717b49aaae5f256bf96bf120731e788f7e454021055171a36636112455"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3268,36 +3405,36 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:eb8f1071a6e1fa0180df9fb6d5a3cfef525381e79778b8e9c2d77e783d4e67c5"
+          "target": "urn:rc:sha256:061df58c93705688ca782e27c74df4369b93fa220a4bfaf0a3906bb9e07cb38e"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:ac6ffb434968b4ac88c58b945ef199a3f3dfabf8f4c18d46f309f12369f383be"
+          "target": "urn:rc:sha256:09ac89c71a88b021f791be965c68f806f7e408ca12aa7536987162c9043a4eee"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:90d8f20929861bdc5f5d1d816ea1b1fe48dffa31bbdc0ff9c2519df1799d7685",
+      "@id": "urn:rc:sha256:fa503d3d10a66fcc975bb28f977a1068745f4d8604c4be38fd79017efdd58744",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "6a59849e (ercumentyildirim, S=2832, A=19568)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:90d8f20929861bdc5f5d1d816ea1b1fe48dffa31bbdc0ff9c2519df1799d7685"
+          "@id": "urn:rc:sha256:fa503d3d10a66fcc975bb28f977a1068745f4d8604c4be38fd79017efdd58744"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3306,11 +3443,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:1922cdff3a1821414fdbc9cf8aaa4127724d34224e2d9a85f9e9eb65c492e1c4"
+          "target": "urn:rc:sha256:a14ed22539b5bae1308d3da0ff147d880a8f78fcccea60ee6560afdb9eee3c65"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3322,28 +3459,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c",
+      "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "6d5b009a (jackylee0424, S=2755, A=31534)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "@id": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3352,7 +3489,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:c44a2e308c10fa579a1a89825e13e2f23402bc838ee573928a62c389ea57af51"
+          "target": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
@@ -3360,11 +3497,11 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3376,24 +3513,24 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:83dc9f8973be7c72d3647d77816aeef1705aa9dd66b044ca147535ecce7b267a",
+      "@id": "urn:rc:sha256:0f6b3b0d93a20ad4727c2ae92c0c5c7b0159a7513898b69ff700b38d4560311e",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "746a44d7 (suredesigntshirts, S=2762, A=31072)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:83dc9f8973be7c72d3647d77816aeef1705aa9dd66b044ca147535ecce7b267a"
+          "@id": "urn:rc:sha256:0f6b3b0d93a20ad4727c2ae92c0c5c7b0159a7513898b69ff700b38d4560311e"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3402,11 +3539,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:d13318f3203043b00ce9a22b3feb072fad6708990ea57981131b165979be9b95"
+          "target": "urn:rc:sha256:742cf3fd58b15e15e473b18926b13ab9d8aeed0ce59de3157a70f652d4cdc4dc"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3422,7 +3559,7 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3434,28 +3571,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56003c5dcf505b9f65355f01779ec758e183cefda96e65fca225d8f2d661f0c1"
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:af686a4f22acd8c0fdbf297aada2bbb10ec5426702030588c52bea0d4e2869a4",
+      "@id": "urn:rc:sha256:093e222efab76e4d495a672276d146a9eabfdacb72e025dd1638aa2dd494b5f4",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "76f65be6 (prasincs, S=2757, A=17094)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:af686a4f22acd8c0fdbf297aada2bbb10ec5426702030588c52bea0d4e2869a4"
+          "@id": "urn:rc:sha256:093e222efab76e4d495a672276d146a9eabfdacb72e025dd1638aa2dd494b5f4"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3464,40 +3601,78 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "target": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:ac6ffb434968b4ac88c58b945ef199a3f3dfabf8f4c18d46f309f12369f383be",
+      "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "7725f64b (yukonautominer, S=2755, A=18037)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:53fc0c7737468c493d7a0359e3babc0629810cbe1d2afa4714d93029feeb674a"
+        }
+      ],
+      "rc:challenge": "eigenlabs/shrincspl-us/full",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/7725f64b.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:7c9b7707b989da94982afd98ab1e4f4027511ec742968d256a0916bf5f95b1d2"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "unaccepted-lead"
+    },
+    {
+      "@id": "urn:rc:sha256:09ac89c71a88b021f791be965c68f806f7e408ca12aa7536987162c9043a4eee",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "8bcbb08b (RoaringRagnar, S=2756, A=19621)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:ac6ffb434968b4ac88c58b945ef199a3f3dfabf8f4c18d46f309f12369f383be"
+          "@id": "urn:rc:sha256:09ac89c71a88b021f791be965c68f806f7e408ca12aa7536987162c9043a4eee"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3506,23 +3681,23 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
@@ -3548,23 +3723,23 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "submission-note",
@@ -3590,28 +3765,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "refuted-negative"
     },
     {
-      "@id": "urn:rc:sha256:278ebaffeddfeb80f97f900511b8aab41fc3973e23e47f9ae2a6a01b6af98d66",
+      "@id": "urn:rc:sha256:0eadef48fb9a590b60beadeb4b52094bb5782721f50df10f02ffc86ebd1e2e87",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "960cfdbe (jccombrink-spec, S=2755, A=30894)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:278ebaffeddfeb80f97f900511b8aab41fc3973e23e47f9ae2a6a01b6af98d66"
+          "@id": "urn:rc:sha256:0eadef48fb9a590b60beadeb4b52094bb5782721f50df10f02ffc86ebd1e2e87"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3620,19 +3795,19 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "target": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
@@ -3654,39 +3829,39 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "target": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
+          "target": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "target": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:241c49225c790fd574b1426820e07f83897608627b4dd81f026a4f89a10df4a2"
+          "target": "urn:rc:sha256:9bc2f0b4b0d57867eeb6b06b4c6b86c7f93b330fd24a0ebb86341b991767703b"
         }
       ],
       "rc:role": "submission-note",
@@ -3708,11 +3883,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
@@ -3734,44 +3909,44 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:42342d8d537e4983e0dd809d1abc223d7f646937501eb9c6e67d51de3a4e3264"
+          "target": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "target": "urn:rc:sha256:0b347fafc8a53205a76acd46a2bc783991d324afaae5aff4df24fd9a1346be91"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:c24ee25cf36264361033eaebd3b496eaf514daff3d871ff4191fca6d63071e8e",
+      "@id": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "b4382b37 (matejbester, S=2756, A=40912)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:c24ee25cf36264361033eaebd3b496eaf514daff3d871ff4191fca6d63071e8e"
+          "@id": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3780,15 +3955,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:9f6d85944a8507fbc4b49b99cd44c7360af63dd1deb6caa11d90ee34dc8d2599"
+          "target": "urn:rc:sha256:9cc2759fc35d7731333049d9ba93fe3c60aeadefaf46971463bee382c544f363"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3800,20 +3975,20 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:d13318f3203043b00ce9a22b3feb072fad6708990ea57981131b165979be9b95",
+      "@id": "urn:rc:sha256:742cf3fd58b15e15e473b18926b13ab9d8aeed0ce59de3157a70f652d4cdc4dc",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "b5e8e3c8 (suredesigntshirts, S=2803, A=18346)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:d13318f3203043b00ce9a22b3feb072fad6708990ea57981131b165979be9b95"
+          "@id": "urn:rc:sha256:742cf3fd58b15e15e473b18926b13ab9d8aeed0ce59de3157a70f652d4cdc4dc"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3822,7 +3997,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:90d8f20929861bdc5f5d1d816ea1b1fe48dffa31bbdc0ff9c2519df1799d7685"
+          "target": "urn:rc:sha256:fa503d3d10a66fcc975bb28f977a1068745f4d8604c4be38fd79017efdd58744"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3834,28 +4009,28 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56003c5dcf505b9f65355f01779ec758e183cefda96e65fca225d8f2d661f0c1"
+          "target": "urn:rc:sha256:eeed5330bd9153da1830dcba35681379d5bc9f38b7e51185811ae58cd808595d"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:fd8775c1061be587feb3eed6ea2f887e8cfa3b8eb99f9e696519f0c74bc44e38",
+      "@id": "urn:rc:sha256:94979eb16d596de592f39c2fea586e647d919c7f7092895adbcce3f8e740d86b",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "b8ec7f0c (yukonautominer, S=2755, A=18726)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:fd8775c1061be587feb3eed6ea2f887e8cfa3b8eb99f9e696519f0c74bc44e38"
+          "@id": "urn:rc:sha256:94979eb16d596de592f39c2fea586e647d919c7f7092895adbcce3f8e740d86b"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3864,20 +4039,20 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:c41810b6b9b17b7dfe0771ba49a0ec18bb5fef7644be342cb39dba417884b99e",
+      "@id": "urn:rc:sha256:6aa282f0c052b22180fc973a5aee9259ae42d4e418c9b73eaf067f62f1346ebb",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "c16efe5f (abhay, S=2759, A=25264)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:c41810b6b9b17b7dfe0771ba49a0ec18bb5fef7644be342cb39dba417884b99e"
+          "@id": "urn:rc:sha256:6aa282f0c052b22180fc973a5aee9259ae42d4e418c9b73eaf067f62f1346ebb"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3886,11 +4061,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:6167f31a4eefcd151c4dcfb391c56065de953785785814bb9a3722864ea034a8"
+          "target": "urn:rc:sha256:a9631ec46273a7dc48d9ae2a4e867bf4528216e8288bebe00bb785943ede6d31"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -3902,24 +4077,24 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:377e9d6ff69c50f7d4862c80b511e5008ddda8f0e0e10a72a218424c5dae163f",
+      "@id": "urn:rc:sha256:50dc4a7058c10dda080893b0ca9532c56384056f47b2c242fb3dad6b36c1b7ce",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "c63a8275 (prasincs, S=2759, A=25180)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:377e9d6ff69c50f7d4862c80b511e5008ddda8f0e0e10a72a218424c5dae163f"
+          "@id": "urn:rc:sha256:50dc4a7058c10dda080893b0ca9532c56384056f47b2c242fb3dad6b36c1b7ce"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3928,32 +4103,32 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:c41810b6b9b17b7dfe0771ba49a0ec18bb5fef7644be342cb39dba417884b99e"
+          "target": "urn:rc:sha256:6aa282f0c052b22180fc973a5aee9259ae42d4e418c9b73eaf067f62f1346ebb"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:42342d8d537e4983e0dd809d1abc223d7f646937501eb9c6e67d51de3a4e3264",
+      "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "cdb2e9f8 (PiHiker, S=2755, A=18822)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:42342d8d537e4983e0dd809d1abc223d7f646937501eb9c6e67d51de3a4e3264"
+          "@id": "urn:rc:sha256:6caa09ec035a7165f6c1d81a78f4d70e1c4042eaf681138e5bf929bb4283a4d2"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -3961,45 +4136,127 @@
       "rc:path": "submissions/cdb2e9f8.md",
       "rc:relations": [
         {
-          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:53361c67d27517b162ead2d0ddcdb5ac90a94e836407afa55be5599b5ccd724a"
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d7343a647e1d101a6565d9ddd38514c72b2c2cdccc163bd4a6e8d6121b36797b"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0bbed2f6c2c99bb4f3d1260bd46c40c9e020b30af978d12f2ec9d1d27af42478"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:976b6a717b49aaae5f256bf96bf120731e788f7e454021055171a36636112455"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:8fc6a429898dbbb03ba8ac1df26f0476f8271d3d81812976d7ee22e55f108081"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:6aa282f0c052b22180fc973a5aee9259ae42d4e418c9b73eaf067f62f1346ebb"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:063837b6e14f4283e887c9d1f9f78ce0079c82427d80982ff9a601f0c98790fe"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:9cc2759fc35d7731333049d9ba93fe3c60aeadefaf46971463bee382c544f363"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:2550fa46ae0018ce2b1622d6b642dcdba0db6d99d96630658de1a33710556c2a"
+          "target": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:0b347fafc8a53205a76acd46a2bc783991d324afaae5aff4df24fd9a1346be91"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c",
+      "@type": "schema:DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "d28afac2 (ArtSabintsev, S=2755, A=18217)",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:edda02452a12348913e69ef54d8a1c818bd06b125d312e407d913d14bd57f59c"
+        }
+      ],
+      "rc:challenge": "eigenlabs/shrincspl-us/full",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/d28afac2.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:b696aa8fdd76f44b6ff1f8915d0ce8925ce5068ccc345904fab9cf6ce82ca4ee"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/extends",
+          "target": "urn:rc:sha256:dd195c50c5b1d266afca30d94369fc43b274b9cc699b0142f068eb57077046f3"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/implements",
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:5b5e40ac29a27b09cc4eebd1ee1bc20e45d83b8df0aab5d6d0836ff7146d20d5",
+      "@id": "urn:rc:sha256:10c4eae0f1b8f80c3524e6b815f76c4f382bd350e0a1b80ca4a5f8a7f6ab0bec",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "d333153e (prasincs, S=2755, A=22684)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:5b5e40ac29a27b09cc4eebd1ee1bc20e45d83b8df0aab5d6d0836ff7146d20d5"
+          "@id": "urn:rc:sha256:10c4eae0f1b8f80c3524e6b815f76c4f382bd350e0a1b80ca4a5f8a7f6ab0bec"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4008,32 +4265,32 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:499ad898ce2c4923a18f539c0a6f934d43c54f7d555dc3c260381925a220864c"
+          "target": "urn:rc:sha256:e86f957ea7821b4529829ece160f8ad32b6eb51c5336f849a8c024dbb94feb29"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:de443ac0463f5ed1c20fca0c4542ca940734a226060fca6d52b95b142c7c189d"
+          "target": "urn:rc:sha256:65e56bb182d9e80f253b1a2187e0f59943a1622f9a976285d9bb7c6f768eb534"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:3a3b6943d4db31a21401ddbf5026cb367b638f22b14313d7bc339b6243b562d2",
+      "@id": "urn:rc:sha256:063837b6e14f4283e887c9d1f9f78ce0079c82427d80982ff9a601f0c98790fe",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "dc167b73 (altantosun, S=2758, A=37944)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:3a3b6943d4db31a21401ddbf5026cb367b638f22b14313d7bc339b6243b562d2"
+          "@id": "urn:rc:sha256:063837b6e14f4283e887c9d1f9f78ce0079c82427d80982ff9a601f0c98790fe"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4042,15 +4299,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:377e9d6ff69c50f7d4862c80b511e5008ddda8f0e0e10a72a218424c5dae163f"
+          "target": "urn:rc:sha256:50dc4a7058c10dda080893b0ca9532c56384056f47b2c242fb3dad6b36c1b7ce"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -4062,20 +4319,20 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:3b02e6e1af45e7b3749b00e1cee340778941711d758e73e7c4b69f374f3d7141",
+      "@id": "urn:rc:sha256:e4e1a8705a313ac76868787f37276a88ac87382bcfd899a46541f5f70de74353",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "dc263c83 (kshitij-hash, S=2998, A=9388)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:3b02e6e1af45e7b3749b00e1cee340778941711d758e73e7c4b69f374f3d7141"
+          "@id": "urn:rc:sha256:e4e1a8705a313ac76868787f37276a88ac87382bcfd899a46541f5f70de74353"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4084,7 +4341,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -4096,24 +4353,24 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:9f6d85944a8507fbc4b49b99cd44c7360af63dd1deb6caa11d90ee34dc8d2599",
+      "@id": "urn:rc:sha256:9cc2759fc35d7731333049d9ba93fe3c60aeadefaf46971463bee382c544f363",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "dc2f4a29 (matejbester, S=2757, A=38388)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:9f6d85944a8507fbc4b49b99cd44c7360af63dd1deb6caa11d90ee34dc8d2599"
+          "@id": "urn:rc:sha256:9cc2759fc35d7731333049d9ba93fe3c60aeadefaf46971463bee382c544f363"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4122,15 +4379,15 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:3a3b6943d4db31a21401ddbf5026cb367b638f22b14313d7bc339b6243b562d2"
+          "target": "urn:rc:sha256:063837b6e14f4283e887c9d1f9f78ce0079c82427d80982ff9a601f0c98790fe"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:5e7ff8463ee0c42dcfcde7942c01be50ccb4217bd2ed9322d6c66683250eceeb"
+          "target": "urn:rc:sha256:52cae6434d5925dccdfcaa249682b43990ed5d36c3190e993a7f5c67a983c0d8"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -4142,20 +4399,20 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:eb8f1071a6e1fa0180df9fb6d5a3cfef525381e79778b8e9c2d77e783d4e67c5",
+      "@id": "urn:rc:sha256:061df58c93705688ca782e27c74df4369b93fa220a4bfaf0a3906bb9e07cb38e",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "e7e22f7d (Laz1mov, S=2756, A=19561)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:eb8f1071a6e1fa0180df9fb6d5a3cfef525381e79778b8e9c2d77e783d4e67c5"
+          "@id": "urn:rc:sha256:061df58c93705688ca782e27c74df4369b93fa220a4bfaf0a3906bb9e07cb38e"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4164,24 +4421,24 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3",
+      "@id": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "ea40090b (abhay, S=2757, A=17130)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:a8666c34676cf59386b2ca1fd3482b314f7cb36f76cf34a489d519a33a3eccc3"
+          "@id": "urn:rc:sha256:ade9c342201963d3dcf5cbf15844008c39595ded0f357eaf3fb6018f816ad26b"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4190,32 +4447,32 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8c294f7bb1ae5d24bb5c3c5cf4e2d58770c63b553299e16f4c57d07da987437a"
+          "target": "urn:rc:sha256:d39018517a13bb6433fe1b8cb3c932b75fbb5a1b4b60981122e5ad3e4b4ae0ff"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:9957ca331289ae5a46b4500562f2d0e104a5c9c4f5a524c48c84268e786115b9"
+          "target": "urn:rc:sha256:b0ed9e88421cbce6c6150a776c4cefcdf25397c01561fcaecc443046020f6dc6"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:94301594b1b2eb887c9d3c134bb965eabd767f2590ac7a3ce715a1b28aea728f",
+      "@id": "urn:rc:sha256:8ea5a5d8892878a1c721971e2370b667beeb25a250843804e7a53413c8284fe3",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "edba160e (dadon, S=5712, A=7224)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:94301594b1b2eb887c9d3c134bb965eabd767f2590ac7a3ce715a1b28aea728f"
+          "@id": "urn:rc:sha256:8ea5a5d8892878a1c721971e2370b667beeb25a250843804e7a53413c8284fe3"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4228,24 +4485,24 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:47944acbcded122154b3b2d94f8fb62cbfce8642a0f6936482c49909e62ba366",
+      "@id": "urn:rc:sha256:24e771df3f9eb8efa588c1b0a1af356234a2f219b7a9fcbaddd076b0d8d923d2",
       "@type": "schema:DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "f1281391 (dadon, S=4874, A=3664)",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:47944acbcded122154b3b2d94f8fb62cbfce8642a0f6936482c49909e62ba366"
+          "@id": "urn:rc:sha256:24e771df3f9eb8efa588c1b0a1af356234a2f219b7a9fcbaddd076b0d8d923d2"
         }
       ],
       "rc:challenge": "eigenlabs/shrincspl-us/full",
@@ -4254,7 +4511,7 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:94301594b1b2eb887c9d3c134bb965eabd767f2590ac7a3ce715a1b28aea728f"
+          "target": "urn:rc:sha256:8ea5a5d8892878a1c721971e2370b667beeb25a250843804e7a53413c8284fe3"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -4262,15 +4519,15 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
@@ -4296,15 +4553,15 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         }
       ],
       "rc:role": "submission-note",
@@ -4326,11 +4583,11 @@
       "rc:relations": [
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/extends",
-          "target": "urn:rc:sha256:278ebaffeddfeb80f97f900511b8aab41fc3973e23e47f9ae2a6a01b6af98d66"
+          "target": "urn:rc:sha256:0eadef48fb9a590b60beadeb4b52094bb5782721f50df10f02ffc86ebd1e2e87"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:8529d7bf16e73682904eb854dccfb4d95f761dd5e7041d6372907f384e21a260"
+          "target": "urn:rc:sha256:448cf16b4bb6ecfc892e4778a6c7c994528654c34b83ffa520ab27f95c173870"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
@@ -4338,25 +4595,25 @@
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:56da2580ae610ead484e57043b0210f16bfd0fdc4092d5927b3e257a9152c258"
+          "target": "urn:rc:sha256:eaccd98a9aae4cf42a1ce6ad8a4b2749c65fd97d5d8c5b1b9c2595b96df86961"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:ff6bd7b9217713ed761410b7a1e5435b737b13b70fae9f9a386a21b785023743"
+          "target": "urn:rc:sha256:bb1bb0f70b0c396c9c19b4e6e91f6a0ad2e73b94a8ada2094a6606bbc1ecd204"
         },
         {
           "rel": "https://w3id.org/research-commons/yukon/rel/implements",
-          "target": "urn:rc:sha256:255287586f63dd47969f0034ff87c3e5d2cefb3afda01b4030e20ebef39122c3"
+          "target": "urn:rc:sha256:21120cec465839275fb10630c2be0a6fe9b56438cf6d96e908a93027a24099f9"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "unaccepted-lead"
     }
   ],
-  "captured_at": "2026-12-15T21:14:00Z",
+  "captured_at": "2026-12-16T00:18:00Z",
   "challenge": "eigenlabs/shrincspl-us/full",
   "collection": "0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-001"
+  "tag": "edition-002"
 }

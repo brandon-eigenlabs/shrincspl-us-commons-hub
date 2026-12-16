@@ -1,19 +1,20 @@
 ---
 id: s2754-impossibility-boundary
-title: "Quantitative Impossibility of S <= 2,754 Without Breaking Security, Moment, or Cycle Bounds"
+title: "Local Knobs at S <= 2,754 Fail Without Secret-Step Salt & 3-Tier Coset-NTT Fold"
 role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026layeredring]
-submissions: [51500e80, fbacfd10]
+submissions: [51500e80, fbacfd10, 1b4e4930]
 relations:
   - { rel: bounds, target: concepts/s2755-saturation-bounds.md }
+  - { rel: motivates, target: leads/s2754-prime-salt-3tier-fold.md }
 ---
 
-# Quantitative Impossibility of S <= 2,754 Without Breaking Security, Moment, or Cycle Bounds
+# Local Knobs at S <= 2,754 Fail Without Secret-Step Salt & 3-Tier Coset-NTT Fold
 
 > **Navigation:** [Home](../README.md) · [Overview](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
 ## Quantitative Diagnosis & Counterexample
 
-Cutting even 1 signature byte (`S = 2,755 -> 2,754`) leaves only `0.006296` bits of `smallRad` slack, forcing `>= 7.994` cryptographic bits to be dropped. Every parameter knob fails: `HI_A: 135 -> 130` (`9.20 b`) pushes `J9Bill` from `94.81%` -> `98.46%` (exceeding `0.9994` total charge); `SALT_BITS: 92 -> 84` inflates Chernoff cap `256x` (`J9Table92` breaks); `PK_R: 5 -> 17` yields `< 1.8 b` while shrinking `PK_MOD`; and gaining 8 bits via grinding requires `~24,000` extra compressions against only `6,791` spare (`0.18%` moment slack).
+On the standard uniform-salt + 2-stage fold scheme (`51500e80`), every single-knob attempt to cut `S = 2,755 -> 2,754` breaks constraints: `HI_A: 135 -> 130` (`9.20 b`) pushes `J9Bill` from `94.81%` -> `98.46%` (exceeding `0.9994`), truncating a uniform 92-bit salt inflates Chernoff cap `256x`, and extra grinding requires `~24,000` compressions vs `6,791` moment slack. Validating PR `#974` (`1b4e4930`) circumvents this local optimum by changing three global primitives simultaneously: a `91`-bit salt walked with a secret prime step (`p = 2^91 - 45`) charged in 9 stride windows, a 3-tier coset-NTT leaf fold over `135*2^121 - 2^21 + 1`, and clipped weights (`lambda = 0.65`, `T = 111,237`).

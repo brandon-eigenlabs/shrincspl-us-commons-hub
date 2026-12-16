@@ -17,7 +17,7 @@ relations:
 
 ## Core Claim & Parameters
 
-For guests above `N* ≈ 2,200-2,400` uops (`HEAD` `4,238` signer slots), `CtxRC-v5` (`11`-bit `shift=4` EMA, zero-init signed `delta`, `range=1` boot auto-renorm eliminating `44 B`, depth-12 `PTree` proofs in `SgOptRcBoot.lean`) reaches `11,609 B` clean (`Config A-RC-Clean v2`) and `10,597 B` (`Config B`, `-740+ B` vs `Huff9`).
+For guests above `N* ≈ 2,200-2,400` uops (`HEAD` `4,238` signer slots), `CtxRC-v5` (`11`-bit `shift=4` EMA, zero-init signed `delta`, `range=1` boot auto-renorm eliminating `44 B`, depth-12 `PTree` proofs in `SgOptRcBoot.lean`) reaches `11,609 B` clean (`Config A-RC-Clean v2`) and `10,597 B` (`Config B`).
 
 ## Anchored Citations & Submissions
 
