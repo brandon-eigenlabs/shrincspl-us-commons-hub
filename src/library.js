@@ -339,7 +339,26 @@ function home() {
  const has1b4 = index.has('s/1b4e4930');
  const hasC5c = index.has('s/c5cea5eb');
  const has772 = index.has('s/7725f64b');
- const alertCard = hasC5c ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+ const hasD06 = index.has('s/d06f160d');
+ const hasCb7 = index.has('s/cb7fce3f');
+ const alertCard = hasD06 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+  '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
+  '<ul class="frontierList">' +
+   '<li><strong>Two <code>S = 2,754 B</code> Promotions to <code>master</code>:</strong> ' + link('#s/1b4e4930', '1b4e4930 (#974)') + ' (<code>969,064 B</code>, merged <code>07:14:38Z</code> at <code>1070f52b</code>) officially broke <code>S = 2,755</code>, followed by current <code>master</code> HEAD ' + (hasCb7 ? link('#s/cb7fce3f', 'cb7fce3f (#976)') : '<code>#976</code>') + ' (<code>@PiHiker</code>, <code>378,568 B</code> = <code>86,056 KG + 179,080 SG + 113,432 VF</code>, score <code>184,818,190,024</code>, merged <code>09:32:21Z</code> at <code>7f158394</code>). Earlier ' + link('#s/8c57cd0c', '8c57cd0c (#962, 18,542 B)') + ' promoted briefly at <code>04:24:05Z</code>, ' + link('#s/7725f64b', '7725f64b (#973, 18,037 B)') + ' closed <code>accepted/superseded</code>, and ' + link('#s/c5cea5eb', 'c5cea5eb (#975, 17,961 B)') + ' was rejected (<code>no improvement</code> after <code>#974</code>).</li>' +
+   '<li><strong>Our PR <code>#979</code> Headlines Active <code>S = 2,754 B</code> Queue at <code>A = 159,068 B</code>:</strong> ' + link('#s/d06f160d', 'd06f160d (#979)') + ' (<code>@hashsmasher420</code>, validating, standalone <code>comparator</code> passed <code>\'Your solution is okay!\'</code>, claimed score <strong><code>184,817,970,524</code></strong> = <code>12,360 KG + 66,996 SG + 79,712 VF</code>) cuts <strong><code>-83.59%</code></strong> vs <code>#974</code>, <strong><code>-57.98%</code></strong> vs promoted <code>master #976</code>, and <strong><code>-47.76%</code></strong> vs validating ' + (index.has('s/05e0a812') ? link('#s/05e0a812', '05e0a812 (#978, 304,488 B)') : '<code>#978</code>') + ', using <code>199w</code> Barrett coset-NTT synth (<code>S54BootNtt</code>), <code>CodeTailEq</code> lifting (<code>S54BootLift</code>), <code>+115,831</code> verify cycle unlock + <code>65w</code> DP synth (<code>S54BootDp</code>), <code>Blocks.tail/gap</code> De-NOP, and <code>&le; 6.26 GiB</code> opaque-module kernel hygiene.</li>' +
+   '<li><strong>Next Open Leads Toward <code>A &lt; 60,000 B</code>:</strong> ' + link('#q/s2754-under-60kb-compression', 's2754-under-60kb-compression') + ' &amp; ' + link('#q/s2754-prime-salt-3tier-fold', 's2754-prime-salt-3tier-fold') + ' target LZSS/RLE <code>.data</code> unpacking (<code>~-17,000 B</code>), <code>8x</code> DP + rolled Verify (<code>~-42,000 B</code>), and <code>6x</code> <code>fold_leafCode</code> dedup + <code>CtxRC-v5</code> Sign (<code>~-25,000 B</code>).</li>' +
+  '</ul>' +
+  '<div class="frontierLinks">' +
+   link('#o/01-frontier-chronicle', 'Frontier Chronicle →') +
+   (hasCb7 ? link('#s/cb7fce3f', 'cb7fce3f (#976 Master) →') : '') +
+   link('#s/d06f160d', 'd06f160d (#979, 159,068 B) →') +
+   (index.has('s/05e0a812') ? link('#s/05e0a812', '05e0a812 (#978, 304,488 B) →') : '') +
+   link('#s/1b4e4930', '1b4e4930 (#974) →') +
+   (index.has('q/s2754-under-60kb-compression') ? link('#q/s2754-under-60kb-compression', 'Sub-60KB Lead →') : '') +
+   link('#c/s2755-saturation-bounds', 'Saturation Bounds →') +
+   link('#budget', 'Score & Byte Lab →') +
+  '</div></section>'
+ : hasC5c ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
   '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
   '<ul class="frontierList">' +
    '<li><strong><code>S = 2,754 B</code> Officially Accepted (<code>queued</code>):</strong> ' + link('#s/1b4e4930', '1b4e4930 (#974)') + ' (<code>@matejbester</code>, <code>A = 969,064 B</code>, <code>C = 550,800</code>, score <code>184,818,780,520</code>) passed both <code>Test PR</code> and official <code>Benchmark</code> (<code>verified = true</code>, <code>544,857</code> verify cycles, <code>+5,943</code> headroom; <code>+68.45B</code> kg &amp; <code>+5.92B</code> sg headroom), overtaking all <code>S = 2,755 B</code> scores while queued for merge over <code>master</code> (' + link('#s/' + bestPromoted.short, bestPromoted.short) + ').</li>' +
@@ -375,8 +394,10 @@ function home() {
   route('#budget', 'Score, byte-budget & entropy-coder crossover lab', 'Inspect Score = (S << 26) | A, the 22,040-bit Bind2Codec slack vs S=2,754, and Huffman+LZ vs CtxRC-v5 vs rANS.'),
   route('#cycles', '< 2^36 HybRun cycle & M_FTS feasibility lab', 'Test salt-retry limits (66M vs 37.75M vs 37.28M) and cold-VM demotion against the 68.72B signing ceiling.'),
   route('#s/' + bestPromoted.short, 'Inspect current promoted master: ' + bestPromoted.short, 'S = ' + bestPromoted.S + ' B, A = ' + fmt(bestPromoted.A) + ' B · ' + bestPromoted.author),
-  has1b4 ? route('#s/1b4e4930', 'Inspect accepted S=2,754 frontier: 1b4e4930 (#974)', '91-bit secret prime-step salt + 3-tier coset-NTT leaf fold · matejbester (queued)') : '',
-  hasC5c ? route('#s/c5cea5eb', 'Inspect validating sub-18K S=2,755 claim: c5cea5eb (#975)', '2,924 KG + 10,452 SG + 4,585 VF = 17,961 B · ArtSabintsev') : (bestPendingA2755 ? route('#s/' + bestPendingA2755.short, 'Inspect validating A-leader: ' + bestPendingA2755.short, 'S = 2,755 B, A = ' + fmt(bestPendingA2755.A) + ' B · ' + bestPendingA2755.author) : ''),
+  hasD06 ? route('#s/d06f160d', 'Inspect validating S=2,754 A-leader: d06f160d (#979)', '12,360 KG + 66,996 SG + 79,712 VF = 159,068 B · hashsmasher420 (comparator PASS)')
+   : (has1b4 ? route('#s/1b4e4930', 'Inspect accepted S=2,754 frontier: 1b4e4930 (#974)', '91-bit secret prime-step salt + 3-tier coset-NTT leaf fold · matejbester (queued)') : ''),
+  index.has('q/s2754-under-60kb-compression') ? route('#q/s2754-under-60kb-compression', 'Open lead: Pushing S = 2,754 B below 60,000 B', 'LZSS/RLE .data unpack + 8x DP + rolled Verify + 6x fold_leafCode + CtxRC-v5')
+   : (hasC5c ? route('#s/c5cea5eb', 'Inspect validating sub-18K S=2,755 claim: c5cea5eb (#975)', '2,924 KG + 10,452 SG + 4,585 VF = 17,961 B · ArtSabintsev') : (bestPendingA2755 ? route('#s/' + bestPendingA2755.short, 'Inspect validating A-leader: ' + bestPendingA2755.short, 'S = 2,755 B, A = ' + fmt(bestPendingA2755.A) + ' B · ' + bestPendingA2755.author) : '')),
   route('#o/00-contract-and-thresholds', 'Benchmark contract, thresholds & margin sheet', 'ROM Q/2^127 security, lambda=16 exponential moments, C<=200*S, N_verify<=2,259, and 2^36.'),
   route('#o/01-frontier-chronicle', 'Chronicle of the S and A Pareto frontier', 'From 5,776 B baseline through S=2,755 sub-18K to accepted S=2,754.'),
  ]) +
@@ -385,13 +406,13 @@ function home() {
 
 // Interactive Lab 1: #budget
 const BUDGET_PRESETS = {
- master: {label: '#940 Master (cdb2e9f8)', S: 2755, KG: 2984, SG: 10800, VF: 5038, coder: 'Huffman+LZ (202w)'},
- pr962: {label: '#962 Accepted (8c57cd0c)', S: 2755, KG: 2956, SG: 10568, VF: 5018, coder: 'Huffman+LZ (199w)'},
- pr973: {label: '#973 (7725f64b)', S: 2755, KG: 2956, SG: 10400, VF: 4681, coder: '#968 SG + #970 Rodec VF + 4 cuts'},
- pr975: {label: '#975 Sub-18K (c5cea5eb)', S: 2755, KG: 2924, SG: 10452, VF: 4585, coder: 'Sign VM v5 + 59w Rodec VF'},
- local: {label: 'Local Bundle (18,927 B)', S: 2755, KG: 2550, SG: 11609, VF: 4768, coder: 'CtxRC-v5 Config A-Clean (297w)'},
- pr974: {label: '#974 Accepted S=2,754 (1b4e4930)', S: 2754, KG: 120840, SG: 576376, VF: 271848, coder: 'S=2,754 uncompacted RV64IM'},
- pr974_boot: {label: 'S=2,754 BootSynth+De-NOP', S: 2754, KG: 12360, SG: 111912, VF: 271848, coder: '199w Barrett KG + 309w DP/De-NOP Sign (396,120 B)'},
+ master: {label: '#976 Master S=2,754 (cb7fce3f)', S: 2754, KG: 86056, SG: 179080, VF: 113432, coder: '#976 Promoted S=2,754 master (378,568 B)'},
+ pr978: {label: '#978 Validating (05e0a812)', S: 2754, KG: 11976, SG: 179080, VF: 113432, coder: '136w NttGen KG + #976 SG/VF (304,488 B)'},
+ pr979: {label: '#979 Leader-A S=2,754 (d06f160d)', S: 2754, KG: 12360, SG: 66996, VF: 79712, coder: '199w Barrett KG + 65w DP VF + De-NOP Sign (159,068 B)'},
+ pr974: {label: '#974 Promoted S=2,754 (1b4e4930)', S: 2754, KG: 120840, SG: 576376, VF: 271848, coder: 'S=2,754 uncompacted RV64IM (969,064 B)'},
+ pr962: {label: '#962 S=2,755 Master (8c57cd0c)', S: 2755, KG: 2956, SG: 10568, VF: 5018, coder: 'Huffman+LZ (18,542 B)'},
+ pr975: {label: '#975 Sub-18K S=2,755 (c5cea5eb)', S: 2755, KG: 2924, SG: 10452, VF: 4585, coder: 'Sign VM v5 + 59w Rodec VF (17,961 B)'},
+ pr973: {label: '#973 S=2,755 (7725f64b)', S: 2755, KG: 2956, SG: 10400, VF: 4681, coder: '#968 SG + #970 Rodec VF + 4 cuts (18,037 B)'},
 };
 
 function budgetLab() {
@@ -408,7 +429,7 @@ function budgetLab() {
  '<label>Keygen KG (bytes) <output id="bOutKG">2,956 B</output><input id="bInKG" type="range" min="2200" max="6500" step="4" value="2956"></label>' +
  '<label>Sign SG (bytes) <output id="bOutSG">10,400 B</output><input id="bInSG" type="range" min="9500" max="15000" step="4" value="10400"></label>' +
  '<label>Verify VF (bytes) <output id="bOutVF">4,681 B</output><input id="bInVF" type="range" min="4200" max="6000" step="1" value="4681"></label>' +
- '<label>Compare Reference<select id="bCmp"><option value="master">Promoted Master #940 (S=2,755, A=18,822)</option><option value="pr973">Open A-Leader #973 (S=2,755, A=18,037)</option><option value="pr974">Open S-Leader #974 (S=2,754, A=969,064)</option></select></label>' +
+ '<label>Compare Reference<select id="bCmp"><option value="master">Promoted Master #976 (S=2,754, A=378,568)</option><option value="pr979">Validating A-Leader #979 (S=2,754, A=159,068)</option><option value="pr978">Validating #978 (S=2,754, A=304,488)</option><option value="pr974">Promoted #974 (S=2,754, A=969,064)</option><option value="pr962">Last S=2,755 Master #962 (A=18,542)</option></select></label>' +
  '</div>' +
  '<div id="bTiles" class="heroMetrics"></div>' +
  '<div id="bVerdict" class="verdict" role="status" aria-live="polite"></div>' +
@@ -426,7 +447,7 @@ function budgetLab() {
 }
 
 function bindBudget() {
- let presetKey = 'pr973';
+ let presetKey = index.has('s/d06f160d') ? 'pr979' : 'pr973';
  let largeOverride = null; // used for #974 A=969,064 exact preset
 
  function syncButtons() {
@@ -533,7 +554,7 @@ function bindBudget() {
  el('bInS').oninput = () => { presetKey = ''; syncButtons(); render(); };
  el('bInN').oninput = render;
  el('bCmp').onchange = render;
- applyPreset('pr973');
+ applyPreset(presetKey);
 }
 
 // Interactive Lab 2: #cycles (< 2^36 HybRun & M_FTS)
