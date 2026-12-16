@@ -89,6 +89,13 @@ p+p{margin-top:11px}
 #peek a{font-family:var(--mono);color:#ffca9e}
 .pendingbar{margin:12px 0 24px;padding:13px 16px;border-radius:8px;background:#fbf3e8;border:1px solid #e7cfb6;font-size:14px;line-height:1.55}
 .pendingbar strong{color:#8e3c14}
+.frontierAlert{margin:18px 0 22px;padding:18px 20px;border-radius:10px;background:#fdf6ed;border:1.5px solid #d66438;border-left:5px solid var(--warm)}
+.frontierAlertHead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.frontierAlertHead strong{font:600 17px/1.25 var(--serif);color:#6c2b0d;letter-spacing:-.01em}
+.frontierAlertHead .pill{margin:0}
+.frontierList{margin:0;padding-left:18px;font-size:14px;line-height:1.6}
+.frontierList li+li{margin-top:6px}
+.frontierLinks{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;padding-top:10px;border-top:1px solid #ecd5bf;font-size:13.5px;font-weight:570}
 .sidenote{font-size:13px;color:var(--grey);line-height:1.5}
 .menu{border-top:1px solid var(--line);margin-top:14px}
 .route{display:flex;gap:20px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);padding:14px 0}

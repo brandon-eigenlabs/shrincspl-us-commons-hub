@@ -60,8 +60,10 @@ const record = (kind, id, fields, sub) => {
 const chronoSubs = data.submissions.slice();
 const latest = chronoSubs.slice().reverse();
 const promotions = chronoSubs.filter(s => s.promotion_status === 'promoted' && s.S != null && s.A != null);
+const acceptedSubs = chronoSubs.filter(s => (s.status === 'accepted' || s.status === 'baseline') && s.S != null && s.A != null);
 const validatingSubs = chronoSubs.filter(s => s.status === 'validating');
 const bestPromoted = promotions.reduce((a, b) => (BigInt(a.score) <= BigInt(b.score) ? a : b), promotions[0]);
+const bestAccepted = acceptedSubs.reduce((a, b) => (BigInt(a.score) <= BigInt(b.score) ? a : b), acceptedSubs[0]);
 const bestPendingS = validatingSubs.slice().sort((a, b) => (BigInt(a.score) < BigInt(b.score) ? -1 : 1))[0];
 const bestPendingA2755 = validatingSubs.filter(s => s.S === 2755).sort((a, b) => a.A - b.A)[0];
 
@@ -334,27 +336,49 @@ function home() {
   ['n', data.negatives.length + ' negative results'],
   ['s', data.submissions.length + ' submissions'],
  ];
- const pendingBanner = validatingSubs.length ? '<div class="pendingbar"><strong>Validating queue:</strong> ' +
-  (bestPendingS ? link('#s/' + bestPendingS.short, bestPendingS.short) + ' claims <code>S = ' + fmt(bestPendingS.S) + ' B</code> (<code>A = ' + fmt(bestPendingS.A) + ' B</code>, score <code>' + fmtBig(bestPendingS.score) + '</code>)' : '') +
-  (bestPendingA2755 ? ' · At <code>S = 2,755 B</code>, ' + link('#s/' + bestPendingA2755.short, bestPendingA2755.short) + ' claims <code>A = ' + fmt(bestPendingA2755.A) + ' B</code>' : '') +
-  ' (pending Yukon grading; not yet promoted to <code>master</code>).</div>' : '';
+ const has1b4 = index.has('s/1b4e4930');
+ const hasC5c = index.has('s/c5cea5eb');
+ const has772 = index.has('s/7725f64b');
+ const alertCard = hasC5c ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+  '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
+  '<ul class="frontierList">' +
+   '<li><strong><code>S = 2,754 B</code> Officially Accepted (<code>queued</code>):</strong> ' + link('#s/1b4e4930', '1b4e4930 (#974)') + ' (<code>@matejbester</code>, <code>A = 969,064 B</code>, <code>C = 550,800</code>, score <code>184,818,780,520</code>) passed both <code>Test PR</code> and official <code>Benchmark</code> (<code>verified = true</code>, <code>544,857</code> verify cycles, <code>+5,943</code> headroom; <code>+68.45B</code> kg &amp; <code>+5.92B</code> sg headroom), overtaking all <code>S = 2,755 B</code> scores while queued for merge over <code>master</code> (' + link('#s/' + bestPromoted.short, bestPromoted.short) + ').</li>' +
+   '<li><strong>First Sub-18K <code>S = 2,755 B</code> Bundle:</strong> ' + link('#s/c5cea5eb', 'c5cea5eb (#975)') + ' (<code>@ArtSabintsev</code>, <code>A = 17,961 B</code> = <code>2,924 KG + 10,452 SG + 4,585 VF</code>, validating) supersedes cancelled <code>#970</code> and passes ' + (has772 ? link('#s/7725f64b', '7725f64b (#973, 18,037 B)') : '<code>#973</code>') + ', while ' + link('#s/8c57cd0c', '8c57cd0c (#962, 18,542 B)') + ' moved to <code>accepted (queued)</code>.</li>' +
+   '<li><strong><code>S = 2,754 B</code> Boot-Synthesizer + <code>De-NOP</code> Lead (-572,944 B):</strong> ' + link('#q/s2754-prime-salt-3tier-fold', 's2754-prime-salt-3tier-fold') + ' compresses <code>969,064 &rarr; 396,120 B</code> via <code>199w</code> Barrett KG synthesis (<code>120,840 &rarr; 12,360 B</code>), <code>309w</code> palindromic DP Sign synthesis, and <code>Blocks.tail</code> De-NOP (<code>576,376 &rarr; 111,912 B</code>) with Verify untouched.</li>' +
+  '</ul>' +
+  '<div class="frontierLinks">' +
+   link('#o/01-frontier-chronicle', 'Frontier Chronicle →') +
+   link('#s/1b4e4930', '1b4e4930 (S=2,754) →') +
+   link('#s/c5cea5eb', 'c5cea5eb (17,961 B) →') +
+   (has772 ? link('#s/7725f64b', '7725f64b (18,037 B) →') : '') +
+   link('#q/s2754-prime-salt-3tier-fold', 'Boot-Synth Lead →') +
+   link('#c/s2755-saturation-bounds', 'Saturation Bounds →') +
+   link('#budget', 'Score & Byte Lab →') +
+  '</div></section>'
+ : (has1b4 ? '<section class="frontierAlert" aria-label="Frontier Alert"><div class="frontierAlertHead"><strong>Frontier Snapshot (Edition ' + esc(code) + ')</strong></div><ul class="frontierList"><li>' + link('#s/1b4e4930', '1b4e4930 (#974)') + ' claims <code>S = 2,754 B</code> (<code>A = 969,064 B</code>); ' + (has772 ? link('#s/7725f64b', '7725f64b (#973)') : '') + ' claims <code>A = 18,037 B</code> at <code>S = 2,755 B</code>.</li></ul><div class="frontierLinks">' + link('#o/01-frontier-chronicle', 'Frontier Chronicle →') + link('#budget', 'Score & Byte Lab →') + '</div></section>' : '');
+
+ const pendingBanner = (validatingSubs.length || (bestAccepted && bestAccepted.short !== bestPromoted.short)) ? '<div class="pendingbar"><strong>Queue &amp; Validating:</strong> ' +
+  (bestAccepted && bestAccepted.short !== bestPromoted.short ? 'Accepted queued leader ' + link('#s/' + bestAccepted.short, bestAccepted.short) + ' (<code>S = ' + fmt(bestAccepted.S) + ' B</code>, <code>A = ' + fmt(bestAccepted.A) + ' B</code>, score <code>' + fmtBig(bestAccepted.score) + '</code>) · ' : '') +
+  (bestPendingA2755 ? 'Validating <code>S = 2,755 B</code> leader ' + link('#s/' + bestPendingA2755.short, bestPendingA2755.short) + ' claims <code>A = ' + fmt(bestPendingA2755.A) + ' B</code>' : (bestPendingS ? link('#s/' + bestPendingS.short, bestPendingS.short) + ' claims <code>S = ' + fmt(bestPendingS.S) + ' B</code>, <code>A = ' + fmt(bestPendingS.A) + ' B</code>' : '')) +
+  '.</div>' : '';
 
  return '<div class="welcome"><div class="eyebrow">Field notes · Edition ' + esc(code) + '</div><h1>How small can a proved stateless signature be?</h1>' +
  '<p class="lede">Follow SHRINCS+ on RV64IM from hash-based cryptography papers to Lean 4 certificates, Harvard bytecode VMs, and Yukon standings on <code>eigenlabs/shrincspl-us/full</code>.</p></div>' +
  '<div class="navlinks">' + nav.map(([key, label]) => '<button data-kind="' + key + '">' + esc(label) + '</button>').join('') + '</div>' +
+ alertCard +
  '<section class="plate" aria-label="Promoted score trajectory"><div class="curveHeader"><div><div class="keynum">Promoted master best (' + esc(bestPromoted.short) + ' · ' + esc(bestPromoted.author) + ')</div><div class="num">S = ' + fmt(bestPromoted.S) + ' B <small>· A = ' + fmt(bestPromoted.A) + ' B</small></div></div>' +
  '<div class="tabs" role="group" aria-label="Chart metric"><button id="s2755Tab">A at S=2,755 (' + promotions.filter(s => s.S === 2755).length + ')</button><button id="allS">Signature S (' + promotions.length + ')</button></div></div>' +
  '<div class="chart" id="drawing"></div><div id="peek"></div></section>' +
- '<p class="sidenote">Officially accepted promotions on <code>eigenlabs/shrincspl-us/full</code> ordered chronologically. Snapshot captured ' + esc(data.snapshot) + '.</p>' +
+ '<p class="sidenote">Officially promoted scores on <code>eigenlabs/shrincspl-us/full</code> ordered chronologically. Snapshot captured ' + esc(data.snapshot) + '.</p>' +
  pendingBanner +
  '<h2>Interactive SHRINCS+ Labs &amp; Starting Points</h2>' + menu([
   route('#budget', 'Score, byte-budget & entropy-coder crossover lab', 'Inspect Score = (S << 26) | A, the 22,040-bit Bind2Codec slack vs S=2,754, and Huffman+LZ vs CtxRC-v5 vs rANS.'),
   route('#cycles', '< 2^36 HybRun cycle & M_FTS feasibility lab', 'Test salt-retry limits (66M vs 37.75M vs 37.28M) and cold-VM demotion against the 68.72B signing ceiling.'),
   route('#s/' + bestPromoted.short, 'Inspect current promoted master: ' + bestPromoted.short, 'S = ' + bestPromoted.S + ' B, A = ' + fmt(bestPromoted.A) + ' B · ' + bestPromoted.author),
-  bestPendingS ? route('#s/' + bestPendingS.short, 'Inspect validating S=2,754 claim: ' + bestPendingS.short, '91-bit secret prime-step salt + 3-tier coset-NTT leaf fold · ' + bestPendingS.author) : '',
-  bestPendingA2755 ? route('#s/' + bestPendingA2755.short, 'Inspect validating A=18,037 B claim: ' + bestPendingA2755.short, 'Cross-author graft (#968 KG/SG + #970 Rodec VF + 4 cuts) · ' + bestPendingA2755.author) : '',
+  has1b4 ? route('#s/1b4e4930', 'Inspect accepted S=2,754 frontier: 1b4e4930 (#974)', '91-bit secret prime-step salt + 3-tier coset-NTT leaf fold · matejbester (queued)') : '',
+  hasC5c ? route('#s/c5cea5eb', 'Inspect validating sub-18K S=2,755 claim: c5cea5eb (#975)', '2,924 KG + 10,452 SG + 4,585 VF = 17,961 B · ArtSabintsev') : (bestPendingA2755 ? route('#s/' + bestPendingA2755.short, 'Inspect validating A-leader: ' + bestPendingA2755.short, 'S = 2,755 B, A = ' + fmt(bestPendingA2755.A) + ' B · ' + bestPendingA2755.author) : ''),
   route('#o/00-contract-and-thresholds', 'Benchmark contract, thresholds & margin sheet', 'ROM Q/2^127 security, lambda=16 exponential moments, C<=200*S, N_verify<=2,259, and 2^36.'),
-  route('#o/01-frontier-chronicle', 'Chronicle of the S and A Pareto frontier', 'From 5,776 B baseline through S=2,755 saturation to the 18,037 B / S=2,754 frontier.'),
+  route('#o/01-frontier-chronicle', 'Chronicle of the S and A Pareto frontier', 'From 5,776 B baseline through S=2,755 sub-18K to accepted S=2,754.'),
  ]) +
  '<h2>Use the collection</h2><p>Search by title, cite key, author, concept, or 8-hex submission prefix. Every study separates verified Yukon dependency edges from editorial mentions. Press <kbd>/</kbd> anywhere to focus search.</p>';
 }
@@ -362,12 +386,12 @@ function home() {
 // Interactive Lab 1: #budget
 const BUDGET_PRESETS = {
  master: {label: '#940 Master (cdb2e9f8)', S: 2755, KG: 2984, SG: 10800, VF: 5038, coder: 'Huffman+LZ (202w)'},
- pr962: {label: '#962 (8c57cd0c)', S: 2755, KG: 2956, SG: 10568, VF: 5018, coder: 'Huffman+LZ (199w)'},
- pr968: {label: '#968 (4812213d)', S: 2755, KG: 2956, SG: 10412, VF: 4984, coder: 'Huffman+LZ (199w)'},
- pr970: {label: '#970 (d28afac2)', S: 2755, KG: 2976, SG: 10552, VF: 4689, coder: 'Huffman+LZ (192w MRU) + Rodec VF'},
- pr973: {label: '#973 Leader-A (7725f64b)', S: 2755, KG: 2956, SG: 10400, VF: 4681, coder: '#968 SG + #970 Rodec VF + 4 cuts'},
+ pr962: {label: '#962 Accepted (8c57cd0c)', S: 2755, KG: 2956, SG: 10568, VF: 5018, coder: 'Huffman+LZ (199w)'},
+ pr973: {label: '#973 (7725f64b)', S: 2755, KG: 2956, SG: 10400, VF: 4681, coder: '#968 SG + #970 Rodec VF + 4 cuts'},
+ pr975: {label: '#975 Sub-18K (c5cea5eb)', S: 2755, KG: 2924, SG: 10452, VF: 4585, coder: 'Sign VM v5 + 59w Rodec VF'},
  local: {label: 'Local Bundle (18,927 B)', S: 2755, KG: 2550, SG: 11609, VF: 4768, coder: 'CtxRC-v5 Config A-Clean (297w)'},
- pr974: {label: '#974 Leader-S (1b4e4930)', S: 2754, KG: 120840, SG: 576376, VF: 271848, coder: 'S=2,754 uncompacted RV64IM'},
+ pr974: {label: '#974 Accepted S=2,754 (1b4e4930)', S: 2754, KG: 120840, SG: 576376, VF: 271848, coder: 'S=2,754 uncompacted RV64IM'},
+ pr974_boot: {label: 'S=2,754 BootSynth+De-NOP', S: 2754, KG: 12360, SG: 111912, VF: 271848, coder: '199w Barrett KG + 309w DP/De-NOP Sign (396,120 B)'},
 };
 
 function budgetLab() {
