@@ -16,7 +16,7 @@ relations:
 
 ## Core Claim & Parameters
 
-Rounds `1..13` share `5`-of-`8` merged octets (`smGroup` at `0xb0000`); `verify` unifies `r = 1` stride-`32` into `r = 2..13` stride-`64` (`-36..40 B`), while Hybrid sign splits `Bbo`/`SmMerge` outer drivers into `SgVm`.
+Rounds `1..13` share `5`-of-`8` merged octets (`smGroup` at `0xb0000`); `verify` unifies `r = 1` stride-`32` into `r = 2..13` stride-`64`, while Hybrid sign splits `Bbo`/`SmMerge` outer drivers into `SgVm`.
 
 ## Anchored Citations & Submissions
 

@@ -29,4 +29,4 @@ relations:
 
 Introduced PORS+FP, using rejection sampling to force Merkle-path collisions and prune authentication nodes in few-time signatures. Surpassed in shrincspl-us by the 15-round BGS chained DAG with matched low-bit siblings (mBits) and CodeW weighted words.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.

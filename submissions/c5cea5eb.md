@@ -28,7 +28,7 @@ relations:
 
 ## Mechanism & Technical Delta
 
-PR #975 (verified=true A=17,961 B at S=2,755, score 184,884,938,281; closed/rejected as no-improvement after #974 S=2,754 merged to master): KG 2,924 B (155w + 2,304 B, MAX_HLEN=10 overlap); SG 10,452 B (207w VM v5 + 654w nat); VF 4,585 B (1,046w + 401 B 59w Rodec boot, branchless vf_lr_ord -> RootInput)
+PR #975 (verified=true A=17,961 B at S=2,755, score 184,884,938,281; rejected no-improvement after #974 merged): KG 2,924 + SG 10,452 + VF 4,585 B
 
 ## Evidence & Caveats
 

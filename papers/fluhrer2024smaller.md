@@ -24,4 +24,4 @@ relations:
 
 Demonstrated systematic signature-size reductions for limited-quota stateless hash-based signatures (2^30..2^40 signatures) by co-optimizing hypertree depth and FTS parameters. Reflected in shrincspl-us's progression from 5-layer uniform trees to 4-layer unbalanced hypertrees.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

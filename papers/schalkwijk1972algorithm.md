@@ -27,4 +27,4 @@ relations:
 
 Introduced explicit binomial-recurrence ranking and unranking for fixed-weight binary sequences; foundational precursor to bounded-composition unranking used in WOTS+C and CodeW, though pure binomial formulas overflow 64-bit arithmetic for shrincspl-us parameters (k = 11..22, s = 440).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.

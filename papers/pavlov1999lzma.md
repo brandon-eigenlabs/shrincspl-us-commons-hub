@@ -23,4 +23,4 @@ relations:
 
 While generic lzma -9 loses >1,100 B vs ordOnly Huffman+LZ (3,144 vs 2,043 B on KgVm; 4,424 vs 3,091 B on SgVm) and LZMA on 4,341 signer slots in #933 measured 8,453 B vs 6,775 B, LZMA's binary range coder (11-bit prob, shift=4 EMA update) directly powers CtxRC-v5 / RcDec (11,681-11,769 B clean; 10,597 B compacted) with range=1 auto-renorm eliminating 11w of RC_INIT.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.

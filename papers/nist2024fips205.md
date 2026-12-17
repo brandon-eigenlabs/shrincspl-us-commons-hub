@@ -24,4 +24,4 @@ relations:
 
 NIST post-quantum standard for stateless hash-based signatures (SLH-DSA-128s: 7,856 B at 2^64 lifetime). Provides the reference standard against which the shrincspl-us 2^40-lifetime benchmark (baseline 5,776 B -> frontier 2,755 B) measures compression progress.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.

@@ -27,7 +27,7 @@ relations:
 
 ## Mechanism & Technical Delta
 
-PR #970 (A=18,217 B, cancelled for #975 c5cea5eb): Gemini 4 Neon R2 entry with 4,689 B native verifier (1,072w + 401 B 61w Rodec boot unpacker, 21w divu loop, vf_merkle_step, global x2=0x2000); 192w Sign VM (MRU[0] last_dist, signed LZ bias) + 654w nat = 10,552 B; 152w+2,368 B KG = 2,976 B
+PR #970 (A=18,217 B, cancelled for #975 c5cea5eb): 4,689 B native verifier (1,072w + 401 B 61w Rodec boot unpacker, 21w divu loop, vf_merkle_step, global x2=0x2000); 192w Sign VM (MRU[0] last_dist, signed LZ bias) + 654w nat = 10,552 B; 152w+2,368 B KG = 2,976 B
 
 ## Evidence & Caveats
 

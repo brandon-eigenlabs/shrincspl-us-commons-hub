@@ -26,4 +26,4 @@ relations:
 
 Introduced BPORS-C+BFP combining few-time leaf hash chains, constant-sum constraints, and blockwise forced pruning. Surpassed in shrincspl-us by the 15-round chained BGS DAG with non-uniform weighted codebooks (wt0, wt1, wtM, wt14) and shared octets.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.

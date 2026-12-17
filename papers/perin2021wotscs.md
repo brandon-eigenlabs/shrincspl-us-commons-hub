@@ -25,4 +25,4 @@ relations:
 
 Introduced Wots-cs deterministic constant-sum bounded-composition unranking. Deployed in shrincspl-us via S2795/Wots.lean and Match/Machine/WotsDp*.lean using runtime sliding-window dynamic programming; their inclusion-exclusion (PIE) constant-space alternative was evaluated and refuted for RV64IM A due to 128-bit binomial overflow (>250 B/image, >150k verify cycles).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

@@ -26,4 +26,4 @@ relations:
 
 Introduced WOTS+C (grinding a signing counter to enforce fixed digit sum and zero-tail elimination) and FORS+C. First deployed at S = 4,874 B (f1281391) and later surpassed at S = 2,760..2,755 B (36e957eb through 6d5b009a) by zero-sent-counter hypertree grinding (htMaxCtr = 1) where lower-tree mTop top pairs replace explicit wire counters.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.

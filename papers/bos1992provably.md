@@ -27,4 +27,4 @@ relations:
 
 Pioneered constant-weight / constant-sum antichain encodings that eliminate checksum chains in one-time signatures. Deployed throughout the S = 2,755 frontier in both hypertree WOTS+C (fixed sums htV = 440/399 across alternating layers) and the BGS CodeW weighted words (fixed sums 8, 9, 9, 19).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

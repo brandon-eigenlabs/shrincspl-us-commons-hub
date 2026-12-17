@@ -24,4 +24,4 @@ relations:
 
 Introduced VM superoperators fusing frequent instruction sequences. Benchmarked and refuted on shrincspl-us KgVm/SgVm: interpreter-level superoperators break 1-to-1 guest PC correspondence in SafeSimRun proofs, while unpacker-level def-use 2-uop macros (LUI+ADDI, SLLI+ADD, LD+SD) dilute tTag Huffman probabilities and lose +21.6..+36.5 B net after +56 B unpacker cost.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

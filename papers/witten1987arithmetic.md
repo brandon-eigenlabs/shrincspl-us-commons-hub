@@ -25,4 +25,4 @@ relations:
 
 Classic finite-precision integer arithmetic/range coding formulation establishing exact interval scaling and carry-free renormalization invariants. Directly underpins both the bit-exact Python/Lean RcDec twin specification and finite-interval termination proofs in SgOptRcBoot.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.

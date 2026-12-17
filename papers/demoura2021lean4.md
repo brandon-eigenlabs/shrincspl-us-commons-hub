@@ -24,4 +24,4 @@ relations:
 
 Describes the Lean 4 kernel, elaborator, and compiled execution architecture pinned at v4.33.1 by the shrincspl-us verification contract (lean4export + standalone comparator under a 24 GiB single-threaded replay cgroup). Directly governs the CI memory hygiene playbook: set_option Elab.async false, splitting UnsentTab60A..D (13 modules), BudCode.foldRowFast let-hoisting (-11.55 GiB), SkelCorrFts splitting, avoiding coarse import Mathlib.Tactic (#930 exit-255), explicit 4-case CodeWMeanThy.last_le (#925 exit-139 fix in #932), and single-iteration loop lemma extraction so symRun Result ASTs never unfold inside omega.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

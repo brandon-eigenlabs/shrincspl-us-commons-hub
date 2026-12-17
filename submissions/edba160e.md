@@ -30,4 +30,4 @@ First signature-size reduction (-64 B): rebalances FORS from (k=10, a=13) to (k=
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit cc25945a7da0bdd6a0287bc165d7e3535871a9e6.
-- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

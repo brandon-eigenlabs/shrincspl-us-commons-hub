@@ -24,4 +24,4 @@ relations:
 
 Analyzed tighter hypertree heights and FTS tradeoffs for bounded signature lifetimes (2^20..2^40 instead of 2^64). Directly utilized in shrincspl-us under its fixed LIFETIME = 2^40 contract via 4-layer unbalanced hypertrees.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

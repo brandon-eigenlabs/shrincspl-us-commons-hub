@@ -25,4 +25,4 @@ relations:
 
 Systematic analysis of low-precision shift-based probability updates and byte-oriented renormalization for compact integer arithmetic coders. Reflected in CtxRC-v5's 11-bit fixed-point bound = (range >> 11) * (delta + 1024) and range = 1 boot auto-renormalization eliminating 11 words of RC_INIT.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.

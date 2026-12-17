@@ -25,4 +25,4 @@ relations:
 
 Recovered the tight security proof of SPHINCS+ via WOTS-TW. Forms the conceptual baseline behind shrincspl-us's direct ROM per-query survival accounting (J9Bill) proving classical adaptive unforgeability <= Q / 2^127.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.

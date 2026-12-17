@@ -23,4 +23,4 @@ relations:
 
 Introduced Re-Pair recursive digram grammar compression. Benchmarked and refuted on shrincspl-us KgVm/SgVm: recursive Re-Pair saves only -10.1 B (KgVm) / -20.5 B (SgVm) on stream+tables while costing +56 B (+14 RV64IM words) for grammar-stack expansion, yielding +35.5..+45.9 B net loss.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

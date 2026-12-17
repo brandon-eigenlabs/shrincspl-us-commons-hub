@@ -25,4 +25,4 @@ relations:
 
 Systematic modern formulation of Merkle tree and Winternitz one-time signature tradeoffs, establishing chain-length versus authentication-path parameterization later formalized in the shrincspl-us ROM security reductions.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.

@@ -1,25 +1,25 @@
 ---
 id: rv64im-superoptimization-catalog
-title: "RV64IM Superoptimization, De-NOP, Cycle Unlock, & Micro-Golf Catalog"
+title: "RV64IM Superoptimization, Shared Suffix Loops, Hole Fill, & Micro-Golf Catalog"
 role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [massalin1987superoptimizer, granlund1994division, solinas1999generalized, warren2012hackers]
-submissions: [cdb2e9f8, c5cea5eb, cb7fce3f, d06f160d]
+submissions: [d06f160d, 76025879, c39279f6, 3ea77afc, a11ef83a, a138ce4a, fa51ca0b, 07411cb7]
 relations:
   - { rel: implements, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: leads/s2754-under-60kb-compression.md }
 ---
 
-# RV64IM Superoptimization, De-NOP, Cycle Unlock, & Micro-Golf Catalog
+# RV64IM Superoptimization, Shared Suffix Loops, Hole Fill, & Micro-Golf Catalog
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
 ## Core Claim & Parameters
 
-Catalogs bit-exact RV64IM cuts: **`#979` (`159,068 B` on `S=2,754`)** tightening stale `S2795` cycle bounds (`HtVer.CoveredSpec` `+71,182`, `FtsVerRound` `+27,832`, `WotsDpUnrank` `+8,610`, `SmMerge` `+3,360`, `FtsVer` `+4,847` -> `VF_OWN` `251,187 -> 135,356`) to fit `65w` DP synth inside `546,721 <= 550,800` (`rv_emu` `[502,507, 505,745]`) + zero-cycle `Blocks.tail`/`gap` `De-NOP` (`52,174` `0x13` words, `-208,696 B`); `#976` complemented DP (`378,568 B`); `#975` `4,585 B` `Rodec` verifier.
+Chronicles the `969,064 -> 55,001 B` native RV64IM cuts on `S = 2,754`: `#979` cycle unlock + Barrett + DP boot + De-NOP (`159,068 B`), `#981` shared 38-limb Verify scan (`137,356 B`), `#982` Sign hole fill + fold synth (`131,776 B`), `#983` field/route Verify loops + LZ data (`97,311 B`), `#984` RLE rank-pairs + sliding-window fold + chain share (`70,628 B`), `#986`/`#989` hole-packed `muladd`/`emit_var` (`70,144 B`), `#991` suffix loops (`63,225 B`), `#993` (`59,124 B`), and `#1000` 1w `jal` Verify routes + 4-way quad packer + 4,384 B 2-pass startup (`55,001 B`).
 
 ## Anchored Citations & Submissions
 
 - **Primary Citations:** [`massalin1987superoptimizer`](../papers/massalin1987superoptimizer.md), [`granlund1994division`](../papers/granlund1994division.md), [`solinas1999generalized`](../papers/solinas1999generalized.md), [`warren2012hackers`](../papers/warren2012hackers.md)
-- **Anchored Submissions:** [`cdb2e9f8`](../submissions/cdb2e9f8.md), [`c5cea5eb`](../submissions/c5cea5eb.md), [`cb7fce3f`](../submissions/cb7fce3f.md), [`d06f160d`](../submissions/d06f160d.md)
+- **Anchored Submissions:** [`d06f160d`](../submissions/d06f160d.md), [`76025879`](../submissions/76025879.md), [`c39279f6`](../submissions/c39279f6.md), [`3ea77afc`](../submissions/3ea77afc.md), [`a11ef83a`](../submissions/a11ef83a.md), [`a138ce4a`](../submissions/a138ce4a.md), [`fa51ca0b`](../submissions/fa51ca0b.md), [`07411cb7`](../submissions/07411cb7.md)

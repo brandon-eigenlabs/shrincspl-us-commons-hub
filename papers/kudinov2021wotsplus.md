@@ -25,4 +25,4 @@ relations:
 
 Identified a subtle flaw in early W-OTS+ / SPHINCS+ tight security bounds and established exact multi-target chain-preimage accounting, motivating the mechanized formal ROM security proofs (J8/J9 per-query survival bills) required by shrincspl-us.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.

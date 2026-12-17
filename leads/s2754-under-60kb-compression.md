@@ -1,18 +1,18 @@
 ---
 id: s2754-under-60kb-compression
-title: "Pushing S = 2,754 B Below A < 60,000 B via LZSS Boot, 8x DP Synth, Rolled Verify, & 6x Leaf-Fold Dedup"
+title: "Sub-50 KB Native S = 2,754 B Frontier (59,124 B Master #993 -> 55,001 B #1000 -> <50 KB)"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, lekatsas1999samc, demoura2021lean4]
-submissions: [d06f160d, cb7fce3f]
+submissions: [d06f160d, fa51ca0b, 07411cb7]
 relations:
-  - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
 ---
 
-# Pushing S = 2,754 B Below A < 60,000 B via LZSS Boot, 8x DP Synth, Rolled Verify, & 6x Leaf-Fold Dedup
+# Sub-50 KB Native S = 2,754 B Frontier (59,124 B Master #993 -> 55,001 B #1000 -> <50 KB)
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 
@@ -20,13 +20,13 @@ relations:
 
 ## Hypothesis
 
-PR #979 (d06f160d, S=2,754 B, A=159,068 B) still retains 39,184 B of uncompressed .data plus unrolled Verify & 6x duplicated fold_leafCode. Three follow-on cuts target A < 60,000 B: (a) LZSS/RLE boot unpacker for the remaining 39,184 B .data (~-17,000 B); (b) 8x-unrolled DP synth (38.7k cycles) + loop-rolling Verify's unrolled CODE_unpack_suffix / pathRouteCode / wireChainCode (~-42,000 B); and (c) deduplicating 6x stamped fold_leafCode + CtxRC-v5 Hybrid-VM demotion in Sign (~-25,000 B).
+Our #979 (159,068 B) seeded the <60 KB native descent realized in #993 (59,124 B) and validating #1000 (55,001 B). Remaining native cuts (remaining 47 Sign + 21 packer nop holes, Verify suffix/digit sharing, and algorithmic RankCwGen without storing 4,048 B Verify tables) target < 50,000 B prior to full RvVm deployment.
 
 ## Test Protocol & Proof Obligation
 
-- **Test:** Stage each cut independently on top of #979 S54BootLift/BootNtt/BootDp, verify rv_emu cycles <= 550,800 (currently [502,507, 505,745] / 546,721 worst-case), check <= 6.26 GiB per-module RSS with debug.skipKernelTC false, and run standalone comparator.
-- **Obligation:** Keep C <= 550,800 verify cycles, < 2^36 keygen/sign cycles, <= 1,000 entries under submission/, and comparator replay inside 24 GiB.
+- **Test:** Compose #998/#1000 7,381 B KG + #993/#1000 Sign/Verify improvements with algorithmic rank-table gen (#996 RankCwGen), check C <= 550,800 and clean comparator.
+- **Obligation:** Maintain C <= 550,800 verify cycles, debug.skipKernelTC false, and comparator PASS.
 
 ## Stop Criteria
 
-Stop any rolling/VM pass if Verify worst-case cycles exceed 550,800 or per-module elaboration RSS approaches 20 GiB.
+Retire once RvVm VM compression pushes S = 2,754 B cleanly below 40,000 B.

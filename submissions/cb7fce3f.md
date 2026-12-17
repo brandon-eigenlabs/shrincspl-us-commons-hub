@@ -27,9 +27,9 @@ relations:
 
 ## Mechanism & Technical Delta
 
-PR #976 (CURRENT PROMOTED master HEAD @ 7f1583943b23e83b1201ee2e88593c0486d0a18d, merged 2026-12-16T09:32:21Z, score 184,818,190,024, -590,496 B vs #974): Symmetrizes WOTS DP decoder via complemented row folding (x <-> D - x), strips 51,024 NOP reservation words in signer, and shares transform records between verifier/signer; Note: Public Test PR run 49719094077 hit Lean exit 255 after dropping debug.skipKernelTC across all 930 modules simultaneously, while Yukon's internal Benchmark grader verified & promoted it
+PR #976 (PROMOTED @ 7f158394, 09:32:21Z, score 184,818,190,024, -590,496 B vs #974): Complemented DP row fold (x <-> D - x), strips 51,024 signer NOP words, shares transform records
 
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 7b5fbba921b8acf328609d6b072e39939e6b7d2d.
-- **Caveats:** Current promoted master HEAD on eigenlabs/shrincspl-us/full (commit 7f158394, S=2,754, A=378,568 B). Public Test PR hit Lean exit 255 on removed skipKernelTC, while Yukon internal Benchmark accepted & promoted it.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

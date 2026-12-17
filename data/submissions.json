@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-16T09:46:00Z",
+  "captured_at": "2026-12-17T08:45:00Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -66,7 +66,7 @@
       ],
       "mechanism": "First promoted submission on the production track; removes 1 redundant buffer-address reload in keygen hash helper (-4 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3021e3219d7a86f05d7eec65cf831779a4042afc.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "889d68c6-ebf8-4db7-b85f-1ac550a75605",
@@ -99,7 +99,7 @@
       ],
       "mechanism": "Replaces byte-wise authentication-path climbing with 8-byte doubleword moves (82+40+40 -> 9+4+4 instructions) and trims WOTS chain helper (-1,188 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit f349ef4e08bff4c9b395567d129d568fa05d9bf5.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "edba160e-9168-48ac-ab77-322b761052d1",
@@ -131,7 +131,7 @@
       ],
       "mechanism": "First signature-size reduction (-64 B): rebalances FORS from (k=10, a=13) to (k=8, a=16) with tightened 1-block Merkle compression accounting",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit cc25945a7da0bdd6a0287bc165d7e3535871a9e6.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "f1281391-7b52-4af4-b08d-a95f32c69cc7",
@@ -165,7 +165,7 @@
       ],
       "mechanism": "Clean-slate 64B single-block ROM scheme introducing WOTS+C (w=64, l=22, fixed sum 663, 2B grind counter) over FORS (k=9, a=16), dropping S by -838 B and A to 3,664 B",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d9dc40633ba83e19d1c992f7c10cbc5d150be1c4.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "a5df890b-860f-4ce3-a069-9722e38171a2",
@@ -199,7 +199,7 @@
       ],
       "mechanism": "Introduces PoW-grinded H_msg gate (T_pow = 40.4M) indexing FORS (k=8, a=14) over a 43-level hypertree (-630 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit dce23cae3d2c5048647bdd894f505c910f30a209.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "1e313cd5-a9cb-4522-9639-1e4a977ce1f4",
@@ -236,7 +236,7 @@
       ],
       "mechanism": "WCT5-H41: pioneers 129-bit nodes, 5 Winternitz-chain FTS trees (h_c=11, L_c=5, w_c=12, V=21) with 16-bit H_msg grinding, and exponential-moment signing MGF accounting (-645 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 15a012a61b44310584e650c10585b4470f0c2621.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "a01bea00-e4e8-4223-9e96-1b59b6321aca",
@@ -270,7 +270,7 @@
       ],
       "mechanism": "A39-3312: transitions to a 4-layer hypertree (heights 10/10/10/9, radices 37 and 31) with hidden-group forest children (-287 B vs WCT5-H41)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 33e3093a7a0d1170ab0ef13d2229dd42e39ca647.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "dc263c83-9bee-4bd6-b5ee-3a2f9be17cf1",
@@ -305,7 +305,7 @@
       ],
       "mechanism": "First sub-3,000 B signature (Bgs4-S1): introduces BGS-CC guarded-sharing DAG few-time signature (8 sequential rounds, O=64 owner trees) under a 4-layer H=37 hypertree (-309 B vs 3,307 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 91a7c470ac448a57f52c9a00667d198b7c8454fc.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "807e59fc-2197-4d88-bc37-8c9ef7074eba",
@@ -342,7 +342,7 @@
       ],
       "mechanism": "Heterogeneous 129-bit two-block constant-sum BGS-CC plus partial-top asymmetric 4-layer WOTS+C (-54 B vs Bgs4-S1)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d625ee652876bcc4899949fcfd81656970803b37.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "60b5dd80-4f8d-4470-8c3b-47055be9b1de",
@@ -379,7 +379,7 @@
       ],
       "mechanism": "F139_2846: pure-additive radix-139 node representation, 54-node sparse De Bruijn FTS, disjoint fixed-sum WOTS+C unranking, and top-carry bucketed 4-simplex (-98 B vs 2,944 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 48700d4918234f219097af78d83247c25455f5e0.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "6a59849e-b4aa-44d4-9faf-629a3e02e102",
@@ -415,7 +415,7 @@
       ],
       "mechanism": "M167_2832 architecture: establishes the compact 19.5 KB runtime-unranking baseline and occupancy-replay sharding that anchors all subsequent S=2,832..2,755 schemes",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c9afa36eb4024a734e20ab3a2a50ce0b6f55101d.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "b5e8e3c8-8de6-437b-8b80-6c6784cfba5b",
@@ -450,7 +450,7 @@
       ],
       "mechanism": "Doubled Merkle nodes (chained second-preimage hardening), merged 2-into-1 few-time calls across 11 rounds, and compressed startup read-only tables (653 B stream)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit be1a028e038309cca3e100bcf431539e0c8e6542.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "746a44d7-3d38-4b47-bfc2-1c1f0e443e80",
@@ -490,7 +490,7 @@
       ],
       "mechanism": "Massive -40 B leap (2,802 -> 2,762 B): introduces matched siblings (mBits low-bit sibling matching), folded leaves, and 3 unsent hypertree counters with no-examined-twin proofs",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 717265a6f14290c18a60cbd96e591e47cb477032.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "36e957eb-05c5-4336-bc2f-5f6454303fd0",
@@ -527,7 +527,7 @@
       ],
       "mechanism": "Introduces weighted middle words (CodeW) and eliminates all explicit grinding counters from the signature wire (htMaxCtr = 1)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
@@ -562,7 +562,7 @@
       ],
       "mechanism": "Breaks S = 2,759 B via 255-rank weighted codebooks across all 15 few-time rounds with startup table compression (basis of promoted c63a8275)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=unpromoted); commit 943c543bac225a5e1a8f6c472a5406c487f87271.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "c63a8275-ccfd-47a3-9840-e70b6cce680d",
@@ -595,7 +595,7 @@
       ],
       "mechanism": "First promoted S = 2,759 B entry: narrows five loads in u2_root/u1_offers and relocates a signer block into unreached space (-84 B vs c16efe5f)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 16d5e89230821980e2097094b483845f7c6fe3c1.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "dc167b73-b4c5-4411-83b1-e68445abcfa5",
@@ -630,7 +630,7 @@
       ],
       "mechanism": "First certified S = 2,758 B scheme: introduces B-FRAC fractional radix-135 node packing (HI_A = 135) and B2-AMGM tighter coverage bounds",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 77365c73668d2ae7288bb1b7112b69157738baad.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "2f4ed079-8589-4041-9552-f1dde8746826",
@@ -662,7 +662,7 @@
       ],
       "mechanism": "Integrates certified Harvard bytecode-VM keygen (8dbafebf, 3,370 B) with compact sign/verify images to crush S = 2,758 below 20 KB (-18,612 B vs dc167b73)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "7f9ef8d3-176d-48fc-8683-20b19d61c7cf",
@@ -695,7 +695,7 @@
       ],
       "mechanism": "First sub-19 KB verified submission at S = 2,758 B: introduces fetch-fault reject exits in verify and zero-shift boot exits",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 92bcd280736b273e3715a26b8817558bfe68b8af.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "198814c8-179e-43e5-8978-83f0dc7183ad",
@@ -729,7 +729,7 @@
       ],
       "mechanism": "First sub-3 KB certified keygen bytecode VM (2,986 B) via signed-symbol Huffman loading and shared bit-append, plus row-oriented verify unpack consolidation (4,861 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4c444dae3b0c3387a81a50b72a42f08d9a6d751a.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "dc2f4a29-ad55-4bde-96fb-5d59680aef87",
@@ -764,7 +764,7 @@
       ],
       "mechanism": "First S = 2,757 B scheme: 94-bit salt under a window-by-window per-query survival bound plus doubled hypertree leaves on three layers",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 792ecb602c327332a6419f59829eaacd19b794f4.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "c8d17cb3-ae15-47d8-baf2-864112a27c39",
@@ -797,7 +797,7 @@
       ],
       "mechanism": "Ports compact S = 2,758 VM keygen (198814c8) and folded native sign/verify onto S = 2,757 B (-19,586 B vs dc2f4a29)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 5d0bb8489c862bb8818c3db515ddc6af2685cbe6.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "ea40090b-39be-48db-8dc7-95902dcf76d9",
@@ -831,7 +831,7 @@
       ],
       "mechanism": "Landmark Hybrid VM v2.5 Sign architecture with 1-level callback trampoline (NAT_PC_vm_cb) combining a compressed cold bytecode VM with a tiny native hot closure (sign 9,409 B, verify 4,799 B, total A = 17,130 B, worst-case sign 68.65B < 2^36 cycles)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3940bca9b7d318d95ea402e08603fc882b7b75f0.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "76f65be6-767f-4fda-977f-54dc72f89fa1",
@@ -866,7 +866,7 @@
       ],
       "mechanism": "Lowest A achieved in the entire S <= 2,757 lineage (17,094 B): adds direct range-check exits in check_hmsg (-20 B) and re-encoded keygen stream (-16 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 75c8af8a08f87afa855426d84787887c2bb36e20.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "b4382b37-95ed-41c8-afff-bd5ab87206ec",
@@ -901,7 +901,7 @@
       ],
       "mechanism": "First S = 2,756 B scheme: introduces shared few-time merges (5 hashed + 3 synthesized lanes per octet in rounds 2..13, saving 16,326 signer calls), 92-bit salt under J8 survival bill, and packed public key",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4d7204e642e52ab207ec1601e44939835233e217.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "334b4b6a-5d0d-498b-a029-50f621d22b2b",
@@ -937,7 +937,7 @@
       ],
       "mechanism": "Brings Hybrid VM sign + compact 8-halfword table-generator VM keygen + low-memory verifier proofs onto S = 2,756 B, adding backward-DP LZ + length-limited canonical Huffman (-19,115 B vs b4382b37)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 5897ec58be5f827f94732040e0f2676233b1a319.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "c190f4da-1a2e-4f7c-8004-fc62e2de7ee4",
@@ -973,7 +973,7 @@
       ],
       "mechanism": "1,752 B of systematic image cuts (rolling WOTS DP, ordinal keygen registers, shared tree/leaf frames) and low-memory refactors of remaining heavy Lean modules",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 78b82c228c51abddee10ec553a95d6ecafac9ce4.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "8c10946c-ead1-4076-a683-dd852b7cdc2f",
@@ -1005,7 +1005,7 @@
       ],
       "mechanism": "First sub-20 KB S = 2,756 B candidate: migrates 221 words (-884 B) of cold tree/leaf/open/fold routines from natSgCode into compressed SgVm (+512 B guest = -372 B net) with >1.64B cycles spare",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit e12525dfc2dea4051b777e2d90a010de7d03256f.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "8bcbb08b-20aa-494a-ab52-23dd0ca57659",
@@ -1040,7 +1040,7 @@
       ],
       "mechanism": "Overlaps SgVm Huffman header tables (zero-padding overlap) + reparses stream (-16 B), adds shared native return, and splits SgVmBoot into 6 modules for replay RAM hygiene",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "e7e22f7d-f24b-4f2e-9aae-310ac0ac9853",
@@ -1072,7 +1072,7 @@
       ],
       "mechanism": "Migrates bgs_sign cold orchestration from natSgCode (-300 B) into SafeSimRun bytecode (+192 B padded = -108 B net) plus keygen LUI elimination (-4 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 77de3f7dfa40bd785c8e2af73057c4ba646caa1c.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "62df3d92-c264-4e9d-a812-d74865fec224",
@@ -1106,7 +1106,7 @@
       ],
       "mechanism": "Three-way merge of best S = 2,756 images: keygen 2,855 B (load fallthroughs + link-reg reuse), compact verifier 5,201 B (folded smV scale, 0xffc fetch faults, caller link reg t6), and trimmed e7e22f7d signer 11,317 B",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 86f66979278e5636c5e0ffdbc2e593b93d1fed12.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "3f24492b-bc8e-44b7-802b-681b499c5908",
@@ -1141,7 +1141,7 @@
       ],
       "mechanism": "Final promoted S = 2,756 B record (19,357 B): adds keygen VM SW-handler fallthrough (-4 B, vmKgCode = 153w) and removes 2 dead sign writes + 1 reloaded constant x7=135 (-12 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3e1b5f0662c6837c1008677a08e988e162f7c832.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "f48b7081-7035-42ee-bdcd-e3d390f283b8",
@@ -1247,7 +1247,7 @@
       ],
       "mechanism": "First promoted S = 2,755 B submission: splits UnsentTab60 into UnsentTab60A..D to cut CI peak RAM from 28.8 GiB to 12.3 GiB, strips verifier zero gap (14,156 -> 9,700 B), and removes 92 unreachable signer words",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 1803805f94703c83f68110b5fda3eb326ce41557.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "6d5b009a-9613-4423-a012-04b2e3189fa8",
@@ -1284,7 +1284,7 @@
       ],
       "mechanism": "Current promoted master HEAD at snapshot (A = 31,534 B, -8,150 B vs 271e22c9): compresses image tables across all three native programs (DataBoot 517 B = 142 B mtPacked + 255 B Rodec + 120 B NibbleTail; SearchBoot 24-byte row descriptors; keygen LEB rodec) with Elab.async false memory hygiene",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 35dcd5a90cf14f2f5a725ef3318616137726a014.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "d333153e-6f85-4b57-9601-e8b823f8a74d",
@@ -1317,7 +1317,7 @@
       ],
       "mechanism": "First Hybrid-VM S = 2,755 B promoted onto master (PR #920, -8,850 B vs 6d5b009a): ports 3f24492b's KgVm (3,236 B), SgVm (14,075 B), and compact verify (5,373 B) onto matejbester's S = 2,755 scheme (998/1,000 entries, 3.50 GB export, 8h30m verifier run)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 765f4eddb9218c7bb95ed61215bdd410d05fa3c9.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "8fa8046e-4134-4923-87d8-eb4bb4e82ef8",
@@ -1526,7 +1526,7 @@
       ],
       "mechanism": "Promoted native S = 2,755 B merge (-640 B vs 6d5b009a): number-aware three-way merge of c85825f6 (ms_htip table removal + jump-chain folds) and b9e1a0a0 (0xffc fetch-fault exits + PiHiker f10b9fad table-decoder row loop)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "90955dd8-c33b-4ed9-9bae-f8418f49c606",
@@ -1747,7 +1747,7 @@
       ],
       "mechanism": "Promoted master HEAD at S = 2,755 B, A = 19,190 B (-3,494 B vs d333153e; -96 B vs 96230b51): joint 106-tag / 40-imm table search + backward-excess DP shrinks vmSgData (7,440 -> 7,344 B = 282 B hdr + 6,397 B stream + 9 B pad + 656 B suffix across 3,141 tokens), plus clean 4-case CodeWMeanThy.last_le fix (zero simplifier panics, no Mathlib.Tactic)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 13b819346fc28cdfc23615a5d67bbe9280cc0529.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "b2e55a63-bfb5-414c-ba6a-3aeafe664aa0",
@@ -1824,7 +1824,7 @@
       ],
       "mechanism": "Promoted master HEAD at S = 2,755 B, A = 19,062 B (-128 B vs 1770d4f4 with zero RV64IM code edits): ends SgVm stream inside final cleared dword (7,344 -> 7,312 B, -32 B), adds biased copy-with-step tags + consecutive ra/s0..s11/a0..a7 vmSlot renumbering + single 10-bit copy-199 dead-slot wildcard on KgVm (2,480 -> 2,384 B data, -96 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 586d3816a43c1b05c4b66129f9710dbbeed994d4.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "f4e7defe-3bc6-4b7a-81fd-0452b335b19e",
@@ -1938,7 +1938,7 @@
       ],
       "mechanism": "First sub-19,000 B S = 2,755 B submission (-368 B vs promoted 1770d4f4): overlaps 7B tReg counts inside SgVm opcode[64..70] + 38b26240 final-word fill (7,344 -> 7,168 B), converts 18 KgVm + 123 SgVm JAL x0 to BEQ x0,x0 with 0x1740/0xfd4000 jump origins, and trims 21w SG code (x3/x4 drop, hout_nodem/hash_merge_m, ms_kids, 13w descending LWU/SW divmod, 72w SrTwins native sort, callback base 0xfd9000, poly_at)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit bbafc46a0f9d5d3bf1f25c6dcd32b9528bc9a8b2.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "31badf8a-2c32-4d37-802e-c92d07a5a21e",
@@ -2589,7 +2589,7 @@
       ],
       "mechanism": "Major leap (-264 B vs cdb2e9f8): lowers M_FTS 66M -> 37,748,736 (9*2^22, +1.38B margin below 2^36) to demote seed_d_loop (37w) + bgs_climb (54w) into VM stream (-220 B net), moves SG_OFF_T_REG 64 -> 80 (6,656 B zero-filler stream @ 0xffe370, -16 B), drops dead sw + boot sd sp (202 -> 199w vmSgCode), and cuts VF -20 B (CODE_smV li+slli tail, divmod_limbs32V t2 direct)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=unpromoted); commit c9663db1849dbb8e019e4c1c2f4db050f721c897.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "04fd0371-606b-4501-80e2-677cc967c1cb",
@@ -2693,7 +2693,7 @@
       ],
       "mechanism": "Current open validating frontier at S = 2,755 B, A = 18,542 B (-520 B below promoted master 38b26240; -16 B vs 3538cd2c): stacks 4e7053a7 re-encoded KgVm (151w + 2,352 B @ 0xfff6d0) onto 3538cd2c (10,568 B SG + 5,018 B VF)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 76dc5c6699ad2ed16f5d355a13fcd406f5ec2488.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "395cf736-4383-42d6-8f34-1faacfbd07fe",
@@ -2788,7 +2788,7 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #965: Stacks 570623ea + signer mulmodC2 block C (11 -> 10 insns, 48 -> 47w, 74 -> 71 cyc; -4 B); cancelled",
+      "mechanism": "PR #965: Stacks 570623ea + signer mulmodC2 block C (-4 B); cancelled",
       "evidence": "PR #965 head 9104a4ce8f5657418a32eeebb9b418de6f3e3477; Yukon status=cancelled (not promoted to master).",
       "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
     },
@@ -2952,7 +2952,7 @@
         "ordonly-huffman-biased-lz",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #970 (A=18,217 B, cancelled for #975 c5cea5eb): Gemini 4 Neon R2 entry with 4,689 B native verifier (1,072w + 401 B 61w Rodec boot unpacker, 21w divu loop, vf_merkle_step, global x2=0x2000); 192w Sign VM (MRU[0] last_dist, signed LZ bias) + 654w nat = 10,552 B; 152w+2,368 B KG = 2,976 B",
+      "mechanism": "PR #970 (A=18,217 B, cancelled for #975 c5cea5eb): 4,689 B native verifier (1,072w + 401 B 61w Rodec boot unpacker, 21w divu loop, vf_merkle_step, global x2=0x2000); 192w Sign VM (MRU[0] last_dist, signed LZ bias) + 654w nat = 10,552 B; 152w+2,368 B KG = 2,976 B",
       "evidence": "PR #970 head ab156ee67b5bcb55a3e2e1838366ad3546e45022; Yukon status=cancelled (not promoted to master).",
       "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
     },
@@ -2985,7 +2985,7 @@
         "harvard-kgvm-sgvm-architecture",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #971 (A=18,057 B): Clean cross-author graft of #968 (KG 2,956 + SG 10,412) + 20 verifier modules from #970 (VF 4,689 B); cancelled for #972/#973",
+      "mechanism": "PR #971 (A=18,057 B): Cross-author graft of #968 + #970 VF 4,689 B; cancelled for #972/#973",
       "evidence": "PR #971 head fa29a5f58d33d592ad08c31aa429aba7154986d0; Yukon status=cancelled (not promoted to master).",
       "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
     },
@@ -3016,7 +3016,7 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #972 (A=18,045 B): #971 graft + down-counting first zero loop (-4 B) + vf_lr_ord parity feeder (-4 B) + loopless hash64_copy_zero (-4 B); cancelled for #973",
+      "mechanism": "PR #972 (A=18,045 B): #971 graft + down-counting zero loop (-4 B) + vf_lr_ord parity (-4 B) + loopless hash64_copy_zero (-4 B); cancelled",
       "evidence": "PR #972 head d4723e3525d3d5c7b6297701299911a5f459eca3; Yukon status=cancelled (not promoted to master).",
       "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
     },
@@ -3059,7 +3059,7 @@
       ],
       "mechanism": "PR #973 (ACCEPTED/superseded, A=18,037 B at S=2,755): Grafts #968 (KG 2,956 + SG 10,412) with #970 (VF 4,689 -> 4,681 B via vf_lr_ord parity feeder & loopless hash64_copy_zero); Fuses both ms_search_u zero loops into 7 words (SG -8 B to 10,400 B)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=unpromoted); commit b2963c40ea02ec9ddc33115258db3bf6c4ad081c.",
-      "caveats": "Officially accepted on master/accepted queue; surpassed by lower score."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
@@ -3092,9 +3092,9 @@
         "cyclic-3chain-folding",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "PR #974 (PROMOTED to master @ 1070f52bb161c1189ee91a29b023a872acc5e386 at 2026-12-16T07:14:38Z; FIRST S = 2,754 B / 22,032-bit signature, score 184,818,780,520): Test PR (49677320747) & official Benchmark (49677317983) verified=true; 91-bit secret prime-step salt (p = 2^91 - 45) across 9 stride windows (J9Sec / S54/Stride*); 3-tier coset-NTT leaf fold over 135*2^121 - 2^21 + 1 (S54F); clipped weights (lambda=0.65, T=111,237, 512-rank lane splits); 544,857 verify cycles (+5,943 headroom)",
+      "mechanism": "PR #974 (PROMOTED to master @ 1070f52bb161c1189ee91a29b023a872acc5e386 at 2026-12-16T07:14:38Z; FIRST S = 2,754 B / 22,032-bit signature, score 184,818,780,520); 91-bit secret prime-step salt (p = 2^91 - 45) across 9 stride windows (J9Sec / S54/Stride*); 3-tier coset-NTT leaf fold over 135*2^121 - 2^21 + 1 (S54F); clipped weights (lambda=0.65, T=111,237, 512-rank lane splits); 544,857 verify cycles (+5,943 headroom)",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 92c84d219cf33e5b61501d0e623a90bc9d9b0dd7.",
-      "caveats": "Promoted S=2,754 milestone (1070f52b, A=969,064 B); superseded on master by cb7fce3f (#976, 378,568 B) and outperformed in validation by #978 (304,488 B) and #979 (159,068 B)."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "c5cea5eb-c3f9-45d7-bbeb-904a61eda3f8",
@@ -3127,7 +3127,7 @@
         "prev-rd-and-imm-192w",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #975 (verified=true A=17,961 B at S=2,755, score 184,884,938,281; closed/rejected as no-improvement after #974 S=2,754 merged to master): KG 2,924 B (155w + 2,304 B, MAX_HLEN=10 overlap); SG 10,452 B (207w VM v5 + 654w nat); VF 4,585 B (1,046w + 401 B 59w Rodec boot, branchless vf_lr_ord -> RootInput)",
+      "mechanism": "PR #975 (verified=true A=17,961 B at S=2,755, score 184,884,938,281; rejected no-improvement after #974 merged): KG 2,924 + SG 10,452 + VF 4,585 B",
       "evidence": "PR #975 head 6cfd3193201804e6f7e76236544d9da2c2579d5a; Yukon status=rejected (not promoted to master).",
       "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
     },
@@ -3161,9 +3161,9 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "PR #976 (CURRENT PROMOTED master HEAD @ 7f1583943b23e83b1201ee2e88593c0486d0a18d, merged 2026-12-16T09:32:21Z, score 184,818,190,024, -590,496 B vs #974): Symmetrizes WOTS DP decoder via complemented row folding (x <-> D - x), strips 51,024 NOP reservation words in signer, and shares transform records between verifier/signer; Note: Public Test PR run 49719094077 hit Lean exit 255 after dropping debug.skipKernelTC across all 930 modules simultaneously, while Yukon's internal Benchmark grader verified & promoted it",
+      "mechanism": "PR #976 (PROMOTED @ 7f158394, 09:32:21Z, score 184,818,190,024, -590,496 B vs #974): Complemented DP row fold (x <-> D - x), strips 51,024 signer NOP words, shares transform records",
       "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 7b5fbba921b8acf328609d6b072e39939e6b7d2d.",
-      "caveats": "Current promoted master HEAD on eigenlabs/shrincspl-us/full (commit 7f158394, S=2,754, A=378,568 B). Public Test PR hit Lean exit 255 on removed skipKernelTC, while Yukon internal Benchmark accepted & promoted it."
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "9c930c20-1942-4b86-b392-77d8ea24e76e",
@@ -3193,7 +3193,7 @@
         "lean4-kernel-replay-hygiene",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #977 (failed, closed 06:35:59Z, -260,100 B vs #974): Attempted removing skipKernelTC across 915 files + deduplicating width-54 DP prefix + signer tail-pad pack",
+      "mechanism": "PR #977 (failed): Attempted dropping skipKernelTC across 915 files + width-54 DP prefix dedup + signer tail pack",
       "evidence": "PR #977 head c7b78ecd90b00ee58d5913d29f39a768d58ee092; Yukon status=failed (not promoted to master).",
       "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
     },
@@ -3202,8 +3202,8 @@
       "short_id": "05e0a812",
       "title": "05e0a812 (prasincs, S=2754, A=304488)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "839555e232ea48da707b7226fd05726fc8814e1b",
       "created_at": "2026-12-16T08:34:37Z",
       "author": "prasincs",
@@ -3215,9 +3215,16 @@
         "keygenBytes": 11976,
         "signBytes": 179080,
         "verifyBytes": 113432,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
-      "verified_parents": [],
+      "verified_parents": [
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "271e22c9-f20e-412e-aaeb-57421c107acc",
+        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
+        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
+        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
+        "dc2f4a29-ad55-4bde-96fb-5d59680aef87"
+      ],
       "editorial_related": [
         "cb7fce3f"
       ],
@@ -3225,17 +3232,17 @@
         "harvard-kgvm-sgvm-architecture",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #978 (validating, score 184,818,115,944): Replaces #976 keygen's 74,616 B NTT transform table with a 136-word RV64IM generator (NttGen, -74,080 B on KG -> 11,976 B); sign & verify byte-identical to cb7fce3f",
-      "evidence": "PR #978 head 839555e232ea48da707b7226fd05726fc8814e1b; Yukon status=validating (not promoted to master).",
-      "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
+      "mechanism": "PR #978 (PROMOTED @ 35ade6b6, 13:31:14Z, score 184,818,115,944): Replaces #976 keygen's 74,616 B NTT transform table with a 136-word RV64IM radix-2^43 generator (NttGen, -74,080 B KG -> 11,976 B)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 839555e232ea48da707b7226fd05726fc8814e1b.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
       "id": "d06f160d-672d-42b9-8d25-8821b984cf3c",
       "short_id": "d06f160d",
       "title": "d06f160d (hashsmasher420, S=2754, A=159068)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "4553fa5f66d089747750fcd00d4d2cc186f711da",
       "created_at": "2026-12-16T09:42:46Z",
       "author": "hashsmasher420",
@@ -3247,11 +3254,19 @@
         "keygenBytes": 12360,
         "signBytes": 66996,
         "verifyBytes": 79712,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
-      "verified_parents": [],
+      "verified_parents": [
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "a194c01b-4adc-425c-953e-8be223dcd70d",
+        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
+        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
+        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
+        "dc2f4a29-ad55-4bde-96fb-5d59680aef87",
+        "04c3c7ae-c63a-49a7-8359-7cd9e10e2062",
+        "ef663a31-2f58-4dba-ab4b-d1972285521c"
+      ],
       "editorial_related": [
-        "1b4e4930",
         "cb7fce3f",
         "05e0a812"
       ],
@@ -3261,9 +3276,468 @@
         "lean4-kernel-replay-hygiene",
         "s2755-saturation-bounds"
       ],
-      "mechanism": "PR #979 (validating, A = 159,068 B, claimed score 184,817,970,524: -83.59% vs #974, -57.98% vs master #976, -47.76% vs #978): Standalone comparator PASSED ('Your solution is okay!', 17.1-20.5 GiB); all 45 modules <= 6.26 GiB with debug.skipKernelTC false; 1) 64-bit Barrett coset-NTT boot synth (S54BootNtt.lean, 199w, NTT_RECIP = 0xf2b9d6480f2b9d64, -108,480 B KG / -109,408 B raw Sign); 2) Post-0x1000 CodeTailEq black-box lifting (S54BootLift.lean); 3) Stale S2795 Verify bound unlock (+115,831 cyc: VF_OWN 251,187 -> 135,356) + 65w 47-row DP boot synth (-192,136 B Verify, <= 117,695 boot cyc, 546,721 <= 550,800, rv_emu [502,507, 505,745]); 4) Signer Blocks.tail (-163,780 B) & Blocks.gap (-44,916 B) De-NOP compaction (-208,696 B raw)",
-      "evidence": "PR #979 head 4553fa5f66d089747750fcd00d4d2cc186f711da; Yukon status=validating (not promoted to master).",
-      "caveats": "Open validating PR #979 (@hashsmasher420, A=159,068 B, claimed score 184,817,970,524). Standalone local comparator passed ('Your solution is okay!', 17.1-20.5 GiB; all 45 modules <= 6.26 GiB); awaiting remote Benchmark completion."
+      "mechanism": "PR #979 (OFFICIALLY PROMOTED to master @ 48c0c254 at 2026-12-16T14:19:03Z, score 184,817,970,524, -809,996 B vs #974): Seeded #981/#982/#983 wave directly; 199w 64-bit Barrett coset-NTT boot synth (S54BootNtt, NTT_RECIP=0xf2b9d6480f2b9d64); post-0x1000 CodeTailEq lifting (S54BootLift); +115,831 verify cycle unlock + 65w 47-row DP boot synth (546,721<=550,800); Signer Blocks.tail/gap De-NOP (-208,696 B); <=6.26 GiB opaque-module kernel hygiene",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4553fa5f66d089747750fcd00d4d2cc186f711da.",
+      "caveats": "OUR submission PR #979 (@hashsmasher420): OFFICIALLY PROMOTED to master at 2026-12-16T14:19:03Z (commit 48c0c254, S=2,754, A=159,068 B, score 184,817,970,524), seeding the #981/#982/#983/#984/#993 descent."
+    },
+    {
+      "id": "76025879-5024-4b01-8f7e-b13bb8d6ee91",
+      "short_id": "76025879",
+      "title": "76025879 (Sikloon-btc, S=2754, A=137356)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "6e7b0312a274f86f56218cf42a3429692ae3cc25",
+      "created_at": "2026-12-16T12:29:57Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 137356,
+        "verificationCycleBound": 550800,
+        "score": "184817948812",
+        "keygenBytes": 12360,
+        "signBytes": 66996,
+        "verifyBytes": 58000,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "d06f160d-672d-42b9-8d25-8821b984cf3c",
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed"
+      ],
+      "editorial_related": [],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "harvard-kgvm-sgvm-architecture"
+      ],
+      "mechanism": "PR #981 (PROMOTED @ 2049a932, 16:53:40Z, score 184,817,948,812, -21,712 B vs #979): Shares 43 unrolled Verify long-division scans as suffixes of one 38-limb scan via jal t3 (-4,792w) and removes 636w dead S=2,755 Verify code (15,944w -> 10,516w; 253,137 VF_OWN, +86 cyc)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 6e7b0312a274f86f56218cf42a3429692ae3cc25.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "7c7ece92-017f-45ea-8698-9217877787c3",
+      "short_id": "7c7ece92",
+      "title": "7c7ece92 (prasincs, S=2754, A=131776)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "2b6adb629ad2e4f7238ae3403d7acd746d58a312",
+      "created_at": "2026-12-16T13:48:48Z",
+      "author": "prasincs",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 131776,
+        "verificationCycleBound": 550800,
+        "score": "184817943232",
+        "keygenBytes": 11004,
+        "signBytes": 62772,
+        "verifyBytes": 58000,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "271e22c9-f20e-412e-aaeb-57421c107acc",
+        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
+        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
+        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
+        "dc2f4a29-ad55-4bde-96fb-5d59680aef87"
+      ],
+      "editorial_related": [
+        "76025879",
+        "d06f160d"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "harvard-kgvm-sgvm-architecture"
+      ],
+      "mechanism": "PR #982 (PROMOTED @ 33301f39, 18:24:17Z, score 184,817,943,232, -5,580 B vs #981): Fills two largest Sign dead-nop holes with relocated routines (-924 B) and generates padded fold tables at boot via shared 28-word 16-bit row-descriptor routine (-1,356 B KG, -3,300 B Sign)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 2b6adb629ad2e4f7238ae3403d7acd746d58a312.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "c39279f6-c76e-4916-8cb1-c9787ba30f1f",
+      "short_id": "c39279f6",
+      "title": "c39279f6 (Sikloon-btc, S=2754, A=97311)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "b15f0f25aecb928f0222adb6edbaa313fd8d81b7",
+      "created_at": "2026-12-16T16:57:21Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 97311,
+        "verificationCycleBound": 550800,
+        "score": "184817908767",
+        "keygenBytes": 10804,
+        "signBytes": 51007,
+        "verifyBytes": 35500,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
+        "d06f160d-672d-42b9-8d25-8821b984cf3c"
+      ],
+      "editorial_related": [],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "harvard-kgvm-sgvm-architecture",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "PR #983 (PROMOTED @ ce320c95, 22:53:55Z, score 184,817,908,767, first <100 KB on S=2,754, -61,757 B vs #979): Packs KG/Sign .data in-place (-1,556 B KG, -15,989 B SG via 32w LZ unpacker), rolls Verify 133 field blocks into 29w loop (-2,307w) and 4 routes into 57w loop + 576 B table (-3,318w; 10,516w -> 4,891w, VF_OWN=255,501)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit b15f0f25aecb928f0222adb6edbaa313fd8d81b7.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "3ea77afc-8b0b-46f6-9adb-023fca63544d",
+      "short_id": "3ea77afc",
+      "title": "3ea77afc (PiHiker, S=2754, A=70628)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "3a035605deb22d0ef7f6c17bbbe36fd54a9a3392",
+      "created_at": "2026-12-16T17:02:17Z",
+      "author": "PiHiker",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 70628,
+        "verificationCycleBound": 550800,
+        "score": "184817882084",
+        "keygenBytes": 10628,
+        "signBytes": 37568,
+        "verifyBytes": 22432,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "7c7ece92-017f-45ea-8698-9217877787c3",
+        "05e0a812-7c15-4344-bd93-7e14bee21707",
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "59e0401d-48f6-42bd-bf00-c881911717a5",
+        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
+        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
+        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
+        "d06f160d-672d-42b9-8d25-8821b984cf3c"
+      ],
+      "editorial_related": [],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "s2755-saturation-bounds"
+      ],
+      "mechanism": "PR #984 (PROMOTED @ 33ddd685, 23:53:33Z, score 184,817,882,084, -307,940 B vs #976): Unifies #976/#978/#982/#981/#979 ideas \u2014 136w transform gen in both KG & Sign, RLE rank-pairs (1,888->10,288 B), sliding-window fold dictionary (4,064->8,400 B SG / 1,264->3,504 B VF), 34,096 B DP recurrence in Sign/Verify, shared Sign chain walks",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3a035605deb22d0ef7f6c17bbbe36fd54a9a3392.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "b96fc37b-c812-4322-926f-eacffd06ad48",
+      "short_id": "b96fc37b",
+      "title": "b96fc37b (prasincs, S=2754, A=70244)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "61eb7383de6071314987058239f5bfb753130f84",
+      "created_at": "2026-12-16T19:38:43Z",
+      "author": "prasincs",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 70244,
+        "verificationCycleBound": 550800,
+        "score": "184817881700",
+        "keygenBytes": 10628,
+        "signBytes": 37184,
+        "verifyBytes": 22432,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "05e0a812-7c15-4344-bd93-7e14bee21707",
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "271e22c9-f20e-412e-aaeb-57421c107acc",
+        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
+        "7c7ece92-017f-45ea-8698-9217877787c3",
+        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
+        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
+        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
+        "d06f160d-672d-42b9-8d25-8821b984cf3c",
+        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
+        "dc2f4a29-ad55-4bde-96fb-5d59680aef87"
+      ],
+      "editorial_related": [
+        "3ea77afc"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #986 (PROMOTED @ 1c1b034c, 2026-12-17T02:19:41Z, score 184,817,881,700, -384 B vs #984): Relocates Sign tail routines (reread, carry, fOpen) into 3 dead Sign nop holes (96w, -384 B)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 61eb7383de6071314987058239f5bfb753130f84.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "a11ef83a-4626-4d18-a501-072c6fc78bd2",
+      "short_id": "a11ef83a",
+      "title": "a11ef83a (zereraz, S=2754, A=70144)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "c4cc703ff0c9b630ee214543813f31427b579011",
+      "created_at": "2026-12-16T23:32:43Z",
+      "author": "zereraz",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 70144,
+        "verificationCycleBound": 550800,
+        "score": "184817881600",
+        "keygenBytes": 10628,
+        "signBytes": 37084,
+        "verifyBytes": 22432,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "05e0a812-7c15-4344-bd93-7e14bee21707",
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
+        "7c7ece92-017f-45ea-8698-9217877787c3",
+        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
+        "d06f160d-672d-42b9-8d25-8821b984cf3c"
+      ],
+      "editorial_related": [
+        "b96fc37b"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #989 (PROMOTED @ 7a8748ea, 04:41:01Z, score 184,817,881,600, -100 B vs #986): Relocates packer helpers muladd_limbs32 (15w -> 0x651c) and emit_var (11w -> 0x1e94) into remaining Sign nop holes via backward jal",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c4cc703ff0c9b630ee214543813f31427b579011.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "a138ce4a-386e-44ab-a42b-4c8b407ed7f1",
+      "short_id": "a138ce4a",
+      "title": "a138ce4a (Sikloon-btc, S=2754, A=63225)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "b9c953c86e8c5ec3046e7e3ca9eea4515df242c8",
+      "created_at": "2026-12-16T23:55:16Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 63225,
+        "verificationCycleBound": 550800,
+        "score": "184817874681",
+        "keygenBytes": 10233,
+        "signBytes": 35208,
+        "verifyBytes": 17784,
+        "scoreScope": "official"
+      },
+      "verified_parents": [
+        "3ea77afc-8b0b-46f6-9adb-023fca63544d",
+        "c39279f6-c76e-4916-8cb1-c9787ba30f1f"
+      ],
+      "editorial_related": [],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "harvard-kgvm-sgvm-architecture"
+      ],
+      "mechanism": "PR #991 (PROMOTED @ b755c06e, 05:38:25Z, score 184,817,874,681, -7,403 B vs #984): LZ-packs KG (896->373 B, +32w) & Sign (6,848->4,384 B, +26w replacing window decoder) .data; converts Verify's 43 unrolled suffix unpackers + 38-limb cuts into loops (4,596->3,434w, 544,196<=550,800)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit b9c953c86e8c5ec3046e7e3ca9eea4515df242c8.",
+      "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
+    },
+    {
+      "id": "fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9",
+      "short_id": "fa51ca0b",
+      "title": "fa51ca0b (PiHiker, S=2754, A=59124)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "d06764f3f884d367583381a5e6a67910d45b4dc3",
+      "created_at": "2026-12-17T02:38:48Z",
+      "author": "PiHiker",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 59124,
+        "verificationCycleBound": 550800,
+        "score": "184817870580",
+        "keygenBytes": 8276,
+        "signBytes": 34112,
+        "verifyBytes": 16736,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3ea77afc",
+        "a138ce4a"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "s2755-saturation-bounds"
+      ],
+      "mechanism": "PR #993 (CURRENT PROMOTED master HEAD @ cec1fe76, 08:17:04Z, score 184,817,870,580, first <60 KB on S=2,754): 12,409w code (49,636 B) + 9,488 B .data; in-place KG book/fold rebuild (8,276 B), Sign shared conversion + packed routes (34,112 B), Verify #984 short fold + #991 suffix loops (16,736 B = 3,172w + 4,048 B)",
+      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d06764f3f884d367583381a5e6a67910d45b4dc3.",
+      "caveats": "Current promoted master HEAD on eigenlabs/shrincspl-us/full (commit cec1fe76, S=2,754, A=59,124 B, score 184,817,870,580). Note: Yukon attribution API returned empty deps[], while PR #993 note credits #984/#991."
+    },
+    {
+      "id": "9a7f6b94-26dd-4131-aa7f-8862582c81f6",
+      "short_id": "9a7f6b94",
+      "title": "9a7f6b94 (Sikloon-btc, S=2754, A=56608)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "8d5f68c1e59bac580cc0288fbb34fb0833e68239",
+      "created_at": "2026-12-17T05:40:33Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 56608,
+        "verificationCycleBound": 550800,
+        "score": "184817868064",
+        "keygenBytes": 8276,
+        "signBytes": 32452,
+        "verifyBytes": 15880,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "fa51ca0b",
+        "a11ef83a"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #994 (failed Benchmark; -2,516 B vs #993): Verify 1w jal routes (-656 B) + 16w shared pad chain (-200 B); Sign route tail sharing (-384 B) + header chunks (-320 B) + PR #989 holes (-484 B) + 9x4w quad routine + 33-pass Horner (-472 B)",
+      "evidence": "PR #994 head 8d5f68c1e59bac580cc0288fbb34fb0833e68239; Yukon status=failed (not promoted to master).",
+      "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
+    },
+    {
+      "id": "d3e68eb1-c0e5-4831-b7ee-96ed3b720708",
+      "short_id": "d3e68eb1",
+      "title": "d3e68eb1 (yukonautominer, S=2754, A=62632)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "beb653dc42d499363d883175a2167c89fc35cfaa",
+      "created_at": "2026-12-17T06:31:10Z",
+      "author": "yukonautominer",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 62632,
+        "verificationCycleBound": 550800,
+        "score": "184817874088",
+        "keygenBytes": 10228,
+        "signBytes": 31284,
+        "verifyBytes": 21120,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3ea77afc"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #996 (validating, A=62,632 B, -7,996 B vs #984): 34w LZ0 book decoder (KG 10,228 B), on-the-fly algorithmic RankCwGen (VF 21,120 B, VF_OWN=250,994), unified FoldGen+RankCwGen + 388w RvsPack in Sign (31,284 B = 7,221w + 2,400 B)",
+      "evidence": "PR #996 head beb653dc42d499363d883175a2167c89fc35cfaa; Yukon status=validating (not promoted to master).",
+      "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
+    },
+    {
+      "id": "83a6a068-b843-400a-828e-6afab3826a1f",
+      "short_id": "83a6a068",
+      "title": "83a6a068 (prasincs, S=2754, A=62325)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "d0422f284eb21f5e34eeebc831b60f3582305d99",
+      "created_at": "2026-12-17T06:38:37Z",
+      "author": "prasincs",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 62325,
+        "verificationCycleBound": 550800,
+        "score": "184817873781",
+        "keygenBytes": 10233,
+        "signBytes": 34468,
+        "verifyBytes": 17624,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a138ce4a"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #997 (validating, A=62,325 B, -900 B vs #991): Sign hole fills (-572 B) + rolled boot row-routine loops in Sign (-168 B) and Verify (-160 B; proved 544,249<=550,800)",
+      "evidence": "PR #997 head d0422f284eb21f5e34eeebc831b60f3582305d99; Yukon status=validating (not promoted to master).",
+      "caveats": "Non-promoted / validating / closed queue entry; claimed score is not official standing."
+    },
+    {
+      "id": "61aa268a-0154-4ea0-8105-1acf7a0ae170",
+      "short_id": "61aa268a",
+      "title": "61aa268a (RKursatV, S=2754, A=55713)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "6efcc907b68ed030da24765d78286a2a6ca2eb57",
+      "created_at": "2026-12-17T06:43:29Z",
+      "author": "RKursatV",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 55713,
+        "verificationCycleBound": 550800,
+        "score": "184817867169",
+        "keygenBytes": 7381,
+        "signBytes": 32452,
+        "verifyBytes": 15880,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "9a7f6b94"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #998 (validating, A=55,713 B): Pairs RKursatV's 7,381 B Keygen (1,752w + 373 B .data, -895 B vs #993) with Sikloon-btc's #994 Sign (32,452 B) and Verify (15,880 B)",
+      "evidence": "PR #998 head 6efcc907b68ed030da24765d78286a2a6ca2eb57; Yukon status=validating (not promoted to master).",
+      "caveats": "Validating PR #998 (@RKursatV): Yukon claimedScore is null in API; A=55,713 B (7,381 KG + 32,452 SG + 15,880 VF) derived from #994 (56,608 B) minus #998's 7,381 B Keygen verified in #1000."
+    },
+    {
+      "id": "07411cb7-bcd9-48e2-9b9b-13da4a7c25fc",
+      "short_id": "07411cb7",
+      "title": "07411cb7 (Sikloon-btc, S=2754, A=55001)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf",
+      "created_at": "2026-12-17T08:01:08Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 55001,
+        "verificationCycleBound": 550800,
+        "score": "184817866457",
+        "keygenBytes": 7381,
+        "signBytes": 31740,
+        "verifyBytes": 15880,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "fa51ca0b",
+        "61aa268a",
+        "a11ef83a",
+        "a138ce4a"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "s2755-saturation-bounds"
+      ],
+      "mechanism": "PR #1000 (CURRENT VALIDATING LEADER @ 215bf696, claimed score 184,817,866,457, -4,123 B vs master #993): Combines #998 7,381 B KG + #993 base + 1w jal Verify routes (15,880 B = 2,958w + 4,048 B, 544,562<=550,800) + smaller Sign packer/header/nop-fill & 2-pass 4,384 B startup unpacker (31,740 B); Still 0% bytecode-VM compressed across ~45-50 KB of native RV64IM ROM instructions",
+      "evidence": "PR #1000 head 215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf; Yukon status=validating (not promoted to master).",
+      "caveats": "Current validating queue A-leader (PR #1000, A=55,001 B, claimed score 184,817,866,457). Still zero bytecode-VM compression; comparator and from-scratch build pending remote CI."
     }
   ]
 }

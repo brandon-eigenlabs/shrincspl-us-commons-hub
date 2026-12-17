@@ -23,4 +23,4 @@ relations:
 
 Introduced SPHINCS-PE splitting the hypertree at an episode boundary with precomputed/cached upper trees to shorten online signatures. Inapplicable to shrincspl-us because verification must be self-contained and stateless from pk and sig alone.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

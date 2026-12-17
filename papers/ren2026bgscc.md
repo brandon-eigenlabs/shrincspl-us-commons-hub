@@ -27,4 +27,4 @@ relations:
 
 Introduced BGS-CC, moving few-time signatures from trees to a guarded-sharing DAG model (first deployed in shrincspl-us by dc263c83 at S = 2,998 B). Extended and surpassed at S = 2,755 B via 15-round weighted DAG CodeW, 5-of-8 synthesized shared merges (smMasked), Newton-difference PRF leaf seeding, and 4-layer convex-hull UnsentTab60.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.

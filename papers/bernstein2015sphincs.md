@@ -24,4 +24,4 @@ relations:
 
 Established the stateless hypertree plus few-time signature (HORST) blueprint that removed state-management hazards. Every shrincspl-us design inherits this stateless hypertree-over-FTS architecture while shrinking signatures from ~41 KB down to 2,755 B.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `foundational`.

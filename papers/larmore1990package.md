@@ -25,4 +25,4 @@ relations:
 
 Introduced the Package-Merge reduction for constructing optimal prefix-free codes with bounded maximum codeword length L_max. Deployed in KgVm and SgVm encoders (e.g., 334b4b6a, 8fa8046e, 65c7390a, 01a597fe) to fit canonical Huffman tables within MAX_HLEN = 8..9 bits.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

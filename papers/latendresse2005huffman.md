@@ -26,4 +26,4 @@ relations:
 
 Demonstrated canonical Huffman coding of virtual-machine opcodes and custom operand fields for tiny-footprint bytecode systems. Closely mirrored by shrincspl-us's ordOnly canonical Huffman + unified tagInfo unpacker (84w KgVm / 94w SgVm), where symbol identity is encoded free via tagInfo order and vmSlot permutation.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

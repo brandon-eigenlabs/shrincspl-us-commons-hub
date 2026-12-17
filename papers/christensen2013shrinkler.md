@@ -23,4 +23,4 @@ relations:
 
 Demoscene executable packer coupling LZ77 parsing with a parity-context adaptive binary range coder. Pure lane-aligned Shrinkler on raw 8-byte uops loses +1,187..+1,492 B, but Shrinkler's zero-initialized signed delta probabilities and range=1 while-renorm tricks enable RvExactRange (121-127w) and CtxRC-v5 / RcDec (278-297w, saving -1,104 B on Config A-RC vs Huffman-9 Config A).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.

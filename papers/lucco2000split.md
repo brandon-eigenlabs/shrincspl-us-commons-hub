@@ -23,4 +23,4 @@ relations:
 
 Proposed separating instruction skeletons (opcode + registers) from immediate operands for independent dictionary compression. Refuted on shrincspl-us: skeleton-only LZ + Huffman immediates loses +227 B (KgVm) / +289 B (SgVm) before decoder cost, and even a single-uop skeleton-copy hybrid loses +19.8..+26.3 B net.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

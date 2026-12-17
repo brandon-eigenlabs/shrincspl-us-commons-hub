@@ -25,4 +25,4 @@ relations:
 
 Proved size-optimality of symmetric constant-sum WOTS for fixed chain count and verification cost, plus unranking mechanics. Deployed at S = 2,755 B (alternating symmetric layers (L=21, w=54, V=440) and (L=22, w=43, V=399)), and shows why inhomogeneous per-chain w_i within one layer yields < 0.5 bits.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

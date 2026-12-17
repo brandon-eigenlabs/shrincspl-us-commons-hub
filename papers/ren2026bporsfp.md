@@ -26,4 +26,4 @@ relations:
 
 Introduced BPORS+FP (bucket thinning on few-time signature child keys to tighten coverage exposure without widening signature payloads). Deployed in shrincspl-us via route-dependent U in {16, 32, 64} round-0 owner buckets.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

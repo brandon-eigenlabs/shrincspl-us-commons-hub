@@ -27,4 +27,4 @@ relations:
 
 Introduced FORS and tweakable hash functions; directly instantiated as the initial shrincspl-us benchmark baseline (S = 5,776 B, FORS k = 10, a = 13, 5-layer HT h = 45, WOTS w = 16). Surpassed by -3,021 B (-52.3%) at S = 2,755 B.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.

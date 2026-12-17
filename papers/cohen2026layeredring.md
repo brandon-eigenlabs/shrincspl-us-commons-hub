@@ -26,4 +26,4 @@ relations:
 
 Proposed a layered-ring few-time signature exploring 3,429 B standard and 2,561 B high-work parameterizations. Evaluated as non-competitive for shrincspl-us: the 2,561 B point requires ~8x signing cost exceeding BUDGET_SIGN = 3,744,996 at lambda = 16 and lacks a mechanized tight security proof.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

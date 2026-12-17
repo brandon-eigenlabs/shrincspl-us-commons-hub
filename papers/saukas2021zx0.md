@@ -23,4 +23,4 @@ relations:
 
 Optimal LZ77 compressor using interlaced Elias gamma coding and last-offset (rep0) reuse for minimal-size decompressors. Benchmarked and refuted on shrincspl-us: pure ZX0 v2 loses +1,263..+1,641 B; structured uop + Exp-Golomb + rep0 loses +186..+369 B; even adding ZX0 rep0 (db == 0) to 3e1b5f06 loses +3..+15 B net due to LZ-tag splitting.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

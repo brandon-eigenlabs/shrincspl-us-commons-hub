@@ -17,7 +17,7 @@ relations:
 
 ## Core Claim & Parameters
 
-Stacks `tagInfo`, `MAX_HLEN=8..10` (`#975` byte-16 overlap of `tTag[9]` into `VM_REGS`), Backward-DP LZ parse, `vmSlot` register permutation, `MRU[0] last_dist` cache in `s6`, `SG_OFF_T_REG = 32` (`#975` Sign VM v5 header overlap), and `151w + 2,352 B` `KgVm` (`#962` promoted).
+Stacks `tagInfo`, `MAX_HLEN=8..10`, Backward-DP LZ parse, `vmSlot` register permutation, `MRU[0] last_dist`, and `151w + 2,352 B` `KgVm` (`#962`) / `Sign VM v5` (`#975`), now ready to port onto `S = 2,754` `~45-50 KB` cold ROM.
 
 ## Anchored Citations & Submissions
 

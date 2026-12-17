@@ -8,7 +8,7 @@ cites: [ren2026bgscc, cohen2026layeredring]
 submissions: [51500e80, fbacfd10, 1b4e4930]
 relations:
   - { rel: bounds, target: concepts/s2755-saturation-bounds.md }
-  - { rel: motivates, target: leads/s2754-prime-salt-3tier-fold.md }
+  - { rel: motivates, target: leads/s2753-signature-feasibility.md }
 ---
 
 # Local Knobs at S <= 2,754 Fail Without Secret-Step Salt & 3-Tier Coset-NTT Fold

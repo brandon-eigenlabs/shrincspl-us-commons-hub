@@ -27,4 +27,4 @@ relations:
 
 Introduced Gravity-SPHINCS, PORS (PRNG to Obtain Random Subsets), and Octopus multi-leaf Merkle authentication-path deduplication. Surpassed in shrincspl-us by matched sparse Merkle trees (mBits low-bit sibling matching, Fold/MergeStep/Bbo) and chained DAG few-time signatures.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `surpassed`.

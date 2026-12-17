@@ -23,4 +23,4 @@ relations:
 
 Definitive compendium of bit-level identities and branchless arithmetic idioms. Deployed throughout shrincspl-us RV64IM superoptimizations: mod-64 negation shift masks (sub t4, zero, k; sll; srl), sign-bit 2-bit dispatch (slli 62; blt), algebraic mod-5 fold (4 = -1 mod 5 in CODE_vf_join_top), and branchless carry folding.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

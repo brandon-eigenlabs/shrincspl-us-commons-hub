@@ -23,4 +23,4 @@ relations:
 
 Classic compiler method for constant division via multiply-high shifts. Reveals a crucial cost-model inversion in shrincspl-us's RV64IM ISA (where divu/remu cost only 1 word and 4 cycles): hardware divu+remu (2w, 8 cyc) beats magic-number mulhu (3w, 6 cyc) for A, and word-aligned 64+56+15 chunking for div-by-135 saves 16 B each in CODE_smV and NAT_CODE_sg_sm.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

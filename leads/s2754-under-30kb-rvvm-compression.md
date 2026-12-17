@@ -1,0 +1,32 @@
+---
+id: s2754-under-30kb-rvvm-compression
+title: "Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)"
+role: lead
+status: active-lead
+licence: CC-BY-4.0
+cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
+submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c]
+relations:
+  - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: motivates, target: concepts/ctxrc-v5-adaptive-range-coder.md }
+---
+
+# Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)
+
+> **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
+
+- **Lead State:** `active-lead`
+
+## Hypothesis
+
+Even after the 10-promotion descent from #976 (378,568 B) through #979 (159,068 B) to master #993 (59,124 B) and validating #1000 (55,001 B), S = 2,754 B programs STILL carry 12,409+ uncompressed native RV64IM instructions (~45-50 KB of ROM code with zero bytecode VM compression; contrast S=2,755 #962 at 18,542 B). Demoting cold Keygen and Sign code into a compact RvVm bytecode interpreter (Huffman+LZ or CtxRC-v5) while keeping hot inner loops native targets A < 30,000 B.
+
+## Test Protocol & Proof Obligation
+
+- **Test:** Profile instruction mix and cold/hot basic blocks on #993/#1000 images (KG 7.4-8.3 KB, SG 31.7-34.1 KB), size RvVm / KgVm / SgVm crossover, verify < 2^36 signing cycles under M_FTS tuning, and keep Lean module kernel RSS <= 6.5 GiB.
+- **Obligation:** Keep C <= 550,800 verify cycles, Keygen/Sign < 2^36 cycles, debug.skipKernelTC false, and standalone comparator < 24 GiB.
+
+## Stop Criteria
+
+Stop demoting any hot block if worst-case HybRun cycles cross 2^36 or Verify cycles exceed 550,800.

@@ -25,4 +25,4 @@ relations:
 
 Pioneered statistical context modeling over instruction fields for arithmetic code compression. Motivates both the 1-bit inline prev_rd def-use context (-6..18 B on SgVm) and the adaptive binary range-coder scaling lead (RvExactRange) once cold guest size exceeds N* ~ 2,200..2,400 non-none uops.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.

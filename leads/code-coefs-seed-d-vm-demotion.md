@@ -1,17 +1,17 @@
 ---
 id: code-coefs-seed-d-vm-demotion
-title: "M_FTS=37.28M Cold Demotion of NAT_coefs (81w) and seed_d_emit (34w)"
+title: "M_FTS Budget Tuning to Fund Full Cold Demotion on S = 2,754 B"
 role: lead
-status: proof-obligation
+status: benchmark-ready
 licence: CC-BY-4.0
 cites: [demoura2021lean4]
-submissions: [fbacfd10, 4812213d]
+submissions: [fbacfd10, 07411cb7]
 relations:
   - { rel: motivates, target: concepts/signer-cycle-budget-mfts.md }
   - { rel: motivates, target: concepts/ctxrc-v5-adaptive-range-coder.md }
 ---
 
-# M_FTS=37.28M Cold Demotion of NAT_coefs (81w) and seed_d_emit (34w)
+# M_FTS Budget Tuning to Fund Full Cold Demotion on S = 2,754 B
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 
@@ -19,13 +19,13 @@ relations:
 
 ## Hypothesis
 
-Using #933 M_FTS = 37,277,696 (+5.64B to +6.65B HybRun spare cycles in b4_sign clean-rc-v2) to demote NAT_coefs (81w) and seed_d_emit (34w) into CtxRC-v5 saves -280 to -340 B net on the S=2,755 branch (historical technique transferable to S=2,754 VM).
+Because #974/#979/#993/#1000 currently run ~62.81 B worst-case signing cycles (+5.91 B below 2^36 = 68.72 B), tuning M_FTS salt trials / hoisting hot loops will be essential to unlock cold bytecode-VM demotion without hitting the -2.62 B 2^36 overflow.
 
 ## Test Protocol & Proof Obligation
 
-- **Test:** Rebuild sign_clean_rc_v2 with keep_whole_coefs=False and demoted seed_d_emit; run test_sign.py and static HybRun cycle bound.
+- **Test:** Check NumSheet.fuel rational bounds on S = 2,754 B under tightened M_FTS, measure cold penalties of candidate demoted blocks, and verify HybRun < 2^36.
 - **Obligation:** Maintain total HybRun worst-case cycles strictly < 68,719,476,736 (2^36).
 
 ## Stop Criteria
 
-Stop on S=2,755 since S=2,754 merged; apply CtxRC-v5 demotion on S=2,754 under s2754-under-60kb-compression instead.
+Stop if reduced M_FTS breaks NumSheet.fuel moment bounds.

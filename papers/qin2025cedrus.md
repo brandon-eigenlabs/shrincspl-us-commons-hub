@@ -25,4 +25,4 @@ relations:
 
 Introduced CEDRUS, varying hypertree heights and WOTS chain lengths across layers. Deployed at S = 2,755 B via inhomogeneous leaf counts htN = [512, 992, 512, 412], shallow/deep splits, and alternating WOTS shapes (21, 54, 440) / (22, 43, 399).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

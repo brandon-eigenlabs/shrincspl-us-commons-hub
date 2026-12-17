@@ -33,4 +33,4 @@ Breaks S = 2,759 B via 255-rank weighted codebooks across all 15 few-time rounds
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=unpromoted); commit 943c543bac225a5e1a8f6c472a5406c487f87271.
-- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

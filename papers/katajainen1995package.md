@@ -25,4 +25,4 @@ relations:
 
 Presented the boundary Package-Merge algorithm for space-efficient exact length-limited Huffman coding. Used alongside backward-DP minimum-bit LZ77 parsing in shrincspl-us VM stream re-encoders (saving -32 to -64 B with zero interpreter changes).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

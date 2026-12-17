@@ -25,4 +25,4 @@ relations:
 
 Introduced domain-separated / tweaked chaining iterations (W-OTS+) eliminating collision-resistance requirements in favor of second-preimage resistance. Deployed via 64-byte single-block domain-tagged ROM chains across every shrincspl-us frontier submission.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

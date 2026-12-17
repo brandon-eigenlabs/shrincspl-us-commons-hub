@@ -25,4 +25,4 @@ relations:
 
 Introduced BRISC interpretable bytecode and split-stream / register-cache code compression. On shrincspl-us KgVm/SgVm, columnar split-stream loses +384..+476 B (before decoder cost!) because 63..75% of skeleton matches already share identical or +-8-strided immediates; 2-entry MRU register caches lose +48.2..+108.6 B net, though the minimal 1-instruction prev_rd predictor (lbu -7(x8)) yields a small positive win (-2..18 B).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

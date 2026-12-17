@@ -24,4 +24,4 @@ relations:
 
 Introduced SHRINCS (hybrid stateful unbalanced XMSS fast path with stateless SPHINCS+ fallback under one 32-byte public key, ~324 B stateful signatures) inspiring the benchmark's name. Its stateful fast path is ineligible under shrincspl-us's strictly stateless sign(sk, msg) contract.
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.

@@ -24,4 +24,4 @@ relations:
 
 Pioneered systematic search for shortest branchless and fallthrough machine-code sequences. Applied directly to shrincspl-us RV64IM kernels and VM dispatch tables (e.g., vmKgCode 153w zero-operand ALU/store/branch fallthroughs, fetch-fault 0xffc exits, sign-bit slli 62; blt dispatch, and bit-window shift fusion).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `deployed`.

@@ -44,4 +44,4 @@ First sub-19,000 B S = 2,755 B submission (-368 B vs promoted 1770d4f4): overlap
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit bbafc46a0f9d5d3bf1f25c6dcd32b9528bc9a8b2.
-- **Caveats:** Officially accepted on master/accepted queue; surpassed by lower score.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

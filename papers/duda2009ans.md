@@ -24,4 +24,4 @@ relations:
 
 Foundational formulation of Asymmetric Numeral Systems (ANS) generalizing mixed-radix positional coding. Forms the theoretical basis for Wave-2 absorbed-state 64-bit rANS targeting the 185-radix smallRad suffix (0.0063-bit wire slack).
 
-**Limitations:** Contract constraints (S=2,755, C<=551,000, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.
+**Limitations:** Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `positive-lead`.

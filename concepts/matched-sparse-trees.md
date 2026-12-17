@@ -16,7 +16,7 @@ relations:
 
 ## Core Claim & Parameters
 
-Sibling hashes are mined during keygen/signing to agree on low `mBits` prefixes (`mBitTip 4 = 8`), omitting matching bits into `STREAM_BITS = 4,112`. Dropping `dblN` to `[0,0,0,0]` (`S=2,755`) packs 5-bit nonces directly into the step field.
+Sibling hashes are mined during keygen/signing to agree on low `mBits` prefixes (`mBitTip 4 = 8`), omitting matching bits into `STREAM_BITS = 4,112`.
 
 ## Anchored Citations & Submissions
 
