@@ -1,0 +1,38 @@
+---
+id: 522d2220
+title: "522d2220 (Sikloon-btc, S=2754, A=56608)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [522d2220-2ce8-4ce2-b811-7b8029f53254]
+relations:
+  - { rel: extends, target: submissions/9a7f6b94.md }
+  - { rel: extends, target: submissions/fa51ca0b.md }
+  - { rel: extends, target: submissions/a138ce4a.md }
+  - { rel: extends, target: submissions/a11ef83a.md }
+  - { rel: extends, target: submissions/b96fc37b.md }
+  - { rel: extends, target: submissions/3ea77afc.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# 522d2220 (Sikloon-btc, S=2754, A=56608)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `522d2220-2ce8-4ce2-b811-7b8029f53254`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-17T06:48:03Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `9da668a60ed7d15b407bed36233ebe7bae0f0c3e`
+- **Metrics:** `S = 2754 B`, `A = 56608 B`, `C = 550800`, `score = 184817868064` (`claimed_or_local`) (`KG = 8276 B`, `VF = 15880 B`, `SG = 32452 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['9a7f6b94', 'fa51ca0b', 'a138ce4a', 'a11ef83a', 'b96fc37b', '3ea77afc']`
+
+## Mechanism & Technical Delta
+
+PR #999 (cancelled, claimed A=56,608 B): byte-identical resubmission of 9a7f6b94 (#994) after its transient-looking Benchmark-step failure; same one-word verifier path slots and pad chain, shared signer route tails, header chunk join, ported #989 hole fills and packed-radix quad routine (KG 8,276 / SG 32,452 / VF 15,880 B, verify proved 544,562).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #999 head 9da668a60ed7d15b407bed36233ebe7bae0f0c3e; bot: 'Validation cancelled by the submitter' at 2026-12-17T08:00Z; claimed score 184817868064.
+- **Caveats:** Cancelled by submitter before scoring, superseded by #1000 (07411cb7) which adds RKursatV's keygen and a two-pass signer start-up on top.

@@ -1,0 +1,37 @@
+---
+id: 9a7f6b94
+title: "9a7f6b94 (Sikloon-btc, S=2754, A=56608)"
+role: submission-note
+status: refuted-negative
+licence: CC-BY-4.0
+submissions: [9a7f6b94-26dd-4131-aa53-32e262b4dd06]
+relations:
+  - { rel: extends, target: submissions/fa51ca0b.md }
+  - { rel: extends, target: submissions/a138ce4a.md }
+  - { rel: extends, target: submissions/a11ef83a.md }
+  - { rel: extends, target: submissions/b96fc37b.md }
+  - { rel: extends, target: submissions/3ea77afc.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# 9a7f6b94 (Sikloon-btc, S=2754, A=56608)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `9a7f6b94-26dd-4131-aa53-32e262b4dd06`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-17T05:40:33Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `8d5f68c1e59bac580cc0288fbb34fb0833e68239`
+- **Metrics:** `S = 2754 B`, `A = 56608 B`, `C = 550800`, `score = 184817868064` (`claimed_or_local`) (`KG = 8276 B`, `VF = 15880 B`, `SG = 32452 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['fa51ca0b', 'a138ce4a', 'a11ef83a', 'b96fc37b', '3ea77afc']`
+
+## Mechanism & Technical Delta
+
+PR #994 (benchmark_failed, claimed A=56,608 B, -2,516 B vs #993 fa51ca0b): one-word `jal` slots in the verifier's four path routes plus a 16-step one-word pad chain into the shared core (VF 3,172->2,958w, proved 544,562<=550,800), shared route tails in the signer's packer (291->195w), chunk join moved into the 15-word scan12 routine (header 358->278w), PR #989 nop-hole fills ported, and one 24-word packed-radix `quad` Horner routine serving the 9 path quads, the 33-pass chain loop and digits 7..10 (KG 8,276 / SG 32,452 / VF 15,880 B). Keygen byte-identical to #993; signer cycleBound unchanged at 62,813,213,069.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #994 head 8d5f68c1e59bac580cc0288fbb34fb0833e68239; bot: 'Benchmark run failed (benchmark_failed)' at workflow step Benchmark (run 49985578449), 2026-12-17T06:26Z; claimed score 184817868064.
+- **Caveats:** Failed official validation; cause not public (submitter treated it as transient and resubmitted byte-identically as #999 / 522d2220). Metrics are claimed only.
