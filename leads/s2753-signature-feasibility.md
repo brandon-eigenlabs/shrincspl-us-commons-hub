@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930, fa51ca0b]
+submissions: [1b4e4930, fa51ca0b, aae8d763]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -30,3 +30,7 @@ Every 1 byte cut from signature size S gains 2^26 = 67,108,864 score points, out
 ## Stop Criteria
 
 Close/refute if exhaustive moment + J9 + N_verify <= 2,258 LP/convex-hull search establishes bit-level infeasibility below 22,032 bits without breaking J9 or lambda=16.
+
+## Edition 006 Update
+
+Edition 006 update: no S = 2,753 B submission exists through PR #1010. #1010 (aae8d763, @sharpbound) reported a negative sweep reproducing the S2769 constraints (22,032 wire bits, 2,259 verify comparisons) with a ~7.3-bit (~46,000 signing-compression) shortfall, but #1010 failed CI, so the sweep is unverified. If it holds, this lead needs a scheme change rather than parameter retuning.

@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, lekatsas1999samc, demoura2021lean4]
-submissions: [d06f160d, fa51ca0b, 07411cb7]
+submissions: [d06f160d, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d]
 relations:
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
@@ -30,3 +30,7 @@ Our #979 (159,068 B) seeded the <60 KB native descent realized in #993 (59,124 B
 ## Stop Criteria
 
 Retire once RvVm VM compression pushes S = 2,754 B cleanly below 40,000 B.
+
+## Edition 006 Update
+
+Edition 006 update: the < 60 KB target is met on master (#998 55,713 B, #1000 55,001 B, #1002 52,486 B, #1006 51,428 B) and the < 50 KB target is claimed by open #1008 (47,925 B) and #1009 (48,794 B), both built on #1006 and pending CI. #996 RankCwGen is ported to Sign and Verify (#1002, #1008). Verify cycles are now the binding constraint; #1010's claimed Vdp.quadCode cut (~23k cycles) would relieve it but failed CI.

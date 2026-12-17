@@ -32,4 +32,4 @@ PR #993 (CURRENT PROMOTED master HEAD @ cec1fe76, 08:17:04Z, score 184,817,870,5
 ## Evidence & Caveats
 
 - **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d06764f3f884d367583381a5e6a67910d45b4dc3.
-- **Caveats:** Current promoted master HEAD on eigenlabs/shrincspl-us/full (commit cec1fe76, S=2,754, A=59,124 B, score 184,817,870,580). Note: Yukon attribution API returned empty deps[], while PR #993 note credits #984/#991.
+- **Caveats:** Promoted master HEAD at edition 005 (commit cec1fe76, S=2,754, A=59,124 B, score 184,817,870,580); superseded on master by #998 (61aa268a, 55,713 B), #1000 (07411cb7, 55,001 B) and #1002 (23a1a9b5, 52,486 B). Note: Yukon attribution API returned empty deps[], while PR #993 note credits #984/#991.

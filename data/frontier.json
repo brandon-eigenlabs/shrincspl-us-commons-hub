@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2026-12-17T08:45:00Z",
+  "captured_at": "2026-12-17T22:00:00Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -6701,6 +6701,90 @@
       },
       "metrics_float64": {
         "score_float64": 387620805684.0
+      }
+    },
+    {
+      "submission_id": "61aa268a-0154-4ea0-8105-1acf7a0ae170",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T06:42:27.205Z",
+      "evaluated_at": "2026-12-17T12:21:35.402Z",
+      "evaluated_commit": "6efcc907b68ed030da24765d78286a2a6ca2eb57",
+      "evaluation_source_ref": "310e0ea7b50ffd23d0525395f0ef4eac6c4d3580",
+      "solver": "RKursatV",
+      "metrics_exact": {
+        "score": "184817867169",
+        "signatureBytes": 2754,
+        "algorithmBytes": 55713,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817867169.0
+      }
+    },
+    {
+      "submission_id": "07411cb7-bcd9-48e2-9b9b-13da4a7c25fc",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T08:00:25.894Z",
+      "evaluated_at": "2026-12-17T12:51:51.815Z",
+      "evaluated_commit": "215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf",
+      "evaluation_source_ref": "4ac170806947e00d5523b6a6b4aa59e645ad84dc",
+      "solver": "Sikloon-btc",
+      "metrics_exact": {
+        "score": "184817866457",
+        "signatureBytes": 2754,
+        "algorithmBytes": 55001,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817866457.0
+      }
+    },
+    {
+      "submission_id": "23a1a9b5-624e-4bff-8708-3bde4e3a1be7",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T12:56:36.662Z",
+      "evaluated_at": "2026-12-17T19:27:30.857Z",
+      "evaluated_commit": "725df6cd2ab34f491f92c245d292a4dd2687be7e",
+      "evaluation_source_ref": "725df6cd2ab34f491f92c245d292a4dd2687be7e",
+      "solver": "Sikloon-btc",
+      "metrics_exact": {
+        "score": "184817863942",
+        "signatureBytes": 2754,
+        "algorithmBytes": 52486,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817863942.0
+      }
+    },
+    {
+      "submission_id": "d31e404c-b92f-4ce8-9908-a668f7ad760f",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-17T14:15:32.638Z",
+      "evaluated_at": "2026-12-17T20:57:45.114Z",
+      "evaluated_commit": "d6ecbe3cdc110e75129fc6d7f0f30df741d15677",
+      "evaluation_source_ref": "779ebe8a5633bcfbd78200eb49dca02dcb8121ad",
+      "solver": "ty-perbole",
+      "metrics_exact": {
+        "score": "184817862884",
+        "signatureBytes": 2754,
+        "algorithmBytes": 51428,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817862884.0
       }
     }
   ]

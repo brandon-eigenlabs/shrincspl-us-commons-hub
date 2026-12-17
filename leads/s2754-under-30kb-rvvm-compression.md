@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
-submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c]
+submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0]
 relations:
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
@@ -30,3 +30,7 @@ Even after the 10-promotion descent from #976 (378,568 B) through #979 (159,068 
 ## Stop Criteria
 
 Stop demoting any hot block if worst-case HybRun cycles cross 2^36 or Verify cycles exceed 550,800.
+
+## Edition 006 Update
+
+Edition 006 update: master is now #1006 (d31e404c, 51,428 B = 7,988 KG + 31,024 SG + 12,416 VF) and the best open claim is #1008 (6a59bab0, 47,925 B). Still no S = 2,754 B entry interprets Sign or Verify. Proved signer bounds sit near 62.81e9 cycles against 2^36 (~5.9e9 headroom) while measured signing runs 0.7-0.84e9, so the proved bound, not measured cycles, limits how much Sign code can be interpreted. Verify headroom is tight: 707 cycles on master, 1,679 / 1,189 on #1008 / #1009.
