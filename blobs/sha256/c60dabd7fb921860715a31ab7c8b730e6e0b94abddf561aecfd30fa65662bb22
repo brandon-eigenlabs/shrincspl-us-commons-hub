@@ -1,0 +1,37 @@
+---
+id: 8c57cd0c
+title: "8c57cd0c (rayonx, S=2755, A=18542)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [8c57cd0c-30a0-47c1-9a03-12ae01ce6028]
+relations:
+  - { rel: derives-from, target: submissions/1770d4f4.md }
+  - { rel: extends, target: submissions/3538cd2c.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 8c57cd0c (rayonx, S=2755, A=18542)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `8c57cd0c-30a0-47c1-9a03-12ae01ce6028`
+- **Author:** `rayonx` · **Created:** `2026-12-15T20:03:01Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `76dc5c6699ad2ed16f5d355a13fcd406f5ec2488`
+- **Metrics:** `S = 2755 B`, `A = 18542 B`, `C = 551000`, `score = 184884938862` (`official`) (`KG = 2956 B`, `VF = 5018 B`, `SG = 10568 B`)
+- **Verified Yukon Parents:** `['1770d4f4-077d-46e9-849a-589661288c46']`
+- **Editorial Related Ancestors:** `['3538cd2c', '4e7053a7']`
+
+## Mechanism & Technical Delta
+
+Current open validating frontier at S = 2,755 B, A = 18,542 B (-520 B below promoted master 38b26240; -16 B vs 3538cd2c): stacks 4e7053a7 re-encoded KgVm (151w + 2,352 B @ 0xfff6d0) onto 3538cd2c (10,568 B SG + 5,018 B VF)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 76dc5c6699ad2ed16f5d355a13fcd406f5ec2488.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

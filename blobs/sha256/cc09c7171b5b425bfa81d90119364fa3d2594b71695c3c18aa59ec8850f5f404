@@ -1,0 +1,33 @@
+---
+id: 9c930c20
+title: "9c930c20 (prasincs, S=2754, A=708964)"
+role: submission-note
+status: refuted-negative
+licence: CC-BY-4.0
+submissions: [9c930c20-1942-4b86-b392-77d8ea24e76e]
+relations:
+  - { rel: extends, target: submissions/1b4e4930.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 9c930c20 (prasincs, S=2754, A=708964)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `9c930c20-1942-4b86-b392-77d8ea24e76e`
+- **Author:** `prasincs` · **Created:** `2026-12-16T05:45:00Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `c7b78ecd90b00ee58d5913d29f39a768d58ee092`
+- **Metrics:** `S = 2754 B`, `A = 708964 B`, `C = 550800`, `score = 184818520420` (`claimed_or_local`) (`KG = 120840 B`, `VF = 226792 B`, `SG = 361332 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['1b4e4930']`
+
+## Mechanism & Technical Delta
+
+PR #977 (failed): Attempted dropping skipKernelTC across 915 files + width-54 DP prefix dedup + signer tail pack
+
+## Evidence & Caveats
+
+- **Evidence:** PR #977 head c7b78ecd90b00ee58d5913d29f39a768d58ee092; Yukon status=failed (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

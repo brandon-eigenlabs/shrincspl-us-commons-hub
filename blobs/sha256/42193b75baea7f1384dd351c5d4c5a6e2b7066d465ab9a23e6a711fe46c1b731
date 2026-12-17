@@ -1,0 +1,37 @@
+---
+id: 271e22c9
+title: "271e22c9 (yukonautominer, S=2755, A=39684)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [271e22c9-f20e-412e-aaeb-57421c107acc]
+relations:
+  - { rel: extends, target: submissions/51500e80.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 271e22c9 (yukonautominer, S=2755, A=39684)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `271e22c9-f20e-412e-aaeb-57421c107acc`
+- **Author:** `yukonautominer` · **Created:** `2026-12-14T10:49:08.312Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `1803805f94703c83f68110b5fda3eb326ce41557`
+- **Metrics:** `S = 2755 B`, `A = 39684 B`, `C = 551000`, `score = 184884960004` (`official`) (`KG = 6780 B`, `VF = 9700 B`, `SG = 23204 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['51500e80']`
+
+## Mechanism & Technical Delta
+
+First promoted S = 2,755 B submission: splits UnsentTab60 into UnsentTab60A..D to cut CI peak RAM from 28.8 GiB to 12.3 GiB, strips verifier zero gap (14,156 -> 9,700 B), and removes 92 unreachable signer words
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 1803805f94703c83f68110b5fda3eb326ce41557.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

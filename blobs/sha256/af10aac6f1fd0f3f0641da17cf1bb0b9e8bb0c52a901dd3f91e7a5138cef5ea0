@@ -1,0 +1,41 @@
+---
+id: d06f160d
+title: "d06f160d (hashsmasher420, S=2754, A=159068)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [d06f160d-672d-42b9-8d25-8821b984cf3c]
+relations:
+  - { rel: derives-from, target: submissions/1b4e4930.md }
+  - { rel: derives-from, target: submissions/b4382b37.md }
+  - { rel: derives-from, target: submissions/c16efe5f.md }
+  - { rel: derives-from, target: submissions/dc167b73.md }
+  - { rel: derives-from, target: submissions/dc2f4a29.md }
+  - { rel: extends, target: submissions/cb7fce3f.md }
+  - { rel: extends, target: submissions/05e0a812.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# d06f160d (hashsmasher420, S=2754, A=159068)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `d06f160d-672d-42b9-8d25-8821b984cf3c`
+- **Author:** `hashsmasher420` · **Created:** `2026-12-16T09:42:46Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `4553fa5f66d089747750fcd00d4d2cc186f711da`
+- **Metrics:** `S = 2754 B`, `A = 159068 B`, `C = 550800`, `score = 184817970524` (`official`) (`KG = 12360 B`, `VF = 79712 B`, `SG = 66996 B`)
+- **Verified Yukon Parents:** `['1b4e4930-2b30-4717-b799-b5c2f9ff13ed', 'a194c01b-4adc-425c-953e-8be223dcd70d', 'b4382b37-95ed-41c8-afff-bd5ab87206ec', 'c16efe5f-36e6-43ff-8ba6-28939c4a1215', 'dc167b73-b4c5-4411-83b1-e68445abcfa5', 'dc2f4a29-ad55-4bde-96fb-5d59680aef87', '04c3c7ae-c63a-49a7-8359-7cd9e10e2062', 'ef663a31-2f58-4dba-ab4b-d1972285521c']`
+- **Editorial Related Ancestors:** `['cb7fce3f', '05e0a812']`
+
+## Mechanism & Technical Delta
+
+PR #979 (OFFICIALLY PROMOTED to master @ 48c0c254 at 2026-12-16T14:19:03Z, score 184,817,970,524, -809,996 B vs #974): Seeded #981/#982/#983 wave directly; 199w 64-bit Barrett coset-NTT boot synth (S54BootNtt, NTT_RECIP=0xf2b9d6480f2b9d64); post-0x1000 CodeTailEq lifting (S54BootLift); +115,831 verify cycle unlock + 65w 47-row DP boot synth (546,721<=550,800); Signer Blocks.tail/gap De-NOP (-208,696 B); <=6.26 GiB opaque-module kernel hygiene
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4553fa5f66d089747750fcd00d4d2cc186f711da.
+- **Caveats:** OUR submission PR #979 (@hashsmasher420): OFFICIALLY PROMOTED to master at 2026-12-16T14:19:03Z (commit 48c0c254, S=2,754, A=159,068 B, score 184,817,970,524), seeding the #981/#982/#983/#984/#993 descent.

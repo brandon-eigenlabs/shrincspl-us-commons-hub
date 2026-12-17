@@ -1,0 +1,35 @@
+---
+id: 62df3d92
+title: "62df3d92 (yukonautominer, S=2756, A=19373)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [62df3d92-c264-4e9d-a812-d74865fec224]
+relations:
+  - { rel: extends, target: submissions/e7e22f7d.md }
+  - { rel: extends, target: submissions/8bcbb08b.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# 62df3d92 (yukonautominer, S=2756, A=19373)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `62df3d92-c264-4e9d-a812-d74865fec224`
+- **Author:** `yukonautominer` · **Created:** `2026-12-14T04:01:58.243Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `86f66979278e5636c5e0ffdbc2e593b93d1fed12`
+- **Metrics:** `S = 2756 B`, `A = 19373 B`, `C = 551200`, `score = 184952048557` (`official`) (`KG = 2855 B`, `VF = 5201 B`, `SG = 11317 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['e7e22f7d', '8bcbb08b']`
+
+## Mechanism & Technical Delta
+
+Three-way merge of best S = 2,756 images: keygen 2,855 B (load fallthroughs + link-reg reuse), compact verifier 5,201 B (folded smV scale, 0xffc fetch faults, caller link reg t6), and trimmed e7e22f7d signer 11,317 B
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 86f66979278e5636c5e0ffdbc2e593b93d1fed12.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

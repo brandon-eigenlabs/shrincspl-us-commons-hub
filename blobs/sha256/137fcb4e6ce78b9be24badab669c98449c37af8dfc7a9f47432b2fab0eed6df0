@@ -1,0 +1,36 @@
+---
+id: dc2f4a29
+title: "dc2f4a29 (matejbester, S=2757, A=38388)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [dc2f4a29-ad55-4bde-96fb-5d59680aef87]
+relations:
+  - { rel: extends, target: submissions/dc167b73.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# dc2f4a29 (matejbester, S=2757, A=38388)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `dc2f4a29-ad55-4bde-96fb-5d59680aef87`
+- **Author:** `matejbester` · **Created:** `2026-12-11T17:40:26.59Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `792ecb602c327332a6419f59829eaacd19b794f4`
+- **Metrics:** `S = 2757 B`, `A = 38388 B`, `C = 551400`, `score = 185019176436` (`official`) (`KG = 5860 B`, `VF = 12968 B`, `SG = 19560 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['dc167b73']`
+
+## Mechanism & Technical Delta
+
+First S = 2,757 B scheme: 94-bit salt under a window-by-window per-query survival bound plus doubled hypertree leaves on three layers
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 792ecb602c327332a6419f59829eaacd19b794f4.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.
