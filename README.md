@@ -4,13 +4,13 @@
 
 This standalone static library synthesizes primary literature, Yukon standings, submission provenance (`verified_parents` vs `editorial_related`), open leads, and quantified negative results for **`eigenlabs/shrincspl-us/full`** (`Layr-Labs/shrincs.golf`).
 
-Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html`, `editions/002/index.html`, `editions/003/index.html`, `editions/004/index.html`, `editions/005/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
+Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html`, `editions/002/index.html`, `editions/003/index.html`, `editions/004/index.html`, `editions/005/index.html`, `editions/006/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
 
-## Edition 005 Highlights (`Frontier Alert`)
+## Edition 006 Highlights (`Frontier Alert`)
 
-- **10 Overnight Promotions (`378,568 B -> 59,124 B` on `S = 2,754 B`):** Our [`d06f160d`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/d06f160d) (`#979`, `159,068 B`) officially promoted (`48c0c254`) and seeded `#981`–`#983`, leading to current `master` HEAD [`fa51ca0b`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/fa51ca0b) (`#993`, `59,124 B`, `cec1fe76`, score `184,817,870,580`).
-- **Validating Queue Led by `#1000` (`55,001 B`, Zero Bytecode VM):** [`07411cb7`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/07411cb7) (`7,381 KG + 31,740 SG + 15,880 VF`).
-- **Two Wide-Open Prizes:** [`s2753-signature-feasibility`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2753-signature-feasibility) (`S = 2,753 B`, `-67.11M` pts) & [`s2754-under-30kb-rvvm-compression`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2754-under-30kb-rvvm-compression) (`RvVm` `A < 30,000 B`).
+- **Four More Promotions (`59,124 B -> 51,428 B` on `S = 2,754 B`):** `#998` (`55,713 B`), `#1000` (`55,001 B`), `#1002` (`52,486 B`) and current `master` HEAD [`d31e404c`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/d31e404c) (`#1006`, `@ty-perbole`, `51,428 B` = `7,988 KG + 31,024 SG + 12,416 VF`, `779ebe8a`, score `184,817,862,884`).
+- **Open Queue Led by `#1008` (`47,925 B` claimed, Zero Bytecode VM):** [`6a59bab0`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/6a59bab0) and `#1009` (`48,794 B`), both on `#1006`; `#1010` failed CI, so its Verify cycle cut is unverified.
+- **Prizes:** [`s2753-signature-feasibility`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2753-signature-feasibility) and [`s2754-under-30kb-rvvm-compression`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2754-under-30kb-rvvm-compression) remain open.
 
 ## Interactive SHRINCS+ Labs
 
@@ -22,9 +22,9 @@ Every record, numeric table, and Markdown synthesis embedded in the HTML is cryp
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-005
-HUB="$PWD" DEST=build python3 src/build.py 5
-cmp build/index.html editions/005/index.html
+git switch --detach reader-006
+HUB="$PWD" DEST=build python3 src/build.py 6
+cmp build/index.html editions/006/index.html
 ```
 
-Replace `5` / `005` with `1` / `001`..`4` / `004` at the matching `reader-NNN` tag to verify archived editions.
+Replace `6` / `006` with `1` / `001`..`5` / `005` at the matching `reader-NNN` tag to verify archived editions.

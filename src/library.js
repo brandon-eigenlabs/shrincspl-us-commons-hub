@@ -343,7 +343,23 @@ function home() {
  const hasCb7 = index.has('s/cb7fce3f');
  const hasFa5 = index.has('s/fa51ca0b');
  const has074 = index.has('s/07411cb7');
- const alertCard = hasFa5 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+ const has23a = index.has('s/d31e404c');
+ const alertCard = has23a ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+  '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
+  '<ul class="frontierList">' +
+   '<li><strong>Four More Promotions (<code>59,124 B &rarr; 51,428 B</code> on <code>S = 2,754 B</code>):</strong> ' + link('#s/61aa268a', '61aa268a (#998, 55,713 B)') + ', ' + link('#s/07411cb7', '07411cb7 (#1000, 55,001 B)') + ', ' + link('#s/23a1a9b5', '23a1a9b5 (#1002, 52,486 B)') + ', and current <code>master</code> HEAD ' + link('#s/d31e404c', 'd31e404c (#1006)') + ' (<code>@ty-perbole</code>, <code>779ebe8a</code>, <strong><code>51,428 B</code></strong> = <code>7,988 KG + 31,024 SG + 12,416 VF</code>, score <code>184,817,862,884</code>): path-route program, rolled fold loops and a 528 B <code>VTape</code>; proved Verify bound <code>550,093 &le; 550,800</code>.</li>' +
+   '<li><strong>Open Queue Led by <code>#1008</code> (<code>47,925 B</code> claimed):</strong> ' + link('#s/6a59bab0', '6a59bab0 (#1008)') + ' (Verify slack <code>1,679</code> cycles) and ' + link('#s/77a6697d', '77a6697d (#1009, 48,794 B)') + ', both on <code>#1006</code>. Rejected (no improvement): <code>#997</code>, <code>#1001</code>, <code>#1004</code>, <code>#1005</code>. ' + link('#s/aae8d763', '#1010') + ' failed CI, so its <code>~23k</code>-cycle Verify cut is unverified.</li>' +
+   '<li><strong>Still Zero Bytecode VM:</strong> ' + link('#q/s2754-under-30kb-rvvm-compression', 's2754-under-30kb-rvvm-compression') + ' stays open; ' + link('#q/s2753-signature-feasibility', 'S = 2,753 B') + ' has only an unverified negative sweep. Edition 006 statuses come from the Yukon API at <code>22:00Z</code>.</li>' +
+  '</ul>' +
+  '<div class="frontierLinks">' +
+   link('#o/01-frontier-chronicle', 'Frontier Chronicle →') +
+   link('#s/d31e404c', 'd31e404c (#1006 Master) →') +
+   link('#s/6a59bab0', '6a59bab0 (#1008, 47,925 B) →') +
+   link('#q/s2754-under-60kb-compression', 'Sub-50 KB Lead →') +
+   link('#q/s2754-under-30kb-rvvm-compression', 'RvVm <30KB Lead →') +
+   link('#budget', 'Score & Byte Lab →') +
+  '</div></section>'
+ : hasFa5 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
   '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
   '<ul class="frontierList">' +
    '<li><strong>10 Overnight Promotions (<code>378,568 B &rarr; 59,124 B</code> on <code>S = 2,754 B</code>):</strong> Our ' + link('#s/d06f160d', 'd06f160d (#979)') + ' (<code>@hashsmasher420</code>, <code>159,068 B</code>) <strong>officially promoted to <code>master</code></strong> at <code>2026-12-16T14:19:03Z</code> (<code>48c0c254</code>) and directly seeded ' + link('#s/76025879', '76025879 (#981, 137,356 B)') + ', ' + link('#s/7c7ece92', '7c7ece92 (#982, 131,776 B)') + ', and ' + link('#s/c39279f6', 'c39279f6 (#983, 97,311 B)') + ', followed by ' + link('#s/3ea77afc', '#984 (70,628 B)') + ', <code>#986</code> (<code>70,244 B</code>), <code>#989</code> (<code>70,144 B</code>), <code>#991</code> (<code>63,225 B</code>), and current <code>master</code> HEAD ' + link('#s/fa51ca0b', 'fa51ca0b (#993)') + ' (<code>@PiHiker</code>, <code>cec1fe76</code>, <code>08:17:04Z</code>, <strong><code>59,124 B</code></strong> = <code>8,276 KG + 34,112 SG + 16,736 VF</code> = <code>49,636 B</code> code + <code>9,488 B</code> <code>.data</code>, score <code>184,817,870,580</code>).</li>' +
@@ -413,7 +429,8 @@ function home() {
   route('#budget', 'Score, byte-budget & entropy-coder crossover lab', 'Inspect Score = (S << 26) | A, the 22,040-bit Bind2Codec slack vs S=2,754, and Huffman+LZ vs CtxRC-v5 vs rANS.'),
   route('#cycles', '< 2^36 HybRun cycle & M_FTS feasibility lab', 'Test salt-retry limits (66M vs 37.75M vs 37.28M) and cold-VM demotion against the 68.72B signing ceiling.'),
   route('#s/' + bestPromoted.short, 'Inspect current promoted master: ' + bestPromoted.short, 'S = ' + bestPromoted.S + ' B, A = ' + fmt(bestPromoted.A) + ' B · ' + bestPromoted.author),
-  has074 ? route('#s/07411cb7', 'Inspect validating S=2,754 A-leader: 07411cb7 (#1000)', '7,381 KG + 31,740 SG + 15,880 VF = 55,001 B · Sikloon-btc (0% bytecode VM)')
+  index.has('s/6a59bab0') ? route('#s/6a59bab0', 'Inspect validating S=2,754 A-leader: 6a59bab0 (#1008)', '7,381 KG + 29,440 SG + 11,104 VF = 47,925 B claimed · Sikloon-btc (0% bytecode VM)')
+   : has074 ? route('#s/07411cb7', 'Inspect validating S=2,754 A-leader: 07411cb7 (#1000)', '7,381 KG + 31,740 SG + 15,880 VF = 55,001 B · Sikloon-btc (0% bytecode VM)')
    : (hasD06 ? route('#s/d06f160d', 'Inspect validating S=2,754 A-leader: d06f160d (#979)', '12,360 KG + 66,996 SG + 79,712 VF = 159,068 B · hashsmasher420 (comparator PASS)')
     : (has1b4 ? route('#s/1b4e4930', 'Inspect accepted S=2,754 frontier: 1b4e4930 (#974)', '91-bit secret prime-step salt + 3-tier coset-NTT leaf fold · matejbester (queued)') : '')),
   hasFa5 ? route('#q/s2753-signature-feasibility', 'Open prize 1: Breaking S = 2,754 -> 2,753 B (-67.11M pts)', 'Active 22,024-bit feasibility probe inside J9, lambda=16 moments, and C <= 550,600') : '',
@@ -427,8 +444,11 @@ function home() {
 
 // Interactive Lab 1: #budget
 const BUDGET_PRESETS = {
- master: {label: '#993 Master S=2,754 (fa51ca0b)', S: 2754, KG: 8276, SG: 34112, VF: 16736, coder: '#993 Current promoted master (59,124 B)'},
- pr1000: {label: '#1000 Validating (07411cb7)', S: 2754, KG: 7381, SG: 31740, VF: 15880, coder: '#1000 Validating A-leader (55,001 B, 0% VM)'},
+ master: {label: '#1006 Master S=2,754 (d31e404c)', S: 2754, KG: 7988, SG: 31024, VF: 12416, coder: '#1006 Current promoted master (51,428 B)'},
+ pr1002: {label: '#1002 Promoted (23a1a9b5)', S: 2754, KG: 7381, SG: 30537, VF: 14568, coder: '#1002 Promoted (52,486 B)'},
+ pr1008: {label: '#1008 Validating (6a59bab0)', S: 2754, KG: 7381, SG: 29440, VF: 11104, coder: '#1008 Claimed A-leader (47,925 B, 0% VM)'},
+ pr993: {label: '#993 Promoted (fa51ca0b)', S: 2754, KG: 8276, SG: 34112, VF: 16736, coder: '#993 Promoted master at edition 005 (59,124 B)'},
+ pr1000: {label: '#1000 Promoted (07411cb7)', S: 2754, KG: 7381, SG: 31740, VF: 15880, coder: '#1000 Promoted (55,001 B, 0% VM)'},
  pr998: {label: '#998 Validating (61aa268a)', S: 2754, KG: 7381, SG: 32452, VF: 15880, coder: 'RKursatV 7,381 B KG + #994 SG/VF (55,713 B)'},
  pr984: {label: '#984 Promoted (3ea77afc)', S: 2754, KG: 10628, SG: 37568, VF: 22432, coder: 'Unrolled-table elimination (70,628 B)'},
  pr979: {label: '#979 Promoted (d06f160d)', S: 2754, KG: 12360, SG: 66996, VF: 79712, coder: 'Our promoted Barrett+DP+De-NOP wave seed (159,068 B)'},
@@ -450,7 +470,7 @@ function budgetLab() {
  '<label>Keygen KG (bytes) <output id="bOutKG">2,956 B</output><input id="bInKG" type="range" min="2200" max="6500" step="4" value="2956"></label>' +
  '<label>Sign SG (bytes) <output id="bOutSG">10,400 B</output><input id="bInSG" type="range" min="9500" max="15000" step="4" value="10400"></label>' +
  '<label>Verify VF (bytes) <output id="bOutVF">4,681 B</output><input id="bInVF" type="range" min="4200" max="6000" step="1" value="4681"></label>' +
- '<label>Compare Reference<select id="bCmp"><option value="master">Promoted Master #993 (S=2,754, A=59,124)</option><option value="pr1000">Validating A-Leader #1000 (S=2,754, A=55,001)</option><option value="pr979">Our Promoted #979 (S=2,754, A=159,068)</option><option value="pr976">Prior #976 (S=2,754, A=378,568)</option><option value="pr962">Last S=2,755 Master #962 (A=18,542)</option></select></label>' +
+ '<label>Compare Reference<select id="bCmp"><option value="master">Promoted Master #1006 (S=2,754, A=51,428)</option><option value="pr1002">Promoted #1002 (S=2,754, A=52,486)</option><option value="pr1008">Validating A-Leader #1008 (S=2,754, A=47,925)</option><option value="pr1000">Promoted #1000 (S=2,754, A=55,001)</option><option value="pr993">Promoted #993 (S=2,754, A=59,124)</option><option value="pr979">Our Promoted #979 (S=2,754, A=159,068)</option><option value="pr976">Prior #976 (S=2,754, A=378,568)</option><option value="pr962">Last S=2,755 Master #962 (A=18,542)</option></select></label>' +
  '</div>' +
  '<div id="bTiles" class="heroMetrics"></div>' +
  '<div id="bVerdict" class="verdict" role="status" aria-live="polite"></div>' +
@@ -468,7 +488,7 @@ function budgetLab() {
 }
 
 function bindBudget() {
- let presetKey = index.has('s/07411cb7') ? 'pr1000' : (index.has('s/d06f160d') ? 'pr979' : 'pr973');
+ let presetKey = index.has('s/6a59bab0') ? 'pr1008' : index.has('s/07411cb7') ? 'pr1000' : (index.has('s/d06f160d') ? 'pr979' : 'pr973');
  let largeOverride = null; // used for #974 A=969,064 exact preset
 
  function syncButtons() {
@@ -526,7 +546,7 @@ function bindBudget() {
   vBox.innerHTML = '<strong>' + (diff === 0n ? 'Matches ' + esc(cmp.label) : beats ? 'Improves over ' + esc(cmp.label) : 'Above ' + esc(cmp.label)) + '</strong>' +
    '<p>At <code>S = ' + fmt(S) + ' B</code>, 1 byte of <code>S</code> equals <code>67,108,864</code> bytes of <code>A</code>. ' +
    (S <= 2753 ? 'At <code>S = 2,753 B</code> (active feasibility probe), saving 8 wire bits unlocks <code>67,108,864</code> points while tightening Verify to <code>C &le; 550,600</code> (<code>&le; 2,258</code> compressions).'
-    : S === 2754 ? 'With 91-bit secret prime-step salt (<code>p = 2^91 - 45</code>) + 3-tier coset-NTT leaf fold, master fell <code>969,064 &rarr; 59,124 B</code> (<code>#993</code>), while <code>RvVm</code> bytecode compression targets <code>A &lt; 30,000 B</code>.'
+    : S === 2754 ? 'With 91-bit secret prime-step salt (<code>p = 2^91 - 45</code>) + 3-tier coset-NTT leaf fold, master fell <code>969,064 &rarr; 51,428 B</code> (<code>#1006</code>), while <code>RvVm</code> bytecode compression targets <code>A &lt; 30,000 B</code>.'
     : S === 2755 ? 'Standard uniform-salt <code>Bind2Codec</code> leaves only <code>0.006296</code> bits of <code>smallRad</code> slack and <code>94.81%</code> <code>J9Bill</code>.'
     : 'Relaxing <code>S</code> above 2,755 loses ~67.11M points per byte compared to the 2,755 B saturation floor.') + '</p>';
 
