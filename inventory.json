@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-18T10:15:00Z",
+  "captured_at": "2026-12-18T22:35:39Z",
   "challenge": "eigenlabs/shrincspl-us/full",
   "collection": "0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1",
   "files": [
@@ -15,13 +15,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:0bb76eb495f7d12a4e8d17f7390460256e473d3dfae3a58f107baeb41a389b52",
+      "content": "sha256:16f5222c35e54aa2bc16f5f76ba365ef96ef24dd531019d256bd4f7adb3ae8a9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 4632,
-      "supersedes": "sha256:555a811d743627dd8c9593a4ba82dcc4b942c4daeb22e19c1e2011d3cc59797c",
+      "size": 5292,
+      "supersedes": "sha256:0bb76eb495f7d12a4e8d17f7390460256e473d3dfae3a58f107baeb41a389b52",
       "title": "SHRINCS+ on RV64IM (`shrincspl-us`) Research Commons Wiki",
       "type": "synthesis"
     },
@@ -189,77 +189,79 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:1b374358ff675839b57b7d0e8e6597607028802d92b9960699967dcc01929dcd",
+      "content": "sha256:594769a2f6406c9235ff1995e9781328d26911b1aab712e087e3bb75b28bcd7e",
       "licence": "CC0-1.0",
       "media_type": "application/x-bibtex",
       "path": "data/bibliography.bib",
       "role": "bibliography",
-      "size": 18446,
+      "size": 18828,
+      "supersedes": "sha256:1b374358ff675839b57b7d0e8e6597607028802d92b9960699967dcc01929dcd",
       "title": "bibliography.bib",
       "type": "dataset"
     },
     {
-      "content": "sha256:5d99769eb11c7adeb6f765b548f7824814a0d1ebdebdfbd3aff899002d47f77f",
+      "content": "sha256:9b4c82bf7ef7b78e641b30356f2c5205301135e0df1535c758c3118fcd9d3ba2",
       "licence": "CC0-1.0",
       "media_type": "application/vnd.citationstyles.csl+json",
       "path": "data/bibliography.csl.json",
       "role": "bibliography",
-      "size": 23397,
+      "size": 23923,
+      "supersedes": "sha256:5d99769eb11c7adeb6f765b548f7824814a0d1ebdebdfbd3aff899002d47f77f",
       "title": "bibliography.csl.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:615d74e975d1fe135e2ec7b6d6cf10bb3d34d6c88368ed90f42abf8dedc8f820",
+      "content": "sha256:dd475cc608311a5f7f8ba12737c8e441a40c51d2195115945e40cda7d155cef2",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/bibliography.json",
       "role": "bibliography",
-      "size": 63152,
-      "supersedes": "sha256:830ca14354ee4fa5148abc89c70c2a1cc9dbef34c73eeec727cd7afae00acb64",
+      "size": 66399,
+      "supersedes": "sha256:615d74e975d1fe135e2ec7b6d6cf10bb3d34d6c88368ed90f42abf8dedc8f820",
       "title": "bibliography.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:9b9aa43ba86ef0d5fda455349415f41bd037798774b5603b591c72891378f112",
+      "content": "sha256:0ff3f4325dbef089eb8b2cdc8586cbce8fb3932c6bf73dde0dc5bfe9a1a33b2f",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 243537,
-      "supersedes": "sha256:975421aaee3e75d1840cb9ab764b744dd789f54c33cfb0d073c5067dd480ce0d",
+      "size": 249493,
+      "supersedes": "sha256:9b9aa43ba86ef0d5fda455349415f41bd037798774b5603b591c72891378f112",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:cd641f7eedace38a8d637e50a5317e70a80308080b388c31bb835593d321d39f",
+      "content": "sha256:11c9d994937ac6fdf58736e35f708707c2db1a459404c75089c44b736e8dcc5e",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 12503,
-      "supersedes": "sha256:fd793c012213cda1a1c938648c2cba6ab842131e5959b86d3326833cd808c04e",
+      "size": 15146,
+      "supersedes": "sha256:cd641f7eedace38a8d637e50a5317e70a80308080b388c31bb835593d321d39f",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:2a6f20b6d11ac6155e1c94f54d92620c41bb89e2104ce391e6e174a251af56f2",
+      "content": "sha256:61742cf7cf41321213480740baa4e196a8179bf57acb7b73f483f19a916779b0",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 277338,
-      "supersedes": "sha256:40a1123f30624dbcb2aeb94cf3db47412c1a15376de8d6d09aa9d7c56cf5929f",
+      "size": 311176,
+      "supersedes": "sha256:2a6f20b6d11ac6155e1c94f54d92620c41bb89e2104ce391e6e174a251af56f2",
       "title": "eigenlabs/shrincspl-us/full Semantic Graph (edition-005)",
       "type": "dataset"
     },
     {
-      "content": "sha256:48a9bbdc9433e51316e1b024c9beafd0c21d1635dde5f4382d1cf4db736a3b83",
+      "content": "sha256:0ac4f27de8fba247e43bbec00760bf662f832ef661b2a5233d6920bc5c17b5c0",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 203290,
-      "supersedes": "sha256:ba7c5d70bdf23a2d17e356b070284209c14d4912f1f48bf9d321cf007a5b21b9",
+      "size": 231790,
+      "supersedes": "sha256:48a9bbdc9433e51316e1b024c9beafd0c21d1635dde5f4382d1cf4db736a3b83",
       "title": "submissions.json",
       "type": "dataset"
     },
@@ -297,36 +299,36 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:466c52d3fc3773f3833cb1b26eec2d0fe94ddf902e3b625b0c47dc7024d577ba",
+      "content": "sha256:7161239f9db0508a983d8f9de141d5ae6ce1a92c7937cf119a7e9c378e3d8e3a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2753-signature-feasibility.md",
       "role": "lead",
-      "size": 2545,
-      "supersedes": "sha256:c0372daea0b89379bbe22e63a84e1dd4083e60ac9db00e784110424991e8215b",
+      "size": 5137,
+      "supersedes": "sha256:466c52d3fc3773f3833cb1b26eec2d0fe94ddf902e3b625b0c47dc7024d577ba",
       "title": "Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:868bf8ff8b56fd9ca12c0c22acd17d23c2ad8b628548d1edf3aef192a7c6a1c6",
+      "content": "sha256:5ea43f7b25e007b00d16be4215dfdbdeba549675d0824a58c1469ed0c9d6e21c",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2754-under-30kb-rvvm-compression.md",
       "role": "lead",
-      "size": 2876,
-      "supersedes": "sha256:c9c740e276e7155f25aa0db943bc6af36c955fe071246c5828da1b6948a980dd",
+      "size": 3875,
+      "supersedes": "sha256:868bf8ff8b56fd9ca12c0c22acd17d23c2ad8b628548d1edf3aef192a7c6a1c6",
       "title": "Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:32d486f8d46dedd0f7a2259ab42fa6f1c4fb574e132f698a6c2a81308995df93",
+      "content": "sha256:0de5a7e507bc08d90998d3a02cc453e680af946dc69e6ab54d98de8a754fbfb9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2754-under-60kb-compression.md",
       "role": "lead",
-      "size": 3290,
-      "supersedes": "sha256:8b12e391240ced17263c9e8b441f525d6bdeb6eba47a71a9e3e68277c9e30639",
-      "title": "Sub-50 KB Native S = 2,754 B Frontier (59,124 B Master #993 -> 55,001 B #1000 -> <50 KB)",
+      "size": 3953,
+      "supersedes": "sha256:32d486f8d46dedd0f7a2259ab42fa6f1c4fb574e132f698a6c2a81308995df93",
+      "title": "Sub-45 KB Native S = 2,754 B Frontier (59,124 B #993 -> 45,001 B Master #1027 -> 43,781 B Claimed #1038)",
       "type": "synthesis"
     },
     {
@@ -370,6 +372,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:c83180e5f6b344856941c061b5920f8c64e6f2b7bc4989169981bad8c62892b5",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/s2753-feasibility-nogo.md",
+      "role": "negative-result",
+      "size": 5832,
+      "title": "S = 2,753 B (#974-Family) Feasibility NO-GO (7.995-Bit Deficit & Saturated Constraints)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:e2ff9fdb92afb2524c966c2072d0cf67e7fbc16e1035d26a9b75ab2329b40293",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -402,14 +414,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:9fcfe0ea31c1dc39d641de02300a636bcfc034ee95db7832f41e9a21159921b9",
+      "content": "sha256:199faee1d85811716e87ab0c0a2e00fec48b39647f441474bd201afae93be44f",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 7146,
-      "supersedes": "sha256:ec7b73f7e3b2e46961ef8dc5eb99882fe943cddcfd682b8f041d0c81492fc5d7",
-      "title": "Chronicle of the S and A Pareto Frontier (S=2,754 Master #1016 47,089 B & #1022 45,665 B Claimed)",
+      "size": 6393,
+      "supersedes": "sha256:9fcfe0ea31c1dc39d641de02300a636bcfc034ee95db7832f41e9a21159921b9",
+      "title": "Chronicle of the S and A Pareto Frontier (S=2,754 Master #1027 45,001 B, #1038 43,781 B Claimed, Ring-Golf S=2,753 Lead)",
       "type": "synthesis"
     },
     {
@@ -479,14 +491,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:9dec996d0648e41b0a91a6cccb1795a57cc612e4393f4b5b34085b8c2a6e9b1a",
+      "content": "sha256:21a5fd9c66025561e1122ef4e38a22fe9420f4a27b5b6a0c927f72515875522e",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "papers/cohen2026layeredring.md",
       "role": "paper-note",
-      "size": 1520,
-      "supersedes": "sha256:a7ff1cce0e46df3ce906849f2ba7c2509934daf8cb86d2f5d376960d4279cb7a",
+      "size": 2575,
+      "supersedes": "sha256:9dec996d0648e41b0a91a6cccb1795a57cc612e4393f4b5b34085b8c2a6e9b1a",
       "title": "Layered-Ring Hash Signatures",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:164af8586f736eacea219b46375e4ad6e1c4f2c87c3d44924697be623917bd35",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/cohen2026ringgolf.md",
+      "role": "paper-note",
+      "size": 5644,
+      "title": "SHRINCS+ Layered-Ring Few-Time-Signature Certification (shrincsplus-ring-golf)",
       "type": "synthesis"
     },
     {
@@ -973,12 +995,23 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:0b2f7e622a7ab5f439a71bca51fb45a6edac81733bdcae4190f2b5ac985bda0a",
+      "content": "sha256:8e61560f787eb24ee0f15bb70b24a068ac7fea651c435b51a220758a98eab41b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/0d5b95f6.md",
+      "role": "submission-note",
+      "size": 1799,
+      "title": "0d5b95f6 (RKursatV, S=2754, A=44305)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f6385e847f8adbc3b93584cc913bc097762ba98c4971ab41a6cc6eefd2cbce53",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/14d5b6b5.md",
       "role": "submission-note",
-      "size": 2376,
+      "size": 2224,
+      "supersedes": "sha256:0b2f7e622a7ab5f439a71bca51fb45a6edac81733bdcae4190f2b5ac985bda0a",
       "title": "14d5b6b5 (hashsmasher420, S=2754, A=45665)",
       "type": "synthesis"
     },
@@ -1004,6 +1037,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:830373d6d644e6b6c28e8306b9561ab994d482daf9f08dca766cb46a7d04177e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/17d518c3.md",
+      "role": "submission-note",
+      "size": 2233,
+      "title": "17d518c3 (bruce-104, S=2754, A=45353)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:a15bc74ac08b46179a4012a714435e4a4ce7bc9841aff133082c29a3d6faf0be",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1026,6 +1069,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:c5a677c308b8c1cad891bf2546394470812a00dfb460687796c5fef4cd838bc2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/1e20225f.md",
+      "role": "submission-note",
+      "size": 1978,
+      "title": "1e20225f (prasincs, S=2754, A=45237)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:31c327ece6844983c8a9df5da392e1a5c0def987b22328a47552df46577c29e3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1037,22 +1090,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:6e69e95b086ee77bdf89af25ff685e27ee6813e15cb49489cfd6379e7a3945e9",
+      "content": "sha256:fbd1196ec6a59269327a98a808e787be7938a852fe5231b41d9e66d326548f3a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/1faf5c68.md",
       "role": "submission-note",
-      "size": 2407,
+      "size": 2514,
+      "supersedes": "sha256:6e69e95b086ee77bdf89af25ff685e27ee6813e15cb49489cfd6379e7a3945e9",
       "title": "1faf5c68 (ty-perbole, S=2754, A=47089)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:df22fc7eb2b0841e56b38d8faadf6a6d644a6302ad3fc96c015d65841b8b89fd",
+      "content": "sha256:7a4bfbe622ec3bb6c0573f961fd77ae42a2b820f9f39577dafe61b688e9bf2eb",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/211cb55b.md",
       "role": "submission-note",
-      "size": 1773,
+      "size": 1852,
+      "supersedes": "sha256:df22fc7eb2b0841e56b38d8faadf6a6d644a6302ad3fc96c015d65841b8b89fd",
       "title": "211cb55b (iwantaname21, S=2754, A=46113)",
       "type": "synthesis"
     },
@@ -1111,6 +1166,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:b3eb87fe5bb1b089bdf9076efd417a0e4045f33eaec84f3dffa2f5d61afc7a16",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/3803b2c6.md",
+      "role": "submission-note",
+      "size": 1824,
+      "title": "3803b2c6 (Sikloon-btc, S=2754, A=44881)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:ae928b6ee17be4ff7ad94053b4489108d502b0abd37e833b7135a415b67a3cac",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1160,6 +1225,16 @@
       "role": "submission-note",
       "size": 1829,
       "title": "4812213d (PiHiker, S=2755, A=18352)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:e8f987f5ad0546c7a29a3f60d18e76d09e848d224d1c832453c344f2bc2594c4",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/4c9c375c.md",
+      "role": "submission-note",
+      "size": 2362,
+      "title": "4c9c375c (YBHM056, S=2754, A=45373)",
       "type": "synthesis"
     },
     {
@@ -1226,6 +1301,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:810aa54a91ed1e17b5fd90ac593f3ac60c8d75e83602857690da69b3bb274127",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6439128f.md",
+      "role": "submission-note",
+      "size": 2129,
+      "title": "6439128f (kasimir47, S=2754, A=44816)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:8a182c478f0db988abcf693c6cf174a5992279c99e2c76e778e6916c612fa7fd",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1259,23 +1344,35 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:5c5c01fe971805929ce48e7f51bf64281b78f20ce46833db44cd01babb64c3a4",
+      "content": "sha256:f0a7bab8c87e48d5b9c13c2e7e437a4c403263e3ea129341a08300865fa0cda8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/6e4de477.md",
       "role": "submission-note",
-      "size": 1910,
+      "size": 1980,
+      "supersedes": "sha256:5c5c01fe971805929ce48e7f51bf64281b78f20ce46833db44cd01babb64c3a4",
       "title": "6e4de477 (Sikloon-btc, S=2754, A=46681)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:dc2d7c9a2174044262f0f8ea3c60c54a18f0db536f4186f8f440ab2a0e8a5899",
+      "content": "sha256:827b538fc4947244b57c105e985bd253f92fdb2feb3b745b806afe2c605ca4f3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/7080b0b2.md",
       "role": "submission-note",
-      "size": 2116,
+      "size": 2193,
+      "supersedes": "sha256:dc2d7c9a2174044262f0f8ea3c60c54a18f0db536f4186f8f440ab2a0e8a5899",
       "title": "7080b0b2 (prasincs, S=2754, A=46021)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f93349ec64c304339a0d6478a58867800b62f838f50cc9367ff911919cf8b96c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/733dc9e1.md",
+      "role": "submission-note",
+      "size": 3054,
+      "title": "733dc9e1 (iwantaname21, S=2754, A=45001)",
       "type": "synthesis"
     },
     {
@@ -1396,6 +1493,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:b3f7329c987bfb06b9486190b1a9c6fb06db2177068b5e93012737f2bca7d55e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/92501051.md",
+      "role": "submission-note",
+      "size": 1956,
+      "title": "92501051 (RKursatV, S=2754, A=43781)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:c004885347a9cd776d0ada9423e8008b147476131fb314d6f82d079a75b66872",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1445,6 +1552,16 @@
       "size": 1452,
       "supersedes": "sha256:7537971f94455d8530caa472e36342d38541f2f7488eca6969c3f97d6c042967",
       "title": "9c930c20 (prasincs, S=2754, A=708964)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5076adb575f0c8fd707891ef6a2a034b9cf3ec2d746baeb810ebc35ab889849c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/9f8877ef.md",
+      "role": "submission-note",
+      "size": 2415,
+      "title": "9f8877ef (RKursatV, S=2754, A=43781)",
       "type": "synthesis"
     },
     {
@@ -1508,6 +1625,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:0d66a7d122482274244195be8ac6b42275ee5461a6639bad2b0fc12abf5eec38",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/b2b61243.md",
+      "role": "submission-note",
+      "size": 1890,
+      "title": "b2b61243 (iwantaname21, S=2754, A=44617)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:1ec265340a008c8ed8014642c7bbbaccfb05a3074caa66f356b1fbee86d24078",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1550,6 +1677,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:3701a91877d81bcc1f785b3f3d88d19adfa262d70fcbdac46b38ca684f9bd344",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/b9562a43.md",
+      "role": "submission-note",
+      "size": 1825,
+      "title": "b9562a43 (RKursatV, S=2754, A=45485)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:129148e332ff67ba375e8f88fb5cb0fc3f941df601a24a5a254e018f2df8b2f9",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1560,6 +1697,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:1496ff4080ecdcd4846b6dbe21b75ab323ffc1a77bfecfe851642b1782aa3d71",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/bb31b5ca.md",
+      "role": "submission-note",
+      "size": 2000,
+      "title": "bb31b5ca (iwantaname21, S=2754, A=45041)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:26f6c8ea09e4efe0662797c647b067149992502fd0678059f2fec87285851a7b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1567,6 +1714,16 @@
       "role": "submission-note",
       "size": 2196,
       "title": "bdb12409 (prasincs, S=2754, A=47693)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:502a6f505b3461dcea8ce278df6d5e7dcc848c9c7f1b68cff190b9204ee3c46c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/bf67ca9b.md",
+      "role": "submission-note",
+      "size": 1742,
+      "title": "bf67ca9b (Sikloon-btc, S=2754, A=44913)",
       "type": "synthesis"
     },
     {
@@ -1624,6 +1781,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:6c2b6f003372494dfaf91204bc61fb38905a7ca5aa627ee9365677e3750dc6e8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/cdab1b7b.md",
+      "role": "submission-note",
+      "size": 1786,
+      "title": "cdab1b7b (dumbjack, S=2754, A=45345)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:b33713447a54944686db1d9e2d0abcdda61fec56dca37f4f0795f652a7ecd2cf",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1643,6 +1810,16 @@
       "size": 2758,
       "supersedes": "sha256:5a0ed0d493e958e1260ad481b01a1b319297638fa5ace6ed65c3c708f2edfe6b",
       "title": "d06f160d (hashsmasher420, S=2754, A=159068)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ac86f4f0e937218ab12ecf1b904ff719a689ec3ef6bdefc8ff7e82cde025095e",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/d0c64ca1.md",
+      "role": "submission-note",
+      "size": 2019,
+      "title": "d0c64ca1 (prasincs, S=2754, A=44933)",
       "type": "synthesis"
     },
     {
@@ -1787,6 +1964,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:013aa60c25768ad3928fe64f447a8c4f893c1ee0831af9421ab58dcd082e9765",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f21e2a3d.md",
+      "role": "submission-note",
+      "size": 2255,
+      "title": "f21e2a3d (Sikloon-btc, S=2754, A=45405)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:b352f25f4bb2eacd1af89641aa2ec5f079fc31d265067dcadec557f26112f573",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1838,8 +2025,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "62cda2c6c9a93c8e3ef360819ad479e4b8ffe6ea8e8659c3f11c4a50f2041fe5",
+  "prev_edition": "0bddd22ef9a9f32f306cbb25765a24679c238231b152874ec21bd9b00f1c848d",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-007"
+  "tag": "edition-008"
 }

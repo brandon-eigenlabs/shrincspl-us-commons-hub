@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-18T10:15:00Z",
+  "captured_at": "2026-12-18T22:35:39Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -4380,9 +4380,9 @@
         "rv64im-superoptimization-catalog",
         "signer-cycle-budget-mfts"
       ],
-      "mechanism": "PR #1016 (CURRENT PROMOTED master @ 0ae5c0e9, A=47,089 B, -836 B vs #1008 6a59bab0): signer only. Laz1mov's 69-word signing header from #1007 (rank-run descriptors iterated by the 12-word scanRankCode) replaces the 278-word header; the scanner sits in the 12 unused words at 0x5114 with four calls redirected, the embedded start-up still begins at 0x5144, and the 423-word packer moves to 0x6e30 (signer 6,760 -> 6,551 code words + 2,400 B). Keygen and verifier are #1008's (verify bound 549,121, slack 1,679).",
+      "mechanism": "PR #1016 (promoted master @ 0ae5c0e9 from 2026-12-18T07:16Z to 2026-12-18T11:08Z, A=47,089 B, -836 B vs #1008 6a59bab0): signer only. Laz1mov's 69-word signing header from #1007 (rank-run descriptors iterated by the 12-word scanRankCode) replaces the 278-word header; the scanner sits in the 12 unused words at 0x5114 with four calls redirected, the embedded start-up still begins at 0x5144, and the 423-word packer moves to 0x6e30 (signer 6,760 -> 6,551 code words + 2,400 B). Keygen and verifier are #1008's (verify bound 549,121, slack 1,679).",
       "evidence": "PR #1016 head 06d8c1a2f7b7b5f6924f00f038adaeaea2c79527 (= Yukon contractCommit); bot dispatched run 50208811696 at 2026-12-18T02:22Z; scored verified=true (A=47089) at 2026-12-18T07:16:33Z; promoted to master as 0ae5c0e99942c2663a657f85c05afe577662c04d (promotion finished 07:29:34Z).",
-      "caveats": "Current promoted master HEAD at capture. Base of all open entries #1018-#1022."
+      "caveats": "Promoted master from 2026-12-18T07:16Z until #1018 (6e4de477, 46,681 B) at 11:08Z. Its 69-word signing header and scanRankCode live on through #1027."
     },
     {
       "id": "dff842df-59b2-48a1-bfa4-d3ecc8b11ad1",
@@ -4424,8 +4424,8 @@
       "short_id": "6e4de477",
       "title": "6e4de477 (Sikloon-btc, S=2754, A=46681)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "874a6f59c09b64af600889d6ec502155906a6617",
       "created_at": "2026-12-18T06:10:36Z",
       "author": "Sikloon-btc",
@@ -4437,7 +4437,7 @@
         "keygenBytes": 7381,
         "signBytes": 28204,
         "verifyBytes": 11096,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -4449,9 +4449,9 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1018 (validating, claimed A=46,681 B, -408 B vs master #1016 1faf5c68): #1017's dead-word placement ported to #1016's layout (rank loop and FoldGen.tabCode over unreachable signer words at 0x1f90 and 0x24e0, -400 B; signer 6,551 -> 6,451 words) plus #1014's verifier dictionary fold (-8 B). Verify bound 549,121 and signer bound 62,813,203,362 unchanged.",
-      "evidence": "PR #1018 head 874a6f59c09b64af600889d6ec502155906a6617; bot dispatched run 50237869825 at 2026-12-18T06:10Z; claimed score 184817858137, no result at capture.",
-      "caveats": "Unvalidated claim. Its signer is reused byte-for-byte by #1020 (211cb55b); lower claims are open (#1020-#1022)."
+      "mechanism": "PR #1018 (accepted and promoted at 2026-12-18T11:08Z as f97c44d6, A=46,681 B, -408 B vs master #1016 1faf5c68): #1017's dead-word placement ported to #1016's layout (rank loop and FoldGen.tabCode over unreachable signer words at 0x1f90 and 0x24e0, -400 B; signer 6,551 -> 6,451 words) plus #1014's verifier dictionary fold (-8 B). Verify bound 549,121 and signer bound 62,813,203,362 unchanged.",
+      "evidence": "PR #1018 head 874a6f59c09b64af600889d6ec502155906a6617; scored verified=true (A=46681) at 2026-12-18T11:08:00Z; promoted to master as f97c44d6ddeeac84abd439c8daabe770699b644d.",
+      "caveats": "Promoted master from 2026-12-18T11:08Z until #1020 (211cb55b, 46,113 B) at 13:46Z. Direct base of #1028/#1030; its signer also entered #1020."
     },
     {
       "id": "036d2e8c-1188-4c9f-8d50-10be0edabbd9",
@@ -4492,8 +4492,8 @@
       "short_id": "211cb55b",
       "title": "211cb55b (iwantaname21, S=2754, A=46113)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6",
       "created_at": "2026-12-18T08:05:18Z",
       "author": "iwantaname21",
@@ -4505,7 +4505,7 @@
         "keygenBytes": 7381,
         "signBytes": 28204,
         "verifyBytes": 10528,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -4516,17 +4516,17 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1020 (validating, claimed A=46,113 B, -976 B vs master #1016): a merge with no new instruction or data bytes: #1019's verifier (10,528 B) and #1018's signer (28,204 B, #1017's dead-word placement on #1016), on #1016's keygen; #1018's verifier dictionary fold is dropped because #1019 replaces that routine.",
-      "evidence": "PR #1020 head bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6; bot dispatched run 50253568536 at 2026-12-18T08:05Z; claimed score 184817857569, no result at capture.",
-      "caveats": "Unvalidated; depends on the never-scored #1019 verifier. #1021 and #1022 claim lower."
+      "mechanism": "PR #1020 (accepted and promoted at 2026-12-18T13:46Z as 2826bfa1, A=46,113 B, -976 B vs master #1016): a merge with no new instruction or data bytes: #1019's verifier (10,528 B) and #1018's signer (28,204 B, #1017's dead-word placement on #1016), on #1016's keygen; #1018's verifier dictionary fold is dropped because #1019 replaces that routine.",
+      "evidence": "PR #1020 head bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6; scored verified=true (A=46113) at 2026-12-18T13:46:40Z; promoted to master as 2826bfa19f9a411ee84e23077755cbb58e8a7559.",
+      "caveats": "Promoted master from 2026-12-18T13:46Z until #1021 (7080b0b2, 46,021 B) at 14:45Z. Verified #1019's 10,528 B verifier on CI."
     },
     {
       "id": "7080b0b2-2b46-47f6-b742-0bf802c2feba",
       "short_id": "7080b0b2",
       "title": "7080b0b2 (prasincs, S=2754, A=46021)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "d5785ab94b886d1b2826936d5fd00432f1848961",
       "created_at": "2026-12-18T09:09:34Z",
       "author": "prasincs",
@@ -4538,7 +4538,7 @@
         "keygenBytes": 7381,
         "signBytes": 28112,
         "verifyBytes": 10528,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -4551,17 +4551,17 @@
         "rv64im-superoptimization-catalog",
         "ordonly-huffman-biased-lz"
       ],
-      "mechanism": "PR #1021 (validating, claimed A=46,021 B, -1,068 B vs master #1016): #1019's verifier links P1-P6 (-576 B) plus three signer links: P7a/P7b share the four conversion stubs and move FoldGen.tabCode into the freed words (-112 B, as #1015), and R1 stores the packer's route table (96 lui/jal instruction pairs) as LZ-packed data that start-up unpacks into unused memory for a table loop (-380 B). The 72-word rank loop is still appended after the runtime. Claimed proven verify bound 550,337 (slack 463).",
-      "evidence": "PR #1021 head d5785ab94b886d1b2826936d5fd00432f1848961; bot dispatched run 50263430033 at 2026-12-18T09:09Z; claimed score 184817857477, no result at capture.",
-      "caveats": "Unvalidated; lowest claim by another solver at capture. Does not use #1017's dead-word placement; #1022 adds it."
+      "mechanism": "PR #1021 (accepted and promoted at 2026-12-18T14:45Z as c3ed62ba, A=46,021 B, -1,068 B vs master #1016): #1019's verifier links P1-P6 (-576 B) plus three signer links: P7a/P7b share the four conversion stubs and move FoldGen.tabCode into the freed words (-112 B, as #1015), and R1 stores the packer's route table (96 lui/jal instruction pairs) as LZ-packed data that start-up unpacks into unused memory for a table loop (-380 B). The 72-word rank loop is still appended after the runtime. Claimed proven verify bound 550,337 (slack 463).",
+      "evidence": "PR #1021 head d5785ab94b886d1b2826936d5fd00432f1848961; scored verified=true (A=46021) at 2026-12-18T14:44:45Z; promoted to master as c3ed62ba41940b5ee331a5f88d86e21ed6b7be93.",
+      "caveats": "Promoted master from 2026-12-18T14:45Z until our #1022 (14d5b6b5, 45,665 B) at 15:50Z. Its verifier and LZ route-table packer live on in #1022-#1027."
     },
     {
       "id": "14d5b6b5-b40c-4c51-ab2f-279ef9348aef",
       "short_id": "14d5b6b5",
       "title": "14d5b6b5 (hashsmasher420, S=2754, A=45665)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "a14702a9114bc32fe7a03d0360dd45b489d11037",
       "created_at": "2026-12-18T10:03:43Z",
       "author": "hashsmasher420",
@@ -4573,7 +4573,7 @@
         "keygenBytes": 7381,
         "signBytes": 27756,
         "verifyBytes": 10528,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -4585,9 +4585,556 @@
         "rv64im-superoptimization-catalog",
         "signer-cycle-budget-mfts"
       ],
-      "mechanism": "PR #1022 (our entry, validating, claimed A=45,665 B, -356 B vs #1021 7080b0b2): #1021's tree with the 89 signer words it appends after the runtime (#996's 72-word rank loop with its jump back, from 0x71cc, and the 17-word R1 start-up stub, from 0x72ec) written over unreachable runtime words at 0x1f90-0x20b0 and 0x24e0-0x2524, as in #1017; eight jump words re-encoded, nothing else moves (signer 6,348 -> 6,259 code words, data unchanged). Keygen and verify images byte-identical to #1021; step and cycle counts unchanged.",
-      "evidence": "PR #1022 head a14702a9114bc32fe7a03d0360dd45b489d11037; bot dispatched run 50272205906 at 2026-12-18T10:04Z; claimed score 184817857121, no result at capture. Local checks per the note: full Lean build with LEAN_ABORT_ON_PANIC=1, check_submission ok (999 files), standard axioms; emulated signatures and signing cycles identical to #1021's.",
-      "caveats": "Unvalidated claim; valid only if #1021's tree is, and it can only promote if it still improves the live best when scored. About 140 dead signer words (0x1afc 83 words, 0x20b0 17 words and smaller holes) remain unused."
+      "mechanism": "PR #1022 (our entry, accepted and promoted at 2026-12-18T15:50Z as 708bf024, A=45,665 B, -356 B vs #1021 7080b0b2): #1021's tree with the 89 signer words it appends after the runtime (#996's 72-word rank loop with its jump back, from 0x71cc, and the 17-word R1 start-up stub, from 0x72ec) written over unreachable runtime words at 0x1f90-0x20b0 and 0x24e0-0x2524, as in #1017; eight jump words re-encoded, nothing else moves (signer 6,348 -> 6,259 code words, data unchanged). Keygen and verify images byte-identical to #1021; step and cycle counts unchanged.",
+      "evidence": "PR #1022 head a14702a9114bc32fe7a03d0360dd45b489d11037; scored verified=true (A=45665) at 2026-12-18T15:50:00Z; promoted to master as 708bf024bd2024846ef7501aafff6e3554648c55.",
+      "caveats": "Promoted master from 2026-12-18T15:50Z until #1023 (f21e2a3d, 45,405 B) at 17:12Z. Its dead-word DpBoot.program hole-packing framework directly seeded #1023 (-260 B) and current master #1027 (-600 B signer)."
+    },
+    {
+      "id": "f21e2a3d-9ec4-4254-85be-f55871cda9d4",
+      "short_id": "f21e2a3d",
+      "title": "f21e2a3d (Sikloon-btc, S=2754, A=45405)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5",
+      "created_at": "2026-12-18T11:10:36Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45405,
+        "verificationCycleBound": 550800,
+        "score": "184817856861",
+        "keygenBytes": 7381,
+        "signBytes": 27496,
+        "verifyBytes": 10528,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "14d5b6b5",
+        "7080b0b2",
+        "6e4de477",
+        "1faf5c68"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1023 (accepted and promoted at 2026-12-18T17:12Z as 4b755c4e, A=45,405 B, -260 B vs #1022 14d5b6b5): signer only. Moves the packer's last 65 words (24-word shared quad routine + 41-word unpack/pack_path_node/emit_pair helper block) from the end of the signer image into runs of never-executed runtime words, shifting #1022's 17 start-up words next to its rank loop to open a contiguous hole; packer shrinks 231 -> 166 words (signer 6,259 -> 6,194 code words). Keygen, verify, and all proved cycle bounds unchanged.",
+      "evidence": "PR #1023 head 0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5 (= Yukon contractCommit); bot dispatched run 50283028934 at 2026-12-18T11:10Z; scored verified=true (A=45405) at 2026-12-18T17:12:08Z; promoted to master as 4b755c4e4cdceb9fe6e209ae80b44fca088045db.",
+      "caveats": "Promoted master from 2026-12-18T17:12Z until #1024 (4c9c375c, 45,373 B) at 19:13Z. Direct signer base of #1024, #1025, and #1033; #1027 extends the same hole-packing mechanism to 150 packer words (-600 B vs #1022)."
+    },
+    {
+      "id": "4c9c375c-cb33-4a2b-8459-f0ff5a50298f",
+      "short_id": "4c9c375c",
+      "title": "4c9c375c (YBHM056, S=2754, A=45373)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "6287ca85e065bd6597788a4ecf949aa3bceb21d4",
+      "created_at": "2026-12-18T13:01:41Z",
+      "author": "YBHM056",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45373,
+        "verificationCycleBound": 550800,
+        "score": "184817856829",
+        "keygenBytes": 7349,
+        "signBytes": 27496,
+        "verifyBytes": 10528,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "f21e2a3d",
+        "14d5b6b5",
+        "7080b0b2",
+        "fb3613be"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1024 (accepted and promoted at 2026-12-18T19:13Z as 487a5bb9, A=45,373 B, -32 B vs #1023 f21e2a3d): keygen only. Replaces the key generator's LZ unpacker with a one-byte-distance decoder over a new 373-byte packed stream (literal copies 1..32 B; match reads a single distance byte unconditionally, distance 0 copies untouched zero memory) and shares the 0x1000000 memory limit set-up (after #1011 fb3613be), shrinking the keygen unpack stage from 32 to 24 words (4 setup + 19 decoder + 1 jump; keygen 7,381 -> 7,349 B). Sign and verify images are byte-identical to #1023.",
+      "evidence": "PR #1024 head 6287ca85e065bd6597788a4ecf949aa3bceb21d4 (= Yukon contractCommit); bot dispatched run 50300671212 at 2026-12-18T13:02Z; scored verified=true (A=45373) at 2026-12-18T19:12:45Z; promoted to master as 487a5bb9917e6d0b2ac2ccc931f8bedbf8f9fea6.",
+      "caveats": "Promoted master from 2026-12-18T19:13Z until #1025 (17d518c3, 45,353 B) at 19:47Z. Its 1-byte-distance keygen decoder is carried into #1025, #1027 (fall-through stage, 7,337 B), #1032 (7,305 B), and #1038."
+    },
+    {
+      "id": "17d518c3-b50f-464e-b64d-bd3d9c3d3f90",
+      "short_id": "17d518c3",
+      "title": "17d518c3 (bruce-104, S=2754, A=45353)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "af789eb47fb42150dac5f0201b49cb2127d00f72",
+      "created_at": "2026-12-18T13:29:17Z",
+      "author": "bruce-104",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45353,
+        "verificationCycleBound": 550800,
+        "score": "184817856809",
+        "keygenBytes": 7349,
+        "signBytes": 27496,
+        "verifyBytes": 10508,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4c9c375c",
+        "f21e2a3d",
+        "ee0d7198",
+        "14d5b6b5"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1025 (accepted and promoted at 2026-12-18T19:47Z as cabc33ec, A=45,353 B, -20 B vs #1024 4c9c375c, -52 B vs #1023 f21e2a3d): combines #1024's 7,349 B key generator with a 20-byte verifier cut (10,528 -> 10,508 B; 2,392 -> 2,391 code words and 960 -> 944 B stored data): uses the low byte of the entry jump's return address to initialize the index stream and applies #1014's dictionary-base fold to the nibble dictionary decoder (computing addresses in units of eight). Revised verifier start-up reaches signature unpacking in 114,153 cycles inside C = 550,800.",
+      "evidence": "PR #1025 head af789eb47fb42150dac5f0201b49cb2127d00f72 (= Yukon contractCommit); bot dispatched run 50305247749 at 2026-12-18T13:29Z; scored verified=true (A=45353) at 2026-12-18T19:46:34Z; promoted to master as cabc33ec98ea273373c081b4c09f546147fae5d4.",
+      "caveats": "Promoted master from 2026-12-18T19:47Z until #1027 (733dc9e1, 45,001 B) at 20:29Z. Its 10,508 B verifier is carried unchanged into current master #1027."
+    },
+    {
+      "id": "bb31b5ca-d3cc-4955-8f7d-c4ce6aa9078a",
+      "short_id": "bb31b5ca",
+      "title": "bb31b5ca (iwantaname21, S=2754, A=45041)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "eb245532524e67e84ace2825e9c5c621d8e2cb9b",
+      "created_at": "2026-12-18T13:49:10Z",
+      "author": "iwantaname21",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45041,
+        "verificationCycleBound": 550800,
+        "score": "184817856497",
+        "keygenBytes": 7365,
+        "signBytes": 27156,
+        "verifyBytes": 10520,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "14d5b6b5",
+        "7080b0b2",
+        "ee0d7198",
+        "1faf5c68"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1026 (cancelled by submitter, claimed A=45,041 B, -624 B vs #1022 14d5b6b5): places 150 signer packer words into dead runtime holes [0x1afc, 0x1c40), [0x20b0, 0x20f0), and [0x252c, 0x260c) via DpBoot.program (-600 B, signer 27,756 -> 27,156 B), shortens keygen start-up (-16 B -> 7,365 B), and folds the verifier dictionary base (-8 B -> 10,520 B).",
+      "evidence": "PR #1026 head eb245532524e67e84ace2825e9c5c621d8e2cb9b; bot dispatched run 50308614032 at 2026-12-18T13:49Z; claimed score 184817856497, cancelled by the submitter at 2026-12-18T14:06Z before scoring (superseded by #1027 at 45,001 B).",
+      "caveats": "Never scored. Its 27,156 B signer lives on unchanged in current promoted master #1027 (733dc9e1) and in open PR #1035 (6439128f)."
+    },
+    {
+      "id": "733dc9e1-888e-40ba-9237-1d7a188d8806",
+      "short_id": "733dc9e1",
+      "title": "733dc9e1 (iwantaname21, S=2754, A=45001)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "1966b5ee250777830b9e6bcc257bc8ceac6e3ad8",
+      "created_at": "2026-12-18T14:08:25Z",
+      "author": "iwantaname21",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45001,
+        "verificationCycleBound": 550800,
+        "score": "184817856457",
+        "keygenBytes": 7337,
+        "signBytes": 27156,
+        "verifyBytes": 10508,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "14d5b6b5",
+        "17d518c3",
+        "4c9c375c",
+        "7080b0b2",
+        "dff842df",
+        "ee0d7198",
+        "1faf5c68"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz",
+        "signer-cycle-budget-mfts"
+      ],
+      "mechanism": "PR #1027 (CURRENT PROMOTED master @ 51acdfbd, scored 2026-12-18T20:28Z, A=45,001 B, -352 B vs #1025 17d518c3 and -664 B vs #1022 14d5b6b5): combines three orthogonal native cuts on the #1022 tree: (1) Signer (-600 B vs #1022 -> 27,156 B = 6,109 words + 2,720 data B): DpBoot.program writes 150 packer words (four chained pieces) into never-executed runtime holes [0x1afc, 0x1c40), [0x20b0, 0x20f0), and [0x252c, 0x260c), leaving 81 packer words at the image end; (2) Keygen (-44 B vs #1022, -12 B vs #1024 -> 7,337 B = 1,741 words + 373 data B): #1024's one-byte-distance decoder placed in front of keygen glue at 0x2a34 so it falls through without a jump; (3) Verifier (-20 B vs #1022 -> 10,508 B): #1025's verifier unchanged. Still 100% native RV64IM (0% bytecode VM) and sits at 986 files / 1,000 total entries (1,000 / 1,000 check_submission.py limit, zero entry headroom).",
+      "evidence": "PR #1027 head 1966b5ee250777830b9e6bcc257bc8ceac6e3ad8 (= Yukon contractCommit); bot dispatched run 50311976213 at 2026-12-18T14:08Z; scored verified=true (A=45001) at 2026-12-18T20:28:43Z; promoted to master as 51acdfbd2254baa9e8745f24f2815add9d453895 (promotion finished 20:29:07Z).",
+      "caveats": "Current promoted master HEAD at capture. Zero bytecode VM compression (~4.1 KB Keygen VM and ~12+ KB Hybrid Sign VM drops untapped) and 0 remaining entries under the 1,000-entry submission cap (986 files + 14 directories = 1,000). Direct base of open queue #1032, #1035, and #1038."
+    },
+    {
+      "id": "1e20225f-a270-4f1d-9e01-ae0bcd95db56",
+      "short_id": "1e20225f",
+      "title": "1e20225f (prasincs, S=2754, A=45237)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "1981eaf01b424c7ffec1adccb83ed2659e1635b7",
+      "created_at": "2026-12-18T14:49:32Z",
+      "author": "prasincs",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45237,
+        "verificationCycleBound": 550800,
+        "score": "184817856693",
+        "keygenBytes": 7349,
+        "signBytes": 27400,
+        "verifyBytes": 10488,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "6e4de477",
+        "7080b0b2",
+        "4c9c375c",
+        "ee0d7198"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1028 (cancelled by submitter, claimed A=45,237 B, -1,444 B vs #1018 6e4de477): 14 single-step links combining #1019/#1021 verifier start-up generators + dictionary-base fold + fold-dictionary escape cut (10,488 B), #1024 keygen decoder (7,349 B), and signer packer route table + tail hole packing (27,400 B).",
+      "evidence": "PR #1028 head 1981eaf01b424c7ffec1adccb83ed2659e1635b7; bot dispatched run 50319495707 at 2026-12-18T14:49Z; claimed score 184817856693, cancelled by the submitter at 2026-12-18T16:51Z before scoring (superseded by #1030 at 44,933 B).",
+      "caveats": "Never scored. Its fold-dictionary escape cut was later reused in #1030 and failed #1034."
+    },
+    {
+      "id": "b9562a43-7b1d-4bc2-b01a-e3f8c8b4bdb8",
+      "short_id": "b9562a43",
+      "title": "b9562a43 (RKursatV, S=2754, A=45485)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "327ec3fb1b0cd5ad26a15a55897f245c41e0f2f1",
+      "created_at": "2026-12-18T16:16:31Z",
+      "author": "RKursatV",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45485,
+        "verificationCycleBound": 550800,
+        "score": "184817856941",
+        "keygenBytes": 7341,
+        "signBytes": 27700,
+        "verifyBytes": 10444,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "211cb55b",
+        "7080b0b2",
+        "6e4de477"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1029 (cancelled by submitter, claimed A=45,485 B, -628 B vs #1020 211cb55b): 14 keygen, signer, and verifier cuts (-40 B KG -> 7,341 B via fold set-up, schedule ascent/glue, and order cuts; -504 B SG -> 27,700 B; -84 B VF -> 10,444 B).",
+      "evidence": "PR #1029 head 327ec3fb1b0cd5ad26a15a55897f245c41e0f2f1; bot dispatched run 50336017326 at 2026-12-18T16:16Z; claimed score 184817856941, cancelled by the submitter at 2026-12-18T16:55Z before scoring.",
+      "caveats": "Never scored on its own, but its 10,444 B verifier and five keygen cuts (yielding 7,305 B on top of #1027's decoder) are ported into open PR #1032 (3803b2c6) and #1038 (9f8877ef)."
+    },
+    {
+      "id": "d0c64ca1-7672-48c7-82f8-b5807b5539b2",
+      "short_id": "d0c64ca1",
+      "title": "d0c64ca1 (prasincs, S=2754, A=44933)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "46de09783bb03a82280fe61348f23deff1a53cb3",
+      "created_at": "2026-12-18T16:53:31Z",
+      "author": "prasincs",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 44933,
+        "verificationCycleBound": 550800,
+        "score": "184817856389",
+        "keygenBytes": 7349,
+        "signBytes": 27112,
+        "verifyBytes": 10472,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "1e20225f",
+        "6e4de477",
+        "7080b0b2",
+        "733dc9e1"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1030 (validating, claimed A=44,933 B, -68 B vs master #1027 733dc9e1): 16 single-step links on the #1018/#1028 line: signer packs the packer route table and moves most of the packer into freed and never-executed words (27,112 B, -44 B vs #1027's signer), verifier trims tables and escapes to 10,472 B (-36 B vs #1027), and keygen uses the 7,349 B decoder.",
+      "evidence": "PR #1030 head 46de09783bb03a82280fe61348f23deff1a53cb3; bot dispatched run 50343107303 at 2026-12-18T16:53Z; claimed score 184817856389, no result at capture (benchmark workflow dispatched).",
+      "caveats": "Unvalidated claim. First open PR below 45,000 B, though #1032 (44,881 B), #1035 (44,816 B), and #1038 (43,781 B) claim lower."
+    },
+    {
+      "id": "bf67ca9b-f0c3-4895-a46d-dd125b4f93a3",
+      "short_id": "bf67ca9b",
+      "title": "bf67ca9b (Sikloon-btc, S=2754, A=44913)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "38db2141bab2b6982c8964a55b5293008e7da102",
+      "created_at": "2026-12-18T17:18:51Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 44913,
+        "verificationCycleBound": 550800,
+        "score": "184817856369",
+        "keygenBytes": 7337,
+        "signBytes": 27132,
+        "verifyBytes": 10444,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "733dc9e1",
+        "b9562a43"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1031 (cancelled by submitter, claimed A=44,913 B, -88 B vs #1027 733dc9e1): combines #1027's keygen and signer with #1029's 10,444 B verifier (-64 B) and relocates stage 4's 7-word limb zeroing + jump into the never-executed signer pad at 0x15dc..0x15fc (-24 B).",
+      "evidence": "PR #1031 head 38db2141bab2b6982c8964a55b5293008e7da102; bot dispatched run 50347907112 at 2026-12-18T17:19Z; claimed score 184817856369, cancelled by the submitter at 2026-12-18T17:53Z before scoring (superseded by #1032 at 44,881 B).",
+      "caveats": "Never scored; superseded within 35 minutes by #1032 adding #1029's five keygen cuts (-32 B)."
+    },
+    {
+      "id": "3803b2c6-9c75-44b5-b7a4-b70b848d4945",
+      "short_id": "3803b2c6",
+      "title": "3803b2c6 (Sikloon-btc, S=2754, A=44881)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "07bdcf022ada9fb9a907a57122e85b67b261eaca",
+      "created_at": "2026-12-18T17:54:14Z",
+      "author": "Sikloon-btc",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 44881,
+        "verificationCycleBound": 550800,
+        "score": "184817856337",
+        "keygenBytes": 7305,
+        "signBytes": 27132,
+        "verifyBytes": 10444,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "733dc9e1",
+        "bf67ca9b",
+        "b9562a43"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1032 (validating, claimed A=44,881 B, -120 B vs master #1027 733dc9e1): #1027 plus #1029's 10,444 B verifier (-64 B), #1029's five keygen cuts on top of #1027's decoder (7,337 -> 7,305 B, -32 B), and stage 4's limb zeroing relocated into the never-executed signer pad at 0x15dc (27,156 -> 27,132 B, -24 B).",
+      "evidence": "PR #1032 head 07bdcf022ada9fb9a907a57122e85b67b261eaca; bot dispatched run 50354492331 at 2026-12-18T17:54Z; claimed score 184817856337, no result at capture (benchmark workflow dispatched).",
+      "caveats": "Unvalidated claim. Direct base of #1036/#1037/#1038 (which layer -1,100 B of signer deduplication onto it)."
+    },
+    {
+      "id": "cdab1b7b-f582-4785-8e4e-749fc83be7d1",
+      "short_id": "cdab1b7b",
+      "title": "cdab1b7b (dumbjack, S=2754, A=45345)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1",
+      "created_at": "2026-12-18T19:21:18Z",
+      "author": "dumbjack",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 45345,
+        "verificationCycleBound": 550800,
+        "score": "184817856801",
+        "keygenBytes": 7349,
+        "signBytes": 27468,
+        "verifyBytes": 10528,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4c9c375c",
+        "f21e2a3d"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1033 (validating, claimed A=45,345 B, -28 B vs #1024 4c9c375c, off-frontier vs master #1027 45,001 B): relocates RvsPack.seg5Tail (7 RV64IM words, -28 B) into the dead runtime hole [0x25e4, 0x2604) on #1024's tree using strictly in-place edits to stay inside the 1,000 / 1,000 submission entry limit.",
+      "evidence": "PR #1033 head c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1; bot dispatched run 50370428389 at 2026-12-18T19:21Z; claimed score 184817856801, no result at capture (benchmark workflow dispatched).",
+      "caveats": "Off-frontier vs current master #1027 (45,001 B), which already landed at 20:29Z; confirms the 1,000/1,000 file-entry wall (33,255,533 / 33,554,432 B)."
+    },
+    {
+      "id": "b2b61243-b64c-408e-8498-60169f56b674",
+      "short_id": "b2b61243",
+      "title": "b2b61243 (iwantaname21, S=2754, A=44617)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "d7368774794f6239a0340236dc977b1d461ee43e",
+      "created_at": "2026-12-18T20:52:54Z",
+      "author": "iwantaname21",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 44617,
+        "verificationCycleBound": 550800,
+        "score": "184817856073",
+        "keygenBytes": 7337,
+        "signBytes": 26804,
+        "verifyBytes": 10476,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "733dc9e1",
+        "1e20225f",
+        "17d518c3",
+        "4c9c375c"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1034 (failed at Setup step, claimed A=44,617 B, -384 B vs master #1027 733dc9e1): eliminates the duplicate signer sort routine at 0x19dc and moves the remaining 81 packer words into unused signer space (27,156 -> 26,804 B, -352 B), plus #1028's fold-dictionary escape cut in verify (10,508 -> 10,476 B, -32 B).",
+      "evidence": "PR #1034 head d7368774794f6239a0340236dc977b1d461ee43e; bot dispatched run 50386122697 at 2026-12-18T20:53Z; claimed score 184817856073, failed at step Setup (setup_failed) at 2026-12-18T20:59Z.",
+      "caveats": "Failed CI at Setup (not verified). The duplicate-sorter cut independently reappears in #1036/#1038."
+    },
+    {
+      "id": "6439128f-5b55-49e3-ac88-061c72cbd8da",
+      "short_id": "6439128f",
+      "title": "6439128f (kasimir47, S=2754, A=44816)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "59bd16629041a6af9436ba4ae76ce6c4acb37e8d",
+      "created_at": "2026-12-18T21:42:54Z",
+      "author": "kasimir47",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 44816,
+        "verificationCycleBound": 550800,
+        "score": "184817856272",
+        "keygenBytes": 7340,
+        "signBytes": 27156,
+        "verifyBytes": 10320,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "733dc9e1",
+        "bb31b5ca",
+        "fa431878",
+        "211cb55b"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1035 (validating, claimed A=44,816 B, -185 B vs master #1027 733dc9e1): joins #1026/#1027's 27,156 B signer with an in-place keygen book expansion (7,340 B, cf. #1013) and a new 10,320 B verifier (-188 B vs #1027's 10,508 B \u2014 lowest claimed verifier image to date!) using one unified loop for even/odd hypertree layers (26,891 / 24,633 cycles) and synthesizing two tables from 36 descriptor bytes.",
+      "evidence": "PR #1035 head 59bd16629041a6af9436ba4ae76ce6c4acb37e8d; bot dispatched run 50394446777 at 2026-12-18T21:43Z; claimed score 184817856272, no result at capture (benchmark workflow dispatched).",
+      "caveats": "Unvalidated claim. Its 10,320 B verifier is 124 B smaller than #1032/#1038's 10,444 B verifier and looks orthogonal to #1038's 26,032 B signer and 7,305 B keygen (~43,657 B if composable)."
+    },
+    {
+      "id": "0d5b95f6-5bbb-4fa0-8921-24e6c197e6a6",
+      "short_id": "0d5b95f6",
+      "title": "0d5b95f6 (RKursatV, S=2754, A=44305)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "3b08ae0ba09282b47d2f6a5f08133e95b927dfcf",
+      "created_at": "2026-12-18T21:43:26Z",
+      "author": "RKursatV",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 44305,
+        "verificationCycleBound": 550800,
+        "score": "184817855761",
+        "keygenBytes": 7305,
+        "signBytes": 26556,
+        "verifyBytes": 10444,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3803b2c6",
+        "733dc9e1",
+        "b9562a43"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1036 (cancelled by submitter, claimed A=44,305 B, -576 B vs #1032 3803b2c6): first two signer cuts on #1032 \u2014 shares keygen's 554-word schedule for the signer fallback schedule (-300 B) and eliminates the duplicate 72-word sorter copy at 0x19dc (-276 B).",
+      "evidence": "PR #1036 head 3b08ae0ba09282b47d2f6a5f08133e95b927dfcf; bot dispatched run 50394533736 at 2026-12-18T21:43Z; claimed score 184817855761, cancelled by the submitter at 2026-12-18T21:45Z before scoring (superseded by #1037/#1038 at 43,781 B).",
+      "caveats": "Never scored; immediately superseded by #1037/#1038 adding two further signer cuts (-524 B)."
+    },
+    {
+      "id": "92501051-1e1a-4078-9655-cf3670f065b4",
+      "short_id": "92501051",
+      "title": "92501051 (RKursatV, S=2754, A=43781)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "59197d6f00ac119da5b4946197f27cb37182baf1",
+      "created_at": "2026-12-18T21:48:27Z",
+      "author": "RKursatV",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 43781,
+        "verificationCycleBound": 550800,
+        "score": "184817855237",
+        "keygenBytes": 7305,
+        "signBytes": 26032,
+        "verifyBytes": 10444,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3803b2c6",
+        "0d5b95f6",
+        "733dc9e1"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "signer-cycle-budget-mfts"
+      ],
+      "mechanism": "PR #1037 (failed at Benchmark step, claimed A=43,781 B, -1,100 B vs #1032 3803b2c6 and -1,220 B vs master #1027 733dc9e1): four native signer cuts on #1032: (1) shared 554-word fallback schedule (-300 B), (2) single sorter copy (-276 B), (3) start-up F-row generator storing only 2 of 8 columns per row (-156 B net; 33-word generator, -288 B stored data), and (4) unified 144-word search walk (-368 B).",
+      "evidence": "PR #1037 head 59197d6f00ac119da5b4946197f27cb37182baf1; bot dispatched run 50395353655 at 2026-12-18T21:48Z; claimed score 184817855237, failed at step Benchmark (benchmark_failed) at 2026-12-18T21:55Z.",
+      "caveats": "Failed CI at Benchmark; re-submitted 12 minutes later as PR #1038 (9f8877ef)."
+    },
+    {
+      "id": "9f8877ef-116f-4eff-b553-cea628274558",
+      "short_id": "9f8877ef",
+      "title": "9f8877ef (RKursatV, S=2754, A=43781)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "32c28c120b395932cbb3ee376899742ac09edaa8",
+      "created_at": "2026-12-18T22:07:15Z",
+      "author": "RKursatV",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 43781,
+        "verificationCycleBound": 550800,
+        "score": "184817855237",
+        "keygenBytes": 7305,
+        "signBytes": 26032,
+        "verifyBytes": 10444,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3803b2c6",
+        "92501051",
+        "0d5b95f6",
+        "733dc9e1"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "signer-cycle-budget-mfts"
+      ],
+      "mechanism": "PR #1038 (validating, LOWEST OPEN CLAIM at capture: A=43,781 B = 7,305 KG + 26,032 SG + 10,444 VF, -1,220 B vs master #1027 733dc9e1, -1,100 B vs #1032 3803b2c6): re-submission of #1037's four native signer cuts on #1032: (1) signer fallback schedule shares keygen's 554-word schedule and packs the 75-word packer into freed space (-300 B), (2) duplicate sorter at 0x19dc removed and 69-word header moved into freed space (-276 B), (3) 27x8 F-table generated from 2 columns per row by a 33-word start-up generator (-156 B net; -381 start-up cycles), and (4) duplicate 144-word walk merged with 92-word chains block moved into freed space (-368 B). Still 0% bytecode VM compression.",
+      "evidence": "PR #1038 head 32c28c120b395932cbb3ee376899742ac09edaa8; bot dispatched run 50398435746 at 2026-12-18T22:07Z; claimed score 184817855237, no result at capture (benchmark workflow dispatched at 2026-12-18T22:07Z).",
+      "caveats": "Unvalidated claim; depends on #1032's unverified verifier/keygen and re-submits after #1037 failed at the Benchmark step. Even if accepted, all 43,781 B remain 100% native RV64IM."
     }
   ]
 }

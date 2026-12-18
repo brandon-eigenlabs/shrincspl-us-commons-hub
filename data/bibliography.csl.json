@@ -108,7 +108,7 @@
     "title": "W-OTS+ - Shorter Signatures for Hash-Based Signature Schemes",
     "author": [
       {
-        "literal": "Andreas H\u00fclsing"
+        "literal": "Andreas Hülsing"
       }
     ],
     "issued": {
@@ -150,7 +150,7 @@
         "literal": "Daira Hopwood"
       },
       {
-        "literal": "Andreas H\u00fclsing"
+        "literal": "Andreas Hülsing"
       },
       {
         "literal": "Tanja Lange"
@@ -210,10 +210,10 @@
         "literal": "Daniel J. Bernstein"
       },
       {
-        "literal": "Andreas H\u00fclsing"
+        "literal": "Andreas Hülsing"
       },
       {
-        "literal": "Stefan K\u00f6lbl"
+        "literal": "Stefan Kölbl"
       },
       {
         "literal": "Ruben Niederhagen"
@@ -270,7 +270,7 @@
         "literal": "Gustavo Zambonin"
       },
       {
-        "literal": "Ricardo Cust\u00f3dio"
+        "literal": "Ricardo Custódio"
       },
       {
         "literal": "Lucia Moura"
@@ -319,7 +319,7 @@
     "title": "Recovering the Tight Security Proof of SPHINCS+",
     "author": [
       {
-        "literal": "Andreas H\u00fclsing"
+        "literal": "Andreas Hülsing"
       },
       {
         "literal": "Mikhail Kudinov"
@@ -340,7 +340,7 @@
     "title": "SPHINCS+C: Compressing SPHINCS+ With (Almost) No Cost",
     "author": [
       {
-        "literal": "Andreas H\u00fclsing"
+        "literal": "Andreas Hülsing"
       },
       {
         "literal": "Mikhail Kudinov"
@@ -367,7 +367,7 @@
     "title": "A Note on SPHINCS+ Parameter Sets",
     "author": [
       {
-        "literal": "Stefan K\u00f6lbl"
+        "literal": "Stefan Kölbl"
       },
       {
         "literal": "Jade Philipoom"
@@ -626,7 +626,7 @@
         "literal": "Larissa Gremelmaier Rosa"
       },
       {
-        "literal": "Ricardo Cust\u00f3dio"
+        "literal": "Ricardo Custódio"
       },
       {
         "literal": "Daniel Panario"
@@ -660,6 +660,30 @@
     },
     "container-title": "GitHub repository (software specification and prototype)",
     "URL": "https://github.com/bramcohen/layered-ring-hash-signatures"
+  },
+  {
+    "id": "cohen2026ringgolf",
+    "type": "software",
+    "title": "SHRINCS+ Layered-Ring Few-Time-Signature Certification (shrincsplus-ring-golf)",
+    "author": [
+      {
+        "literal": "Bram Cohen"
+      },
+      {
+        "literal": "Amine Khaldi (ordered-cell Lean 4 modules)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "GitHub repository (Lean 4 v4.33.1 formalization)",
+    "URL": "https://github.com/bramcohen/shrincsplus-ring-golf"
   },
   {
     "id": "larmore1990package",
@@ -1016,7 +1040,7 @@
     "title": "Division by Invariant Integers Using Multiplication",
     "author": [
       {
-        "literal": "Torbj\u00f6rn Granlund"
+        "literal": "Torbjörn Granlund"
       },
       {
         "literal": "Peter L. Montgomery"

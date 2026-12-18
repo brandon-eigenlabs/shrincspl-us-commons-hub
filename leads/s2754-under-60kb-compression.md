@@ -1,18 +1,18 @@
 ---
 id: s2754-under-60kb-compression
-title: "Sub-50 KB Native S = 2,754 B Frontier (59,124 B Master #993 -> 55,001 B #1000 -> <50 KB)"
+title: "Sub-45 KB Native S = 2,754 B Frontier (59,124 B #993 -> 45,001 B Master #1027 -> 43,781 B Claimed #1038)"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, lekatsas1999samc, demoura2021lean4]
-submissions: [d06f160d, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d, ee0d7198, 1faf5c68, dff842df, 036d2e8c, 7080b0b2, 14d5b6b5, fa431878]
+submissions: [d06f160d, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d, ee0d7198, 1faf5c68, dff842df, 036d2e8c, 7080b0b2, 14d5b6b5, fa431878, f21e2a3d, 4c9c375c, 17d518c3, 733dc9e1, d0c64ca1, 3803b2c6, 6439128f, 9f8877ef]
 relations:
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
 ---
 
-# Sub-50 KB Native S = 2,754 B Frontier (59,124 B Master #993 -> 55,001 B #1000 -> <50 KB)
+# Sub-45 KB Native S = 2,754 B Frontier (59,124 B #993 -> 45,001 B Master #1027 -> 43,781 B Claimed #1038)
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 
@@ -20,21 +20,27 @@ relations:
 
 ## Hypothesis
 
-Our #979 (159,068 B) seeded the <60 KB native descent realized in #993 (59,124 B) and validating #1000 (55,001 B). Remaining native cuts (remaining 47 Sign + 21 packer nop holes, Verify suffix/digit sharing, and algorithmic RankCwGen without storing 4,048 B Verify tables) target < 50,000 B prior to full RvVm deployment.
+Our `#979` (`159,068 B`) seeded the native descent through `#993` (`59,124 B`), `#1016` (`47,089 B`), our promoted `#1022` (`45,665 B`), and current promoted `master` `#1027` (`45,001 B`). Native code-deduplication, dead-word hole packing, in-place keygen decoding, and unified verifier loops continue pushing native `A` toward `~43.5 KB` prior to full bytecode-VM deployment.
 
 ## Test Protocol & Proof Obligation
 
-- **Test:** Compose #998/#1000 7,381 B KG + #993/#1000 Sign/Verify improvements with algorithmic rank-table gen (#996 RankCwGen), check C <= 550,800 and clean comparator.
-- **Obligation:** Maintain C <= 550,800 verify cycles, debug.skipKernelTC false, and comparator PASS.
+- **Test:** Compose orthogonal native cuts (`#1038` `26,032 B` deduplicated signer + `#1032` `7,305 B` keygen + `#1035` `10,320 B` unified-loop verifier -> `~43,657 B` candidate) using strictly in-place edits or module merges to stay within the `1,000`-entry submission cap, checking `C <= 550,800` and clean standalone comparator replay.
+- **Obligation:** Maintain `C <= 550,800` verify cycles, `<= 1,000` entries and `<= 32 MiB` under `verifier/check_submission.py`, `debug.skipKernelTC false`, and comparator PASS.
 
 ## Stop Criteria
 
-Retire once RvVm VM compression pushes S = 2,754 B cleanly below 40,000 B.
+Retire once RvVm / bytecode-VM compression pushes `S = 2,754 B` cleanly below `40,000 B`.
 
 ## Edition 006 Update
 
-Edition 006 update: the < 60 KB target is met on master (#998 55,713 B, #1000 55,001 B, #1002 52,486 B, #1006 51,428 B) and the < 50 KB target is claimed by open #1008 (47,925 B) and #1009 (48,794 B), both built on #1006 and pending CI. #996 RankCwGen is ported to Sign and Verify (#1002, #1008). Verify cycles are now the binding constraint; #1010's claimed Vdp.quadCode cut (~23k cycles) would relieve it but failed CI.
+Edition 006 update: the `< 60 KB` target is met on `master` (`#998` `55,713 B`, `#1000` `55,001 B`, `#1002` `52,486 B`, `#1006` `51,428 B`) and `< 50 KB` is claimed by open `#1008` (`47,925 B`) and `#1009` (`48,794 B`).
 
 ## Edition 007 Update
 
-Edition 007 update: the < 50 KB target is met on master (#1008 47,925 B, #1014 47,917 B, #1016 47,089 B), and open claims reach 45,665 B (#1022, ours). Remaining native leads, from emulator coverage of the #1008 images (later layouts not re-measured): (1) about 140 never-executed signer words remain after #1022 (an 83-word block at 0x1afc, 17 words at 0x20b0 and smaller holes); packer helpers (~64 words) could move into them like the rank loop did (~-250 B estimated). (2) The keygen top-tree batch fallback (Select.code 200 words + a 560-word tail, about 2.9 KB) and its signer copy (about 2.8 KB) are taken only on lazy-search exhaustion or twins (0 of 3,000 emulated keygens) but are required by the current search spec: aborting there costs ~2^-107, above the 2^-128 completeness budget. Removing them needs a lazy-only/index-based tree-3 search spec plus a new failure bound of about 2^-128 (large proof job). (3) Up to ~36 likely-dead Verify words (low confidence; needs a relink). (4) #1013's in-place keygen book (-41 B vs the 7,381 B keygen) is not yet ported to the #1008 line. The 1,000-file harness limit (999 used) forces new proofs into existing modules.
+Edition 007 update: `< 50 KB` is met on `master` (`#1008` `47,925 B`, `#1014` `47,917 B`, `#1016` `47,089 B`), and open claims reach `45,665 B` (`#1022`, ours).
+
+## Edition 008 Update
+
+Edition 008 update: eight promotions took `master` from `#1016` (`47,089 B`) through `#1018` (`46,681 B`), `#1020` (`46,113 B`), `#1021` (`46,021 B`), our promoted `#1022` (`45,665 B`), `#1023` (`45,405 B`), `#1024` (`45,373 B`), and `#1025` (`45,353 B`) to current `master` **`#1027`** (`733dc9e1`, `51acdfbd`, **`45,001 B`** = `7,337 KG + 27,156 SG + 10,508 VF`). Open claims now break `44 KB`: **`#1038`** (`9f8877ef`, `@RKursatV`, **`43,781 B`** = `7,305 KG + 26,032 SG + 10,444 VF`, re-submitting `#1037` after Benchmark failure) deduplicates the fallback schedule (`-300 B`), sorter (`-276 B`), and search walk (`-368 B`) and generates `F` rows (`-156 B`), while **`#1035`** (`6439128f`, `@kasimir47`, `44,816 B`) introduces a **`10,320 B` unified-loop verifier** (`-188 B` vs `#1027`). Two structural constraints now bind native work:
+1. **`986 / 1,000` Submission File-Entry Wall:** `origin/master` `#1027` (`51acdfbd`) holds **`986` files + `14` directories = `1,000 / 1,000` entries** in `verifier/check_submission.py` (`0` headroom — every new proof must be added in-place or by consolidating existing modules).
+2. **Diminishing Native Returns vs Bytecode VM:** Even composing `#1038` + `#1035` only reaches `~43.6 KB`, whereas bytecode-VM compression on `7,337 B` KG and `27,156 B` SG offers `~16+ KB` in a single architectural leap ([`s2754-under-30kb-rvvm-compression`](s2754-under-30kb-rvvm-compression.md)).

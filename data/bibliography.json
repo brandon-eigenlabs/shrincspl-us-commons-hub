@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-15T21:14:00Z",
+  "as_of": "2026-12-18T22:35:39Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured bibliographic metadata and original concept mappings are dedicated under CC0-1.0. Cited papers, specifications, and third-party software repositories remain under their respective authors' terms.",
   "domains": [
@@ -171,7 +171,7 @@
       "id": "huelsing2013wotsplus",
       "title": "W-OTS+ - Shorter Signatures for Hash-Based Signature Schemes",
       "authors": [
-        "Andreas H\u00fclsing"
+        "Andreas Hülsing"
       ],
       "year": 2013,
       "venue": "Progress in Cryptology - AFRICACRYPT 2013, LNCS vol. 7979, pp. 173-188",
@@ -228,7 +228,7 @@
       "authors": [
         "Daniel J. Bernstein",
         "Daira Hopwood",
-        "Andreas H\u00fclsing",
+        "Andreas Hülsing",
         "Tanja Lange",
         "Ruben Niederhagen",
         "Louiza Papachristodoulou",
@@ -293,8 +293,8 @@
       "title": "The SPHINCS+ Signature Framework",
       "authors": [
         "Daniel J. Bernstein",
-        "Andreas H\u00fclsing",
-        "Stefan K\u00f6lbl",
+        "Andreas Hülsing",
+        "Stefan Kölbl",
         "Ruben Niederhagen",
         "Joost Rijneveld",
         "Peter Schwabe"
@@ -359,7 +359,7 @@
       "authors": [
         "Lucas Pandolfo Perin",
         "Gustavo Zambonin",
-        "Ricardo Cust\u00f3dio",
+        "Ricardo Custódio",
         "Lucia Moura",
         "Daniel Panario"
       ],
@@ -420,7 +420,7 @@
       "id": "huelsing2022recovering",
       "title": "Recovering the Tight Security Proof of SPHINCS+",
       "authors": [
-        "Andreas H\u00fclsing",
+        "Andreas Hülsing",
         "Mikhail Kudinov"
       ],
       "year": 2022,
@@ -449,7 +449,7 @@
       "id": "huelsing2022sphincsplusc",
       "title": "SPHINCS+C: Compressing SPHINCS+ With (Almost) No Cost",
       "authors": [
-        "Andreas H\u00fclsing",
+        "Andreas Hülsing",
         "Mikhail Kudinov",
         "Eyal Ronen",
         "Eylon Yogev"
@@ -481,7 +481,7 @@
       "id": "koelbl2022note",
       "title": "A Note on SPHINCS+ Parameter Sets",
       "authors": [
-        "Stefan K\u00f6lbl",
+        "Stefan Kölbl",
         "Jade Philipoom"
       ],
       "year": 2022,
@@ -811,7 +811,7 @@
       "authors": [
         "Gustavo Zambonin",
         "Larissa Gremelmaier Rosa",
-        "Ricardo Cust\u00f3dio",
+        "Ricardo Custódio",
         "Daniel Panario"
       ],
       "year": 2026,
@@ -862,9 +862,52 @@
         "unsenttab60-moment-hulls",
         "bind2codec-bit-layout"
       ],
-      "relevance": "Proposed a layered-ring few-time signature exploring 3,429 B standard and 2,561 B high-work parameterizations. Evaluated as non-competitive for shrincspl-us: the 2,561 B point requires ~8x signing cost exceeding BUDGET_SIGN = 3,744,996 at lambda = 16 and lacks a mechanized tight security proof.",
-      "limitations": "Contract constraints (S=2,754/2,755, C<=200*S, <2^36 signing cycles, 4B/word RV64IM, statelessness) determine applicability; status is `refuted-negative`.",
-      "verified_at": "2026-12-15"
+      "relevance": "Proposed a layered-ring few-time signature exploring 3,429 B standard and 2,561 B high-work parameterizations. This standalone 2,561 B prototype was evaluated as non-competitive for shrincspl-us (~8x signing work exceeding BUDGET_SIGN = 3,744,996 at lambda = 16 and no mechanized tight proof), but its layered-ring FTS lineage is now actively formalized for shrincspl-us at S = 2,754 B and S = 2,753 B in cohen2026ringgolf (https://github.com/bramcohen/shrincsplus-ring-golf).",
+      "limitations": "Earlier standalone prototype remains `refuted-negative`; see `cohen2026ringgolf` (bramcohen/shrincsplus-ring-golf) for the active Lean 4 formalization targeting shrincspl-us directly.",
+      "verified_at": "2026-12-18"
+    },
+    {
+      "id": "cohen2026ringgolf",
+      "title": "SHRINCS+ Layered-Ring Few-Time-Signature Certification (shrincsplus-ring-golf)",
+      "authors": [
+        "Bram Cohen",
+        "Amine Khaldi (38 ordered-cell Lean 4 modules)"
+      ],
+      "year": 2026,
+      "venue": "GitHub repository (active Lean 4 v4.33.1 formalization targeting eigenlabs/shrincspl-us/full)",
+      "domain": "A",
+      "identifiers": {
+        "url": "https://github.com/bramcohen/shrincsplus-ring-golf",
+        "commit": "79c52b08c77b06c345662dd146a41b256e7d1918"
+      },
+      "locators": [
+        {
+          "location": "docs/Leader2754.md",
+          "claim": "Uniform12 layered-ring FTS (2,049-wide, K=4,379, T=98,791, 92-bit salt) with final caps (11,13,20;21), HT sums (436,396,436,396), 2,258 verify calls, root moduli 120,72,90 (+0.007209 bits, +1,208 calls, +4,608 B) or 126,72,86 (+0.012011 bits, +1,167 calls, +14,784 B) targeting S=2,753 B (unvalidated)."
+        },
+        {
+          "location": "docs/Uniform2753Frozen.md",
+          "claim": "Frozen 12-block Uniform12 (11,13,22;22) with HT sums (436,396,434,397), 120-bit single-call HT0/HT3 and 119-bit double-call HT1/HT2 leaves, machine-checked 4-layout wire/carry/reader round-trips, and HT3 emptyBound <= 2^-132 (717/1,024 units of 2^-142)."
+        },
+        {
+          "location": "docs/CHAIN_PLAN.md",
+          "claim": "Conditional mathematical forecast of 581.362853 uG remaining (5,656.48 / 6,237.84 uG covered); 4 open proof classes plus missing residue correction, matching proof, cycle accounting, and RV64IM images."
+        },
+        {
+          "location": "docs/BLOCK_STATE.md",
+          "claim": "Reusable negative proof-compression result: bounding the b=6 thinning rate rate_b(k,e,l,s,h) by constants fails by 27-34 orders of magnitude (5.8e27 to 4.1e34); symbolic compression (block_le/row_le) must bound rate_b directly."
+        }
+      ],
+      "transfer_status": "active-lead",
+      "concepts": [
+        "s2755-saturation-bounds",
+        "bgs-cc-guarded-dag",
+        "unsenttab60-moment-hulls",
+        "bind2codec-bit-layout"
+      ],
+      "relevance": "First public candidate new FTS scheme family (Uniform12 12-block layered-ring FTS paired with #974-style three-tier folding and odd matching moduli) targeting S = 2,753 B inside C <= 550,600 and N_verify <= 2,258 — directly complementing the #974-family S = 2,753 B NO-GO. Authored by Bram Cohen with 38 ordered-cell modules by Amine Khaldi and acknowledging suredesigntshirts; MIT licence (with Apache-2.0 vendored shrincs.golf commit 1803805f).",
+      "limitations": "Not yet a validated submission: 581.362853 uG conditional forecast remaining, missing residue/matching/cycle proofs and RV64IM images, 4 open proof classes, and currently 10,122 hand-written Lean modules (32.2 MiB) + 2,081 excluded generated table modules (505.7 MiB; only 9/55 standalone roots) far above shrincs.golf's <= 1,000 entries / <= 32 MiB / 24 GiB CI caps until symbolic Lean definitions replace tables.",
+      "verified_at": "2026-12-18"
     },
     {
       "id": "larmore1990package",
@@ -1319,7 +1362,7 @@
       "id": "granlund1994division",
       "title": "Division by Invariant Integers Using Multiplication",
       "authors": [
-        "Torbj\u00f6rn Granlund",
+        "Torbjörn Granlund",
         "Peter L. Montgomery"
       ],
       "year": 1994,
