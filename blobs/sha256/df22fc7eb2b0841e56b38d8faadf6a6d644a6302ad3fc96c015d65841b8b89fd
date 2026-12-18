@@ -1,0 +1,34 @@
+---
+id: 211cb55b
+title: "211cb55b (iwantaname21, S=2754, A=46113)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [211cb55b-942c-4000-9028-3f3ee480e1ff]
+relations:
+  - { rel: extends, target: submissions/036d2e8c.md }
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: extends, target: submissions/1faf5c68.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 211cb55b (iwantaname21, S=2754, A=46113)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `211cb55b-942c-4000-9028-3f3ee480e1ff`
+- **Author:** `iwantaname21` · **Created:** `2026-12-18T08:05:18Z`
+- **Official Status:** `validating` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6`
+- **Metrics:** `S = 2754 B`, `A = 46113 B`, `C = 550800`, `score = 184817857569` (`claimed_or_local`) (`KG = 7381 B`, `VF = 10528 B`, `SG = 28204 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['036d2e8c', '6e4de477', '1faf5c68']`
+
+## Mechanism & Technical Delta
+
+PR #1020 (validating, claimed A=46,113 B, -976 B vs master #1016): a merge with no new instruction or data bytes: #1019's verifier (10,528 B) and #1018's signer (28,204 B, #1017's dead-word placement on #1016), on #1016's keygen; #1018's verifier dictionary fold is dropped because #1019 replaces that routine.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1020 head bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6; bot dispatched run 50253568536 at 2026-12-18T08:05Z; claimed score 184817857569, no result at capture.
+- **Caveats:** Unvalidated; depends on the never-scored #1019 verifier. #1021 and #1022 claim lower.

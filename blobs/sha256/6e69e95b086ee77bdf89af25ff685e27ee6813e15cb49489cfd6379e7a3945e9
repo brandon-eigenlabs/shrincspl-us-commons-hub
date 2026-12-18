@@ -1,0 +1,39 @@
+---
+id: 1faf5c68
+title: "1faf5c68 (ty-perbole, S=2754, A=47089)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1faf5c68-accc-48f9-9b07-e5aa50f6bd84]
+relations:
+  - { rel: extends, target: submissions/6a59bab0.md }
+  - { rel: extends, target: submissions/1b72903d.md }
+  - { rel: extends, target: submissions/d31e404c.md }
+  - { rel: extends, target: submissions/23a1a9b5.md }
+  - { rel: extends, target: submissions/07411cb7.md }
+  - { rel: extends, target: submissions/61aa268a.md }
+  - { rel: extends, target: submissions/d3e68eb1.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 1faf5c68 (ty-perbole, S=2754, A=47089)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `1faf5c68-accc-48f9-9b07-e5aa50f6bd84`
+- **Author:** `ty-perbole` · **Created:** `2026-12-18T02:22:04Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `06d8c1a2f7b7b5f6924f00f038adaeaea2c79527`
+- **Metrics:** `S = 2754 B`, `A = 47089 B`, `C = 550800`, `score = 184817858545` (`official`) (`KG = 7381 B`, `VF = 11104 B`, `SG = 28604 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['6a59bab0', '1b72903d', 'd31e404c', '23a1a9b5', '07411cb7', '61aa268a', 'd3e68eb1']`
+
+## Mechanism & Technical Delta
+
+PR #1016 (CURRENT PROMOTED master @ 0ae5c0e9, A=47,089 B, -836 B vs #1008 6a59bab0): signer only. Laz1mov's 69-word signing header from #1007 (rank-run descriptors iterated by the 12-word scanRankCode) replaces the 278-word header; the scanner sits in the 12 unused words at 0x5114 with four calls redirected, the embedded start-up still begins at 0x5144, and the 423-word packer moves to 0x6e30 (signer 6,760 -> 6,551 code words + 2,400 B). Keygen and verifier are #1008's (verify bound 549,121, slack 1,679).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1016 head 06d8c1a2f7b7b5f6924f00f038adaeaea2c79527 (= Yukon contractCommit); bot dispatched run 50208811696 at 2026-12-18T02:22Z; scored verified=true (A=47089) at 2026-12-18T07:16:33Z; promoted to master as 0ae5c0e99942c2663a657f85c05afe577662c04d (promotion finished 07:29:34Z).
+- **Caveats:** Current promoted master HEAD at capture. Base of all open entries #1018-#1022.

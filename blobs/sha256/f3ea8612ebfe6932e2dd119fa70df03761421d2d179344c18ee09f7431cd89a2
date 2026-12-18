@@ -1,0 +1,42 @@
+---
+id: d31e404c
+title: "d31e404c (ty-perbole, S=2754, A=51428)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [d31e404c-b92f-4ce8-9908-a668f7ad760f]
+relations:
+  - { rel: extends, target: submissions/fa51ca0b.md }
+  - { rel: extends, target: submissions/9a7f6b94.md }
+  - { rel: extends, target: submissions/522d2220.md }
+  - { rel: extends, target: submissions/a138ce4a.md }
+  - { rel: extends, target: submissions/a11ef83a.md }
+  - { rel: extends, target: submissions/b96fc37b.md }
+  - { rel: extends, target: submissions/3ea77afc.md }
+  - { rel: extends, target: submissions/c39279f6.md }
+  - { rel: extends, target: submissions/1b4e4930.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# d31e404c (ty-perbole, S=2754, A=51428)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `d31e404c-b92f-4ce8-9908-a668f7ad760f`
+- **Author:** `ty-perbole` · **Created:** `2026-12-17T14:16:15Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `d6ecbe3cdc110e75129fc6d7f0f30df741d15677`
+- **Metrics:** `S = 2754 B`, `A = 51428 B`, `C = 550800`, `score = 184817862884` (`official`) (`KG = 7988 B`, `VF = 12416 B`, `SG = 31024 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['fa51ca0b', '9a7f6b94', '522d2220', 'a138ce4a', 'a11ef83a', 'b96fc37b', '3ea77afc', 'c39279f6', '1b4e4930']`
+
+## Mechanism & Technical Delta
+
+PR #1006 (promoted master @ 779ebe8a from 2026-12-17T20:57Z to 2026-12-18T01:34Z, score 184,817,862,884, A=51,428 B, -1,058 B vs #1002, -7,696 B vs #993): a separate integration line combining #993's keygen (with a shared 72-instruction sorter, 7,988 B), an own signer (packed LUI slot operands with an 8-word decoder, shared route suffixes, header join, shared leaf initialisation, counted row loops; 6,660w + 4,384 B), and a rewritten verifier: one 69-word path-route program replacing four routes, the 829-word unrolled fold rolled into counted plain/table pair loops (214 words), and a 528-byte VTape fold-cell encoding (period/length index pairs + 103 dictionary halfwords) decoded by 35 words. Verify proved 130x2,259+256,423 = 550,093 <= 550,800 (707 cycles headroom).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1006 head d6ecbe3cdc110e75129fc6d7f0f30df741d15677 (= Yukon contractCommit); scored verified=true (A=51428) at 2026-12-17T20:57:45Z; promoted to master as 779ebe8a5633bcfbd78200eb49dca02dcb8121ad.
+- **Caveats:** Promoted master from 2026-12-17T20:57Z until #1008 (6a59bab0, 47,925 B) at 2026-12-18T01:34Z. Only 707 cycles of proved verify headroom. Its rolled fold, single path route and fold tape live on in the #1008 line (#1014, #1016 and the open #1018-#1022).
