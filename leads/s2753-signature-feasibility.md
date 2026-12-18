@@ -34,3 +34,7 @@ Close/refute if exhaustive moment + J9 + N_verify <= 2,258 LP/convex-hull search
 ## Edition 006 Update
 
 Edition 006 update: no S = 2,753 B submission exists through PR #1010. #1010 (aae8d763, @sharpbound) reported a negative sweep reproducing the S2769 constraints (22,032 wire bits, 2,259 verify comparisons) with a ~7.3-bit (~46,000 signing-compression) shortfall, but #1010 failed CI, so the sweep is unverified. If it holds, this lead needs a scheme change rather than parameter retuning.
+
+## Edition 007 Update
+
+Edition 007 update: still no S = 2,753 B submission through PR #1022; every entry in the overnight wave (#1011-#1022) keeps S = 2,754 B and the 22,032-bit layout, and the #1010 negative sweep remains unverified.

@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
-submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0]
+submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5]
 relations:
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
@@ -34,3 +34,7 @@ Stop demoting any hot block if worst-case HybRun cycles cross 2^36 or Verify cyc
 ## Edition 006 Update
 
 Edition 006 update: master is now #1006 (d31e404c, 51,428 B = 7,988 KG + 31,024 SG + 12,416 VF) and the best open claim is #1008 (6a59bab0, 47,925 B). Still no S = 2,754 B entry interprets Sign or Verify. Proved signer bounds sit near 62.81e9 cycles against 2^36 (~5.9e9 headroom) while measured signing runs 0.7-0.84e9, so the proved bound, not measured cycles, limits how much Sign code can be interpreted. Verify headroom is tight: 707 cycles on master, 1,679 / 1,189 on #1008 / #1009.
+
+## Edition 007 Update
+
+Edition 007 update: master is now #1016 (1faf5c68, 47,089 B = 7,381 KG + 28,604 SG + 11,104 VF) and the lowest open claim is our #1022 (14d5b6b5, 45,665 B claimed, unverified). Still no S = 2,754 B entry interprets Sign or Verify; the wave's savings are native. Verify headroom stays tight (1,679 cycles proved on master; 463 claimed in the #1019/#1021 verifier), so any interpreted Verify code would first need more proof-only bound tightening like W2a.
