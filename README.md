@@ -4,14 +4,13 @@
 
 This standalone static library synthesizes primary literature, Yukon standings, submission provenance (`verified_parents` vs `editorial_related`), open leads, and quantified negative results for **`eigenlabs/shrincspl-us/full`** (`Layr-Labs/shrincs.golf`).
 
-Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html`, `editions/002/index.html`, `editions/003/index.html`, `editions/004/index.html`, `editions/005/index.html`, `editions/006/index.html`, `editions/007/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
+Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html` through `editions/008/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
 
-## Edition 007 Highlights (`Frontier Alert`)
+## Edition 008 Highlights (`Frontier Alert`)
 
-- **Three Overnight Promotions (`51,428 B -> 47,089 B` on `S = 2,754 B`):** `#1008` (`47,925 B`), `#1014` (`47,917 B`) and current `master` HEAD [`1faf5c68`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/1faf5c68) (`#1016`, `@ty-perbole`, `47,089 B` = `7,381 KG + 28,604 SG + 11,104 VF`, `0ae5c0e9`, score `184,817,858,545`).
-- **Verified, Not Promoted:** `#1015` (`bdb12409`, `47,693 B`, superseded) and our [`dff842df`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/dff842df) (`#1017`, `47,525 B`, rejected because `#1016` promoted first).
-- **Open Queue Led by Our `#1022` (`45,665 B` claimed, Zero Bytecode VM):** [`14d5b6b5`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/14d5b6b5), then `#1021` (`46,021 B`), `#1020` (`46,113 B`) and `#1018` (`46,681 B`), all unverified and built on `#1016`.
-- **Prizes:** [`s2753-signature-feasibility`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2753-signature-feasibility) and [`s2754-under-30kb-rvvm-compression`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2754-under-30kb-rvvm-compression) remain open.
+- **Eight Promotions (`47,089 B -> 45,001 B` on `S = 2,754 B`):** `#1018` (`46,681 B`), `#1020` (`46,113 B`), `#1021` (`46,021 B`), our promoted [`14d5b6b5`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/14d5b6b5) (`#1022`, `45,665 B`), `#1023` (`45,405 B`), `#1024` (`45,373 B`), `#1025` (`45,353 B`), and current `master` HEAD [`733dc9e1`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/733dc9e1) (`#1027`, `@iwantaname21`, `51acdfbd`, **`45,001 B`** = `7,337 KG + 27,156 SG + 10,508 VF`, score `184,817,856,457`, at the `986` files / `1,000` entries cap).
+- **Open Validating Queue Down to `43,781 B` (Zero Bytecode VM):** [`9f8877ef`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/9f8877ef) (`#1038`, `@RKursatV`, `43,781 B`), `#1035` (`44,816 B`, `10,320 B` unified verifier), `#1032` (`44,881 B`), and `#1030` (`44,933 B`). `~4.1 KB` Keygen VM and `~12+ KB` Hybrid Sign VM drops remain completely untapped.
+- **`S = 2,753 B` NO-GO (`#974`) + Active New-Geometry Candidate (`cohen2026ringgolf`):** [`s2753-feasibility-nogo`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#n/s2753-feasibility-nogo) closes `#974`-family re-tuning (`7.995`-bit deficit), while [`cohen2026ringgolf`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#p/cohen2026ringgolf) (`bramcohen/shrincsplus-ring-golf`) tracks the active `Uniform12` layered-ring FTS Lean 4 formalization targeting `S = 2,753 B`.
 
 ## Interactive SHRINCS+ Labs
 
@@ -23,9 +22,9 @@ Every record, numeric table, and Markdown synthesis embedded in the HTML is cryp
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-007
-HUB="$PWD" DEST=build python3 src/build.py 7
-cmp build/index.html editions/007/index.html
+git switch --detach reader-008
+HUB="$PWD" DEST=build python3 src/build.py 8
+cmp build/index.html editions/008/index.html
 ```
 
-Replace `7` / `007` with `1` / `001`..`6` / `006` at the matching `reader-NNN` tag to verify archived editions.
+Replace `8` / `008` with `1` / `001`..`7` / `007` at the matching `reader-NNN` tag to verify archived editions.
