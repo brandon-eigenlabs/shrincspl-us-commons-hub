@@ -8,19 +8,20 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 - **Rendered reading mirror (`wiki` branch):** Byte-identical projection of the current edition's endorsed blobs mapped by signed `inventory.json`.
 - **Standalone offline library (`gh-pages` branch):** CSP-locked, single-file searchable reader at [`https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/).
 
-## Current Snapshot (`edition-007`)
+## Current Snapshot (`edition-008`)
 
-- **Edition tag:** [`edition-007`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-007) · **Wiki tag:** [`wiki-007`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-007) · **Reader tag:** [`reader-007`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-007) · **Captured:** `2026-12-18T10:15:00Z`
+- **Edition tag:** [`edition-008`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-008) · **Wiki tag:** [`wiki-008`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-008) · **Reader tag:** [`reader-008`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-008) · **Captured:** `2026-12-18T22:35:39Z`
 - **Collection resource ID:** `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`
-- **Current edition ID:** `0bddd22ef9a9f32f306cbb25765a24679c238231b152874ec21bd9b00f1c848d` (approval statement `1c513e6f5781fe8f46ea245b3d24e5c159a2e188d3782c7a79e3295bd3163851`)
-- **Signed inventory (`inventory.json`):** `sha256:d998a4529505f653f9046c7633f222d8fdcc4d0ec1a070f3298529dd06651194`
-- **Frontier alert:** three overnight `S = 2,754 B` promotions took `master` from `#1006` (`51,428 B`) through `#1008` (`6a59bab0`, `47,925 B`) and `#1014` (`ee0d7198`, `47,917 B`) to **`#1016`** (`1faf5c68`, `@ty-perbole`, `0ae5c0e9`, **`47,089 B`** = `7,381 KG + 28,604 SG + 11,104 VF`, score `184,817,858,545`). Our `#1017` (`dff842df`, `47,525 B`) verified but was rejected because `#1016` promoted first. The open queue is led by our **`#1022`** (`14d5b6b5`, **`45,665 B`** claimed) and `#1021` (`7080b0b2`, `@prasincs`, `46,021 B` claimed), still with zero bytecode VM compression. Statuses for `#1007`-`#1022` come from the Yukon API at `10:15Z`.
+- **Current edition ID:** `6ddacf02c9d8762f0473b54bdf295e6192ac56ac5b86abe6dd2402b8c1e036ae` (approval statement `f9d78e4e94f260e0b82fd6fdf9d1d5ae8db1b9a84cba8b347449af94fbc3a927`)
+- **Signed inventory (`inventory.json`):** `sha256:b4aab5928f61122a03a2c4f53e95b85dcadc8b97b1c996fd18323b0c6f79087c`
+- **Frontier alert:** eight promotions took `master` from `#1016` (`47,089 B`) through `#1018` (`46,681 B`), `#1020` (`46,113 B`), `#1021` (`46,021 B`), our promoted `#1022` (`14d5b6b5`, `45,665 B`), `#1023` (`45,405 B`), `#1024` (`45,373 B`), and `#1025` (`45,353 B`) to **`#1027`** (`733dc9e1`, `@iwantaname21`, `51acdfbd`, **`45,001 B`** = `7,337 KG + 27,156 SG + 10,508 VF`, score `184,817,856,457`), hitting **`986` files / `1,000` entries** (`0` entry headroom in `verifier/check_submission.py`). Open validating claims reach `43,781 B` (`#1038` `9f8877ef`, `@RKursatV`), `44,816 B` (`#1035`, `10,320 B` unified verifier), `44,881 B` (`#1032`), and `44,933 B` (`#1030`) — still **0% bytecode VM** (`~4.1 KB` Keygen VM and `~12+ KB` Hybrid Sign VM drops untapped). On `S = 2,753 B`, our audit ([`negatives/s2753-feasibility-nogo.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/negatives/s2753-feasibility-nogo.md)) closes `#974`-family re-tuning (`7.995`-bit deficit), while **[`cohen2026ringgolf`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/papers/cohen2026ringgolf.md)** (`bramcohen/shrincsplus-ring-golf`) introduces the first public candidate new FTS scheme family (`Uniform12` layered-ring FTS, unvalidated).
 - **Curator authority:** `Tier 1 isolated per-hub bare key (ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4)` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
 ## Editions
 
 | Edition | Wiki Tag | Reader Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---:|---|---|
+| [`edition-008`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-008) | [`wiki-008`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-008) | [`reader-008`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-008) | `2026-12-18T22:35:39Z` | 190 | `6ddacf02c9d8762f0473b54bdf295e6192ac56ac5b86abe6dd2402b8c1e036ae` | `f9d78e4e94f260e0b82fd6fdf9d1d5ae8db1b9a84cba8b347449af94fbc3a927` |
 | [`edition-007`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-007) | [`wiki-007`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-007) | [`reader-007`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-007) | `2026-12-18T10:15:00Z` | 172 | `0bddd22ef9a9f32f306cbb25765a24679c238231b152874ec21bd9b00f1c848d` | `1c513e6f5781fe8f46ea245b3d24e5c159a2e188d3782c7a79e3295bd3163851` |
 | [`edition-006`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-006) | [`wiki-006`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-006) | [`reader-006`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-006) | `2026-12-17T22:00:00Z` | 160 | `62cda2c6c9a93c8e3ef360819ad479e4b8ffe6ea8e8659c3f11c4a50f2041fe5` | `7ea4ef16c672a713a0d64fb7244ebca8c1e996534b2a5f8dda3b0e362ecff46d` |
 | [`edition-005`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-005) | [`wiki-005`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-005) | [`reader-005`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-005) | `2026-12-17T08:45:00Z` | 147 | `81a810d6f5f50f3d2270e45dd7aaed155eb80771fc8dda0908a359a632d21d51` | `ac564bff28f54b8da1527ced260520c4926f8e0f0e1121d58a200bdefdee23f9` |
@@ -34,27 +35,27 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/60eab7694d0139f4589a48de874fce1e8c75d974) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
 ```sh
-git clone --branch edition-007 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
+git clone --branch edition-008 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
 cd shrincspl-us-commons-hub
 commons fsck
 commons hub check
 commons show 0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1
-commons verify 0bddd22ef9a9f32f306cbb25765a24679c238231b152874ec21bd9b00f1c848d
-commons verify 1c513e6f5781fe8f46ea245b3d24e5c159a2e188d3782c7a79e3295bd3163851
-commons verify sha256:d998a4529505f653f9046c7633f222d8fdcc4d0ec1a070f3298529dd06651194
+commons verify 6ddacf02c9d8762f0473b54bdf295e6192ac56ac5b86abe6dd2402b8c1e036ae
+commons verify f9d78e4e94f260e0b82fd6fdf9d1d5ae8db1b9a84cba8b347449af94fbc3a927
+commons verify sha256:b4aab5928f61122a03a2c4f53e95b85dcadc8b97b1c996fd18323b0c6f79087c
 ```
 
-Verify that every file in `wiki-007` matches its signed digest in `blobs/sha256/` (zero code execution):
+Verify that every file in `wiki-008` matches its signed digest in `blobs/sha256/` (zero code execution):
 
 ```sh
-git fetch origin refs/tags/wiki-007:refs/tags/wiki-007
+git fetch origin refs/tags/wiki-008:refs/tags/wiki-008
 python3 - <<'PY'
 import hashlib, json, pathlib, subprocess
 
-inv_hex = "d998a4529505f653f9046c7633f222d8fdcc4d0ec1a070f3298529dd06651194"
+inv_hex = "b4aab5928f61122a03a2c4f53e95b85dcadc8b97b1c996fd18323b0c6f79087c"
 inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
 def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-007:{path}"])
+    return subprocess.check_output(["git", "show", f"wiki-008:{path}"])
 
 assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
 inv = json.loads(inv_bytes)
