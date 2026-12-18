@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "schalkwijk1972algorithm",
+    "type": "article-journal",
+    "title": "An Algorithm for Source Coding",
+    "author": [
+      {
+        "literal": "J. Pieter M. Schalkwijk"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory, vol. 18, no. 3, pp. 395-399",
+    "DOI": "10.1109/TIT.1972.1054832"
+  },
+  {
+    "id": "cover1973enumerative",
+    "type": "article-journal",
+    "title": "Enumerative Source Encoding",
+    "author": [
+      {
+        "literal": "Thomas M. Cover"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Information Theory, vol. 19, no. 1, pp. 73-77",
+    "DOI": "10.1109/TIT.1973.1054929"
+  },
+  {
+    "id": "bos1992provably",
+    "type": "manuscript",
+    "title": "Provably Unforgeable Signatures",
+    "author": [
+      {
+        "literal": "Jurjen N. E. Bos"
+      },
+      {
+        "literal": "David Chaum"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology - CRYPTO '92, LNCS vol. 740, pp. 1-14",
+    "DOI": "10.1007/3-540-48071-4_1"
+  },
+  {
+    "id": "dods2005hash",
+    "type": "manuscript",
+    "title": "Hash Based Digital Signature Schemes",
+    "author": [
+      {
+        "literal": "Chris Dods"
+      },
+      {
+        "literal": "Nigel P. Smart"
+      },
+      {
+        "literal": "Martijn Stam"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Cryptography and Coding (IMACC 2005), LNCS vol. 3796, pp. 96-115",
+    "DOI": "10.1007/11586821_8"
+  },
+  {
+    "id": "duda2009ans",
+    "type": "manuscript",
+    "title": "Asymmetric Numeral Systems",
+    "author": [
+      {
+        "literal": "Jarek Duda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint"
+  },
+  {
+    "id": "huelsing2013wotsplus",
+    "type": "manuscript",
+    "title": "W-OTS+ - Shorter Signatures for Hash-Based Signature Schemes",
+    "author": [
+      {
+        "literal": "Andreas Hülsing"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "Progress in Cryptology - AFRICACRYPT 2013, LNCS vol. 7979, pp. 173-188"
+  },
+  {
+    "id": "duda2013ans",
+    "type": "manuscript",
+    "title": "Asymmetric Numeral Systems: Entropy Coding Combining Speed of Huffman Coding with Compression Rate of Arithmetic Coding",
+    "author": [
+      {
+        "literal": "Jarek Duda"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint"
+  },
+  {
+    "id": "bernstein2015sphincs",
+    "type": "manuscript",
+    "title": "SPHINCS: Practical Stateless Hash-Based Signatures",
+    "author": [
+      {
+        "literal": "Daniel J. Bernstein"
+      },
+      {
+        "literal": "Daira Hopwood"
+      },
+      {
+        "literal": "Andreas Hülsing"
+      },
+      {
+        "literal": "Tanja Lange"
+      },
+      {
+        "literal": "Ruben Niederhagen"
+      },
+      {
+        "literal": "Louiza Papachristodoulou"
+      },
+      {
+        "literal": "Michael Schneider"
+      },
+      {
+        "literal": "Peter Schwabe"
+      },
+      {
+        "literal": "Zooko Wilcox-O'Hearn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology - EUROCRYPT 2015, LNCS vol. 9056, pp. 368-397"
+  },
+  {
+    "id": "aumasson2017gravity",
+    "type": "manuscript",
+    "title": "Improving Stateless Hash-Based Signatures",
+    "author": [
+      {
+        "literal": "Jean-Philippe Aumasson"
+      },
+      {
+        "literal": "Guillaume Endignoux"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "Topics in Cryptology - CT-RSA 2018 (IACR ePrint 2017/933)"
+  },
+  {
+    "id": "bernstein2019sphincsplus",
+    "type": "article-journal",
+    "title": "The SPHINCS+ Signature Framework",
+    "author": [
+      {
+        "literal": "Daniel J. Bernstein"
+      },
+      {
+        "literal": "Andreas Hülsing"
+      },
+      {
+        "literal": "Stefan Kölbl"
+      },
+      {
+        "literal": "Ruben Niederhagen"
+      },
+      {
+        "literal": "Joost Rijneveld"
+      },
+      {
+        "literal": "Peter Schwabe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security (CCS '19), pp. 2129-2146"
+  },
+  {
+    "id": "kudinov2021wotsplus",
+    "type": "manuscript",
+    "title": "Security Analysis of the W-OTS+ Signature Scheme: Updating Security Bounds",
+    "author": [
+      {
+        "literal": "Mikhail A. Kudinov"
+      },
+      {
+        "literal": "Evgeniy O. Kiktenko"
+      },
+      {
+        "literal": "Aleksey K. Fedorov"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Matematicheskie Voprosy Kriptografii, vol. 12, no. 4, pp. 129-145"
+  },
+  {
+    "id": "perin2021wotscs",
+    "type": "manuscript",
+    "title": "Improved Constant-Sum Encodings for Hash-Based Signatures",
+    "author": [
+      {
+        "literal": "Lucas Pandolfo Perin"
+      },
+      {
+        "literal": "Gustavo Zambonin"
+      },
+      {
+        "literal": "Ricardo Custódio"
+      },
+      {
+        "literal": "Lucia Moura"
+      },
+      {
+        "literal": "Daniel Panario"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Cryptographic Engineering, vol. 11, no. 4, pp. 329-351",
+    "DOI": "10.1007/s13389-021-00264-9"
+  },
+  {
+    "id": "zhang2022sphincsalpha",
+    "type": "manuscript",
+    "title": "SPHINCS-alpha: A Compact Stateless Hash-Based Signature Scheme",
+    "author": [
+      {
+        "literal": "Kaiyi Zhang"
+      },
+      {
+        "literal": "Hongrui Cui"
+      },
+      {
+        "literal": "Yu Yu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "huelsing2022recovering",
+    "type": "manuscript",
+    "title": "Recovering the Tight Security Proof of SPHINCS+",
+    "author": [
+      {
+        "literal": "Andreas Hülsing"
+      },
+      {
+        "literal": "Mikhail Kudinov"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology - ASIACRYPT 2022, LNCS vol. 13791"
+  },
+  {
+    "id": "huelsing2022sphincsplusc",
+    "type": "manuscript",
+    "title": "SPHINCS+C: Compressing SPHINCS+ With (Almost) No Cost",
+    "author": [
+      {
+        "literal": "Andreas Hülsing"
+      },
+      {
+        "literal": "Mikhail Kudinov"
+      },
+      {
+        "literal": "Eyal Ronen"
+      },
+      {
+        "literal": "Eylon Yogev"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "2023 IEEE Symposium on Security and Privacy (SP) (IACR ePrint 2022/778)"
+  },
+  {
+    "id": "koelbl2022note",
+    "type": "manuscript",
+    "title": "A Note on SPHINCS+ Parameter Sets",
+    "author": [
+      {
+        "literal": "Stefan Kölbl"
+      },
+      {
+        "literal": "Jade Philipoom"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "zhang2023revisiting",
+    "type": "manuscript",
+    "title": "Revisiting the Constant-Sum Winternitz One-Time Signature with Applications to SPHINCS+ and XMSS",
+    "author": [
+      {
+        "literal": "Kaiyi Zhang"
+      },
+      {
+        "literal": "Hongrui Cui"
+      },
+      {
+        "literal": "Yu Yu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "fluhrer2024smaller",
+    "type": "manuscript",
+    "title": "Smaller SPHINCS+",
+    "author": [
+      {
+        "literal": "Scott Fluhrer"
+      },
+      {
+        "literal": "Quynh Dang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "nist2024fips205",
+    "type": "manuscript",
+    "title": "Stateless Hash-Based Digital Signature Standard (SLH-DSA)",
+    "author": [
+      {
+        "literal": "National Institute of Standards and Technology (NIST)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Federal Information Processing Standards Publication 205 (FIPS PUB 205)",
+    "DOI": "10.6028/NIST.FIPS.205"
+  },
+  {
+    "id": "abri2025porsfp",
+    "type": "manuscript",
+    "title": "Shorter Hash-Based Signatures Using Forced Pruning",
+    "author": [
+      {
+        "literal": "Mehdi Abri"
+      },
+      {
+        "literal": "Jonathan Katz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Advances in Cryptology - CRYPTO 2026 (IACR ePrint 2025/2069)"
+  },
+  {
+    "id": "kudinov2025shrincs",
+    "type": "manuscript",
+    "title": "Hash-Based Signature Schemes for Bitcoin",
+    "author": [
+      {
+        "literal": "Mikhail Kudinov"
+      },
+      {
+        "literal": "Jonas Nick"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "qin2025cedrus",
+    "type": "manuscript",
+    "title": "Extending the SPHINCS+ Framework: Varying the Tree Heights and Chain Lengths",
+    "author": [
+      {
+        "literal": "Zhen Qin"
+      },
+      {
+        "literal": "Siwei Sun"
+      },
+      {
+        "literal": "Fangyu Zheng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "ren2026bporsfp",
+    "type": "manuscript",
+    "title": "Shorter Hash-Based Signatures via Bucket Thinning",
+    "author": [
+      {
+        "literal": "Chongxu Ren"
+      },
+      {
+        "literal": "Kaiyi Zhang"
+      },
+      {
+        "literal": "Hongbo Yu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "ren2026sphincspe",
+    "type": "manuscript",
+    "title": "Prepared Episodes for Short Online Hash Based Signatures",
+    "author": [
+      {
+        "literal": "Chongxu Ren"
+      },
+      {
+        "literal": "Kaiyi Zhang"
+      },
+      {
+        "literal": "Haorui Cui"
+      },
+      {
+        "literal": "Hongbo Yu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "wang2026bporscbfp",
+    "type": "manuscript",
+    "title": "Shorter Few-Time Signatures from Hash Chains and Blockwise Forced Pruning",
+    "author": [
+      {
+        "literal": "Lizheng Wang"
+      },
+      {
+        "literal": "Qi Liu"
+      },
+      {
+        "literal": "Hongrui Cui"
+      },
+      {
+        "literal": "Yuncong Hu"
+      },
+      {
+        "literal": "Yu Yu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "ren2026bgscc",
+    "type": "manuscript",
+    "title": "Shorter Hash-Based Signatures via Guarded Sharing in a DAG Model",
+    "author": [
+      {
+        "literal": "Chongxu Ren"
+      },
+      {
+        "literal": "Hongbo Yu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "IACR Cryptology ePrint Archive"
+  },
+  {
+    "id": "zambonin2026iwoca",
+    "type": "manuscript",
+    "title": "Cryptographic Applications of Combinatorial Ranking for Integer Compositions",
+    "author": [
+      {
+        "literal": "Gustavo Zambonin"
+      },
+      {
+        "literal": "Larissa Gremelmaier Rosa"
+      },
+      {
+        "literal": "Ricardo Custódio"
+      },
+      {
+        "literal": "Daniel Panario"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Combinatorial Algorithms - IWOCA 2026, LNCS, pp. 515-530",
+    "DOI": "10.1007/978-3-032-27732-9_36"
+  },
+  {
+    "id": "cohen2026layeredring",
+    "type": "manuscript",
+    "title": "Layered-Ring Hash Signatures",
+    "author": [
+      {
+        "literal": "Bram Cohen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "GitHub repository (software specification and prototype)",
+    "URL": "https://github.com/bramcohen/layered-ring-hash-signatures"
+  },
+  {
+    "id": "cohen2026ringgolf",
+    "type": "software",
+    "title": "SHRINCS+ Layered-Ring Few-Time-Signature Certification (shrincsplus-ring-golf)",
+    "author": [
+      {
+        "literal": "Bram Cohen"
+      },
+      {
+        "literal": "Amine Khaldi (ordered-cell Lean 4 modules)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "GitHub repository (Lean 4 v4.33.1 formalization)",
+    "URL": "https://github.com/bramcohen/shrincsplus-ring-golf"
+  },
+  {
+    "id": "larmore1990package",
+    "type": "manuscript",
+    "title": "A Fast Algorithm for Optimal Length-Limited Huffman Codes",
+    "author": [
+      {
+        "literal": "Lawrence L. Larmore"
+      },
+      {
+        "literal": "Daniel S. Hirschberg"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "container-title": "Journal of the ACM, vol. 37, no. 3, pp. 464-473",
+    "DOI": "10.1145/79147.79150"
+  },
+  {
+    "id": "proebsting1995superoperators",
+    "type": "article-journal",
+    "title": "Optimizing an ANSI C Interpreter with Superoperators",
+    "author": [
+      {
+        "literal": "Todd A. Proebsting"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the 22nd ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL '95), pp. 322-332",
+    "DOI": "10.1145/199448.199526"
+  },
+  {
+    "id": "katajainen1995package",
+    "type": "manuscript",
+    "title": "A Fast and Space-Economical Algorithm for Length-Limited Coding",
+    "author": [
+      {
+        "literal": "Jyrki Katajainen"
+      },
+      {
+        "literal": "Alistair Moffat"
+      },
+      {
+        "literal": "Andrew Turpin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Algorithms and Computation (ISAAC '95), LNCS vol. 1004, pp. 12-21",
+    "DOI": "10.1007/BFb0015404"
+  },
+  {
+    "id": "ernst1997code",
+    "type": "article-journal",
+    "title": "Code Compression",
+    "author": [
+      {
+        "literal": "Jens Ernst"
+      },
+      {
+        "literal": "William S. Evans"
+      },
+      {
+        "literal": "Christopher W. Fraser"
+      },
+      {
+        "literal": "Steven Lucco"
+      },
+      {
+        "literal": "Todd A. Proebsting"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM SIGPLAN 1997 Conference on Programming Language Design and Implementation (PLDI '97), pp. 358-365",
+    "DOI": "10.1145/258915.258947"
+  },
+  {
+    "id": "cooper1999enhanced",
+    "type": "article-journal",
+    "title": "Enhanced Code Compression for Embedded RISC Processors",
+    "author": [
+      {
+        "literal": "Keith D. Cooper"
+      },
+      {
+        "literal": "Nathaniel McIntosh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM SIGPLAN 1999 Conference on Programming Language Design and Implementation (PLDI '99), pp. 139-149",
+    "DOI": "10.1145/301618.301655"
+  },
+  {
+    "id": "fraser1999automatic",
+    "type": "article-journal",
+    "title": "Automatic Inference of Models for Statistical Code Compression",
+    "author": [
+      {
+        "literal": "Christopher W. Fraser"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM SIGPLAN 1999 Conference on Programming Language Design and Implementation (PLDI '99), pp. 242-246",
+    "DOI": "10.1145/301618.301672"
+  },
+  {
+    "id": "lekatsas1999samc",
+    "type": "article-journal",
+    "title": "SAMC: A Code Compression Algorithm for Embedded Processors",
+    "author": [
+      {
+        "literal": "Haralampos Lekatsas"
+      },
+      {
+        "literal": "Wayne H. Wolf"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 18, no. 12, pp. 1689-1701",
+    "DOI": "10.1109/43.811317"
+  },
+  {
+    "id": "pavlov1999lzma",
+    "type": "manuscript",
+    "title": "LZMA SDK (Lempel-Ziv-Markov Chain Algorithm and Binary Range Coder)",
+    "author": [
+      {
+        "literal": "Igor Pavlov"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "7-Zip Software Specification (Public Domain)",
+    "URL": "https://www.7-zip.org/sdk.html"
+  },
+  {
+    "id": "larsson2000repair",
+    "type": "article-journal",
+    "title": "Off-Line Dictionary-Based Compression",
+    "author": [
+      {
+        "literal": "N. Jesper Larsson"
+      },
+      {
+        "literal": "Alistair Moffat"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the IEEE, vol. 88, no. 11, pp. 1722-1732",
+    "DOI": "10.1109/5.892708"
+  },
+  {
+    "id": "lucco2000split",
+    "type": "article-journal",
+    "title": "Split-Stream Dictionary Program Compression",
+    "author": [
+      {
+        "literal": "Steven Lucco"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM SIGPLAN 2000 Conference on Programming Language Design and Implementation (PLDI '00), pp. 27-34",
+    "DOI": "10.1145/349299.349307"
+  },
+  {
+    "id": "latendresse2005huffman",
+    "type": "manuscript",
+    "title": "Generation of Fast Interpreters for Huffman Compressed Bytecode",
+    "author": [
+      {
+        "literal": "Mario Latendresse"
+      },
+      {
+        "literal": "Marc Feeley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Science of Computer Programming, vol. 57, no. 3, pp. 295-317",
+    "DOI": "10.1016/j.scico.2004.08.004"
+  },
+  {
+    "id": "christensen2013shrinkler",
+    "type": "manuscript",
+    "title": "Shrinkler: Executable Compressor for Amiga (Adaptive Binary Range Coder)",
+    "author": [
+      {
+        "literal": "Aske Simon Christensen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "container-title": "GitHub repository (demoscene size-coding executable packer)",
+    "URL": "https://github.com/askeksa/Shrinkler"
+  },
+  {
+    "id": "saukas2021zx0",
+    "type": "manuscript",
+    "title": "ZX0: Optimal Data Compressor with Interlaced Elias Gamma Coding",
+    "author": [
+      {
+        "literal": "Einar Saukas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "GitHub repository (with Z80/6502 decompressor ecosystem including Antonio Villena)",
+    "URL": "https://github.com/einar-saukas/ZX0"
+  },
+  {
+    "id": "witten1987arithmetic",
+    "type": "manuscript",
+    "title": "Arithmetic Coding for Data Compression",
+    "author": [
+      {
+        "literal": "Ian H. Witten"
+      },
+      {
+        "literal": "Radford M. Neal"
+      },
+      {
+        "literal": "John G. Cleary"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Communications of the ACM, vol. 30, no. 6, pp. 520-540",
+    "DOI": "10.1145/214762.214771"
+  },
+  {
+    "id": "moffat1998arithmetic",
+    "type": "article-journal",
+    "title": "Arithmetic Coding Revisited",
+    "author": [
+      {
+        "literal": "Alistair Moffat"
+      },
+      {
+        "literal": "Radford M. Neal"
+      },
+      {
+        "literal": "Ian H. Witten"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "ACM Transactions on Information Systems, vol. 16, no. 3, pp. 256-294",
+    "DOI": "10.1145/290159.290162"
+  },
+  {
+    "id": "massalin1987superoptimizer",
+    "type": "article-journal",
+    "title": "Superoptimizer: A Look at the Smallest Program",
+    "author": [
+      {
+        "literal": "Henry Massalin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the Second International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS II), pp. 122-126",
+    "DOI": "10.1145/36206.36194"
+  },
+  {
+    "id": "granlund1994division",
+    "type": "article-journal",
+    "title": "Division by Invariant Integers Using Multiplication",
+    "author": [
+      {
+        "literal": "Torbjörn Granlund"
+      },
+      {
+        "literal": "Peter L. Montgomery"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "container-title": "Proceedings of the ACM SIGPLAN 1994 Conference on Programming Language Design and Implementation (PLDI '94), pp. 61-72",
+    "DOI": "10.1145/178243.178249"
+  },
+  {
+    "id": "solinas1999generalized",
+    "type": "manuscript",
+    "title": "Generalized Mersenne Numbers",
+    "author": [
+      {
+        "literal": "Jerome A. Solinas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "container-title": "Technical Report CORR 99-39, Centre for Applied Cryptographic Research, University of Waterloo (CORR:99-39)"
+  },
+  {
+    "id": "warren2012hackers",
+    "type": "manuscript",
+    "title": "Hacker's Delight (2nd Edition)",
+    "author": [
+      {
+        "literal": "Henry S. Warren, Jr."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "container-title": "Addison-Wesley Professional (ISBN:978-0-321-84268-8)"
+  },
+  {
+    "id": "demoura2021lean4",
+    "type": "manuscript",
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "author": [
+      {
+        "literal": "Leonardo de Moura"
+      },
+      {
+        "literal": "Sebastian Ullrich"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Automated Deduction - CADE 28, LNCS vol. 12699, pp. 625-635",
+    "DOI": "10.1007/978-3-030-79876-5_37"
+  }
+]

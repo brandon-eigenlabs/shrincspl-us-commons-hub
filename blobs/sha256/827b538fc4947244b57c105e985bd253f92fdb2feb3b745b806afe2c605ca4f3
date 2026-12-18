@@ -1,0 +1,36 @@
+---
+id: 7080b0b2
+title: "7080b0b2 (prasincs, S=2754, A=46021)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [7080b0b2-2b46-47f6-b742-0bf802c2feba]
+relations:
+  - { rel: extends, target: submissions/1faf5c68.md }
+  - { rel: extends, target: submissions/036d2e8c.md }
+  - { rel: extends, target: submissions/bdb12409.md }
+  - { rel: extends, target: submissions/6a59bab0.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 7080b0b2 (prasincs, S=2754, A=46021)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `7080b0b2-2b46-47f6-b742-0bf802c2feba`
+- **Author:** `prasincs` · **Created:** `2026-12-18T09:09:34Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `d5785ab94b886d1b2826936d5fd00432f1848961`
+- **Metrics:** `S = 2754 B`, `A = 46021 B`, `C = 550800`, `score = 184817857477` (`official`) (`KG = 7381 B`, `VF = 10528 B`, `SG = 28112 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['1faf5c68', '036d2e8c', 'bdb12409', '6a59bab0']`
+
+## Mechanism & Technical Delta
+
+PR #1021 (accepted and promoted at 2026-12-18T14:45Z as c3ed62ba, A=46,021 B, -1,068 B vs master #1016): #1019's verifier links P1-P6 (-576 B) plus three signer links: P7a/P7b share the four conversion stubs and move FoldGen.tabCode into the freed words (-112 B, as #1015), and R1 stores the packer's route table (96 lui/jal instruction pairs) as LZ-packed data that start-up unpacks into unused memory for a table loop (-380 B). The 72-word rank loop is still appended after the runtime. Claimed proven verify bound 550,337 (slack 463).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1021 head d5785ab94b886d1b2826936d5fd00432f1848961; scored verified=true (A=46021) at 2026-12-18T14:44:45Z; promoted to master as c3ed62ba41940b5ee331a5f88d86e21ed6b7be93.
+- **Caveats:** Promoted master from 2026-12-18T14:45Z until our #1022 (14d5b6b5, 45,665 B) at 15:50Z. Its verifier and LZ route-table packer live on in #1022-#1027.

@@ -1,0 +1,177 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/shrincspl-us/full",
+  "as_of": "2026-12-18T22:35:39Z",
+  "licence": "CC0-1.0",
+  "leads": [
+    {
+      "id": "s2753-signature-feasibility",
+      "title": "Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)",
+      "state": "active-lead",
+      "hypothesis": "Every 1 byte cut from signature size S gains 2^26 = 67,108,864 score points, outweighing the entire 59,124 B master (#993) or 55,001 B validating (#1000) program budget by >1,100x. An active feasibility probe tests shaving >= 8 wire bits across secret-step prime-salt stride packing, 3-tier coset-NTT leaf fold parameters, clipped CodeW/HT radices (J9.ideal_secure_j9), lambda=16 moment hulls, and C <= 550,600 (N_verify <= 2,258). Edition 006 update: no S = 2,753 B submission exists through PR #1010. #1010 (aae8d763, @sharpbound) reported a negative sweep reproducing the S2769 constraints (22,032 wire bits, 2,259 verify comparisons) with a ~7.3-bit (~46,000 signing-compression) shortfall, but #1010 failed CI, so the sweep is unverified. If it holds, this lead needs a scheme change rather than parameter retuning. Edition 007 update: still no S = 2,753 B submission through PR #1022; every entry in the overnight wave (#1011-#1022) keeps S = 2,754 B and the 22,032-bit layout, and the #1010 negative sweep remains unverified. Edition 008 update: #974-family parameter re-tuning is CLOSED (NO-GO; negatives/s2753-feasibility-nogo.md): log2(total_sig_states) = 22,031.994560 bits (0.005440 bits slack, 7.994560-bit deficit vs 22,024), verify compressions 2,259/2,259 (0 slack vs <= 2,258), Stride91.signedBand 0.00000036*2^-127 slack (HI_A=134 overflows 19,500x), rowG 0.00002629*2^-127 slack (SALT_BITS=90 overflows 7.3x), Keygen 41.1 / Sign 3,340.4 moment slack, dropping one WOTS chain adds +280,576 Sign leaf blocks (84x slack). Active S = 2,753 B path shifts to new FTS geometry led by cohen2026ringgolf (https://github.com/bramcohen/shrincsplus-ring-golf, commit 79c52b08): Uniform12 12-block layered-ring FTS (2,049-wide, K=4,379, T=98,791, 92-bit salt) with two unvalidated S = 2,753 B parameterizations (docs/Leader2754.md, docs/Uniform2753Frozen.md), 581.362853 uG forecast remaining of 6,237.84 uG, 4 open proof classes, 10,122 + 2,081 modules vs 1,000-entry cap, and docs/BLOCK_STATE.md showing constant-bounding b=6 rate_b fails by 27-34 orders of magnitude.",
+      "test_protocol": "Enumerate joint (prime-step salt bits, stride windows, FTS owner caps, HT layer radices, clipped weights) satisfying J9 security, E[2^(16*N_kg/395,263)] <= 2^16, E[2^(16*N_sg/3,744,996)] <= 2^16, and <= 2,258 verify hashes, then formalize in S53*/J9Sec before porting compressed RV64IM images.",
+      "proof_or_resource_obligation": "Maintain PR[Adv] <= Q/2^127, completeness >= 1 - 2^-128, C <= 550,600 verify cycles, < 2^36 signing cycles, and <= 24 GiB comparator replay.",
+      "stop_criteria": "Close/refute if exhaustive moment + J9 + N_verify <= 2,258 LP/convex-hull search establishes bit-level infeasibility below 22,032 bits without breaking J9 or lambda=16.",
+      "cites": [
+        "ren2026bgscc",
+        "cohen2026ringgolf",
+        "cohen2026layeredring",
+        "huelsing2022recovering",
+        "demoura2021lean4"
+      ],
+      "submissions": [
+        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
+        "fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9",
+        "aae8d763-6749-40e8-bedc-5e2662638915",
+        "733dc9e1-888e-40ba-9237-1d7a188d8806"
+      ],
+      "concepts": [
+        "s2755-saturation-bounds",
+        "bgs-cc-guarded-dag",
+        "unsenttab60-moment-hulls"
+      ]
+    },
+    {
+      "id": "s2754-under-30kb-rvvm-compression",
+      "title": "Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)",
+      "state": "active-lead",
+      "hypothesis": "Even after the 10-promotion descent from #976 (378,568 B) through #979 (159,068 B) to master #993 (59,124 B) and validating #1000 (55,001 B), S = 2,754 B programs STILL carry 12,409+ uncompressed native RV64IM instructions (~45-50 KB of ROM code with zero bytecode VM compression; contrast S=2,755 #962 at 18,542 B). Demoting cold Keygen and Sign code into a compact RvVm bytecode interpreter (Huffman+LZ or CtxRC-v5) while keeping hot inner loops native targets A < 30,000 B. Edition 006 update: master is now #1006 (d31e404c, 51,428 B = 7,988 KG + 31,024 SG + 12,416 VF) and the best open claim is #1008 (6a59bab0, 47,925 B). Still no S = 2,754 B entry interprets Sign or Verify. Proved signer bounds sit near 62.81e9 cycles against 2^36 (~5.9e9 headroom) while measured signing runs 0.7-0.84e9, so the proved bound, not measured cycles, limits how much Sign code can be interpreted. Verify headroom is tight: 707 cycles on master, 1,679 / 1,189 on #1008 / #1009. Edition 007 update: master is now #1016 (1faf5c68, 47,089 B = 7,381 KG + 28,604 SG + 11,104 VF) and the lowest open claim is our #1022 (14d5b6b5, 45,665 B claimed, unverified). Still no S = 2,754 B entry interprets Sign or Verify; the wave's savings are native. Verify headroom stays tight (1,679 cycles proved on master; 463 claimed in the #1019/#1021 verifier), so any interpreted Verify code would first need more proof-only bound tightening like W2a. Edition 008 update: master is now #1027 (733dc9e1, 51acdfbd, 45,001 B = 7,337 KG + 27,156 SG + 10,508 VF) and open PR #1038 (9f8877ef) claims 43,781 B, yet STILL 0% bytecode VM compression exists across every promoted and validating S = 2,754 B entry. With #974-family S = 2,753 B refuted and master at 986 files / 1,000 total entries (0 entry headroom), deploying a Keygen VM (~-4.1 KB) followed by a Hybrid Sign VM (~-12+ KB) alongside module consolidation is the highest-leverage leap remaining on S = 2,754 B.",
+      "test_protocol": "Profile instruction mix and cold/hot basic blocks on #993/#1000 images (KG 7.4-8.3 KB, SG 31.7-34.1 KB), size RvVm / KgVm / SgVm crossover, verify < 2^36 signing cycles under M_FTS tuning, and keep Lean module kernel RSS <= 6.5 GiB.",
+      "proof_or_resource_obligation": "Keep C <= 550,800 verify cycles, Keygen/Sign < 2^36 cycles, debug.skipKernelTC false, and standalone comparator < 24 GiB.",
+      "stop_criteria": "Stop demoting any hot block if worst-case HybRun cycles cross 2^36 or Verify cycles exceed 550,800.",
+      "cites": [
+        "ernst1997code",
+        "lekatsas1999samc",
+        "larmore1990package",
+        "demoura2021lean4"
+      ],
+      "submissions": [
+        "fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9",
+        "07411cb7-bcd9-48e2-9b9b-13da4a7c25fc",
+        "d06f160d-672d-42b9-8d25-8821b984cf3c",
+        "8c57cd0c-30a0-47c1-9a03-12ae01ce6028",
+        "d31e404c-b92f-4ce8-9908-a668f7ad760f",
+        "6a59bab0-adf1-4e01-9e78-5bb149645cb8",
+        "1faf5c68-accc-48f9-9b07-e5aa50f6bd84",
+        "14d5b6b5-b40c-4c51-ab2f-279ef9348aef",
+        "733dc9e1-888e-40ba-9237-1d7a188d8806",
+        "9f8877ef-116f-4eff-b553-cea628274558"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "ordonly-huffman-biased-lz",
+        "ctxrc-v5-adaptive-range-coder"
+      ]
+    },
+    {
+      "id": "s2754-under-60kb-compression",
+      "title": "Sub-45 KB Native S = 2,754 B Frontier (59,124 B #993 -> 45,001 B Master #1027 -> 43,781 B Claimed #1038)",
+      "state": "active-lead",
+      "hypothesis": "Our #979 (159,068 B) seeded the <60 KB native descent realized in #993 (59,124 B) and validating #1000 (55,001 B). Remaining native cuts (remaining 47 Sign + 21 packer nop holes, Verify suffix/digit sharing, and algorithmic RankCwGen without storing 4,048 B Verify tables) target < 50,000 B prior to full RvVm deployment. Edition 006 update: the < 60 KB target is met on master (#998 55,713 B, #1000 55,001 B, #1002 52,486 B, #1006 51,428 B) and the < 50 KB target is claimed by open #1008 (47,925 B) and #1009 (48,794 B), both built on #1006 and pending CI. #996 RankCwGen is ported to Sign and Verify (#1002, #1008). Verify cycles are now the binding constraint; #1010's claimed Vdp.quadCode cut (~23k cycles) would relieve it but failed CI. Edition 007 update: the < 50 KB target is met on master (#1008 47,925 B, #1014 47,917 B, #1016 47,089 B), and open claims reach 45,665 B (#1022, ours). Remaining native leads, from emulator coverage of the #1008 images (later layouts not re-measured): (1) about 140 never-executed signer words remain after #1022 (an 83-word block at 0x1afc, 17 words at 0x20b0 and smaller holes); packer helpers (~64 words) could move into them like the rank loop did (~-250 B estimated). (2) The keygen top-tree batch fallback (Select.code 200 words + a 560-word tail, about 2.9 KB) and its signer copy (about 2.8 KB) are taken only on lazy-search exhaustion or twins (0 of 3,000 emulated keygens) but are required by the current search spec: aborting there costs ~2^-107, above the 2^-128 completeness budget. Removing them needs a lazy-only/index-based tree-3 search spec plus a new failure bound of about 2^-128 (large proof job). (3) Up to ~36 likely-dead Verify words (low confidence; needs a relink). (4) #1013's in-place keygen book (-41 B vs the 7,381 B keygen) is not yet ported to the #1008 line. The 1,000-file harness limit (999 used) forces new proofs into existing modules. Edition 008 update: eight promotions (#1018, #1020, #1021, our #1022, #1023, #1024, #1025, #1027) took master to 45,001 B (#1027 733dc9e1, 51acdfbd = 7,337 KG + 27,156 SG + 10,508 VF). Open validating claims reach 43,781 B (#1038 9f8877ef, @RKursatV: -1,100 B signer deduplication/F-row gen on #1032), 44,816 B (#1035 6439128f, @kasimir47: 10,320 B unified-loop verifier), 44,881 B (#1032), and 44,933 B (#1030). Master #1027 hits the 986 files / 1,000 entries wall (0 headroom in verifier/check_submission.py).",
+      "test_protocol": "Compose #998/#1000 7,381 B KG + #993/#1000 Sign/Verify improvements with algorithmic rank-table gen (#996 RankCwGen), check C <= 550,800 and clean comparator.",
+      "proof_or_resource_obligation": "Maintain C <= 550,800 verify cycles, debug.skipKernelTC false, and comparator PASS.",
+      "stop_criteria": "Retire once RvVm VM compression pushes S = 2,754 B cleanly below 40,000 B.",
+      "cites": [
+        "ren2026bgscc",
+        "lekatsas1999samc",
+        "demoura2021lean4"
+      ],
+      "submissions": [
+        "d06f160d-672d-42b9-8d25-8821b984cf3c",
+        "fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9",
+        "07411cb7-bcd9-48e2-9b9b-13da4a7c25fc",
+        "61aa268a-0154-4ea0-8105-1acf7a0ae170",
+        "23a1a9b5-624e-4bff-8708-3bde4e3a1be7",
+        "d31e404c-b92f-4ce8-9908-a668f7ad760f",
+        "6a59bab0-adf1-4e01-9e78-5bb149645cb8",
+        "77a6697d-1b76-4332-819a-aa22df6fa783",
+        "ee0d7198-2dd0-4b2b-833c-f50ad2767b0f",
+        "1faf5c68-accc-48f9-9b07-e5aa50f6bd84",
+        "dff842df-59b2-48a1-bfa4-d3ecc8b11ad1",
+        "036d2e8c-1188-4c9f-8d50-10be0edabbd9",
+        "7080b0b2-2b46-47f6-b742-0bf802c2feba",
+        "14d5b6b5-b40c-4c51-ab2f-279ef9348aef",
+        "fa431878-b0b2-4c97-9e04-31ad896336bc",
+        "f21e2a3d-9ec4-4254-85be-f55871cda9d4",
+        "4c9c375c-cb33-4a2b-8459-f0ff5a50298f",
+        "17d518c3-b50f-464e-b64d-bd3d9c3d3f90",
+        "733dc9e1-888e-40ba-9237-1d7a188d8806",
+        "d0c64ca1-7672-48c7-82f8-b5807b5539b2",
+        "3803b2c6-9c75-44b5-b7a4-b70b848d4945",
+        "6439128f-5b55-49e3-ac88-061c72cbd8da",
+        "9f8877ef-116f-4eff-b553-cea628274558"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "harvard-kgvm-sgvm-architecture",
+        "lean4-kernel-replay-hygiene"
+      ]
+    },
+    {
+      "id": "absorbed-state-64bit-rans",
+      "title": "64-Bit Absorbed-State rANS Replacing 40-Limb FracCodec",
+      "state": "active-lead",
+      "hypothesis": "Replacing 40-limb FracCodec / mixed-radix long-division suffix unpacking in Verify (`15,880 B` in `#1000`) with 64-bit absorbed-state rANS (B=2^32, L_0=2^24) could trim remaining Verify suffix code and free verify cycles to fund deeper Verify compression on S = 2,754 B.",
+      "test_protocol": "Python exhaustive bijection + overflow check followed by RV64IM sign/verify round-trip and Lean Bind2Codec.encode_decode isomorphism.",
+      "proof_or_resource_obligation": "Re-prove canonical suffix bijection and keep C <= 200 * S.",
+      "stop_criteria": "Stop if rANS decoder + canonical check exceeds looped suffix-unpack cycles on S = 2,754.",
+      "cites": [
+        "duda2009ans",
+        "duda2013ans"
+      ],
+      "submissions": [
+        "6d5b009a-9613-4423-a012-04b2e3189fa8",
+        "fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9"
+      ],
+      "concepts": [
+        "bind2codec-bit-layout",
+        "s2755-saturation-bounds"
+      ]
+    },
+    {
+      "id": "ctxrc-v5-compacted-signer",
+      "title": "Porting CtxRC-v5 / Huffman+LZVM Signer Onto S = 2,754 B (#993/#1000)",
+      "state": "proof-obligation",
+      "hypothesis": "CtxRC-v5 adaptive range coding (11-bit EMA) or #962/#975 Huffman+LZ VM (192-207w) beats native RV64IM steeply above N* ~ 2,200 uops — on S = 2,754 B where Sign still has ~6,839 instructions (27,356 B code), VM compression promises -15,000 to -22,000 B alone.",
+      "test_protocol": "Build chunked SgOptRcBoot / Huffman+LZVM proofs over S = 2,754 Sign blocks inside <= 24 GiB comparator RAM and < 2^36 HybRun cycles.",
+      "proof_or_resource_obligation": "Prove chunked decode theorems with debug.skipKernelTC false and HybRun < 2^36.",
+      "stop_criteria": "Stop if chunked RcDec elaboration exceeds 18 GiB comparator RSS.",
+      "cites": [
+        "lekatsas1999samc",
+        "pavlov1999lzma",
+        "christensen2013shrinkler",
+        "demoura2021lean4"
+      ],
+      "submissions": [
+        "96230b51-e969-4ab6-9348-de56b9ba9522",
+        "c5cea5eb-c3f9-45d7-bbeb-904a61eda3f8",
+        "fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9"
+      ],
+      "concepts": [
+        "ctxrc-v5-adaptive-range-coder",
+        "harvard-kgvm-sgvm-architecture",
+        "lean4-kernel-replay-hygiene"
+      ]
+    },
+    {
+      "id": "code-coefs-seed-d-vm-demotion",
+      "title": "M_FTS Budget Tuning to Fund Full Cold Demotion on S = 2,754 B",
+      "state": "benchmark-ready",
+      "hypothesis": "Because #974/#979/#993/#1000 currently run ~62.81 B worst-case signing cycles (+5.91 B below 2^36 = 68.72 B), tuning M_FTS salt trials / hoisting hot loops will be essential to unlock cold bytecode-VM demotion without hitting the -2.62 B 2^36 overflow.",
+      "test_protocol": "Check NumSheet.fuel rational bounds on S = 2,754 B under tightened M_FTS, measure cold penalties of candidate demoted blocks, and verify HybRun < 2^36.",
+      "proof_or_resource_obligation": "Maintain total HybRun worst-case cycles strictly < 68,719,476,736 (2^36).",
+      "stop_criteria": "Stop if reduced M_FTS breaks NumSheet.fuel moment bounds.",
+      "cites": [
+        "demoura2021lean4"
+      ],
+      "submissions": [
+        "fbacfd10-352b-4f4e-81e0-8bc1484c002b",
+        "07411cb7-bcd9-48e2-9b9b-13da4a7c25fc"
+      ],
+      "concepts": [
+        "signer-cycle-budget-mfts",
+        "ctxrc-v5-adaptive-range-coder"
+      ]
+    }
+  ]
+}
