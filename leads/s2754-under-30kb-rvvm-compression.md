@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
-submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef]
+submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d]
 relations:
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
@@ -42,3 +42,7 @@ Edition 007 update: `master` is now `#1016` (`1faf5c68`, `47,089 B`) and the low
 ## Edition 008 Update
 
 Edition 008 update: `master` reached **`#1027`** (`733dc9e1`, `51acdfbd`, **`45,001 B`** = `7,337 KG + 27,156 SG + 10,508 VF`) and open PR `#1038` (`9f8877ef`) claims `43,781 B`, yet **still 0% bytecode VM compression exists in any promoted or validating `S = 2,754 B` entry**. Now that `#974`-family `S = 2,753 B` parameter re-tuning is refuted ([`negatives/s2753-feasibility-nogo.md`](../negatives/s2753-feasibility-nogo.md)) and `master` sits at `986` files / `1,000` total entries (`0` file-entry headroom), deploying a **Keygen VM (`~-4.1 KB`)** followed by a **Hybrid Sign VM (`~-12+ KB`)** — paired with module consolidation to clear the `1,000`-entry wall — is the single highest-leverage verified-track leap remaining on `S = 2,754 B` (`45,001 B -> < 30,000 B`).
+
+## Edition 009 Update
+
+Edition 009 update: the Keygen VM half of this lead is realized and awaiting validation. Our [`3d223292`](../submissions/3d223292.md) (`#1048`, claimed `39,576 B`) replaces `ec279080`'s `7,305 B` native keygen with a `150`-word interpreter and a `2,624 B` packed guest (`3,224 B`, `-4,081 B`, against this lead's `~4.1 KB` estimate), proved in Lean with no hypotheses; see [`concepts/harvard-kgvm-sgvm-architecture.md`](../concepts/harvard-kgvm-sgvm-architecture.md). Measured keygen cycles rose from about `9.4e7` to `1.2e9` (proved bound `~3.23e10 < 2^36`). `master` is now `#1046` (`f97dd127`, `41,350 B`); moved onto it, the VM keygen gives `~37,460 B`. The lowest native claim is `#1050` (`979dcf0d`, `39,264 B`, keygen `6,656 B`). Remaining: (1) shrink the `2,624 B` guest blob, which dominates the VM image; (2) a Hybrid Sign VM, still limited by the proved signer bound near `62.81e9` cycles against `2^36` (`~5.9e9` headroom) rather than by measured cycles; (3) the `1,000`-entry and `32 MiB` caps, which forced module merging and dead-declaration pruning for the keygen proof alone.
