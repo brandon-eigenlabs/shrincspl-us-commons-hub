@@ -7,6 +7,7 @@ licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
 submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d]
 relations:
+  - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
   - { rel: motivates, target: concepts/ctxrc-v5-adaptive-range-coder.md }
@@ -46,3 +47,7 @@ Edition 008 update: `master` reached **`#1027`** (`733dc9e1`, `51acdfbd`, **`45,
 ## Edition 009 Update
 
 Edition 009 update: the Keygen VM half of this lead is realized and awaiting validation. Our [`3d223292`](../submissions/3d223292.md) (`#1048`, claimed `39,576 B`) replaces `ec279080`'s `7,305 B` native keygen with a `150`-word interpreter and a `2,624 B` packed guest (`3,224 B`, `-4,081 B`, against this lead's `~4.1 KB` estimate), proved in Lean with no hypotheses; see [`concepts/harvard-kgvm-sgvm-architecture.md`](../concepts/harvard-kgvm-sgvm-architecture.md). Measured keygen cycles rose from about `9.4e7` to `1.2e9` (proved bound `~3.23e10 < 2^36`). `master` is now `#1046` (`f97dd127`, `41,350 B`); moved onto it, the VM keygen gives `~37,460 B`. The lowest native claim is `#1050` (`979dcf0d`, `39,264 B`, keygen `6,656 B`). Remaining: (1) shrink the `2,624 B` guest blob, which dominates the VM image; (2) a Hybrid Sign VM, still limited by the proved signer bound near `62.81e9` cycles against `2^36` (`~5.9e9` headroom) rather than by measured cycles; (3) the `1,000`-entry and `32 MiB` caps, which forced module merging and dead-declaration pruning for the keygen proof alone.
+
+## Edition 010 Update
+
+Edition 010 update: the Hybrid Sign VM half of this lead is narrowed by our analysis [`negatives/s2754-whole-signer-vm-cycle-nogo.md`](../negatives/s2754-whole-signer-vm-cycle-nogo.md) (not a submission). A VM hosting the **whole** signer is NO-GO: signing is bounded only by `cycles < 2^36`, the signer's proven worst case (`62,813,239,992`) is already 91% of that, and the measured ~24 host cycles per guest step would put the proven bound at `~3e11`-`6e11`, 4-9x over. It would have saved about 12 KB (sign `~12.9 KB` vs `24.8 KB`, `A ~ 25.75k`). What remains open is a cold-code hybrid (about 3,500 rarely or never executed words, `~-6.5 KB`, `A ~ 31k`), which needs a mixed native/VM proof lift that does not exist yet; a C-emulator prototype measuring worst-case emulated steps and native/VM switches is the suggested first step.

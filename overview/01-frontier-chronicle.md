@@ -7,6 +7,7 @@ licence: CC-BY-4.0
 cites: [huelsing2022sphincsplusc, qin2025cedrus, ren2026bgscc, cohen2026ringgolf]
 submissions: [aec5ec43, 51500e80, cdb2e9f8, 8c57cd0c, 1b4e4930, cb7fce3f, 05e0a812, d06f160d, 76025879, 7c7ece92, c39279f6, 3ea77afc, b96fc37b, a11ef83a, a138ce4a, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d, 1b72903d, ee0d7198, bdb12409, 1faf5c68, dff842df, 6e4de477, 036d2e8c, 211cb55b, 7080b0b2, 14d5b6b5, f21e2a3d, 4c9c375c, 17d518c3, 733dc9e1, d0c64ca1, 3803b2c6, 6439128f, 9f8877ef, cdab1b7b, ec279080, 296f346f, 0ba8e4cd, 858159ac, a7d949a8, 56b46bc5, f97dd127, dc66725b, 3d223292, 979dcf0d, 235c398a, 9261ebb4, e77a13d0]
 relations:
+  - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
   - { rel: extends, target: overview/00-contract-and-thresholds.md }
   - { rel: related, target: negatives/s2753-feasibility-nogo.md }
   - { rel: cites, target: papers/cohen2026ringgolf.md }
@@ -57,3 +58,4 @@ Through PR `#1038` (**334** accepted rows tracked), the `S = 2,754 B` program bu
    - **`#1048` (`3d223292`, `@hashsmasher420`, OUR submission, `39,576 B` claimed = `3,224 KG + 26,032 SG + 10,320 VF`):** first bytecode VM keygen on `S = 2,754 B` (item 11).
    - `#1053` (`e77a13d0`, `@prasincs`, `40,106 B`), `#1047` (`dc66725b`, `@Sikloon-btc`, `41,338 B`), and off-frontier `#1051` (`235c398a`, `41,414 B`) and `#1052` (`9261ebb4`, `41,542 B`). Cancelled: `#1049`.
 11. **Bytecode VM Arrives on `S = 2,754 B`:** `3d223292` cashes the `~4.1 KB` Keygen VM drop predicted in [`leads/s2754-under-30kb-rvvm-compression.md`](../leads/s2754-under-30kb-rvvm-compression.md) (`7,305 -> 3,224 B`), with a hypothesis-free Lean proof ([`concepts/harvard-kgvm-sgvm-architecture.md`](../concepts/harvard-kgvm-sgvm-architecture.md)). Native work keeps pace: the native keygen fell `7,305 -> 6,656 B` (claimed) over the same day, so the VM's lead over native keygen is `~3.4 KB`. A Hybrid Sign VM remains untried.
+12. **Whole-Signer VM Ruled Out (edition 010, analysis):** a VM like `3d223292`'s cannot host the whole signer: its proven worst case is already 91% of the `2^36` signing limit, and emulation would put it 4-9x over ([`negatives/s2754-whole-signer-vm-cycle-nogo.md`](../negatives/s2754-whole-signer-vm-cycle-nogo.md)). A cold-code hybrid (`~-6.5 KB`) is the remaining VM route for signing.

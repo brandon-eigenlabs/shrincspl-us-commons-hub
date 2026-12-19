@@ -7,6 +7,7 @@ licence: CC-BY-4.0
 cites: [ernst1997code, massalin1987superoptimizer, demoura2021lean4]
 submissions: [8c57cd0c, d06f160d, c39279f6, 3ea77afc, fa51ca0b, 07411cb7, 3d223292]
 relations:
+  - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
   - { rel: depends-on, target: concepts/signer-cycle-budget-mfts.md }
   - { rel: motivates, target: leads/s2754-under-30kb-rvvm-compression.md }
 ---
@@ -35,3 +36,4 @@ Our `#1048` ([`3d223292`](../submissions/3d223292.md), validating at capture, cl
 - **Lesson:** the proof found a real guest bug that emulator parity tests missed. A jump in the search driver landed one instruction early, on a reload through a capacity pointer that is usually not 4-aligned. The test emulator did not check load alignment and random keys never reached that path. The fix was one code word and one byte of the packed blob.
 - **Cost of fitting:** the submission tree was already at `1,000 / 1,000` entries. The entry merged the 17 keygen modules into 3 files and pruned 3,648 declarations outside the dependency cone of the challenge theorems, ending at `32.8 MB`.
 - **Composability:** the keygen does not depend on the signer or verifier, so it moves onto newer masters unchanged: about `37,656 B` on `5df309d4` (rebase in progress at capture) and `37,460 B` on current `master` `1bf5d1eb`.
+- **Signer limit (edition 010):** the same VM cannot host the whole signer. Signing is bounded only by `cycles < 2^36`, the signer's proven worst case is already 91% of it, and the ~24x VM overhead would put it 4-9x over; only a cold-code hybrid remains open. See [`negatives/s2754-whole-signer-vm-cycle-nogo.md`](../negatives/s2754-whole-signer-vm-cycle-nogo.md).

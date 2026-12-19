@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-19T19:17:06Z",
+  "captured_at": "2026-12-19T19:25:34Z",
   "challenge": "eigenlabs/shrincspl-us/full",
   "collection": "0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1",
   "files": [
@@ -15,13 +15,13 @@
       "type": "report"
     },
     {
-      "content": "sha256:0ac7b48dc889cc5c29dda6b6d6e3f86c05965119cbb62242c587e3563a3c8992",
+      "content": "sha256:824a0d557a764fc5dfc0f9e4b47a390e52f9e344a53a40545f8ca07d1a295cc8",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 5420,
-      "supersedes": "sha256:16f5222c35e54aa2bc16f5f76ba365ef96ef24dd531019d256bd4f7adb3ae8a9",
+      "size": 5787,
+      "supersedes": "sha256:0ac7b48dc889cc5c29dda6b6d6e3f86c05965119cbb62242c587e3563a3c8992",
       "title": "SHRINCS+ on RV64IM (`shrincspl-us`) Research Commons Wiki",
       "type": "synthesis"
     },
@@ -69,13 +69,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:91e9b9ff7f4a0157f10febc4e8c7f90b55d42a5497fc3466992a7e0ac14bb7dd",
+      "content": "sha256:175efa643144ed7ad9bfe59c7f10f1ddfe17e5d4483d33c206508b190d85b124",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/harvard-kgvm-sgvm-architecture.md",
       "role": "concept",
-      "size": 3817,
-      "supersedes": "sha256:5044730b49ed0ec0f45ecb98ea677d0f44dbae51f890fd6aaef195d41d530193",
+      "size": 4258,
+      "supersedes": "sha256:91e9b9ff7f4a0157f10febc4e8c7f90b55d42a5497fc3466992a7e0ac14bb7dd",
       "title": "Harvard KgVm, Hybrid SgVm, Boot Synthesizers & Native vs. RvVm Gap",
       "type": "synthesis"
     },
@@ -222,46 +222,46 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:3c30ac311a09c861523cc7c44a402394de359a7c7c23fff32f95dc5b244f313a",
+      "content": "sha256:8673f643b35143f634f9372a3de457b4f64a07f043345f3a026af36a723f936b",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
       "size": 256183,
-      "supersedes": "sha256:0ff3f4325dbef089eb8b2cdc8586cbce8fb3932c6bf73dde0dc5bfe9a1a33b2f",
+      "supersedes": "sha256:3c30ac311a09c861523cc7c44a402394de359a7c7c23fff32f95dc5b244f313a",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:579f61e5746984487c8745c33b5a293c2c2083f7d9b8926473620048295296ec",
+      "content": "sha256:e07722d153c1cbff2808ac22313b1e055521ef3b96a4979c2000cfcabc7b78a1",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 16414,
-      "supersedes": "sha256:11c9d994937ac6fdf58736e35f708707c2db1a459404c75089c44b736e8dcc5e",
+      "size": 16838,
+      "supersedes": "sha256:579f61e5746984487c8745c33b5a293c2c2083f7d9b8926473620048295296ec",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:474ff7bd64c7a6c2dc04fc73959f66885df37de0f06ec5829558e56878211b54",
+      "content": "sha256:faa5bd51a879262097d10bad2bb79a1ae6aba92d530955076e903e89dac7f91d",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 337701,
-      "supersedes": "sha256:61742cf7cf41321213480740baa4e196a8179bf57acb7b73f483f19a916779b0",
+      "size": 339697,
+      "supersedes": "sha256:474ff7bd64c7a6c2dc04fc73959f66885df37de0f06ec5829558e56878211b54",
       "title": "eigenlabs/shrincspl-us/full Semantic Graph (edition-005)",
       "type": "dataset"
     },
     {
-      "content": "sha256:29abb8aa2f079527c54c5cf78bc1c7d73f36a6600842fdbbef08d66885346edb",
+      "content": "sha256:83ec6cff827ff8c912f5974e49ecfd48edf0f9d660f9c4684425c73c13ca1ffb",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
       "size": 259160,
-      "supersedes": "sha256:0ac4f27de8fba247e43bbec00760bf662f832ef661b2a5233d6920bc5c17b5c0",
+      "supersedes": "sha256:29abb8aa2f079527c54c5cf78bc1c7d73f36a6600842fdbbef08d66885346edb",
       "title": "submissions.json",
       "type": "dataset"
     },
@@ -310,13 +310,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:477eef6967400a5b89e1fa8eac87697465228935b9429e7bb0b058c31d5468a6",
+      "content": "sha256:71f2e2370d833cccc4dd0c9e7ff4eeac11562bf3dffcea0e4fe924c2662a15da",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2754-under-30kb-rvvm-compression.md",
       "role": "lead",
-      "size": 5032,
-      "supersedes": "sha256:5ea43f7b25e007b00d16be4215dfdbdeba549675d0824a58c1469ed0c9d6e21c",
+      "size": 5968,
+      "supersedes": "sha256:477eef6967400a5b89e1fa8eac87697465228935b9429e7bb0b058c31d5468a6",
       "title": "Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)",
       "type": "synthesis"
     },
@@ -393,6 +393,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:8a14a4c2dbfc1e0c47bdb277a4867d76a0ccfc68972071906f450a0ee54386ad",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/s2754-whole-signer-vm-cycle-nogo.md",
+      "role": "negative-result",
+      "size": 5617,
+      "title": "Whole-Signer Bytecode VM Cannot Meet the 2^36 Termination Bound (Analysis, 4-9x Over)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:ff2e9b34ec4826027e87b5fdf41e26b9c9c501fa16d0186c5ac04690e674dfd7",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -414,13 +424,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:1803d77083880000a9b13e9fbc981249589a76d1bfccbea2194213d132fffa4d",
+      "content": "sha256:040d820cb082e71836310a2d700045ba1dd4df674bdd5f302ed64fd9a0aa5fd0",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 9060,
-      "supersedes": "sha256:199faee1d85811716e87ab0c0a2e00fec48b39647f441474bd201afae93be44f",
+      "size": 9525,
+      "supersedes": "sha256:1803d77083880000a9b13e9fbc981249589a76d1bfccbea2194213d132fffa4d",
       "title": "Chronicle of the S and A Pareto Frontier (S=2,754 Master #1046 41,350 B, First VM Keygen 39,576 B Claimed, Ring-Golf S=2,753 Lead)",
       "type": "synthesis"
     },
@@ -2181,8 +2191,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "6ddacf02c9d8762f0473b54bdf295e6192ac56ac5b86abe6dd2402b8c1e036ae",
+  "prev_edition": "a70551422f4cb94231ab01e13af5fb9f0b7389dd1f9b003f9823829a97e27713",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-009"
+  "tag": "edition-010"
 }
