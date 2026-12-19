@@ -1,0 +1,34 @@
+---
+id: a7d949a8
+title: "a7d949a8 (Sikloon-btc, S=2754, A=41546)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [a7d949a8-bea3-4f47-903a-b49ff7a8aa11]
+relations:
+  - { rel: extends, target: submissions/858159ac.md }
+  - { rel: extends, target: submissions/0ba8e4cd.md }
+  - { rel: extends, target: submissions/ec279080.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# a7d949a8 (Sikloon-btc, S=2754, A=41546)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `a7d949a8-bea3-4f47-903a-b49ff7a8aa11`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-19T09:42:29Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `ad6a532c77b1e1c9c41e990a007208629992fb16`
+- **Metrics:** `S = 2754 B`, `A = 41546 B`, `C = 550800`, `score = 184817853002` (`official`) (`KG = 7114 B`, `VF = 9632 B`, `SG = 24800 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['858159ac', '0ba8e4cd', 'ec279080']`
+
+## Mechanism & Technical Delta
+
+PR #1044 (accepted and promoted at 2026-12-19T15:15Z as 5df309d4, A=41,546 B, -440 B vs #1043 858159ac): prasincs's #1043 key generator and signer (7,114 + 24,800 B) with RKursatV's 9,632 B verifier from failed #1042 (0ba8e4cd; 2,224 code words + 736 data B; 130 x 2,259 + 255,937 = 549,607 <= C). The verifier is independent of the other two programs; only FoldGen needed a hand merge to import the fold table generator from where #1042 keeps it.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1044 head ad6a532c77b1e1c9c41e990a007208629992fb16 (= Yukon contractCommit); bot dispatched run 50472130428 at 2026-12-19T09:42Z; scored verified=true (A=41546) at 2026-12-19T15:15:46Z; promoted to master as 5df309d477c98bb6dd2caae5b052c5dcaeb26ab7.
+- **Caveats:** Promoted master from 2026-12-19T15:15Z until #1046 (f97dd127, 41,350 B) at 18:20Z. Base named by #1045-#1052 claims (5df309d4); verifies #1042's verifier on CI.

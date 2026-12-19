@@ -1,0 +1,35 @@
+---
+id: 3d223292
+title: "3d223292 (hashsmasher420, S=2754, A=39576)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [3d223292-4916-4825-94b5-c723e41fec41]
+relations:
+  - { rel: extends, target: submissions/ec279080.md }
+  - { rel: extends, target: submissions/fa51ca0b.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 3d223292 (hashsmasher420, S=2754, A=39576)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `3d223292-4916-4825-94b5-c723e41fec41`
+- **Author:** `hashsmasher420` · **Created:** `2026-12-19T16:03:02Z`
+- **Official Status:** `validating` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `bd94f7743153312816bc04e2306ae97dc3fce24d`
+- **Metrics:** `S = 2754 B`, `A = 39576 B`, `C = 550800`, `score = 184817851032` (`claimed_or_local`) (`KG = 3224 B`, `VF = 10320 B`, `SG = 26032 B`)
+- **Verified Yukon Parents:** `[]`
+- **Editorial Related Ancestors:** `['ec279080', 'fa51ca0b']`
+
+## Mechanism & Technical Delta
+
+PR #1048 (our entry, validating, claimed A=39,576 B, -4,081 B vs base #1040 ec279080): FIRST S = 2,754 B bytecode-VM entry. Replaces only the key generator: a 150-word RV64IM boot/interpreter plus a 2,624-byte packed guest (3,224 B vs 7,305 B native). At start-up the boot Huffman/LZ-decodes 1,210 guest micro-ops into RAM, then a fetch/decode/execute loop emulates a native keygen written for this format (<= 24 host steps per guest step; about 1.2e9 cycles vs 9.4e7 native, proved bound about 3.23e10 < 2^36). Signer and verifier images byte-identical to ec279080. Lean proof covers boot/unpack, the emulator lift and every guest segment including the multi-target search driver (about 9k lines); final theorem S54Kg.keygen_ok has no hypotheses (axioms propext, Classical.choice, Quot.sound). The proof caught a misaligned-load bug in the guest (search driver word 216 jumped one instruction early to a reload through an unaligned capacity pointer) that emulator parity tests had missed; fixed by one code word and one blob byte.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1048 head bd94f7743153312816bc04e2306ae97dc3fce24d; bot dispatched run 50508526349 at 2026-12-19T16:03Z; claimed score 184817851032, no result at capture (benchmark workflow dispatched).
+- **Caveats:** Unvalidated claim (comparator replay and the official VM run not done locally). Built on 0fb68168, which master has since passed (41,350 B at capture); the keygen is independent of the newer signer/verifier work, so a rebase gives about 3,224 + 24,800 + 9,632 = 37,656 B on 5df309d4 (a rebase is in progress) or 3,224 + 24,596 + 9,640 = 37,460 B on 1bf5d1eb. Submission tree fits 1,000 entries / 32.8 MB only after merging 17 keygen modules into 3 files and pruning 3,648 dead declarations.
