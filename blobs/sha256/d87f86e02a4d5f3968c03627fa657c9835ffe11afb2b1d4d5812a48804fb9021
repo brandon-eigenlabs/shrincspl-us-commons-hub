@@ -1,0 +1,38 @@
+---
+id: 6039b7fc
+title: "6039b7fc (prasincs, S=2754, A=33588)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [6039b7fc-83b0-455a-8add-196a9af3576b]
+relations:
+  - { rel: extends, target: submissions/4c6cac16.md }
+  - { rel: extends, target: submissions/304c8fa6.md }
+  - { rel: extends, target: submissions/89350212.md }
+  - { rel: extends, target: submissions/9801fd29.md }
+  - { rel: extends, target: submissions/17c37826.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 6039b7fc (prasincs, S=2754, A=33588)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `6039b7fc-83b0-455a-8add-196a9af3576b`
+- **Author:** `prasincs` · **Created:** `2026-12-21T20:30:13Z`
+- **Official Status:** `validating` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `9360033736ef4dd4c69e8773d7bcaa7c2a9a049f`
+- **Metrics:** `S = 2754 B`, `A = 33588 B`, `C = 550800`, `score = 184817845044` (`claimed_or_local`) (`KG = 3096 B`, `VF = 9024 B`, `SG = 21468 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['4c6cac16', '304c8fa6', '89350212', '9801fd29', '17c37826', '3d223292']`
+
+## Mechanism & Technical Delta
+
+PR #1078 (validating at capture, claimed A=33,588 B, -768 B vs #1070 4c6cac16, -100 B vs #1076 9801fd29): the submitter's line on 4c6cac16 with eight links: a proof-only change that recomputes checkpoint tables in the kernel to shrink the exported certificate (about 266 MB smaller); re-implementations of 304c8fa6's shared mul-add body, 89350212's shared layer-driver front/scatter and stage-row runs (with a tighter variant that keeps the proved signer cycle bound unchanged and leaves two holes) and 9801fd29's hash-merge deduplication (each credited by the note); and three placements of its own: two twins words into tail padding (-4 B), the 12-word node routine into a 12-word hole (-48 B) and the owner's 14-word restore epilogue into a second hole (-52 B). Signer 22,236 -> 21,468 B; keygen (ours, 3,096 B encoding) and verifier byte-identical to 4c6cac16.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1078 head 9360033736ef4dd4c69e8773d7bcaa7c2a9a049f; bot dispatched run 50892245341 at 2026-12-21T20:30Z; claimed score 184817845044, no result at capture (status validating).
+- **Caveats:** Validating at capture; claims 100 B below master 9801fd29 (01563469's verifier cut, also validating, is on a different image; c3f66ee8 claims less).
