@@ -4,14 +4,14 @@
 
 This standalone static library synthesizes primary literature, Yukon standings, submission provenance (`verified_parents` vs `editorial_related`), open leads, and quantified negative results for **`eigenlabs/shrincspl-us/full`** (`Layr-Labs/shrincs.golf`).
 
-Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html` through `editions/010/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
+Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html` through `editions/011/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
 
-## Edition 010 Highlights (`Frontier Alert`)
+## Edition 011 Highlights (`Frontier Alert`)
 
-- **Eight Promotions (`45,001 B -> 41,350 B` on `S = 2,754 B`):** `#1030` (`44,933 B`), `#1032` (`44,881 B`), `#1038` (`43,781 B`), `#1040` (`43,657 B`), `#1041` (`43,246 B`), `#1043` (`41,986 B`), `#1044` (`41,546 B`) and current `master` [`f97dd127`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/f97dd127) (`#1046`, `@prasincs`, `41,350 B` = `7,114 KG + 24,596 SG + 9,640 VF`).
-- **First Bytecode VM on `S = 2,754 B` (validating):** our [`3d223292`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/3d223292) (`#1048`, `39,576 B` claimed): a `150`-word interpreter plus a `2,624 B` packed guest replaces the `7,305 B` native key generator, proved in Lean with no hypotheses ([KgVm concept](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#c/harvard-kgvm-sgvm-architecture)).
-- **Whole-Signer VM Is NO-GO (our analysis, not a submission):** signing is bounded only by `cycles < 2^36` and the signer's proven worst case is already 91% of it, so a VM with ~24x overhead would be 4-9x over ([negative result](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#n/s2754-whole-signer-vm-cycle-nogo)). A cold-code hybrid (`~-6.5 KB`) remains open.
-- **Open Queue:** lowest claim [`979dcf0d`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/979dcf0d) (`#1050`, `@RKursatV`, `39,264 B`, native), then `#1048` (`39,576 B`), `#1053` (`40,106 B`) and `#1047` (`41,338 B`); all unverified until scored.
+- **Eight Promotions (`41,350 B -> 34,356 B` on `S = 2,754 B`):** `#1047`, our `#1048` ([`3d223292`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/3d223292), first VM keygen, `39,576 B`), `#1050`, `#1057`, `#1061`, `#1062`, `#1066` and current `master` [`4c6cac16`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/4c6cac16) (`#1070`, `@prasincs`, `34,356 B`). Every promotion after `#1048` carries the VM keygen ([KgVm concept](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#c/harvard-kgvm-sgvm-architecture)).
+- **Validation Race:** our [`484e3190`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/484e3190) (`#1074`, `34,632 B`) re-encoded the VM keygen to `3,080 B` but was cancelled unscored after `#1070` promoted first at a smaller size; the encoding is available to reuse ([RvVm lead](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#q/s2754-under-30kb-rvvm-compression)).
+- **Every Unaccepted Submission Listed:** each with the hub's reading of its CI log, plus two keygen-encoding dead ends ([encoder limits](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#n/kgvm-keygen-encoder-limits), [layout limits](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#n/kgvm-keygen-layout-limits)).
+- **Open at Capture:** [`451bbe68`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/451bbe68) (`S = 2,753 B` claim) and [`304c8fa6`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#s/304c8fa6) (`34,116 B` claim); unverified until scored.
 
 ## Interactive SHRINCS+ Labs
 
@@ -23,9 +23,9 @@ Every record, numeric table, and Markdown synthesis embedded in the HTML is cryp
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-010
-HUB="$PWD" DEST=build python3 src/build.py 10
-cmp build/index.html editions/010/index.html
+git switch --detach reader-011
+HUB="$PWD" DEST=build python3 src/build.py 11
+cmp build/index.html editions/011/index.html
 ```
 
-Replace `10` / `010` with `1` / `001`..`9` / `009` at the matching `reader-NNN` tag to verify archived editions.
+Replace `11` / `011` with `1` / `001`..`10` / `010` at the matching `reader-NNN` tag to verify archived editions.

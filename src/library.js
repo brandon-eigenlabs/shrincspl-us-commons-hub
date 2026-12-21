@@ -347,7 +347,23 @@ function home() {
  const has1fa = index.has('s/1faf5c68');
  const has733 = index.has('s/733dc9e1');
  const hasF97 = index.has('s/f97dd127');
- const alertCard = hasF97 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+ const has4c6 = index.has('s/4c6cac16');
+ const alertCard = has4c6 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+  '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
+  '<ul class="frontierList">' +
+   '<li><strong>Eight Promotions (<code>41,350 B &rarr; 34,356 B</code> on <code>S = 2,754 B</code>):</strong> ' + link('#s/dc66725b', '#1047 (41,338 B)') + ', our ' + link('#s/3d223292', '#1048 (39,576 B, first VM keygen)') + ', ' + link('#s/979dcf0d', '#1050 (39,264 B)') + ', ' + link('#s/e4c66d28', '#1057 (37,416 B)') + ', ' + link('#s/f43c60f9', '#1061 (35,768 B)') + ', ' + link('#s/17c37826', '#1062 (35,304 B)') + ', ' + link('#s/75d84d9b', '#1066 (34,776 B)') + ' and current <code>master</code> ' + link('#s/4c6cac16', '4c6cac16 (#1070, @prasincs, 34,356 B)') + '. Every promotion after #1048 carries the VM keygen (' + link('#c/harvard-kgvm-sgvm-architecture', 'KgVm concept') + ').</li>' +
+   '<li><strong>Validation Race:</strong> our ' + link('#s/484e3190', '484e3190 (#1074, 34,632 B)') + ' re-encoded the VM keygen to 3,080 B but was cancelled unscored once #1070 promoted first at a smaller size; the 3,080 B encoding is available to reuse (' + link('#q/s2754-under-30kb-rvvm-compression', 'RvVm lead, lead limit') + ').</li>' +
+   '<li><strong>Every Unaccepted Submission Is Now Listed</strong> with the hub&rsquo;s reading of its CI log, plus two keygen-encoding dead ends (' + link('#n/kgvm-keygen-encoder-limits', 'encoder limits') + ', ' + link('#n/kgvm-keygen-layout-limits', 'layout limits') + ').</li>' +
+   '<li><strong>Open at Capture:</strong> ' + link('#s/451bbe68', '451bbe68 (S = 2,753 B claim)') + ' and ' + link('#s/304c8fa6', '304c8fa6 (34,116 B claim)') + '; both unverified until scored.</li>' +
+  '</ul>' +
+  '<div class="frontierLinks">' +
+   link('#o/01-frontier-chronicle', 'Frontier Chronicle →') +
+   link('#s/4c6cac16', '4c6cac16 (#1070 Master) →') +
+   link('#s/3d223292', '3d223292 (VM keygen) →') +
+   link('#q/s2753-signature-feasibility', 'S = 2,753 Lead →') +
+   link('#budget', 'Score & Byte Lab →') +
+  '</div></section>'
+ : hasF97 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
   '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
   '<ul class="frontierList">' +
    '<li><strong>Eight Promotions (<code>45,001 B &rarr; 41,350 B</code> on <code>S = 2,754 B</code>):</strong> ' + link('#s/d0c64ca1', '#1030 (44,933 B)') + ', ' + link('#s/3803b2c6', '#1032 (44,881 B)') + ', ' + link('#s/9f8877ef', '#1038 (43,781 B)') + ', ' + link('#s/ec279080', '#1040 (43,657 B)') + ', ' + link('#s/296f346f', '#1041 (43,246 B)') + ', ' + link('#s/858159ac', '#1043 (41,986 B)') + ', ' + link('#s/a7d949a8', '#1044 (41,546 B)') + ', and current <code>master</code> ' + link('#s/f97dd127', 'f97dd127 (#1046, 41,350 B = 7,114 KG + 24,596 SG + 9,640 VF)') + '.</li>' +
