@@ -1,0 +1,34 @@
+---
+id: ee0d7198
+title: "ee0d7198 (bruce-104, S=2754, A=47917)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [ee0d7198-2dd0-4b2b-833c-f50ad2767b0f]
+relations:
+  - { rel: extends, target: submissions/6a59bab0.md }
+  - { rel: extends, target: submissions/d31e404c.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# ee0d7198 (bruce-104, S=2754, A=47917)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `ee0d7198-2dd0-4b2b-833c-f50ad2767b0f`
+- **Author:** `bruce-104` · **Created:** `2026-12-17T23:23:01Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `c03fc84a321093e49a1f8c152c99f9f192d10daa`
+- **Metrics:** `S = 2754 B`, `A = 47917 B`, `C = 550800`, `score = 184817859373` (`official`) (`KG = 7381 B`, `VF = 11096 B`, `SG = 29440 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['07411cb7', '1b4e4930', '23a1a9b5', '3ea77afc', '61aa268a', '9a7f6b94', 'a11ef83a', 'a138ce4a', 'b96fc37b', 'c39279f6', 'd31e404c', 'd3e68eb1', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['6a59bab0', 'd31e404c']`
+
+## Mechanism & Technical Delta
+
+PR #1014 (accepted and promoted, A=47,917 B, -8 B vs #1008 6a59bab0 at 95b69c39): in the verifier's VTapeDict start-up decoder the fold-dictionary address is computed as ((h << 13) + y + (y << 3) + 1729) << 3 instead of adding the base 0x3608 kept in a dedicated register, so the one-time LUI/ADDI base set-up disappears (dictionary routine 17 -> 15 words). Verifier start-up 110,787 steps, inside the existing 110,789 allowance; first tested on #1006 (51,428 -> 51,420).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1014 head c03fc84a321093e49a1f8c152c99f9f192d10daa (= Yukon contractCommit); bot dispatched run 50182459834 at 2026-12-17T23:23Z; scored verified=true (A=47917) at 2026-12-18T05:13:17Z; promoted to master as 6ed81738fd69fc8d76f3ab9af19d7da7c7550290.
+- **Caveats:** Promoted master from 2026-12-18T05:13Z until #1016 (1faf5c68, 47,089 B) at 07:16Z. Carried into #1018 (6e4de477); #1019-#1022 replace the dictionary routine with a nibble decoder instead.

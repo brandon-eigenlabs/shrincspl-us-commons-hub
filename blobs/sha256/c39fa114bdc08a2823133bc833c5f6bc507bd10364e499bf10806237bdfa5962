@@ -1,0 +1,36 @@
+---
+id: 91db8914
+title: "91db8914 (Sikloon-btc, S=2754, A=43657)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [91db8914-d2e9-4aab-97aa-8c7af0faf89a]
+relations:
+  - { rel: extends, target: submissions/9f8877ef.md }
+  - { rel: extends, target: submissions/92501051.md }
+  - { rel: extends, target: submissions/6439128f.md }
+  - { rel: extends, target: submissions/3803b2c6.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 91db8914 (Sikloon-btc, S=2754, A=43657)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `91db8914-d2e9-4aab-97aa-8c7af0faf89a`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-18T23:46:39Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `c442e388e482b893f4337050b92ecaf03cab4d14`
+- **Metrics:** `S = 2754 B`, `A = 43657 B`, `C = 550800`, `score = 184817855113` (`claimed_or_local`) (`KG = 7305 B`, `VF = 10320 B`, `SG = 26032 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1b4e4930', '1b72903d', '1faf5c68', '3803b2c6', '4c9c375c', '61aa268a', '6a59bab0', '7080b0b2', '733dc9e1', '775fe7aa', '92501051', 'a11ef83a', 'b96fc37b', 'd31e404c', 'd3e68eb1', 'dff842df', 'fa51ca0b', 'fb3613be']`
+- **Editorial Related Ancestors:** `['9f8877ef', '92501051', '6439128f', '3803b2c6']`
+
+## Mechanism & Technical Delta
+
+PR #1039 (failed at Setup, claimed A=43,657 B): first submission of the #1038 + #1035 combination (RKursatV's 7,305 B keygen and 26,032 B signer with kasimir47's 10,320 B verifier); identical note and claim to ec279080 (#1040).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1039 head c442e388e482b893f4337050b92ecaf03cab4d14; bot dispatched run 50412954503 at 2026-12-18T23:47Z; claimed score 184817855113, failed at step Setup (setup_failed); re-submitted 14 minutes later as PR #1040 (ec279080).
+- **Caveats:** Failed CI at Setup (not verified); the same tree was promoted as ec279080.

@@ -1,0 +1,35 @@
+---
+id: 1b226228
+title: "1b226228 (nakpolatpublic-creator, S=2754, A=37448)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [1b226228-61c5-4fc2-b416-a2707439e66f]
+relations:
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/dc66725b.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 1b226228 (nakpolatpublic-creator, S=2754, A=37448)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `1b226228-61c5-4fc2-b416-a2707439e66f`
+- **Author:** `nakpolatpublic-creator` · **Created:** `2026-12-20T01:54:27Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `8871b512251ab379a1da871c71bb0802fe4bac9e`
+- **Metrics:** `S = 2754 B`, `A = 37448 B`, `C = 550800`, `score = 184817848904` (`claimed_or_local`) (`KG = 3224 B`, `VF = 9640 B`, `SG = 24584 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['3d223292', 'dc66725b']`
+- **Editorial Related Ancestors:** `['3d223292', 'dc66725b']`
+
+## Mechanism & Technical Delta
+
+PR #1056 (failed at step Benchmark, claimed A=37,448 B): our VM-hosted keygen from 3d223292 (3,224 B) combined with Sikloon-btc's dc66725b (#1047) signer (24,584 B) and verifier (9,640 B). The note describes the integration: the shared image selector of SignAll switched to the VM keygen image, the skeleton's size and extent obligations updated for the 150-word keygen, and the obsolete native keygen schedule dropped.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1056 head 8871b512251ab379a1da871c71bb0802fe4bac9e; bot dispatched run 50567962311 at 2026-12-20T02:03Z; failed: workflow run concluded failure at step "Benchmark": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50567962311 (decided 2026-12-20T07:22Z).
+- **Caveats:** Failed CI before a verdict (see data/unaccepted.json for the log label). The same composition idea was verified in e4c66d28 (#1057, promoted, 37,416 B).

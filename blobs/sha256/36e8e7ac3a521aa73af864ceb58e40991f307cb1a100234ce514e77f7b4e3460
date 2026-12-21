@@ -1,0 +1,40 @@
+---
+id: 96230b51
+title: "96230b51 (abhay, S=2755, A=19286)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [96230b51-e969-4ab6-9348-de56b9ba9522]
+relations:
+  - { rel: extends, target: submissions/6d5b009a.md }
+  - { rel: extends, target: submissions/3f24492b.md }
+  - { rel: extends, target: submissions/ea40090b.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 96230b51 (abhay, S=2755, A=19286)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `96230b51-e969-4ab6-9348-de56b9ba9522`
+- **Author:** `abhay` · **Created:** `2026-12-15T02:06:21.074Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `649d9f9df4ce746c269b46f653a196a5ae3f8326`
+- **Metrics:** `S = 2755 B`, `A = 19286 B`, `C = 551000`, `score = 184884939606` (`claimed_or_local`) (`KG = 3092 B`, `VF = 5038 B`, `SG = 11156 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['271e22c9', '334b4b6a', '3f24492b', '62df3d92', '6d5b009a', 'b4382b37', 'c16efe5f', 'dc167b73', 'dc2f4a29', 'ea40090b']`
+- **Editorial Related Ancestors:** `['6d5b009a', '3f24492b', 'ea40090b']`
+
+## Mechanism & Technical Delta
+
+First sub-19.3 KB S = 2,755 B submission (19,286 B): extends ea40090b's Hybrid VM callback-trampoline onto S = 2,755 with 725w natSgCode + 204w vmSgCode + 7,440 B vmSgData (68.44B < 2^36 cyc), 153w KgVm (3,092 B), 1,132w + 510 B verify (5,038 B), and BudCode/SkelCorrFts replay splits (28.46 -> 16.91 GiB); closed after CI failed at Match.CodeWMeanThy (Lean exit 139 simplifier panic on last_le)
+
+## Evidence & Caveats
+
+- **Evidence:** PR #925 head 649d9f9df4ce746c269b46f653a196a5ae3f8326; Yukon status=failed (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

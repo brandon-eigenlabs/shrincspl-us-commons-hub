@@ -1,0 +1,35 @@
+---
+id: 331a77cb
+title: "331a77cb (prasincs, S=2754, A=39118)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [331a77cb-70f4-456e-b660-7daf1f48b522]
+relations:
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: extends, target: submissions/f97dd127.md }
+  - { rel: extends, target: submissions/d0c64ca1.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 331a77cb (prasincs, S=2754, A=39118)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `331a77cb-70f4-456e-b660-7daf1f48b522`
+- **Author:** `prasincs` · **Created:** `2026-12-20T01:54:22Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `7b25bae128e425646077fab81548225034067244`
+- **Metrics:** `S = 2754 B`, `A = 39118 B`, `C = 550800`, `score = 184817850574` (`claimed_or_local`) (`KG = 6758 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['6e4de477', 'f97dd127', 'd0c64ca1']`
+
+## Mechanism & Technical Delta
+
+PR #1055 (cancelled by the submitter before scoring, claimed A=39,118 B): prasincs's link line rebuilt on Sikloon-btc's 6e4de477 (#1018) instead of the #1043/#1046 master line: verifier table links (stored divisor cells, repeated info rows and arithmetic rounds rows generated at start-up, nibble-coded fold dictionary, variable-length info rows), the signer's packer route table stored as LZ-packed data with most of the packer moved into freed and never-executed words, and a shorter keygen decoder (native keygen 6,758 B).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1055 head 7b25bae128e425646077fab81548225034067244; bot dispatched run 50567565371 at 2026-12-20T01:58Z; cancelled by the submitter at 2026-12-20T07:15Z before scoring.
+- **Caveats:** Never scored. The same line with our VM keygen swapped in became 17c37826 (#1062, promoted).

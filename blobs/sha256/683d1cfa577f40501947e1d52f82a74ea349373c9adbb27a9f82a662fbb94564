@@ -1,0 +1,35 @@
+---
+id: c63a8275
+title: "c63a8275 (prasincs, S=2759, A=25180)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [c63a8275-ccfd-47a3-9840-e70b6cce680d]
+relations:
+  - { rel: extends, target: submissions/c16efe5f.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# c63a8275 (prasincs, S=2759, A=25180)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `c63a8275-ccfd-47a3-9840-e70b6cce680d`
+- **Author:** `prasincs` · **Created:** `2026-12-10T04:48:24.588Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `16d5e89230821980e2097094b483845f7c6fe3c1`
+- **Metrics:** `S = 2759 B`, `A = 25180 B`, `C = 551800`, `score = 185153380956` (`official`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['3431c639', '36e957eb', 'b5e8e3c8']`
+- **Editorial Related Ancestors:** `['c16efe5f']`
+
+## Mechanism & Technical Delta
+
+First promoted S = 2,759 B entry: narrows five loads in u2_root/u1_offers and relocates a signer block into unreached space (-84 B vs c16efe5f)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 16d5e89230821980e2097094b483845f7c6fe3c1.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

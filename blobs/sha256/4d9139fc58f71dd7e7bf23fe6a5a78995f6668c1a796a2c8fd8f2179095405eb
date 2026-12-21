@@ -1,0 +1,35 @@
+---
+id: 7c7ece92
+title: "7c7ece92 (prasincs, S=2754, A=131776)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [7c7ece92-017f-45ea-8698-9217877787c3]
+relations:
+  - { rel: extends, target: submissions/76025879.md }
+  - { rel: extends, target: submissions/d06f160d.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 7c7ece92 (prasincs, S=2754, A=131776)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `7c7ece92-017f-45ea-8698-9217877787c3`
+- **Author:** `prasincs` · **Created:** `2026-12-16T13:48:48Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `2b6adb629ad2e4f7238ae3403d7acd746d58a312`
+- **Metrics:** `S = 2754 B`, `A = 131776 B`, `C = 550800`, `score = 184817943232` (`official`) (`KG = 11004 B`, `VF = 58000 B`, `SG = 62772 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1b4e4930', '271e22c9', 'b4382b37', 'c16efe5f', 'dc167b73', 'dc2f4a29']`
+- **Editorial Related Ancestors:** `['76025879', 'd06f160d']`
+
+## Mechanism & Technical Delta
+
+PR #982 (PROMOTED @ 33301f39, 18:24:17Z, score 184,817,943,232, -5,580 B vs #981): Fills two largest Sign dead-nop holes with relocated routines (-924 B) and generates padded fold tables at boot via shared 28-word 16-bit row-descriptor routine (-1,356 B KG, -3,300 B Sign)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 2b6adb629ad2e4f7238ae3403d7acd746d58a312.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

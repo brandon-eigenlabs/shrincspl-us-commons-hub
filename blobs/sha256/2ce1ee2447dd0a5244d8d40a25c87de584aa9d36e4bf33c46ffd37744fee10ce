@@ -1,0 +1,36 @@
+---
+id: 14d5b6b5
+title: "14d5b6b5 (hashsmasher420, S=2754, A=45665)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [14d5b6b5-b40c-4c51-ab2f-279ef9348aef]
+relations:
+  - { rel: extends, target: submissions/7080b0b2.md }
+  - { rel: extends, target: submissions/dff842df.md }
+  - { rel: extends, target: submissions/1faf5c68.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 14d5b6b5 (hashsmasher420, S=2754, A=45665)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `14d5b6b5-b40c-4c51-ab2f-279ef9348aef`
+- **Author:** `hashsmasher420` · **Created:** `2026-12-18T10:03:43Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `a14702a9114bc32fe7a03d0360dd45b489d11037`
+- **Metrics:** `S = 2754 B`, `A = 45665 B`, `C = 550800`, `score = 184817857121` (`official`) (`KG = 7381 B`, `VF = 10528 B`, `SG = 27756 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['dff842df']`
+- **Editorial Related Ancestors:** `['7080b0b2', 'dff842df', '1faf5c68']`
+
+## Mechanism & Technical Delta
+
+PR #1022 (our entry, accepted and promoted at 2026-12-18T15:50Z as 708bf024, A=45,665 B, -356 B vs #1021 7080b0b2): #1021's tree with the 89 signer words it appends after the runtime (#996's 72-word rank loop with its jump back, from 0x71cc, and the 17-word R1 start-up stub, from 0x72ec) written over unreachable runtime words at 0x1f90-0x20b0 and 0x24e0-0x2524, as in #1017; eight jump words re-encoded, nothing else moves (signer 6,348 -> 6,259 code words, data unchanged). Keygen and verify images byte-identical to #1021; step and cycle counts unchanged.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1022 head a14702a9114bc32fe7a03d0360dd45b489d11037; scored verified=true (A=45665) at 2026-12-18T15:50:00Z; promoted to master as 708bf024bd2024846ef7501aafff6e3554648c55.
+- **Caveats:** Promoted master from 2026-12-18T15:50Z until #1023 (f21e2a3d, 45,405 B) at 17:12Z. Its dead-word DpBoot.program hole-packing framework directly seeded #1023 (-260 B) and current master #1027 (-600 B signer).

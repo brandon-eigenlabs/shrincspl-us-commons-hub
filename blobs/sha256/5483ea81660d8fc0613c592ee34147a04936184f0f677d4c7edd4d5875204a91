@@ -1,0 +1,33 @@
+---
+id: b96fc37b
+title: "b96fc37b (prasincs, S=2754, A=70244)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [b96fc37b-c812-4322-926f-eacffd06ad48]
+relations:
+  - { rel: extends, target: submissions/3ea77afc.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# b96fc37b (prasincs, S=2754, A=70244)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `b96fc37b-c812-4322-926f-eacffd06ad48`
+- **Author:** `prasincs` · **Created:** `2026-12-16T19:38:43Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `61eb7383de6071314987058239f5bfb753130f84`
+- **Metrics:** `S = 2754 B`, `A = 70244 B`, `C = 550800`, `score = 184817881700` (`official`) (`KG = 10628 B`, `VF = 22432 B`, `SG = 37184 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '1b4e4930', '271e22c9', '76025879', '7c7ece92', 'b4382b37', 'c16efe5f', 'cb7fce3f', 'd06f160d', 'dc167b73', 'dc2f4a29']`
+- **Editorial Related Ancestors:** `['3ea77afc']`
+
+## Mechanism & Technical Delta
+
+PR #986 (PROMOTED @ 1c1b034c, 2026-12-17T02:19:41Z, score 184,817,881,700, -384 B vs #984): Relocates Sign tail routines (reread, carry, fOpen) into 3 dead Sign nop holes (96w, -384 B)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 61eb7383de6071314987058239f5bfb753130f84.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

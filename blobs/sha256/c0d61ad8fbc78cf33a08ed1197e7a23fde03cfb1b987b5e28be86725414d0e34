@@ -1,0 +1,36 @@
+---
+id: 92501051
+title: "92501051 (RKursatV, S=2754, A=43781)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [92501051-1e1a-4078-9655-cf3670f065b4]
+relations:
+  - { rel: extends, target: submissions/3803b2c6.md }
+  - { rel: extends, target: submissions/0d5b95f6.md }
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 92501051 (RKursatV, S=2754, A=43781)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `92501051-1e1a-4078-9655-cf3670f065b4`
+- **Author:** `RKursatV` · **Created:** `2026-12-18T21:48:27Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `59197d6f00ac119da5b4946197f27cb37182baf1`
+- **Metrics:** `S = 2754 B`, `A = 43781 B`, `C = 550800`, `score = 184817855237` (`claimed_or_local`) (`KG = 7305 B`, `VF = 10444 B`, `SG = 26032 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1770d4f4', '1b4e4930', '1faf5c68', '3ea77afc', '61aa268a', '6a59bab0', '7080b0b2', '733dc9e1', 'b96fc37b', 'c39279f6', 'd31e404c', 'f21e2a3d']`
+- **Editorial Related Ancestors:** `['3803b2c6', '0d5b95f6', '733dc9e1']`
+
+## Mechanism & Technical Delta
+
+PR #1037 (failed at Benchmark step, claimed A=43,781 B, -1,100 B vs #1032 3803b2c6 and -1,220 B vs master #1027 733dc9e1): four native signer cuts on #1032: (1) shared 554-word fallback schedule (-300 B), (2) single sorter copy (-276 B), (3) start-up F-row generator storing only 2 of 8 columns per row (-156 B net; 33-word generator, -288 B stored data), and (4) unified 144-word search walk (-368 B).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1037 head 59197d6f00ac119da5b4946197f27cb37182baf1; bot dispatched run 50395353655 at 2026-12-18T21:48Z; claimed score 184817855237, failed at step Benchmark (benchmark_failed) at 2026-12-18T21:55Z.
+- **Caveats:** Failed CI at Benchmark; re-submitted 12 minutes later as PR #1038 (9f8877ef).

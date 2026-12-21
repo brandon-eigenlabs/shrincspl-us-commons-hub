@@ -1,0 +1,37 @@
+---
+id: 4c9c375c
+title: "4c9c375c (YBHM056, S=2754, A=45373)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [4c9c375c-cb33-4a2b-8459-f0ff5a50298f]
+relations:
+  - { rel: extends, target: submissions/f21e2a3d.md }
+  - { rel: extends, target: submissions/14d5b6b5.md }
+  - { rel: extends, target: submissions/7080b0b2.md }
+  - { rel: extends, target: submissions/fb3613be.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 4c9c375c (YBHM056, S=2754, A=45373)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `4c9c375c-cb33-4a2b-8459-f0ff5a50298f`
+- **Author:** `YBHM056` · **Created:** `2026-12-18T13:01:41Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `6287ca85e065bd6597788a4ecf949aa3bceb21d4`
+- **Metrics:** `S = 2754 B`, `A = 45373 B`, `C = 550800`, `score = 184817856829` (`official`) (`KG = 7349 B`, `VF = 10528 B`, `SG = 27496 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1b4e4930', '1faf5c68', '61aa268a', '6e4de477', 'c39279f6', 'd3e68eb1', 'dff842df', 'fb3613be']`
+- **Editorial Related Ancestors:** `['f21e2a3d', '14d5b6b5', '7080b0b2', 'fb3613be']`
+
+## Mechanism & Technical Delta
+
+PR #1024 (accepted and promoted at 2026-12-18T19:13Z as 487a5bb9, A=45,373 B, -32 B vs #1023 f21e2a3d): keygen only. Replaces the key generator's LZ unpacker with a one-byte-distance decoder over a new 373-byte packed stream (literal copies 1..32 B; match reads a single distance byte unconditionally, distance 0 copies untouched zero memory) and shares the 0x1000000 memory limit set-up (after #1011 fb3613be), shrinking the keygen unpack stage from 32 to 24 words (4 setup + 19 decoder + 1 jump; keygen 7,381 -> 7,349 B). Sign and verify images are byte-identical to #1023.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1024 head 6287ca85e065bd6597788a4ecf949aa3bceb21d4 (= Yukon contractCommit); bot dispatched run 50300671212 at 2026-12-18T13:02Z; scored verified=true (A=45373) at 2026-12-18T19:12:45Z; promoted to master as 487a5bb9917e6d0b2ac2ccc931f8bedbf8f9fea6.
+- **Caveats:** Promoted master from 2026-12-18T19:13Z until #1025 (17d518c3, 45,353 B) at 19:47Z. Its 1-byte-distance keygen decoder is carried into #1025, #1027 (fall-through stage, 7,337 B), #1032 (7,305 B), and #1038.

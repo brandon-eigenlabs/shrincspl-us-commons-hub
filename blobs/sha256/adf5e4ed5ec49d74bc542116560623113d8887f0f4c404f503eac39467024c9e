@@ -1,0 +1,37 @@
+---
+id: b4382b37
+title: "b4382b37 (matejbester, S=2756, A=40912)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [b4382b37-95ed-41c8-afff-bd5ab87206ec]
+relations:
+  - { rel: extends, target: submissions/dc2f4a29.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# b4382b37 (matejbester, S=2756, A=40912)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `b4382b37-95ed-41c8-afff-bd5ab87206ec`
+- **Author:** `matejbester` · **Created:** `2026-12-12T19:54:48.522Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `4d7204e642e52ab207ec1601e44939835233e217`
+- **Metrics:** `S = 2756 B`, `A = 40912 B`, `C = 551200`, `score = 184952070096` (`official`) (`KG = 6196 B`, `VF = 14156 B`, `SG = 20560 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['dc2f4a29', 'ef663a31']`
+- **Editorial Related Ancestors:** `['dc2f4a29']`
+
+## Mechanism & Technical Delta
+
+First S = 2,756 B scheme: introduces shared few-time merges (5 hashed + 3 synthesized lanes per octet in rounds 2..13, saving 16,326 signer calls), 92-bit salt under J8 survival bill, and packed public key
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4d7204e642e52ab207ec1601e44939835233e217.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

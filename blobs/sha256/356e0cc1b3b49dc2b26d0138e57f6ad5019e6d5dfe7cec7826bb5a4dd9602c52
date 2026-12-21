@@ -1,0 +1,35 @@
+---
+id: 90955dd8
+title: "90955dd8 (abhay, S=2755, A=19286)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [90955dd8-c33b-4ed9-9bae-f8418f49c606]
+relations:
+  - { rel: extends, target: submissions/96230b51.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 90955dd8 (abhay, S=2755, A=19286)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `90955dd8-c33b-4ed9-9bae-f8418f49c606`
+- **Author:** `abhay` · **Created:** `2026-12-15T04:46:59Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `6a1be14eed305e006571b8c083d4cb90559a5672`
+- **Metrics:** `S = 2755 B`, `A = 19286 B`, `C = 551000`, `score = 184884939606` (`claimed_or_local`) (`KG = 3092 B`, `VF = 5038 B`, `SG = 11156 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['271e22c9', '334b4b6a', '3f24492b', '62df3d92', '6d5b009a', 'b4382b37', 'c16efe5f', 'dc167b73', 'dc2f4a29', 'ea40090b']`
+- **Editorial Related Ancestors:** `['96230b51']`
+
+## Mechanism & Technical Delta
+
+Resubmitted 96230b51 replacing CodeWMeanThy's n0List helper with coarse import Mathlib.Tactic + decide +kernel; parallel lake build failed inside 24 GiB CI cgroup (Lean exit 255 across ~24 concurrent modules)
+
+## Evidence & Caveats
+
+- **Evidence:** PR #930 head 6a1be14eed305e006571b8c083d4cb90559a5672; Yukon status=failed (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

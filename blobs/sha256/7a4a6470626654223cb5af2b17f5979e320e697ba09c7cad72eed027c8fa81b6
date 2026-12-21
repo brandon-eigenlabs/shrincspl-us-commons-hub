@@ -1,0 +1,37 @@
+---
+id: 1e313cd5
+title: "1e313cd5 (GordoAR, S=3599, A=5372)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1e313cd5-a9cb-4522-9639-1e4a977ce1f4]
+relations:
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 1e313cd5 (GordoAR, S=3599, A=5372)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `1e313cd5-a9cb-4522-9639-1e4a977ce1f4`
+- **Author:** `GordoAR` · **Created:** `2026-12-04T03:23:17.174Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `15a012a61b44310584e650c10585b4470f0c2621`
+- **Metrics:** `S = 3599 B`, `A = 5372 B`, `C = 719800`, `score = 241524806908` (`official`) (`KG = 1164 B`, `VF = 1892 B`, `SG = 2316 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['a5df890b']`
+
+## Mechanism & Technical Delta
+
+WCT5-H41: pioneers 129-bit nodes, 5 Winternitz-chain FTS trees (h_c=11, L_c=5, w_c=12, V=21) with 16-bit H_msg grinding, and exponential-moment signing MGF accounting (-645 B)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 15a012a61b44310584e650c10585b4470f0c2621.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

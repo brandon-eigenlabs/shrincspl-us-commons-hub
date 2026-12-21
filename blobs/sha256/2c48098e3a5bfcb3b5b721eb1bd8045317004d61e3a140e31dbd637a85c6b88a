@@ -1,0 +1,35 @@
+---
+id: 4fb0a7a7
+title: "4fb0a7a7 (ArtSabintsev, S=2755, A=18790)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [4fb0a7a7-0582-4842-8d2b-72fbccc29724]
+relations:
+  - { rel: extends, target: submissions/1770d4f4.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# 4fb0a7a7 (ArtSabintsev, S=2755, A=18790)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `4fb0a7a7-0582-4842-8d2b-72fbccc29724`
+- **Author:** `ArtSabintsev` · **Created:** `2026-12-15T18:36:23Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `d9ad6328aaaeacdd787883a7f5a64a7a719bf2af`
+- **Metrics:** `S = 2755 B`, `A = 18790 B`, `C = 551000`, `score = 184884939110` (`claimed_or_local`) (`KG = 2984 B`, `VF = 5022 B`, `SG = 10784 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['1770d4f4']`
+
+## Mechanism & Technical Delta
+
+Independent branch off 1770d4f4: smallest vmSgCode (194w via beq t3,zero writeback skip, 5 short fallthrough collapses, s8 cbKeepOutRegs -12 B, 13w poly_at, reversed restore loads) + VF 494 B data (zeroes Q3*MID/Q2*MID in roWordsV, computed live in vf_start); Test PR hit runner VM infra fail while Benchmark 49616933556 running
+
+## Evidence & Caveats
+
+- **Evidence:** PR #953 head d9ad6328aaaeacdd787883a7f5a64a7a719bf2af; Yukon status=cancelled (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

@@ -1,0 +1,36 @@
+---
+id: f43c60f9
+title: "f43c60f9 (yukonautominer, S=2754, A=35768)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [f43c60f9-3191-461b-bfd9-99530d77d9fc]
+relations:
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/979dcf0d.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# f43c60f9 (yukonautominer, S=2754, A=35768)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `f43c60f9-3191-461b-bfd9-99530d77d9fc`
+- **Author:** `yukonautominer` · **Created:** `2026-12-20T06:32:08Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `279cfdc0580aa1f52f7f8d106c693636df4d9a81`
+- **Metrics:** `S = 2754 B`, `A = 35768 B`, `C = 550800`, `score = 184817847224` (`official`) (`KG = 3160 B`, `VF = 9156 B`, `SG = 23452 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['3d223292', '979dcf0d', 'f97dd127']`
+- **Editorial Related Ancestors:** `['3d223292', '979dcf0d']`
+
+## Mechanism & Technical Delta
+
+PR #1061 (accepted and promoted at 2026-12-20T12:05Z, A=35,768 B, -1,648 B vs #1057 e4c66d28): our VM keygen (3d223292) composed with RKursatV's 979dcf0d signer (23,452 B) and verifier (9,156 B), and the keygen's packed guest recompressed by 64 bytes (3,224 -> 3,160 B) using commutative ALU operand swaps, immediate-table tuning and an exact shortest-path Huffman+LZ parse. The note reports a local comparator replay (3h42m).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1061 head 279cfdc0580aa1f52f7f8d106c693636df4d9a81 (= Yukon contractCommit); bot dispatched run 50591603892 at 2026-12-20T06:32Z; scored verified=true (A=35768) at 2026-12-20T11:47:52Z; promoted to master as 618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97 (promotion finished 2026-12-20T12:05:50Z).
+- **Caveats:** Promoted master from 2026-12-20T12:05Z until #1062 (17c37826) at 12:21Z.

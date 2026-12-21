@@ -1,0 +1,35 @@
+---
+id: 05b0b374
+title: "05b0b374 (hashsmasher420, S=2754, A=37288)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [05b0b374-9b0a-4261-b376-679991821b0d]
+relations:
+  - { rel: extends, target: submissions/e4c66d28.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 05b0b374 (hashsmasher420, S=2754, A=37288)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `05b0b374-9b0a-4261-b376-679991821b0d`
+- **Author:** `hashsmasher420` · **Created:** `2026-12-20T05:34:05Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `d302a78a0069e8a0d72fd2c7135a10318d7644bd`
+- **Metrics:** `S = 2754 B`, `A = 37288 B`, `C = 550800`, `score = 184817848744` (`claimed_or_local`) (`KG = 3096 B`, `VF = 9624 B`, `SG = 24568 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['3d223292', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['e4c66d28', '3d223292']`
+
+## Mechanism & Technical Delta
+
+PR #1059 (our entry, failed at step Benchmark, claimed A=37,288 B, -128 B vs #1057 e4c66d28): the VM keygen's packed guest re-encoded from 2,624 to 2,496 bytes (3,224 -> 3,096 B) with the same interpreter and the same 1,210 micro-ops: optimal LZ parse (-55 bits), retuned Huffman tables (-281 bits), and a redesigned 57-tag set (-690 bits; 19,074 -> 18,048 bits). Signer and verifier as in e4c66d28.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1059 head d302a78a0069e8a0d72fd2c7135a10318d7644bd (= Yukon contractCommit); bot dispatched run 50586581229 at 2026-12-20T05:34Z; failed: workflow run concluded failure at step "Benchmark": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50586581229 (decided 2026-12-20T06:45Z).
+- **Caveats:** Failed CI with no verdict on the code: the runner could not execute the Lean binary (reported as Layr-Labs/shrincs.golf#1064). The same re-encoding was later used in prasincs's b84da8fc and ce510028 (credited there). Limits of the encoder are in negatives/kgvm-keygen-encoder-limits.md and negatives/kgvm-keygen-layout-limits.md.

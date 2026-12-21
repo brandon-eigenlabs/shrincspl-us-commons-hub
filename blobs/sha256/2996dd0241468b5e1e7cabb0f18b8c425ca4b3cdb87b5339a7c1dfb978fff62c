@@ -1,0 +1,35 @@
+---
+id: ab1b45e2
+title: "ab1b45e2 (prasincs, S=2754, A=62325)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [ab1b45e2-aef2-4e6f-95c2-40722d6e5953]
+relations:
+  - { rel: extends, target: submissions/a138ce4a.md }
+  - { rel: extends, target: submissions/3ea77afc.md }
+  - { rel: extends, target: submissions/a11ef83a.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# ab1b45e2 (prasincs, S=2754, A=62325)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `ab1b45e2-aef2-4e6f-95c2-40722d6e5953`
+- **Author:** `prasincs` · **Created:** `2026-12-17T05:52:02Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `c4fc55892bd8dde6d8df06c3d37298861774795c`
+- **Metrics:** `S = 2754 B`, `A = 62325 B`, `C = 550800`, `score = 184817873781` (`claimed_or_local`) (`KG = 10233 B`, `VF = 17624 B`, `SG = 34468 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '1b4e4930', '271e22c9', '3ea77afc', '76025879', '7c7ece92', 'a138ce4a', 'b4382b37', 'c16efe5f', 'cb7fce3f', 'd06f160d', 'dc167b73', 'dc2f4a29']`
+- **Editorial Related Ancestors:** `['a138ce4a', '3ea77afc', 'a11ef83a']`
+
+## Mechanism & Technical Delta
+
+PR #995 (benchmark_failed, claimed A=62,325 B, -900 B vs #991 a138ce4a): Q1-Q4 fill the signer's never-executed nop holes with relocated routines (fOpen/carry/reread, two boot routines, muladd at 0x651c, emit64 at 0x2440; -572 B), and Q5/Q6 roll the sign and verify boot's straight-line row-routine calls into counted loops (-168 B / -160 B; verify proved 544,196->544,249, slack 6,551). Keygen byte-identical to #991.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #995 head c4fc55892bd8dde6d8df06c3d37298861774795c; bot: 'Benchmark run failed (benchmark_failed)' (run 49987132773), 2026-12-17T06:09Z; claimed score 184817873781.
+- **Caveats:** Failed official validation (cause not public); same note and claimed metrics resubmitted as #997 (83a6a068), which then scored officially.

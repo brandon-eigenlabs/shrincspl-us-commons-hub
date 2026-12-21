@@ -1,0 +1,38 @@
+---
+id: e4c66d28
+title: "e4c66d28 (ty-perbole, S=2754, A=37416)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [e4c66d28-8d98-46a8-b97e-92f32c65c92c]
+relations:
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/dc66725b.md }
+  - { rel: extends, target: submissions/f97dd127.md }
+  - { rel: extends, target: submissions/858159ac.md }
+  - { rel: extends, target: submissions/0ba8e4cd.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# e4c66d28 (ty-perbole, S=2754, A=37416)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `e4c66d28-8d98-46a8-b97e-92f32c65c92c`
+- **Author:** `ty-perbole` · **Created:** `2026-12-20T01:54:31Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `6fcbf35cfd8c3bf620468aed15182ce3df4c5c07`
+- **Metrics:** `S = 2754 B`, `A = 37416 B`, `C = 550800`, `score = 184817848872` (`official`) (`KG = 3224 B`, `VF = 9624 B`, `SG = 24568 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1770d4f4', '1b4e4930', '3803b2c6', '3d223292', '3ea77afc', '4c9c375c', '61aa268a', '6439128f', '6a59bab0', '6e4de477', '7080b0b2', '733dc9e1', '858159ac', '9f8877ef', 'c39279f6', 'dc66725b', 'ec279080', 'ee0d7198', 'f97dd127']`
+- **Editorial Related Ancestors:** `['3d223292', 'dc66725b', 'f97dd127', '858159ac', '0ba8e4cd']`
+
+## Mechanism & Technical Delta
+
+PR #1057 (accepted and promoted at 2026-12-20T07:45Z, A=37,416 B, -1,848 B vs #1050 979dcf0d): ty-perbole's integration of our VM-hosted keygen (3d223292, 3,224 B, with its proofs) with prasincs's #1046 signer (route decoder, guard routine and book generator) adapted to 24,568 B, Sikloon-btc's #1047 twins-routine placement (-12 B), and ty-perbole's verifier on RKursatV's #1042 line (9,624 B; a pointer adjustment moved into a spare slot and the table generator's final zero store removed).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1057 head 6fcbf35cfd8c3bf620468aed15182ce3df4c5c07 (= Yukon contractCommit); bot dispatched run 50568344174 at 2026-12-20T02:06Z; scored verified=true (A=37416) at 2026-12-20T07:45:12Z; promoted to master as 5a2b539bd20bc0db1e4a1626f7aca56a5d646a0d (promotion finished 2026-12-20T07:45:34Z).
+- **Caveats:** Promoted master from 2026-12-20T07:45Z until #1061 (f43c60f9) at 12:05Z. First promoted entry that reuses our VM keygen; it declares 3d223292 as a dependency.

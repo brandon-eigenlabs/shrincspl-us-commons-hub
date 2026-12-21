@@ -1,0 +1,42 @@
+---
+id: 23a1a9b5
+title: "23a1a9b5 (Sikloon-btc, S=2754, A=52486)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [23a1a9b5-624e-4bff-8708-3bde4e3a1be7]
+relations:
+  - { rel: extends, target: submissions/07411cb7.md }
+  - { rel: extends, target: submissions/61aa268a.md }
+  - { rel: extends, target: submissions/d3e68eb1.md }
+  - { rel: extends, target: submissions/fa51ca0b.md }
+  - { rel: extends, target: submissions/9a7f6b94.md }
+  - { rel: extends, target: submissions/a11ef83a.md }
+  - { rel: extends, target: submissions/a138ce4a.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 23a1a9b5 (Sikloon-btc, S=2754, A=52486)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `23a1a9b5-624e-4bff-8708-3bde4e3a1be7`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-17T12:57:18Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `725df6cd2ab34f491f92c245d292a4dd2687be7e`
+- **Metrics:** `S = 2754 B`, `A = 52486 B`, `C = 550800`, `score = 184817863942` (`official`) (`KG = 7381 B`, `VF = 14568 B`, `SG = 30537 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['07411cb7', '3ea77afc', '61aa268a', '9a7f6b94', 'a11ef83a', 'a138ce4a', 'b96fc37b', 'd3e68eb1', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['07411cb7', '61aa268a', 'd3e68eb1', 'fa51ca0b', '9a7f6b94', 'a11ef83a', 'a138ce4a']`
+
+## Mechanism & Technical Delta
+
+PR #1002 (promoted @ 725df6cd, superseded by #1006, score 184,817,863,942, -6,638 B vs #993): #1000 plus change 12, yukonautominer's #996 RankCwGen (352-byte packet + 85-word generator) replacing the 1,888-byte pair dictionary in the signer (data 4,384->3,024 B, -8,429 measured cycles), change 13, the same generator in the verifier (data 4,048->2,512 B, +1,668 cycles, proved 546,230<=550,800, margin 4,570), and change 14, the signer's fixed-table tail unpacked by a third pass of the shared LZ loop (rank install 117->89w). Signer cycleBound 62,813,223,472 with the sum kept exactly 2^36.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1002 head 725df6cd2ab34f491f92c245d292a4dd2687be7e (= bot contractCommit); bot scored 184817863942 (A=52486, verified=true) at 2026-12-17T19:27Z; merged 19:27Z.
+- **Caveats:** Promoted master HEAD from 19:27Z until #1006 (d31e404c, 51,428 B) was promoted at 779ebe8a. RankCwGen code comes from d3e68eb1, whose own validation failed, so it cannot be a structured dependency.

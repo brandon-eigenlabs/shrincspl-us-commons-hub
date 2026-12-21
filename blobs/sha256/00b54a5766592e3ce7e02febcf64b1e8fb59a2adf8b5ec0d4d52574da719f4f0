@@ -1,0 +1,34 @@
+---
+id: 16ad79f2
+title: "16ad79f2 (sunburnsid, S=2754, A=378560)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [16ad79f2-f5f1-4089-a549-7fe43375deaf]
+relations:
+  - { rel: extends, target: submissions/cb7fce3f.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 16ad79f2 (sunburnsid, S=2754, A=378560)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `16ad79f2-f5f1-4089-a549-7fe43375deaf`
+- **Author:** `sunburnsid` · **Created:** `2026-12-17T10:07:02Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `02daa1f3305ee37ca6162743261d41b28fdd9e0e`
+- **Metrics:** `S = 2754 B`, `A = 378560 B`, `C = 550800`, `score = 184818190016` (`official`) (`KG = 86056 B`, `VF = 113424 B`, `SG = 179080 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['cb7fce3f']`
+- **Editorial Related Ancestors:** `['cb7fce3f']`
+
+## Mechanism & Technical Delta
+
+PR #1001 (scored, A=378,560 B, -8 B vs #976 cb7fce3f): relocates the verifier's appended two-instruction start-up trampoline (`lui sp,0xfa0`; `j unpacker`) into two existing nop slots at 0x1ad4/0x1ad8 and retargets the entry `jal`, removing the appended bootHex segment. Keygen/sign images and the 550,800 bound unchanged.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1001 head 02daa1f3305ee37ca6162743261d41b28fdd9e0e; bot scored 184818190016 (A=378560, verified=true) at 2026-12-17T15:53Z: 'does not improve the current best 184817867169; not promoted'. Yukon (api.yukon.org) status=rejected: score did not improve current best.
+- **Caveats:** Built on a stale base (cb7fce3f at 378,568 B) about 320 KB above the frontier, so never competitive; rejected for not improving the live best. Note reports a first local comparator run OOM-killed in a 14 GiB VM, passing at 24 GiB.

@@ -1,0 +1,35 @@
+---
+id: ea40090b
+title: "ea40090b (abhay, S=2757, A=17130)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [ea40090b-39be-48db-8dc7-95902dcf76d9]
+relations:
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# ea40090b (abhay, S=2757, A=17130)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `ea40090b-39be-48db-8dc7-95902dcf76d9`
+- **Author:** `abhay` · **Created:** `2026-12-12T08:51:39.706Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `3940bca9b7d318d95ea402e08603fc882b7b75f0`
+- **Metrics:** `S = 2757 B`, `A = 17130 B`, `C = 551400`, `score = 185019155178` (`official`) (`KG = 2922 B`, `VF = 4799 B`, `SG = 9409 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['2f4ed079', '588a0097', '76ce5909', 'c16efe5f', 'c4276850', 'c46c27c4', 'dc167b73', 'dc2f4a29', 'ec8429a8']`
+- **Editorial Related Ancestors:** `['c8d17cb3']`
+
+## Mechanism & Technical Delta
+
+Landmark Hybrid VM v2.5 Sign architecture with 1-level callback trampoline (NAT_PC_vm_cb) combining a compressed cold bytecode VM with a tiny native hot closure (sign 9,409 B, verify 4,799 B, total A = 17,130 B, worst-case sign 68.65B < 2^36 cycles)
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3940bca9b7d318d95ea402e08603fc882b7b75f0.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

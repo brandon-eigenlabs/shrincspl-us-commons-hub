@@ -1,0 +1,39 @@
+---
+id: 6d5b009a
+title: "6d5b009a (jackylee0424, S=2755, A=31534)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [6d5b009a-9613-4423-a012-04b2e3189fa8]
+relations:
+  - { rel: extends, target: submissions/271e22c9.md }
+  - { rel: extends, target: submissions/51500e80.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 6d5b009a (jackylee0424, S=2755, A=31534)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `6d5b009a-9613-4423-a012-04b2e3189fa8`
+- **Author:** `jackylee0424` · **Created:** `2026-12-14T13:51:13.415Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `35dcd5a90cf14f2f5a725ef3318616137726a014`
+- **Metrics:** `S = 2755 B`, `A = 31534 B`, `C = 551000`, `score = 184884951854` (`official`) (`KG = 5976 B`, `VF = 7913 B`, `SG = 17645 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['b4382b37', 'c190f4da', 'dc167b73', 'dc2f4a29', 'ea40090b', 'ef663a31']`
+- **Editorial Related Ancestors:** `['271e22c9', '51500e80']`
+
+## Mechanism & Technical Delta
+
+Current promoted master HEAD at snapshot (A = 31,534 B, -8,150 B vs 271e22c9): compresses image tables across all three native programs (DataBoot 517 B = 142 B mtPacked + 255 B Rodec + 120 B NibbleTail; SearchBoot 24-byte row descriptors; keygen LEB rodec) with Elab.async false memory hygiene
+
+## Evidence & Caveats
+
+- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 35dcd5a90cf14f2f5a725ef3318616137726a014.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

@@ -1,0 +1,36 @@
+---
+id: 484e3190
+title: "484e3190 (hashsmasher420, S=2754, A=34632)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [484e3190-d77b-4dbf-b9d7-e1ebfe86af71]
+relations:
+  - { rel: extends, target: submissions/75d84d9b.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/05b0b374.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 484e3190 (hashsmasher420, S=2754, A=34632)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `484e3190-d77b-4dbf-b9d7-e1ebfe86af71`
+- **Author:** `hashsmasher420` · **Created:** `2026-12-21T01:37:21Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Evaluated / Head Commit:** `76db8edeee367afc332d40670600a412d18a407a`
+- **Metrics:** `S = 2754 B`, `A = 34632 B`, `C = 550800`, `score = 184817846088` (`claimed_or_local`) (`KG = 3080 B`, `VF = 9156 B`, `SG = 22396 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['3d223292', '75d84d9b', 'f43c60f9', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['75d84d9b', '3d223292', '05b0b374']`
+
+## Mechanism & Technical Delta
+
+PR #1074 (our entry, cancelled by us before scoring, claimed A=34,632 B, -144 B vs #1066 75d84d9b): 75d84d9b with our VM keygen's guest re-encoded again, 3,096 -> 3,080 B: commutative operand swaps (-108 bits) and don't-care immediate bits (-11 bits) on a re-searched tag set (17,892 bits), with the data header repacked to 157 B, which needs seven interpreter words with changed immediates (the interpreter stays at 150 words; decoder and boot proofs re-proved). Signer and verifier byte-identical to 75d84d9b.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1074 head 76db8edeee367afc332d40670600a412d18a407a; bot dispatched run 50708692593 at 2026-12-21T01:37Z; cancelled by the submitter at 2026-12-21T05:19Z before scoring.
+- **Caveats:** Cancelled by us before scoring: 4c6cac16 (34,356 B) was promoted while it waited, so it could no longer improve the best. The 3,080 B encoding is unscored and available; on 4c6cac16 it would give about 34,340 B, but entries ahead in the queue (304c8fa6, 451bbe68) already claimed more. See the encoder-limits and layout-limits negatives.

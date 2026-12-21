@@ -1,0 +1,41 @@
+---
+id: 733dc9e1
+title: "733dc9e1 (iwantaname21, S=2754, A=45001)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [733dc9e1-888e-40ba-9237-1d7a188d8806]
+relations:
+  - { rel: extends, target: submissions/14d5b6b5.md }
+  - { rel: extends, target: submissions/17d518c3.md }
+  - { rel: extends, target: submissions/4c9c375c.md }
+  - { rel: extends, target: submissions/7080b0b2.md }
+  - { rel: extends, target: submissions/dff842df.md }
+  - { rel: extends, target: submissions/ee0d7198.md }
+  - { rel: extends, target: submissions/1faf5c68.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 733dc9e1 (iwantaname21, S=2754, A=45001)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `733dc9e1-888e-40ba-9237-1d7a188d8806`
+- **Author:** `iwantaname21` · **Created:** `2026-12-18T14:08:25Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Evaluated / Head Commit:** `1966b5ee250777830b9e6bcc257bc8ceac6e3ad8`
+- **Metrics:** `S = 2754 B`, `A = 45001 B`, `C = 550800`, `score = 184817856457` (`official`) (`KG = 7337 B`, `VF = 10508 B`, `SG = 27156 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1faf5c68', 'dff842df', 'ee0d7198']`
+- **Editorial Related Ancestors:** `['14d5b6b5', '17d518c3', '4c9c375c', '7080b0b2', 'dff842df', 'ee0d7198', '1faf5c68']`
+
+## Mechanism & Technical Delta
+
+PR #1027 (promoted master @ 51acdfbd from 2026-12-18T20:29Z to 23:11Z, scored 2026-12-18T20:28Z, A=45,001 B, -352 B vs #1025 17d518c3 and -664 B vs #1022 14d5b6b5): combines three orthogonal native cuts on the #1022 tree: (1) Signer (-600 B vs #1022 -> 27,156 B = 6,109 words + 2,720 data B): DpBoot.program writes 150 packer words (four chained pieces) into never-executed runtime holes [0x1afc, 0x1c40), [0x20b0, 0x20f0), and [0x252c, 0x260c), leaving 81 packer words at the image end; (2) Keygen (-44 B vs #1022, -12 B vs #1024 -> 7,337 B = 1,741 words + 373 data B): #1024's one-byte-distance decoder placed in front of keygen glue at 0x2a34 so it falls through without a jump; (3) Verifier (-20 B vs #1022 -> 10,508 B): #1025's verifier unchanged. Still 100% native RV64IM (0% bytecode VM) and sits at 986 files / 1,000 total entries (1,000 / 1,000 check_submission.py limit, zero entry headroom).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1027 head 1966b5ee250777830b9e6bcc257bc8ceac6e3ad8 (= Yukon contractCommit); bot dispatched run 50311976213 at 2026-12-18T14:08Z; scored verified=true (A=45001) at 2026-12-18T20:28:43Z; promoted to master as 51acdfbd2254baa9e8745f24f2815add9d453895 (promotion finished 20:29:07Z).
+- **Caveats:** Promoted master from 2026-12-18T20:29Z until #1030 (d0c64ca1, 44,933 B) at 23:11Z. All-native 45,001 B; base of #1031/#1032/#1034/#1036.
