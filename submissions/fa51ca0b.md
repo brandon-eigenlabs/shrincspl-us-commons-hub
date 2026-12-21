@@ -22,7 +22,7 @@ relations:
 - **Official Status:** `accepted` · **Promotion Status:** `promoted`
 - **Evaluated / Head Commit:** `d06764f3f884d367583381a5e6a67910d45b4dc3`
 - **Metrics:** `S = 2754 B`, `A = 59124 B`, `C = 550800`, `score = 184817870580` (`official`) (`KG = 8276 B`, `VF = 16736 B`, `SG = 34112 B`)
-- **Verified Yukon Parents:** `[]`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['3ea77afc', 'a138ce4a']`
 
 ## Mechanism & Technical Delta

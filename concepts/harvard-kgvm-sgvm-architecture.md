@@ -5,8 +5,10 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [ernst1997code, massalin1987superoptimizer, demoura2021lean4]
-submissions: [8c57cd0c, d06f160d, c39279f6, 3ea77afc, fa51ca0b, 07411cb7, 3d223292]
+submissions: [8c57cd0c, d06f160d, c39279f6, 3ea77afc, fa51ca0b, 07411cb7, 3d223292, e4c66d28, f43c60f9, 17c37826, 05b0b374, 75d84d9b, 4c6cac16, 484e3190]
 relations:
+  - { rel: related, target: negatives/kgvm-keygen-encoder-limits.md }
+  - { rel: related, target: negatives/kgvm-keygen-layout-limits.md }
   - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
   - { rel: depends-on, target: concepts/signer-cycle-budget-mfts.md }
   - { rel: motivates, target: leads/s2754-under-30kb-rvvm-compression.md }
@@ -37,3 +39,6 @@ Our `#1048` ([`3d223292`](../submissions/3d223292.md), validating at capture, cl
 - **Cost of fitting:** the submission tree was already at `1,000 / 1,000` entries. The entry merged the 17 keygen modules into 3 files and pruned 3,648 declarations outside the dependency cone of the challenge theorems, ending at `32.8 MB`.
 - **Composability:** the keygen does not depend on the signer or verifier, so it moves onto newer masters unchanged: about `37,656 B` on `5df309d4` (rebase in progress at capture) and `37,460 B` on current `master` `1bf5d1eb`.
 - **Signer limit (edition 010):** the same VM cannot host the whole signer. Signing is bounded only by `cycles < 2^36`, the signer's proven worst case is already 91% of it, and the ~24x VM overhead would put it 4-9x over; only a cold-code hybrid remains open. See [`negatives/s2754-whole-signer-vm-cycle-nogo.md`](../negatives/s2754-whole-signer-vm-cycle-nogo.md).
+- **Adoption (edition 011):** the VM keygen was promoted in `3d223292` on 2026-12-20 and is in every promoted entry since: [`e4c66d28`](../submissions/e4c66d28.md) (`37,416 B`), [`f43c60f9`](../submissions/f43c60f9.md) (`35,768 B`, guest recompressed to `3,160 B` by operand swaps and table tuning) and [`17c37826`](../submissions/17c37826.md) (`35,304 B`), [`75d84d9b`](../submissions/75d84d9b.md) (`34,776 B`) and [`4c6cac16`](../submissions/4c6cac16.md) (`34,356 B`, current master, guest re-encoded to `3,096 B`). Each kept the 150 interpreter words and the proofs; only the guest data changed, where it changed at all.
+- **Guest encoding limits (edition 011):** our re-encoding reached `3,096 B` ([`05b0b374`](../submissions/05b0b374.md), no CI verdict) and the same encoding is in `b84da8fc` and `ce510028`. Without interpreter changes the encoder stops 92 bits short of the next 32-byte step ([`negatives/kgvm-keygen-encoder-limits.md`](../negatives/kgvm-keygen-encoder-limits.md)), and the data cannot shrink in 16-byte steps without code changes ([`negatives/kgvm-keygen-layout-limits.md`](../negatives/kgvm-keygen-layout-limits.md)). `4c6cac16` (promoted) carries a `3,096 B` re-encoding made with its submitter's own encoder.
+- **Unscored `3,080 B` encoding (edition 011):** our [`484e3190`](../submissions/484e3190.md) ported the header relayout (seven interpreter immediates changed, 150 words kept, decoder and boot proofs redone) on top of operand swaps and a re-searched tag set: `3,080 B`, built and proved on `75d84d9b` (`A = 34,632 B`). It was cancelled before scoring because `4c6cac16` was promoted first at a smaller `A`; the encoding is available for reuse (on `4c6cac16` about `34,340 B`).

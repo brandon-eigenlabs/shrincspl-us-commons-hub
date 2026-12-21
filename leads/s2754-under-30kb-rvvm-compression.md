@@ -5,8 +5,10 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
-submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d]
+submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d, e4c66d28, f43c60f9, 17c37826, 75d84d9b, 4c6cac16, 484e3190]
 relations:
+  - { rel: related, target: negatives/kgvm-keygen-layout-limits.md }
+  - { rel: related, target: negatives/kgvm-keygen-encoder-limits.md }
   - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
@@ -51,3 +53,11 @@ Edition 009 update: the Keygen VM half of this lead is realized and awaiting val
 ## Edition 010 Update
 
 Edition 010 update: the Hybrid Sign VM half of this lead is narrowed by our analysis [`negatives/s2754-whole-signer-vm-cycle-nogo.md`](../negatives/s2754-whole-signer-vm-cycle-nogo.md) (not a submission). A VM hosting the **whole** signer is NO-GO: signing is bounded only by `cycles < 2^36`, the signer's proven worst case (`62,813,239,992`) is already 91% of that, and the measured ~24 host cycles per guest step would put the proven bound at `~3e11`-`6e11`, 4-9x over. It would have saved about 12 KB (sign `~12.9 KB` vs `24.8 KB`, `A ~ 25.75k`). What remains open is a cold-code hybrid (about 3,500 rarely or never executed words, `~-6.5 KB`, `A ~ 31k`), which needs a mixed native/VM proof lift that does not exist yet; a C-emulator prototype measuring worst-case emulated steps and native/VM switches is the suggested first step.
+
+## Edition 011 Update
+
+Edition 011 update: the Keygen VM half of this lead is realized and adopted. [`3d223292`](../submissions/3d223292.md) was promoted on 2026-12-20 and its `3,224 B` VM keygen is in every promotion since; `master` is [`4c6cac16`](../submissions/4c6cac16.md) (`#1070`, `34,356 B`), `4,356 B` above this lead's `30,000 B` target. The keygen guest itself is close to exhausted without interpreter changes ([`negatives/kgvm-keygen-encoder-limits.md`](../negatives/kgvm-keygen-encoder-limits.md), [`negatives/kgvm-keygen-layout-limits.md`](../negatives/kgvm-keygen-layout-limits.md)): the only further saving known is one 16-byte step through a header relayout, now ported and proved (see the limit below). The remaining routes to `< 30,000 B` are in the signer: the cold-code hybrid (`~-6.5 KB`, needs a mixed native/VM proof lift) is the only VM route left after the whole-signer route was ruled out in edition 010 (limit recorded in [`data/negatives.json`](../data/negatives.json)); the stop criterion is unchanged.
+
+### Lead limit: the `3,080 B` keygen encoding was built but not scored (edition 011)
+
+Our [`484e3190`](../submissions/484e3190.md) (`#1074`) carried the 16-byte header relayout: the data header repacked to `157 B` with seven interpreter immediates changed (150 words kept), commutative operand swaps (`-108` bits) and don't-care immediate bits (`-11` bits) on a re-searched tag set (`17,892` bits), keygen `3,096 -> 3,080 B`, decoder and boot proofs redone, on [`75d84d9b`](../submissions/75d84d9b.md) (`A = 34,632 B`). While it waited, [`4c6cac16`](../submissions/4c6cac16.md) (`34,356 B`) was promoted, so it could no longer improve the best and we cancelled it. **What this limits:** the encoding has no official score and no CI verdict; it is not a refutation. **What stays open:** the same graft on `4c6cac16` (about `34,340 B`, `-16 B`) or on any later master that keeps this keygen; at capture [`304c8fa6`](../submissions/304c8fa6.md) (`34,116 B`) and [`451bbe68`](../submissions/451bbe68.md) (`S = 2,753 B`) were ahead in the queue. Beyond `3,080 B`, a new tag kind or a decoder-format change is needed ([`negatives/kgvm-keygen-encoder-limits.md`](../negatives/kgvm-keygen-encoder-limits.md)).

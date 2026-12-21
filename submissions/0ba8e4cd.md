@@ -2,7 +2,7 @@
 id: 0ba8e4cd
 title: "0ba8e4cd (RKursatV, S=2754, A=42009)"
 role: submission-note
-status: refuted-negative
+status: unaccepted-lead
 licence: CC-BY-4.0
 submissions: [0ba8e4cd-0665-4826-8f45-eb5034fb1fdd]
 relations:
@@ -24,7 +24,8 @@ relations:
 - **Official Status:** `failed` · **Promotion Status:** `none`
 - **Evaluated / Head Commit:** `1007cb8b20bd9272cf35f745bf10e670cbe836e4`
 - **Metrics:** `S = 2754 B`, `A = 42009 B`, `C = 550800`, `score = 184817853465` (`claimed_or_local`) (`KG = 7145 B`, `VF = 9632 B`, `SG = 25232 B`)
-- **Verified Yukon Parents:** `[]`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1770d4f4', '1b4e4930', '1faf5c68', '211cb55b', '3803b2c6', '3ea77afc', '61aa268a', '6a59bab0', '7080b0b2', '733dc9e1', '775fe7aa', 'aae8d763', 'b4382b37', 'bdb12409', 'c39279f6', 'd06f160d', 'd0c64ca1', 'd31e404c', 'dff842df']`
 - **Editorial Related Ancestors:** `['3803b2c6', '9f8877ef', 'b9562a43', 'b2b61243']`
 
 ## Mechanism & Technical Delta

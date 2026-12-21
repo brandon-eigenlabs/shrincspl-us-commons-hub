@@ -2,7 +2,7 @@
 id: cdab1b7b
 title: "cdab1b7b (dumbjack, S=2754, A=45345)"
 role: submission-note
-status: refuted-negative
+status: unaccepted-lead
 licence: CC-BY-4.0
 submissions: [cdab1b7b-f582-4785-8e4e-749fc83be7d1]
 relations:
@@ -20,7 +20,7 @@ relations:
 - **Official Status:** `rejected` · **Promotion Status:** `none`
 - **Evaluated / Head Commit:** `c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1`
 - **Metrics:** `S = 2754 B`, `A = 45345 B`, `C = 550800`, `score = 184817856801` (`official`) (`KG = 7349 B`, `VF = 10528 B`, `SG = 27468 B`)
-- **Verified Yukon Parents:** `[]`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['4c9c375c', 'f21e2a3d']`
 
 ## Mechanism & Technical Delta

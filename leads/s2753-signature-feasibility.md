@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930, fa51ca0b, aae8d763, 733dc9e1]
+submissions: [1b4e4930, fa51ca0b, aae8d763, 733dc9e1, 451bbe68]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -45,3 +45,7 @@ Edition 007 update: still no `S = 2,753 B` submission through PR `#1022`; every 
 
 1. **`#974`-Family Re-Tuning Closed (`NO-GO`):** Our completed audit ([`negatives/s2753-feasibility-nogo.md`](../negatives/s2753-feasibility-nogo.md)) confirms `#974` is simultaneously saturated on every constraint: `log2(total_sig_states) = 22,031.994560` bits (`0.005440` bits slack, `7.994560`-bit deficit vs `22,024`), verify compressions `2,259 / 2,259` (`0` slack vs `<= 2,258`), `Stride91.signedBand` slack `0.00000036 * 2^-127` (`HI_A = 134` overflows `19,500x`), `rowG` slack `0.00002629 * 2^-127` (`SALT_BITS = 90` overflows `7.3x` on `earlyRate` / `570x` on `excess`), Keygen `41.1` / Sign `3,340.4` moment slack, and dropping one WOTS chain adds `+280,576` Sign leaf blocks (`84x` Sign slack). Joint WOTS+/matched-tree re-tuning yields only `~0.9`–`1.5` bits (`6.5+`-bit shortfall).
 2. **First Public New-Geometry Candidate (`cohen2026ringgolf`):** [`bramcohen/shrincsplus-ring-golf`](../papers/cohen2026ringgolf.md) (Bram Cohen, with 38 ordered-cell modules by Amine Khaldi; commit `79c52b08`, pushed `2026-12-18T20:45:58Z`) targets `S = 2,753 B` directly via the **Uniform12** 12-block layered-ring FTS (`2,049`-wide, `K = 4,379`, `T = 98,791`, `92`-bit salt) with two concrete parameterizations (`docs/Leader2754.md` and `docs/Uniform2753Frozen.md`). It is **not yet a validated submission**: `581.362853 μG` of `6,237.84 μG` remains forecast in `docs/CHAIN_PLAN.md`, 4 proof classes plus residue/matching/cycle/RV64IM remain open, and its `10,122` Lean modules (`32.2 MiB`) + `2,081` excluded table modules (`505.7 MiB`, `9/55` standalone roots) require symbolic compression (avoiding the refuted constant-bound trap in `docs/BLOCK_STATE.md`, which fails by `27`–`34` orders of magnitude at `b = 6`).
+
+## Edition 011 Update
+
+Edition 011 update: [`451bbe68`](../submissions/451bbe68.md) (`#1071`, `@kasimir47`, validating at capture) claims **`S = 2,753 B`** (`22,024` bits) at `A = 301,384 B` with a verify bound of `550,600` cycles, the obligations listed above. Its note describes a geometry outside the `#974` family: six pairs of middle hash rounds, each one shorter and one longer round ordered by a digest bit, so the verifier's cost does not depend on the order and six compression calls are saved; five of them pay for a larger first tree layer, and the wire format's stream and mixed-radix field are re-split to save eight bits. This is a claim, not a verdict: it is unverified until Yukon scores it. If verified it ranks first whatever its `A`, since the score orders by `S` before `A`, and the next race moves to `A` at `S = 2,753 B` (its `A` is about nine times the `S = 2,754 B` master's). The [`#974`-family no-go](../negatives/s2753-feasibility-nogo.md) stands for that architecture only.

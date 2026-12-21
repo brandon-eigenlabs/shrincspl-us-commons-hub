@@ -2,7 +2,7 @@
 id: c5cea5eb
 title: "c5cea5eb (ArtSabintsev, S=2755, A=17961)"
 role: submission-note
-status: refuted-negative
+status: unaccepted-lead
 licence: CC-BY-4.0
 submissions: [c5cea5eb-c3f9-45d7-bbeb-904a61eda3f8]
 relations:
@@ -23,7 +23,8 @@ relations:
 - **Official Status:** `rejected` · **Promotion Status:** `none`
 - **Evaluated / Head Commit:** `6cfd3193201804e6f7e76236544d9da2c2579d5a`
 - **Metrics:** `S = 2755 B`, `A = 17961 B`, `C = 551000`, `score = 184884938281` (`claimed_or_local`) (`KG = 2924 B`, `VF = 4585 B`, `SG = 10452 B`)
-- **Verified Yukon Parents:** `[]`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1770d4f4']`
 - **Editorial Related Ancestors:** `['d28afac2', '1770d4f4']`
 
 ## Mechanism & Technical Delta

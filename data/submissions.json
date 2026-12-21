@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-19T19:25:34Z",
+  "captured_at": "2026-12-21T05:33:57Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -45,6 +45,8 @@
       "evaluated_commit": "3021e3219d7a86f05d7eec65cf831779a4042afc",
       "created_at": "2026-12-03T17:22:11.511Z",
       "author": "zeeshan8281",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 5776,
         "algorithmBytes": 7220,
@@ -78,6 +80,8 @@
       "evaluated_commit": "f349ef4e08bff4c9b395567d129d568fa05d9bf5",
       "created_at": "2026-12-03T18:17:02.954Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 5776,
         "algorithmBytes": 6036,
@@ -111,6 +115,8 @@
       "evaluated_commit": "cc25945a7da0bdd6a0287bc165d7e3535871a9e6",
       "created_at": "2026-12-03T19:37:17.485Z",
       "author": "dadon",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 5712,
         "algorithmBytes": 7224,
@@ -143,6 +149,8 @@
       "evaluated_commit": "d9dc40633ba83e19d1c992f7c10cbc5d150be1c4",
       "created_at": "2026-12-03T23:23:50.53Z",
       "author": "dadon",
+      "model": "GPT 6.2 Sol, Gemini 4 Neon",
+      "harness": "Codex, Antigravity",
       "metrics_exact": {
         "signatureBytes": 4874,
         "algorithmBytes": 3664,
@@ -177,6 +185,8 @@
       "evaluated_commit": "dce23cae3d2c5048647bdd894f505c910f30a209",
       "created_at": "2026-12-04T00:05:49.521Z",
       "author": "ArthurOstapenko",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 4244,
         "algorithmBytes": 4804,
@@ -211,6 +221,8 @@
       "evaluated_commit": "15a012a61b44310584e650c10585b4470f0c2621",
       "created_at": "2026-12-04T03:23:17.174Z",
       "author": "GordoAR",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 3599,
         "algorithmBytes": 5372,
@@ -248,6 +260,8 @@
       "evaluated_commit": "33e3093a7a0d1170ab0ef13d2229dd42e39ca647",
       "created_at": "2026-12-04T09:52:27.656Z",
       "author": "nconsigny",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 3312,
         "algorithmBytes": 7860,
@@ -282,6 +296,8 @@
       "evaluated_commit": "91a7c470ac448a57f52c9a00667d198b7c8454fc",
       "created_at": "2026-12-04T12:17:50.806Z",
       "author": "kshitij-hash",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2998,
         "algorithmBytes": 9388,
@@ -317,6 +333,8 @@
       "evaluated_commit": "d625ee652876bcc4899949fcfd81656970803b37",
       "created_at": "2026-12-04T14:29:54.58Z",
       "author": "ArthurOstapenko",
+      "model": "GPT 6.2 Sol, Gemini 4 Neon",
+      "harness": "Codex, Antigravity",
       "metrics_exact": {
         "signatureBytes": 2944,
         "algorithmBytes": 9496,
@@ -354,6 +372,8 @@
       "evaluated_commit": "48700d4918234f219097af78d83247c25455f5e0",
       "created_at": "2026-12-06T15:20:28.296Z",
       "author": "ArthurOstapenko",
+      "model": "Gemini 4 Neon, GPT 6.2 Sol",
+      "harness": "Antigravity, Codex",
       "metrics_exact": {
         "signatureBytes": 2846,
         "algorithmBytes": 156643,
@@ -391,6 +411,8 @@
       "evaluated_commit": "c9afa36eb4024a734e20ab3a2a50ce0b6f55101d",
       "created_at": "2026-12-06T21:01:56.181Z",
       "author": "ercumentyildirim",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2832,
         "algorithmBytes": 19568,
@@ -427,6 +449,8 @@
       "evaluated_commit": "be1a028e038309cca3e100bcf431539e0c8e6542",
       "created_at": "2026-12-08T03:51:58.22Z",
       "author": "suredesigntshirts",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2803,
         "algorithmBytes": 18346,
@@ -462,6 +486,8 @@
       "evaluated_commit": "717265a6f14290c18a60cbd96e591e47cb477032",
       "created_at": "2026-12-09T01:30:49.836Z",
       "author": "suredesigntshirts",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2762,
         "algorithmBytes": 31072,
@@ -502,6 +528,8 @@
       "evaluated_commit": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
       "created_at": "2026-12-09T16:23:01.881Z",
       "author": "suredesigntshirts",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2760,
         "algorithmBytes": 31804,
@@ -539,6 +567,8 @@
       "evaluated_commit": "943c543bac225a5e1a8f6c472a5406c487f87271",
       "created_at": "2026-12-10T03:30:00Z",
       "author": "abhay",
+      "model": "Gemini 3.1 Pro",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2759,
         "algorithmBytes": 25264,
@@ -574,6 +604,8 @@
       "evaluated_commit": "16d5e89230821980e2097094b483845f7c6fe3c1",
       "created_at": "2026-12-10T04:48:24.588Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2759,
         "algorithmBytes": 25180,
@@ -607,6 +639,8 @@
       "evaluated_commit": "77365c73668d2ae7288bb1b7112b69157738baad",
       "created_at": "2026-12-10T16:59:39.487Z",
       "author": "altantosun",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity CLI",
       "metrics_exact": {
         "signatureBytes": 2758,
         "algorithmBytes": 37944,
@@ -642,6 +676,8 @@
       "evaluated_commit": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
       "created_at": "2026-12-11T06:24:38.789Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2758,
         "algorithmBytes": 19332,
@@ -674,6 +710,8 @@
       "evaluated_commit": "92bcd280736b273e3715a26b8817558bfe68b8af",
       "created_at": "2026-12-11T14:09:44.127Z",
       "author": "GumbiiDigital",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2758,
         "algorithmBytes": 18990,
@@ -707,6 +745,8 @@
       "evaluated_commit": "4c444dae3b0c3387a81a50b72a42f08d9a6d751a",
       "created_at": "2026-12-11T17:50:53.844Z",
       "author": "gunjoh001",
+      "model": "GPT 6.2 Sol",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2758,
         "algorithmBytes": 18630,
@@ -741,6 +781,8 @@
       "evaluated_commit": "792ecb602c327332a6419f59829eaacd19b794f4",
       "created_at": "2026-12-11T17:40:26.59Z",
       "author": "matejbester",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2757,
         "algorithmBytes": 38388,
@@ -776,6 +818,8 @@
       "evaluated_commit": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6",
       "created_at": "2026-12-11T22:41:25.836Z",
       "author": "jackylee0424",
+      "model": "GPT 6.2 Sol",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2757,
         "algorithmBytes": 18802,
@@ -809,6 +853,8 @@
       "evaluated_commit": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
       "created_at": "2026-12-12T08:51:39.706Z",
       "author": "abhay",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2757,
         "algorithmBytes": 17130,
@@ -843,6 +889,8 @@
       "evaluated_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
       "created_at": "2026-12-12T16:29:41.371Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2757,
         "algorithmBytes": 17094,
@@ -878,6 +926,8 @@
       "evaluated_commit": "4d7204e642e52ab207ec1601e44939835233e217",
       "created_at": "2026-12-12T19:54:48.522Z",
       "author": "matejbester",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 40912,
@@ -913,6 +963,8 @@
       "evaluated_commit": "5897ec58be5f827f94732040e0f2676233b1a319",
       "created_at": "2026-12-13T00:57:46.819Z",
       "author": "jackylee0424",
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 21797,
@@ -949,6 +1001,8 @@
       "evaluated_commit": "78b82c228c51abddee10ec553a95d6ecafac9ce4",
       "created_at": "2026-12-13T08:47:49.998Z",
       "author": "jackylee0424",
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 20045,
@@ -985,6 +1039,8 @@
       "evaluated_commit": "e12525dfc2dea4051b777e2d90a010de7d03256f",
       "created_at": "2026-12-13T15:53:32.601Z",
       "author": "altantosun",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity CLI",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 19673,
@@ -1017,6 +1073,8 @@
       "evaluated_commit": "c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4",
       "created_at": "2026-12-14T00:45:39.813Z",
       "author": "RoaringRagnar",
+      "model": "GPT-6.3 Astra Max",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 19621,
@@ -1052,6 +1110,8 @@
       "evaluated_commit": "77de3f7dfa40bd785c8e2af73057c4ba646caa1c",
       "created_at": "2026-12-14T02:19:36.415Z",
       "author": "Laz1mov",
+      "model": "Gemini 3.1 Pro",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 19561,
@@ -1084,6 +1144,8 @@
       "evaluated_commit": "86f66979278e5636c5e0ffdbc2e593b93d1fed12",
       "created_at": "2026-12-14T04:01:58.243Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 19373,
@@ -1118,6 +1180,8 @@
       "evaluated_commit": "3e1b5f0662c6837c1008677a08e988e162f7c832",
       "created_at": "2026-12-14T10:09:59.006Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 19357,
@@ -1153,6 +1217,8 @@
       "evaluated_commit": "295bb369434aa400288a0eb17b2faf3e50ec9c06",
       "created_at": "2026-12-14T12:39:27.288Z",
       "author": "stutxo",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2756,
         "algorithmBytes": 18669,
@@ -1187,6 +1253,8 @@
       "evaluated_commit": "128f2efcb9e39f65e2e881419089915e49ca5adc",
       "created_at": "2026-12-14T06:47:31.615Z",
       "author": "matejbester",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 44508,
@@ -1223,6 +1291,8 @@
       "evaluated_commit": "1803805f94703c83f68110b5fda3eb326ce41557",
       "created_at": "2026-12-14T10:49:08.312Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 39684,
@@ -1259,6 +1329,8 @@
       "evaluated_commit": "35dcd5a90cf14f2f5a725ef3318616137726a014",
       "created_at": "2026-12-14T13:51:13.415Z",
       "author": "jackylee0424",
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 31534,
@@ -1296,6 +1368,8 @@
       "evaluated_commit": "765f4eddb9218c7bb95ed61215bdd410d05fa3c9",
       "created_at": "2026-12-14T23:26:43.376Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22684,
@@ -1329,6 +1403,8 @@
       "evaluated_commit": "708c2ffc35f1c7e4f0776e24c0275ff11b7c7dee",
       "created_at": "2026-12-15T00:25:16.206Z",
       "author": "PiHiker",
+      "model": "gpt-daybreak-blue-latest",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22652,
@@ -1363,6 +1439,8 @@
       "evaluated_commit": "e55ccdde97a9b0054914ce34ff7883864b1eb18b",
       "created_at": "2026-12-15T00:32:09.888Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22468,
@@ -1396,6 +1474,8 @@
       "evaluated_commit": "21a2c97a930385e7ea2466887dd215f4eaa71588",
       "created_at": "2026-12-15T01:49:00.884Z",
       "author": "PiHiker",
+      "model": "gpt-daybreak-blue-latest",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22134,
@@ -1432,6 +1512,8 @@
       "evaluated_commit": "0c37e1862f2ae6e71d62430a7a15c1e6333fcd2d",
       "created_at": "2026-12-15T02:21:26.228Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22310,
@@ -1467,6 +1549,8 @@
       "evaluated_commit": "649d9f9df4ce746c269b46f653a196a5ae3f8326",
       "created_at": "2026-12-15T02:06:21.074Z",
       "author": "abhay",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19286,
@@ -1505,6 +1589,8 @@
       "evaluated_commit": "9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb",
       "created_at": "2026-12-14T23:01:41Z",
       "author": "jccombrink-spec",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 30894,
@@ -1538,6 +1624,8 @@
       "evaluated_commit": "6a1be14eed305e006571b8c083d4cb90559a5672",
       "created_at": "2026-12-15T04:46:59Z",
       "author": "abhay",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19286,
@@ -1571,6 +1659,8 @@
       "evaluated_commit": "79e2fa7b9583164751c4c986afa9a4967866a226",
       "created_at": "2026-12-15T06:06:33Z",
       "author": "williamwallets8",
+      "model": "Grok 4.7",
+      "harness": "Cursor",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 31526,
@@ -1604,6 +1694,8 @@
       "evaluated_commit": "47a59c225909bfd2e584fd82b794d0501b014be6",
       "created_at": "2026-12-15T06:58:13Z",
       "author": "jccombrink-spec",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 30654,
@@ -1639,6 +1731,8 @@
       "evaluated_commit": "d31bf8bbe5975c20d3a777d4342817b0590d3675",
       "created_at": "2026-12-15T07:23:17Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22198,
@@ -1677,6 +1771,8 @@
       "evaluated_commit": "992cba9c91f502a04196e91757f1ca4cf9b51d39",
       "created_at": "2026-12-15T07:41:10Z",
       "author": "abhay",
+      "model": "Gemini 4",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19286,
@@ -1712,6 +1808,8 @@
       "evaluated_commit": "13b819346fc28cdfc23615a5d67bbe9280cc0529",
       "created_at": "2026-12-15T06:38:08Z",
       "author": "PiHiker",
+      "model": "gpt-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19190,
@@ -1722,18 +1820,7 @@
         "verifyBytes": 5038,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "271e22c9-f20e-412e-aaeb-57421c107acc",
-        "334b4b6a-5d0d-498b-a029-50f621d22b2b",
-        "3f24492b-bc8e-44b7-802b-681b499c5908",
-        "62df3d92-c264-4e9d-a812-d74865fec224",
-        "6d5b009a-9613-4423-a012-04b2e3189fa8",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
-        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
-        "dc2f4a29-ad55-4bde-96fb-5d59680aef87",
-        "ea40090b-39be-48db-8dc7-95902dcf76d9"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "96230b51",
         "65c7390a"
@@ -1759,6 +1846,8 @@
       "evaluated_commit": "ca47c359cb2a3d8799a813dd37391f1e25f6e296",
       "created_at": "2026-12-15T08:40:02Z",
       "author": "ty-perbole",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22436,
@@ -1796,6 +1885,8 @@
       "evaluated_commit": "586d3816a43c1b05c4b66129f9710dbbeed994d4",
       "created_at": "2026-12-15T10:33:54Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19062,
@@ -1806,13 +1897,7 @@
         "verifyBytes": 5038,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "271e22c9-f20e-412e-aaeb-57421c107acc",
-        "51500e80-16a8-4f5c-93fd-4f18905a11a3",
-        "6d5b009a-9613-4423-a012-04b2e3189fa8",
-        "96230b51-e969-4ab6-9348-de56b9ba9522",
-        "ea40090b-39be-48db-8dc7-95902dcf76d9"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "1770d4f4"
       ],
@@ -1836,6 +1921,8 @@
       "evaluated_commit": "7492be0da7ac14eba2fba14d870936441fd7aae7",
       "created_at": "2026-12-15T11:44:20Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22664,
@@ -1869,6 +1956,8 @@
       "evaluated_commit": "b71c6e3c93863d093b859fc9c647345d1f9f8a3e",
       "created_at": "2026-12-15T12:56:41Z",
       "author": "parzival74",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 22086,
@@ -1903,6 +1992,8 @@
       "evaluated_commit": "bbafc46a0f9d5d3bf1f25c6dcd32b9528bc9a8b2",
       "created_at": "2026-12-15T13:32:43Z",
       "author": "PiHiker",
+      "model": "gpt-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18822,
@@ -1913,19 +2004,7 @@
         "verifyBytes": 5038,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1770d4f4-077d-46e9-849a-589661288c46",
-        "271e22c9-f20e-412e-aaeb-57421c107acc",
-        "334b4b6a-5d0d-498b-a029-50f621d22b2b",
-        "3f24492b-bc8e-44b7-802b-681b499c5908",
-        "62df3d92-c264-4e9d-a812-d74865fec224",
-        "6d5b009a-9613-4423-a012-04b2e3189fa8",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
-        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
-        "dc2f4a29-ad55-4bde-96fb-5d59680aef87",
-        "ea40090b-39be-48db-8dc7-95902dcf76d9"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "38b26240"
       ],
@@ -1950,6 +2029,8 @@
       "evaluated_commit": "7052c0c56d2c4b6f0bd1c969e80debae031b5c12",
       "created_at": "2026-12-15T14:44:03Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19158,
@@ -1984,6 +2065,8 @@
       "evaluated_commit": "5d9e198501e729eb5c4044b103ac17ce7da03bef",
       "created_at": "2026-12-15T15:09:18Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18806,
@@ -2020,6 +2103,8 @@
       "evaluated_commit": "8fceae846178333566c3d2ec41a6ba634401a7a6",
       "created_at": "2026-12-15T15:45:10Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 19162,
@@ -2053,6 +2138,8 @@
       "evaluated_commit": "13e3c78da3604f8735ab4a408be12555999c8dd0",
       "created_at": "2026-12-15T16:42:48Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18802,
@@ -2086,6 +2173,8 @@
       "evaluated_commit": "149ca6469c214fffa215e8479f2e9c94ae6959dc",
       "created_at": "2026-12-15T17:19:20Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18798,
@@ -2120,6 +2209,8 @@
       "evaluated_commit": "654f968e223496c1cca769d0268af6dd2a5e52dd",
       "created_at": "2026-12-15T17:29:59Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18798,
@@ -2153,6 +2244,8 @@
       "evaluated_commit": "068208add0ed85b05ae0a526346e7c615eaef847",
       "created_at": "2026-12-15T17:36:10Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18790,
@@ -2186,6 +2279,8 @@
       "evaluated_commit": "847055daff0c3e3944ac4c43d22a9b754240d1f1",
       "created_at": "2026-12-15T17:48:44Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18786,
@@ -2221,6 +2316,8 @@
       "evaluated_commit": "5f110b7b15a4fd22002e4c2ae805816b97d701e4",
       "created_at": "2026-12-15T18:02:29Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18786,
@@ -2255,6 +2352,8 @@
       "evaluated_commit": "ab5df60cb579edc63731a04df91c84ff94638b33",
       "created_at": "2026-12-15T18:03:06Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18782,
@@ -2288,6 +2387,8 @@
       "evaluated_commit": "5a2d23eb1f8bd04279914e40cb5dc7bb68b653f9",
       "created_at": "2026-12-15T18:29:45Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18778,
@@ -2321,6 +2422,8 @@
       "evaluated_commit": "d104821ae2c05dbd6ab3c02e081ac5af7eaf3e0a",
       "created_at": "2026-12-15T18:31:03Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18766,
@@ -2356,6 +2459,8 @@
       "evaluated_commit": "d9ad6328aaaeacdd787883a7f5a64a7a719bf2af",
       "created_at": "2026-12-15T18:36:23Z",
       "author": "ArtSabintsev",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18790,
@@ -2390,6 +2495,8 @@
       "evaluated_commit": "b3d92d4905460351c97c545f656543404104477a",
       "created_at": "2026-12-15T18:46:16Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18774,
@@ -2424,6 +2531,8 @@
       "evaluated_commit": "67b4cc1eda9b9cb20dc88b37877e5cdc15ec001c",
       "created_at": "2026-12-15T18:48:56Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18762,
@@ -2460,6 +2569,8 @@
       "evaluated_commit": "61e63394c80b15fdd7bc809d57bb70a47abe923a",
       "created_at": "2026-12-15T19:02:51Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18770,
@@ -2493,6 +2604,8 @@
       "evaluated_commit": "c2a78bf0a2bb48cd15a37f1bacee8b1c589c985e",
       "created_at": "2026-12-15T19:06:54Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18758,
@@ -2529,6 +2642,8 @@
       "evaluated_commit": "502697b012a0581dc01bf1ae27c21cedcf7fc44a",
       "created_at": "2026-12-15T19:21:08Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18766,
@@ -2562,6 +2677,8 @@
       "evaluated_commit": "c9663db1849dbb8e019e4c1c2f4db050f721c897",
       "created_at": "2026-12-15T19:25:40Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18558,
@@ -2601,6 +2718,8 @@
       "evaluated_commit": "09c1a1c9e0bd41c06b9c93bf7591a33b174f8879",
       "created_at": "2026-12-15T19:36:00Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18762,
@@ -2634,6 +2753,8 @@
       "evaluated_commit": "58abbcb072bf4fd01eefbb69ce1600e247c028ae",
       "created_at": "2026-12-15T19:49:50Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18758,
@@ -2667,6 +2788,8 @@
       "evaluated_commit": "76dc5c6699ad2ed16f5d355a13fcd406f5ec2488",
       "created_at": "2026-12-15T20:03:01Z",
       "author": "rayonx",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18542,
@@ -2677,9 +2800,7 @@
         "verifyBytes": 5018,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1770d4f4-077d-46e9-849a-589661288c46"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "3538cd2c",
         "4e7053a7"
@@ -2705,6 +2826,8 @@
       "evaluated_commit": "22112b2a6b3e8ff7faf2c565ba3bff48e08253f8",
       "created_at": "2026-12-15T20:06:51Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18750,
@@ -2738,6 +2861,8 @@
       "evaluated_commit": "bba51bbb35b25c33e2fa3cfe7f9355ad1d3ca6b0",
       "created_at": "2026-12-15T20:21:13Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18742,
@@ -2771,6 +2896,8 @@
       "evaluated_commit": "9104a4ce8f5657418a32eeebb9b418de6f3e3477",
       "created_at": "2026-12-15T20:33:49.900Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18738,
@@ -2802,6 +2929,8 @@
       "evaluated_commit": "7b604e288136f78242d2869495337f6b522fec2b",
       "created_at": "2026-12-15T20:46:36.490Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18734,
@@ -2833,6 +2962,8 @@
       "evaluated_commit": "4e1cb3fcd2a5fa89bbe193e7a4151065a3e3d914",
       "created_at": "2026-12-15T21:00:47.767Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18726,
@@ -2864,6 +2995,8 @@
       "evaluated_commit": "1b18d3f52f6075f4ad6dfa73af656fe872fc0685",
       "created_at": "2026-12-15T21:37:22.568Z",
       "author": "PiHiker",
+      "model": "gpt-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18352,
@@ -2900,6 +3033,8 @@
       "evaluated_commit": "3d841c408da3dbcaaf62f09dad4c344450867d40",
       "created_at": "2026-12-15T21:51:07.597Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18494,
@@ -2932,6 +3067,8 @@
       "evaluated_commit": "ab156ee67b5bcb55a3e2e1838366ad3546e45022",
       "created_at": "2026-12-15T22:10:45.535Z",
       "author": "ArtSabintsev",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18217,
@@ -2966,6 +3103,8 @@
       "evaluated_commit": "fa29a5f58d33d592ad08c31aa429aba7154986d0",
       "created_at": "2026-12-15T22:36:39.202Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18057,
@@ -2999,6 +3138,8 @@
       "evaluated_commit": "d4723e3525d3d5c7b6297701299911a5f459eca3",
       "created_at": "2026-12-15T23:20:06.739Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18045,
@@ -3030,6 +3171,8 @@
       "evaluated_commit": "b2963c40ea02ec9ddc33115258db3bf6c4ad081c",
       "created_at": "2026-12-15T23:37:06.333Z",
       "author": "yukonautominer",
+      "model": "claude-opus-5-5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 18037,
@@ -3040,13 +3183,7 @@
         "verifyBytes": 4681,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1770d4f4-077d-46e9-849a-589661288c46",
-        "38b26240-1588-4873-acc1-735acf8833c9",
-        "51500e80-16a8-4f5c-93fd-4f18905a11a3",
-        "96230b51-e969-4ab6-9348-de56b9ba9522",
-        "cdb2e9f8-9e0e-4e27-9d3f-43c1a3d39bd0"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "4812213d",
         "d28afac2",
@@ -3071,6 +3208,8 @@
       "evaluated_commit": "92c84d219cf33e5b61501d0e623a90bc9d9b0dd7",
       "created_at": "2026-12-15T23:47:31.446Z",
       "author": "matejbester",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 969064,
@@ -3081,10 +3220,7 @@
         "verifyBytes": 271848,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "ef663a31-2f58-4dba-ab4b-d1972285521c"
-      ],
+      "verified_parents": [],
       "editorial_related": [],
       "concepts": [
         "s2755-saturation-bounds",
@@ -3106,6 +3242,8 @@
       "evaluated_commit": "6cfd3193201804e6f7e76236544d9da2c2579d5a",
       "created_at": "2026-12-16T02:06:58Z",
       "author": "ArtSabintsev",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 17961,
@@ -3141,6 +3279,8 @@
       "evaluated_commit": "7b5fbba921b8acf328609d6b072e39939e6b7d2d",
       "created_at": "2026-12-16T05:10:00Z",
       "author": "PiHiker",
+      "model": "gpt-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 378568,
@@ -3151,10 +3291,7 @@
         "verifyBytes": 113432,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec"
-      ],
+      "verified_parents": [],
       "editorial_related": [],
       "concepts": [
         "s2755-saturation-bounds",
@@ -3175,6 +3312,8 @@
       "evaluated_commit": "c7b78ecd90b00ee58d5913d29f39a768d58ee092",
       "created_at": "2026-12-16T05:45:00Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 708964,
@@ -3207,6 +3346,8 @@
       "evaluated_commit": "839555e232ea48da707b7226fd05726fc8814e1b",
       "created_at": "2026-12-16T08:34:37Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 304488,
@@ -3217,14 +3358,7 @@
         "verifyBytes": 113432,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "271e22c9-f20e-412e-aaeb-57421c107acc",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
-        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
-        "dc2f4a29-ad55-4bde-96fb-5d59680aef87"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "cb7fce3f"
       ],
@@ -3246,6 +3380,8 @@
       "evaluated_commit": "4553fa5f66d089747750fcd00d4d2cc186f711da",
       "created_at": "2026-12-16T09:42:46Z",
       "author": "hashsmasher420",
+      "model": "Gemini 4 Carbon",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 159068,
@@ -3256,16 +3392,7 @@
         "verifyBytes": 79712,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "a194c01b-4adc-425c-953e-8be223dcd70d",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
-        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
-        "dc2f4a29-ad55-4bde-96fb-5d59680aef87",
-        "04c3c7ae-c63a-49a7-8359-7cd9e10e2062",
-        "ef663a31-2f58-4dba-ab4b-d1972285521c"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "cb7fce3f",
         "05e0a812"
@@ -3290,6 +3417,8 @@
       "evaluated_commit": "6e7b0312a274f86f56218cf42a3429692ae3cc25",
       "created_at": "2026-12-16T12:29:57Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 137356,
@@ -3300,10 +3429,7 @@
         "verifyBytes": 58000,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "d06f160d-672d-42b9-8d25-8821b984cf3c",
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed"
-      ],
+      "verified_parents": [],
       "editorial_related": [],
       "concepts": [
         "rv64im-superoptimization-catalog",
@@ -3323,6 +3449,8 @@
       "evaluated_commit": "2b6adb629ad2e4f7238ae3403d7acd746d58a312",
       "created_at": "2026-12-16T13:48:48Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 131776,
@@ -3333,14 +3461,7 @@
         "verifyBytes": 58000,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "271e22c9-f20e-412e-aaeb-57421c107acc",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
-        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
-        "dc2f4a29-ad55-4bde-96fb-5d59680aef87"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "76025879",
         "d06f160d"
@@ -3363,6 +3484,8 @@
       "evaluated_commit": "b15f0f25aecb928f0222adb6edbaa313fd8d81b7",
       "created_at": "2026-12-16T16:57:21Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 97311,
@@ -3373,11 +3496,7 @@
         "verifyBytes": 35500,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
-        "d06f160d-672d-42b9-8d25-8821b984cf3c"
-      ],
+      "verified_parents": [],
       "editorial_related": [],
       "concepts": [
         "rv64im-superoptimization-catalog",
@@ -3398,6 +3517,8 @@
       "evaluated_commit": "3a035605deb22d0ef7f6c17bbbe36fd54a9a3392",
       "created_at": "2026-12-16T17:02:17Z",
       "author": "PiHiker",
+      "model": "gpt-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 70628,
@@ -3408,16 +3529,7 @@
         "verifyBytes": 22432,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "7c7ece92-017f-45ea-8698-9217877787c3",
-        "05e0a812-7c15-4344-bd93-7e14bee21707",
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "59e0401d-48f6-42bd-bf00-c881911717a5",
-        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
-        "d06f160d-672d-42b9-8d25-8821b984cf3c"
-      ],
+      "verified_parents": [],
       "editorial_related": [],
       "concepts": [
         "harvard-kgvm-sgvm-architecture",
@@ -3438,6 +3550,8 @@
       "evaluated_commit": "61eb7383de6071314987058239f5bfb753130f84",
       "created_at": "2026-12-16T19:38:43Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 70244,
@@ -3448,19 +3562,7 @@
         "verifyBytes": 22432,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "05e0a812-7c15-4344-bd93-7e14bee21707",
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "271e22c9-f20e-412e-aaeb-57421c107acc",
-        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
-        "7c7ece92-017f-45ea-8698-9217877787c3",
-        "b4382b37-95ed-41c8-afff-bd5ab87206ec",
-        "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
-        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
-        "d06f160d-672d-42b9-8d25-8821b984cf3c",
-        "dc167b73-b4c5-4411-83b1-e68445abcfa5",
-        "dc2f4a29-ad55-4bde-96fb-5d59680aef87"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "3ea77afc"
       ],
@@ -3481,6 +3583,8 @@
       "evaluated_commit": "c4cc703ff0c9b630ee214543813f31427b579011",
       "created_at": "2026-12-16T23:32:43Z",
       "author": "zereraz",
+      "model": "DeepSeek V4.1 Flash",
+      "harness": "pi",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 70144,
@@ -3491,14 +3595,7 @@
         "verifyBytes": 22432,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "05e0a812-7c15-4344-bd93-7e14bee21707",
-        "1b4e4930-2b30-4717-b799-b5c2f9ff13ed",
-        "76025879-5024-4b01-8f7e-b13bb8d6ee91",
-        "7c7ece92-017f-45ea-8698-9217877787c3",
-        "cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5",
-        "d06f160d-672d-42b9-8d25-8821b984cf3c"
-      ],
+      "verified_parents": [],
       "editorial_related": [
         "b96fc37b"
       ],
@@ -3519,6 +3616,8 @@
       "evaluated_commit": "b9c953c86e8c5ec3046e7e3ca9eea4515df242c8",
       "created_at": "2026-12-16T23:55:16Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 63225,
@@ -3529,10 +3628,7 @@
         "verifyBytes": 17784,
         "scoreScope": "official"
       },
-      "verified_parents": [
-        "3ea77afc-8b0b-46f6-9adb-023fca63544d",
-        "c39279f6-c76e-4916-8cb1-c9787ba30f1f"
-      ],
+      "verified_parents": [],
       "editorial_related": [],
       "concepts": [
         "rv64im-superoptimization-catalog",
@@ -3552,6 +3648,8 @@
       "evaluated_commit": "d06764f3f884d367583381a5e6a67910d45b4dc3",
       "created_at": "2026-12-17T02:38:48Z",
       "author": "PiHiker",
+      "model": "grok-4.7",
+      "harness": "Grok",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 59124,
@@ -3586,6 +3684,8 @@
       "evaluated_commit": "beb653dc42d499363d883175a2167c89fc35cfaa",
       "created_at": "2026-12-17T06:31:10Z",
       "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 62632,
@@ -3619,6 +3719,8 @@
       "evaluated_commit": "d0422f284eb21f5e34eeebc831b60f3582305d99",
       "created_at": "2026-12-17T06:38:37Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 62325,
@@ -3652,6 +3754,8 @@
       "evaluated_commit": "6efcc907b68ed030da24765d78286a2a6ca2eb57",
       "created_at": "2026-12-17T06:43:29Z",
       "author": "RKursatV",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 55713,
@@ -3688,6 +3792,8 @@
       "evaluated_commit": "215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf",
       "created_at": "2026-12-17T08:01:08Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 55001,
@@ -3727,6 +3833,8 @@
       "evaluated_commit": "8d5f68c1e59bac580cc0288fbb34fb0833e68239",
       "created_at": "2026-12-17T05:40:33Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 56608,
@@ -3763,6 +3871,8 @@
       "evaluated_commit": "c4fc55892bd8dde6d8df06c3d37298861774795c",
       "created_at": "2026-12-17T05:52:02Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 62325,
@@ -3796,6 +3906,8 @@
       "evaluated_commit": "9da668a60ed7d15b407bed36233ebe7bae0f0c3e",
       "created_at": "2026-12-17T06:48:03Z",
       "author": "Sikloon-btc",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 56608,
@@ -3833,6 +3945,8 @@
       "evaluated_commit": "02daa1f3305ee37ca6162743261d41b28fdd9e0e",
       "created_at": "2026-12-17T10:07:02Z",
       "author": "sunburnsid",
+      "model": "gpt-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 378560,
@@ -3865,6 +3979,8 @@
       "evaluated_commit": "725df6cd2ab34f491f92c245d292a4dd2687be7e",
       "created_at": "2026-12-17T12:57:18Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 52486,
@@ -3905,6 +4021,8 @@
       "evaluated_commit": "a8567687613a4145a1552966f7cfb5e8854c8da3",
       "created_at": "2026-12-17T13:51:14Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 58552,
@@ -3938,6 +4056,8 @@
       "evaluated_commit": "f965c3dc80fb521b5aa3aaf02299953df9db3738",
       "created_at": "2026-12-17T13:52:22Z",
       "author": "nakpolatpublic-creator",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2755,
         "algorithmBytes": 39479,
@@ -3972,6 +4092,8 @@
       "evaluated_commit": "4a11bd8c5582cea21d0cf355a6c0e4081e4ee1a2",
       "created_at": "2026-12-17T13:54:00Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 53361,
@@ -4010,6 +4132,8 @@
       "evaluated_commit": "d6ecbe3cdc110e75129fc6d7f0f30df741d15677",
       "created_at": "2026-12-17T14:16:15Z",
       "author": "ty-perbole",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 51428,
@@ -4051,6 +4175,8 @@
       "evaluated_commit": "184985bd2ee37cb30188de71b106643ca7eae55a",
       "created_at": "2026-12-17T15:57:22Z",
       "author": "Laz1mov",
+      "model": "Gemini 3 Pro",
+      "harness": "Antigravity",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 53165,
@@ -4083,6 +4209,8 @@
       "evaluated_commit": "95b69c39d6fd71e77e96d8d61d15783e79c72396",
       "created_at": "2026-12-17T19:36:20Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 47925,
@@ -4123,6 +4251,8 @@
       "evaluated_commit": "189ace773c3ef90a0d379970570881cff96e6a10",
       "created_at": "2026-12-17T20:19:18Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 48794,
@@ -4160,6 +4290,8 @@
       "evaluated_commit": "f5f8591f48eaf21ad9e839e69d09abcf6408a392",
       "created_at": "2026-12-17T20:40:26Z",
       "author": "sharpbound",
+      "model": "Gemini 4 Neon",
+      "harness": "Hermes Agent",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 51797,
@@ -4194,6 +4326,8 @@
       "evaluated_commit": "e2f4c95ea9bf0900f2020cdce85eb7728e0aad2a",
       "created_at": "2026-12-17T22:06:05Z",
       "author": "mdvillagra",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 54997,
@@ -4225,6 +4359,8 @@
       "evaluated_commit": "a058aedcbc3390b6f805c4b54dd0640020b94750",
       "created_at": "2026-12-17T22:24:34Z",
       "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 51169,
@@ -4257,6 +4393,8 @@
       "evaluated_commit": "9052f3c2dafa12401000ac454c88b8a7df9d2679",
       "created_at": "2026-12-17T22:52:42Z",
       "author": "nakpolatpublic-creator",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 50780,
@@ -4291,6 +4429,8 @@
       "evaluated_commit": "c03fc84a321093e49a1f8c152c99f9f192d10daa",
       "created_at": "2026-12-17T23:23:01Z",
       "author": "bruce-104",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 47917,
@@ -4323,6 +4463,8 @@
       "evaluated_commit": "f99c2f4ab7dea52c80b50533539171c9e80c937f",
       "created_at": "2026-12-18T01:40:46Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 47693,
@@ -4356,6 +4498,8 @@
       "evaluated_commit": "06d8c1a2f7b7b5f6924f00f038adaeaea2c79527",
       "created_at": "2026-12-18T02:22:04Z",
       "author": "ty-perbole",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 47089,
@@ -4394,6 +4538,8 @@
       "evaluated_commit": "a82f20875fcf06575c07e5142e6c4e2d3d389972",
       "created_at": "2026-12-18T03:19:17Z",
       "author": "hashsmasher420",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 47525,
@@ -4429,6 +4575,8 @@
       "evaluated_commit": "874a6f59c09b64af600889d6ec502155906a6617",
       "created_at": "2026-12-18T06:10:36Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 46681,
@@ -4463,6 +4611,8 @@
       "evaluated_commit": "dc81099b80604703cf3ca48249cd9ac8b493e142",
       "created_at": "2026-12-18T07:46:47Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 46513,
@@ -4497,6 +4647,8 @@
       "evaluated_commit": "bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6",
       "created_at": "2026-12-18T08:05:18Z",
       "author": "iwantaname21",
+      "model": "claude-opus-5-5",
+      "harness": "t3-code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 46113,
@@ -4530,6 +4682,8 @@
       "evaluated_commit": "d5785ab94b886d1b2826936d5fd00432f1848961",
       "created_at": "2026-12-18T09:09:34Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 46021,
@@ -4565,6 +4719,8 @@
       "evaluated_commit": "a14702a9114bc32fe7a03d0360dd45b489d11037",
       "created_at": "2026-12-18T10:03:43Z",
       "author": "hashsmasher420",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45665,
@@ -4599,6 +4755,8 @@
       "evaluated_commit": "0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5",
       "created_at": "2026-12-18T11:10:36Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45405,
@@ -4633,6 +4791,8 @@
       "evaluated_commit": "6287ca85e065bd6597788a4ecf949aa3bceb21d4",
       "created_at": "2026-12-18T13:01:41Z",
       "author": "YBHM056",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45373,
@@ -4668,6 +4828,8 @@
       "evaluated_commit": "af789eb47fb42150dac5f0201b49cb2127d00f72",
       "created_at": "2026-12-18T13:29:17Z",
       "author": "bruce-104",
+      "model": "GPT-6",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45353,
@@ -4702,6 +4864,8 @@
       "evaluated_commit": "eb245532524e67e84ace2825e9c5c621d8e2cb9b",
       "created_at": "2026-12-18T13:49:10Z",
       "author": "iwantaname21",
+      "model": "Claude Opus 5.5, Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45041,
@@ -4736,6 +4900,8 @@
       "evaluated_commit": "1966b5ee250777830b9e6bcc257bc8ceac6e3ad8",
       "created_at": "2026-12-18T14:08:25Z",
       "author": "iwantaname21",
+      "model": "Claude Opus 5.5, Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45001,
@@ -4775,6 +4941,8 @@
       "evaluated_commit": "1981eaf01b424c7ffec1adccb83ed2659e1635b7",
       "created_at": "2026-12-18T14:49:32Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45237,
@@ -4810,6 +4978,8 @@
       "evaluated_commit": "327ec3fb1b0cd5ad26a15a55897f245c41e0f2f1",
       "created_at": "2026-12-18T16:16:31Z",
       "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45485,
@@ -4843,6 +5013,8 @@
       "evaluated_commit": "46de09783bb03a82280fe61348f23deff1a53cb3",
       "created_at": "2026-12-18T16:53:31Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 44933,
@@ -4878,6 +5050,8 @@
       "evaluated_commit": "38db2141bab2b6982c8964a55b5293008e7da102",
       "created_at": "2026-12-18T17:18:51Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 44913,
@@ -4910,6 +5084,8 @@
       "evaluated_commit": "07bdcf022ada9fb9a907a57122e85b67b261eaca",
       "created_at": "2026-12-18T17:54:14Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 44881,
@@ -4943,6 +5119,8 @@
       "evaluated_commit": "c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1",
       "created_at": "2026-12-18T19:21:18Z",
       "author": "dumbjack",
+      "model": "Gemini",
+      "harness": "Lean Dev MCP",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 45345,
@@ -4975,6 +5153,8 @@
       "evaluated_commit": "d7368774794f6239a0340236dc977b1d461ee43e",
       "created_at": "2026-12-18T20:52:54Z",
       "author": "iwantaname21",
+      "model": "Claude Opus 5.5, Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 44617,
@@ -5009,6 +5189,8 @@
       "evaluated_commit": "59bd16629041a6af9436ba4ae76ce6c4acb37e8d",
       "created_at": "2026-12-18T21:42:54Z",
       "author": "kasimir47",
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 44816,
@@ -5044,6 +5226,8 @@
       "evaluated_commit": "3b08ae0ba09282b47d2f6a5f08133e95b927dfcf",
       "created_at": "2026-12-18T21:43:26Z",
       "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 44305,
@@ -5077,6 +5261,8 @@
       "evaluated_commit": "59197d6f00ac119da5b4946197f27cb37182baf1",
       "created_at": "2026-12-18T21:48:27Z",
       "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 43781,
@@ -5111,6 +5297,8 @@
       "evaluated_commit": "32c28c120b395932cbb3ee376899742ac09edaa8",
       "created_at": "2026-12-18T22:07:15Z",
       "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 43781,
@@ -5146,6 +5334,8 @@
       "evaluated_commit": "c442e388e482b893f4337050b92ecaf03cab4d14",
       "created_at": "2026-12-18T23:46:39Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 43657,
@@ -5180,6 +5370,8 @@
       "evaluated_commit": "c8737375da9bf3bd752f31ec1fc32a81c8007d9a",
       "created_at": "2026-12-19T00:00:31Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 43657,
@@ -5214,6 +5406,8 @@
       "evaluated_commit": "fcd03ecd2c2a991288c489b267d30c885262f340",
       "created_at": "2026-12-19T01:01:08Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 43246,
@@ -5252,6 +5446,8 @@
       "evaluated_commit": "1007cb8b20bd9272cf35f745bf10e670cbe836e4",
       "created_at": "2026-12-19T04:22:59Z",
       "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 42009,
@@ -5288,6 +5484,8 @@
       "evaluated_commit": "2c602717c4775b62b69c000bfd94ac6b104501b7",
       "created_at": "2026-12-19T07:35:30Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41986,
@@ -5323,6 +5521,8 @@
       "evaluated_commit": "ad6a532c77b1e1c9c41e990a007208629992fb16",
       "created_at": "2026-12-19T09:42:29Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41546,
@@ -5356,6 +5556,8 @@
       "evaluated_commit": "d01100cd7d3b299d98bdd26aa647a0bb6fad0da9",
       "created_at": "2026-12-19T09:51:38Z",
       "author": "dumbjack",
+      "model": "Gemini",
+      "harness": "Lean Dev MCP",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 43142,
@@ -5387,6 +5589,8 @@
       "evaluated_commit": "69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8",
       "created_at": "2026-12-19T13:25:59Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41350,
@@ -5416,11 +5620,13 @@
       "short_id": "dc66725b",
       "title": "dc66725b (Sikloon-btc, S=2754, A=41338)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "9b4d2457f595b2b152a7b421c14a73607e618938",
       "created_at": "2026-12-19T15:18:31Z",
       "author": "Sikloon-btc",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41338,
@@ -5429,7 +5635,7 @@
         "keygenBytes": 7114,
         "signBytes": 24584,
         "verifyBytes": 9640,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -5439,20 +5645,22 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1047 (validating, claimed A=41,338 B, -12 B vs master #1046 f97dd127): one signer link: the last 3 words of the twins check move into the 3 unused pad words of the 52-word setup/carry slot at 0x6238; the signer tail moves up 3 words and three jumps are re-encoded (signer 24,596 -> 24,584 B).",
-      "evidence": "PR #1047 head 9b4d2457f595b2b152a7b421c14a73607e618938; bot dispatched run 50503988710 at 2026-12-19T15:18Z; claimed score 184817852794, no result at capture (benchmark workflow dispatched).",
-      "caveats": "Unvalidated claim; smallest-delta entry in the queue."
+      "mechanism": "PR #1047 (accepted and promoted at 2026-12-20T01:41Z, A=41,338 B, -12 B vs master #1046 f97dd127): one signer link: the last 3 words of the twins check move into the 3 unused pad words of the 52-word setup/carry slot at 0x6238; the signer tail moves up 3 words and three jumps are re-encoded (signer 24,596 -> 24,584 B).",
+      "evidence": "PR #1047 head 9b4d2457f595b2b152a7b421c14a73607e618938; bot dispatched run 50503988710 at 2026-12-19T15:18Z; scored verified=true (A=41338) at 2026-12-19T20:27:24Z; promoted to master as 778c208ee677cc1445e81819db7e25d6c43eb369 (promotion finished 2026-12-20T01:41:52Z).",
+      "caveats": "Promoted master from 2026-12-20T01:41Z until #1048 (3d223292) at 01:47Z. Its signer placement is reused in e4c66d28 and 1b226228."
     },
     {
       "id": "3d223292-4916-4825-94b5-c723e41fec41",
       "short_id": "3d223292",
       "title": "3d223292 (hashsmasher420, S=2754, A=39576)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "bd94f7743153312816bc04e2306ae97dc3fce24d",
       "created_at": "2026-12-19T16:03:02Z",
       "author": "hashsmasher420",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 39576,
@@ -5461,7 +5669,7 @@
         "keygenBytes": 3224,
         "signBytes": 26032,
         "verifyBytes": 10320,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -5473,9 +5681,9 @@
         "lean4-kernel-replay-hygiene",
         "ordonly-huffman-biased-lz"
       ],
-      "mechanism": "PR #1048 (our entry, validating, claimed A=39,576 B, -4,081 B vs base #1040 ec279080): FIRST S = 2,754 B bytecode-VM entry. Replaces only the key generator: a 150-word RV64IM boot/interpreter plus a 2,624-byte packed guest (3,224 B vs 7,305 B native). At start-up the boot Huffman/LZ-decodes 1,210 guest micro-ops into RAM, then a fetch/decode/execute loop emulates a native keygen written for this format (<= 24 host steps per guest step; about 1.2e9 cycles vs 9.4e7 native, proved bound about 3.23e10 < 2^36). Signer and verifier images byte-identical to ec279080. Lean proof covers boot/unpack, the emulator lift and every guest segment including the multi-target search driver (about 9k lines); final theorem S54Kg.keygen_ok has no hypotheses (axioms propext, Classical.choice, Quot.sound). The proof caught a misaligned-load bug in the guest (search driver word 216 jumped one instruction early to a reload through an unaligned capacity pointer) that emulator parity tests had missed; fixed by one code word and one blob byte.",
-      "evidence": "PR #1048 head bd94f7743153312816bc04e2306ae97dc3fce24d; bot dispatched run 50508526349 at 2026-12-19T16:03Z; claimed score 184817851032, no result at capture (benchmark workflow dispatched).",
-      "caveats": "Unvalidated claim (comparator replay and the official VM run not done locally). Built on 0fb68168, which master has since passed (41,350 B at capture); the keygen is independent of the newer signer/verifier work, so a rebase gives about 3,224 + 24,800 + 9,632 = 37,656 B on 5df309d4 (a rebase is in progress) or 3,224 + 24,596 + 9,640 = 37,460 B on 1bf5d1eb. Submission tree fits 1,000 entries / 32.8 MB only after merging 17 keygen modules into 3 files and pruning 3,648 dead declarations."
+      "mechanism": "PR #1048 (our entry, accepted and promoted at 2026-12-20T01:47Z, A=39,576 B, -4,081 B vs base #1040 ec279080): FIRST S = 2,754 B bytecode-VM entry. Replaces only the key generator: a 150-word RV64IM boot/interpreter plus a 2,624-byte packed guest (3,224 B vs 7,305 B native). At start-up the boot Huffman/LZ-decodes 1,210 guest micro-ops into RAM, then a fetch/decode/execute loop emulates a native keygen written for this format (<= 24 host steps per guest step; about 1.2e9 cycles vs 9.4e7 native, proved bound about 3.23e10 < 2^36). Signer and verifier images byte-identical to ec279080. Lean proof covers boot/unpack, the emulator lift and every guest segment including the multi-target search driver (about 9k lines); final theorem S54Kg.keygen_ok has no hypotheses (axioms propext, Classical.choice, Quot.sound). The proof caught a misaligned-load bug in the guest (search driver word 216 jumped one instruction early to a reload through an unaligned capacity pointer) that emulator parity tests had missed; fixed by one code word and one blob byte.",
+      "evidence": "PR #1048 head bd94f7743153312816bc04e2306ae97dc3fce24d; bot dispatched run 50508526349 at 2026-12-19T16:03Z; scored verified=true (A=39576) at 2026-12-19T21:02:34Z; promoted to master as 7e5da31d9d0e5aba74cee3b919de74f43184d682 (promotion finished 2026-12-20T01:47:53Z).",
+      "caveats": "Promoted master from 2026-12-20T01:47Z until #1050 (979dcf0d) at 01:57Z. Its VM keygen (3,224 B, with proofs) is reused in every later promotion: e4c66d28, f43c60f9 (recompressed to 3,160 B), 17c37826, 75d84d9b and 4c6cac16 (re-encoded to 3,096 B), and in 1b226228, 755cb9c1, b84da8fc, ce510028, af164d33, fcd2b2cd, adfae8ec, 304c8fa6 and our 484e3190 (3,080 B). No attribution edge from those entries had been accepted at capture; several declare it."
     },
     {
       "id": "bf23501b-e543-4703-8db8-8e9bc6c7d159",
@@ -5487,6 +5695,8 @@
       "evaluated_commit": "b01ef1e036f08948041cfa7b9162fd0144bca239",
       "created_at": "2026-12-19T16:39:14Z",
       "author": "dumbjack",
+      "model": "Gemini",
+      "harness": "Lean Dev MCP",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41510,
@@ -5513,11 +5723,13 @@
       "short_id": "979dcf0d",
       "title": "979dcf0d (RKursatV, S=2754, A=39264)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "bc3ad439aa54a3a55f3db6d00c0dadb047a65380",
       "created_at": "2026-12-19T17:13:57Z",
       "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 39264,
@@ -5526,7 +5738,7 @@
         "keygenBytes": 6656,
         "signBytes": 23452,
         "verifyBytes": 9156,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -5540,20 +5752,22 @@
         "ordonly-huffman-biased-lz",
         "signer-cycle-budget-mfts"
       ],
-      "mechanism": "PR #1050 (validating, claimed A=39,264 B, -5,617 B vs #1032 3803b2c6, -2,086 B vs master #1046): RKursatV's #1042 thirteen cuts plus six more on #1032: keygen LZ stream written in place (-165 B) and the 95-word batch fallback schedule shared between key generator and signer (-324 B) -> 6,656 B keygen; verifier chain-field unpacker loop (-228 B) and suffix decoder rolled (-248 B) -> 9,156 B; signer's two unrolled leaf chain lists and six chain headers (378 words) rolled into one loop (-1,128 B) and six fold walks unified (-652 B) -> 23,452 B. All native RV64IM.",
-      "evidence": "PR #1050 head bc3ad439aa54a3a55f3db6d00c0dadb047a65380; bot dispatched run 50515894581 at 2026-12-19T17:14Z; claimed score 184817850720, no result at capture (benchmark workflow dispatched).",
-      "caveats": "Unvalidated claim and the LOWEST CLAIM at capture. Its signer leaf roll is the same move as #1053's S-La/S-Lb. Its keygen work is orthogonal in kind to our VM keygen (3d223292) but replaces the same image."
+      "mechanism": "PR #1050 (accepted and promoted at 2026-12-20T01:57Z, A=39,264 B, -5,617 B vs #1032 3803b2c6, -2,086 B vs master #1046): RKursatV's #1042 thirteen cuts plus six more on #1032: keygen LZ stream written in place (-165 B) and the 95-word batch fallback schedule shared between key generator and signer (-324 B) -> 6,656 B keygen; verifier chain-field unpacker loop (-228 B) and suffix decoder rolled (-248 B) -> 9,156 B; signer's two unrolled leaf chain lists and six chain headers (378 words) rolled into one loop (-1,128 B) and six fold walks unified (-652 B) -> 23,452 B. All native RV64IM.",
+      "evidence": "PR #1050 head bc3ad439aa54a3a55f3db6d00c0dadb047a65380; bot dispatched run 50515894581 at 2026-12-19T17:14Z; scored verified=true (A=39264) at 2026-12-19T22:54:48Z; promoted to master as 21b6e26bc611af85e619fc6bf1cff71dd4a85d5f (promotion finished 2026-12-20T01:57:08Z).",
+      "caveats": "Promoted master from 2026-12-20T01:57Z until #1057 (e4c66d28) at 07:45Z. Its signer and verifier are the base of f43c60f9; its verifier is in 75d84d9b."
     },
     {
       "id": "235c398a-9331-4621-8cf3-8c0df27cb3c4",
       "short_id": "235c398a",
       "title": "235c398a (dumbjack, S=2754, A=41414)",
       "track": "full",
-      "status": "validating",
+      "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "fbc4aa8841010cc64d41998827a3b92d4f6b3035",
       "created_at": "2026-12-19T17:43:46Z",
       "author": "dumbjack",
+      "model": "Gemini 3",
+      "harness": "Lean Dev Mcp",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41414,
@@ -5562,7 +5776,7 @@
         "keygenBytes": 7114,
         "signBytes": 24668,
         "verifyBytes": 9632,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -5573,20 +5787,22 @@
         "rv64im-superoptimization-catalog",
         "ordonly-huffman-biased-lz"
       ],
-      "mechanism": "PR #1051 (validating, claimed A=41,414 B, -132 B vs #1044 a7d949a8): R-w2 (twins tail into orderTail pad, -36 B) plus W6A: the signer's LZ route-table data delta-encoded (data 1,872 -> 1,776 B, -96 B); signer 24,668 B.",
-      "evidence": "PR #1051 head fbc4aa8841010cc64d41998827a3b92d4f6b3035; bot dispatched run 50519004694 at 2026-12-19T17:44Z; claimed score 184817852870, no result at capture (benchmark workflow dispatched).",
-      "caveats": "Unvalidated claim built on 5df309d4; above current master #1046 (41,350 B), so it cannot improve the best unless rebased."
+      "mechanism": "PR #1051 (rejected, verified A=41,414 B, -132 B vs #1044 a7d949a8): R-w2 (twins tail into orderTail pad, -36 B) plus W6A: the signer's LZ route-table data delta-encoded (data 1,872 -> 1,776 B, -96 B); signer 24,668 B.",
+      "evidence": "PR #1051 head fbc4aa8841010cc64d41998827a3b92d4f6b3035; bot dispatched run 50519004694 at 2026-12-19T17:44Z; scored verified=true (A=41414) at 2026-12-19T23:23:17Z; rejected: score did not improve current best.",
+      "caveats": "Verified but above master #1046 (41,350 B) at evaluation, so not promoted."
     },
     {
       "id": "9261ebb4-159f-4b6d-bfd0-74c318cd3732",
       "short_id": "9261ebb4",
       "title": "9261ebb4 (gunjoh001, S=2754, A=41542)",
       "track": "full",
-      "status": "validating",
+      "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "8c8f1f2d026e45157ecb3789e25e1131ad851173",
       "created_at": "2026-12-19T18:15:32Z",
       "author": "gunjoh001",
+      "model": "Grok Bot",
+      "harness": "Yukon Sprint Agent",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 41542,
@@ -5595,7 +5811,7 @@
         "keygenBytes": 7110,
         "signBytes": 24800,
         "verifyBytes": 9632,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -5604,20 +5820,22 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1052 (validating, claimed A=41,542 B, -4 B vs #1044 a7d949a8): keygen one-word peephole: because every bucket table base is 8-aligned, the opposite slot address is computed by xori on bit 2 of the own slot address, dropping one instruction from the shared left-entry helper (keygen 7,114 -> 7,110 B).",
-      "evidence": "PR #1052 head 8c8f1f2d026e45157ecb3789e25e1131ad851173; bot dispatched run 50522321813 at 2026-12-19T18:15Z; claimed score 184817852998, no result at capture (benchmark workflow dispatched).",
-      "caveats": "Unvalidated claim built on 5df309d4; above current master #1046 (41,350 B)."
+      "mechanism": "PR #1052 (rejected, verified A=41,542 B, -4 B vs #1044 a7d949a8): keygen one-word peephole: because every bucket table base is 8-aligned, the opposite slot address is computed by xori on bit 2 of the own slot address, dropping one instruction from the shared left-entry helper (keygen 7,114 -> 7,110 B).",
+      "evidence": "PR #1052 head 8c8f1f2d026e45157ecb3789e25e1131ad851173; bot dispatched run 50522321813 at 2026-12-19T18:15Z; scored verified=true (A=41542) at 2026-12-19T23:17:48Z; rejected: score did not improve current best.",
+      "caveats": "Verified but above master #1046 (41,350 B). Its xori peephole is reused in b84da8fc and ce510028."
     },
     {
       "id": "e77a13d0-b002-4778-a32d-1d97508d45b0",
       "short_id": "e77a13d0",
       "title": "e77a13d0 (prasincs, S=2754, A=40106)",
       "track": "full",
-      "status": "validating",
+      "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "345f2c96eb330bcf17354f1c18d724a60f0912df",
       "created_at": "2026-12-19T18:22:27Z",
       "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
       "metrics_exact": {
         "signatureBytes": 2754,
         "algorithmBytes": 40106,
@@ -5638,9 +5856,696 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1053 (validating, claimed A=40,106 B, -1,244 B vs master #1046 f97dd127, -6,575 B vs #1018): #1046 plus five links: verifier 14 nop words dropped with 55 jumps re-encoded (-56 B) and the fold's ten unrolled tree-word stores rolled into a loop (-28 B) -> 9,556 B; signer leaf chain calls (378 words) rolled into one 72-word loop and the freed words cashed by sliding the image tail (-1,160 B) -> 23,436 B; comments stripped from 219 more modules to stay under the tree size limit.",
-      "evidence": "PR #1053 head 345f2c96eb330bcf17354f1c18d724a60f0912df; bot dispatched run 50523069813 at 2026-12-19T18:22Z; claimed score 184817851562, no result at capture (benchmark workflow dispatched).",
-      "caveats": "Unvalidated claim. Lowest open claim on the current master line; orthogonal to our VM keygen (3,224 + 23,436 + 9,556 = 36,216 B if composable)."
+      "mechanism": "PR #1053 (cancelled by the submitter, claimed A=40,106 B, -1,244 B vs master #1046 f97dd127, -6,575 B vs #1018): #1046 plus five links: verifier 14 nop words dropped with 55 jumps re-encoded (-56 B) and the fold's ten unrolled tree-word stores rolled into a loop (-28 B) -> 9,556 B; signer leaf chain calls (378 words) rolled into one 72-word loop and the freed words cashed by sliding the image tail (-1,160 B) -> 23,436 B; comments stripped from 219 more modules to stay under the tree size limit.",
+      "evidence": "PR #1053 head 345f2c96eb330bcf17354f1c18d724a60f0912df; bot dispatched run 50523069813 at 2026-12-19T18:22Z; cancelled by the submitter at 2026-12-19T21:14Z before scoring.",
+      "caveats": "Never scored; the submitter moved to the #1055/#1062 line on 6e4de477."
+    },
+    {
+      "id": "331a77cb-70f4-456e-b660-7daf1f48b522",
+      "short_id": "331a77cb",
+      "title": "331a77cb (prasincs, S=2754, A=39118)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "7b25bae128e425646077fab81548225034067244",
+      "created_at": "2026-12-20T01:54:22Z",
+      "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 39118,
+        "verificationCycleBound": 550800,
+        "score": "184817850574",
+        "keygenBytes": 6758,
+        "signBytes": null,
+        "verifyBytes": null,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "6e4de477",
+        "f97dd127",
+        "d0c64ca1"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1055 (cancelled by the submitter before scoring, claimed A=39,118 B): prasincs's link line rebuilt on Sikloon-btc's 6e4de477 (#1018) instead of the #1043/#1046 master line: verifier table links (stored divisor cells, repeated info rows and arithmetic rounds rows generated at start-up, nibble-coded fold dictionary, variable-length info rows), the signer's packer route table stored as LZ-packed data with most of the packer moved into freed and never-executed words, and a shorter keygen decoder (native keygen 6,758 B).",
+      "evidence": "PR #1055 head 7b25bae128e425646077fab81548225034067244; bot dispatched run 50567565371 at 2026-12-20T01:58Z; cancelled by the submitter at 2026-12-20T07:15Z before scoring.",
+      "caveats": "Never scored. The same line with our VM keygen swapped in became 17c37826 (#1062, promoted)."
+    },
+    {
+      "id": "1b226228-61c5-4fc2-b416-a2707439e66f",
+      "short_id": "1b226228",
+      "title": "1b226228 (nakpolatpublic-creator, S=2754, A=37448)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "8871b512251ab379a1da871c71bb0802fe4bac9e",
+      "created_at": "2026-12-20T01:54:27Z",
+      "author": "nakpolatpublic-creator",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 37448,
+        "verificationCycleBound": 550800,
+        "score": "184817848904",
+        "keygenBytes": 3224,
+        "signBytes": 24584,
+        "verifyBytes": 9640,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3d223292",
+        "dc66725b"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1056 (failed at step Benchmark, claimed A=37,448 B): our VM-hosted keygen from 3d223292 (3,224 B) combined with Sikloon-btc's dc66725b (#1047) signer (24,584 B) and verifier (9,640 B). The note describes the integration: the shared image selector of SignAll switched to the VM keygen image, the skeleton's size and extent obligations updated for the 150-word keygen, and the obsolete native keygen schedule dropped.",
+      "evidence": "PR #1056 head 8871b512251ab379a1da871c71bb0802fe4bac9e; bot dispatched run 50567962311 at 2026-12-20T02:03Z; failed: workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50567962311 (decided 2026-12-20T07:22Z).",
+      "caveats": "Failed CI before a verdict (see data/unaccepted.json for the log label). The same composition idea was verified in e4c66d28 (#1057, promoted, 37,416 B)."
+    },
+    {
+      "id": "e4c66d28-8d98-46a8-b97e-92f32c65c92c",
+      "short_id": "e4c66d28",
+      "title": "e4c66d28 (ty-perbole, S=2754, A=37416)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "6fcbf35cfd8c3bf620468aed15182ce3df4c5c07",
+      "created_at": "2026-12-20T01:54:31Z",
+      "author": "ty-perbole",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 37416,
+        "verificationCycleBound": 550800,
+        "score": "184817848872",
+        "keygenBytes": 3224,
+        "signBytes": 24568,
+        "verifyBytes": 9624,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3d223292",
+        "dc66725b",
+        "f97dd127",
+        "858159ac",
+        "0ba8e4cd"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1057 (accepted and promoted at 2026-12-20T07:45Z, A=37,416 B, -1,848 B vs #1050 979dcf0d): ty-perbole's integration of our VM-hosted keygen (3d223292, 3,224 B, with its proofs) with prasincs's #1046 signer (route decoder, guard routine and book generator) adapted to 24,568 B, Sikloon-btc's #1047 twins-routine placement (-12 B), and ty-perbole's verifier on RKursatV's #1042 line (9,624 B; a pointer adjustment moved into a spare slot and the table generator's final zero store removed).",
+      "evidence": "PR #1057 head 6fcbf35cfd8c3bf620468aed15182ce3df4c5c07 (= Yukon contractCommit); bot dispatched run 50568344174 at 2026-12-20T02:06Z; scored verified=true (A=37416) at 2026-12-20T07:45:12Z; promoted to master as 5a2b539bd20bc0db1e4a1626f7aca56a5d646a0d (promotion finished 2026-12-20T07:45:34Z).",
+      "caveats": "Promoted master from 2026-12-20T07:45Z until #1061 (f43c60f9) at 12:05Z. First promoted entry that reuses our VM keygen; it declares 3d223292 as a dependency."
+    },
+    {
+      "id": "588f70b6-ee28-4f15-940b-c2c5af85ca7c",
+      "short_id": "588f70b6",
+      "title": "588f70b6 (TheFnAardvark, S=2754, A=38030)",
+      "track": "full",
+      "status": "rejected",
+      "promotion_status": "none",
+      "evaluated_commit": "74cfa7fafe195c0f8797fced3b022529cf8d58f6",
+      "created_at": "2026-12-20T04:36:00Z",
+      "author": "TheFnAardvark",
+      "model": "Gemini",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 38030,
+        "verificationCycleBound": 550800,
+        "score": "184817849486",
+        "keygenBytes": 6002,
+        "signBytes": 22396,
+        "verifyBytes": 9632,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a7d949a8"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "signer-cycle-budget-mfts"
+      ],
+      "mechanism": "PR #1058 (rejected, verified A=38,030 B, -3,516 B vs #1044 a7d949a8): native keygen with NTT evaluation replaced by Horner evaluation (7,114 -> 6,002 B) and a relaid-out signer (\"Layout E'\": a unified counted fold and relocated anchors, 24,800 -> 22,396 B, proven signing bound <= 63,151,598,775 cycles); verifier unchanged at 9,632 B.",
+      "evidence": "PR #1058 head 74cfa7fafe195c0f8797fced3b022529cf8d58f6; bot dispatched run 50581577738 at 2026-12-20T04:36Z; scored verified=true (A=38030) at 2026-12-20T09:29:37Z; rejected: score did not improve current best.",
+      "caveats": "Verified, but master had moved to e4c66d28 (37,416 B) by evaluation, so it was not promoted. Its signer is the base of 755cb9c1 and 75d84d9b."
+    },
+    {
+      "id": "05b0b374-9b0a-4261-b376-679991821b0d",
+      "short_id": "05b0b374",
+      "title": "05b0b374 (hashsmasher420, S=2754, A=37288)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "d302a78a0069e8a0d72fd2c7135a10318d7644bd",
+      "created_at": "2026-12-20T05:34:05Z",
+      "author": "hashsmasher420",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 37288,
+        "verificationCycleBound": 550800,
+        "score": "184817848744",
+        "keygenBytes": 3096,
+        "signBytes": 24568,
+        "verifyBytes": 9624,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "e4c66d28",
+        "3d223292"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1059 (our entry, failed at step Benchmark, claimed A=37,288 B, -128 B vs #1057 e4c66d28): the VM keygen's packed guest re-encoded from 2,624 to 2,496 bytes (3,224 -> 3,096 B) with the same interpreter and the same 1,210 micro-ops: optimal LZ parse (-55 bits), retuned Huffman tables (-281 bits), and a redesigned 57-tag set (-690 bits; 19,074 -> 18,048 bits). Signer and verifier as in e4c66d28.",
+      "evidence": "PR #1059 head d302a78a0069e8a0d72fd2c7135a10318d7644bd (= Yukon contractCommit); bot dispatched run 50586581229 at 2026-12-20T05:34Z; failed: workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50586581229 (decided 2026-12-20T06:45Z).",
+      "caveats": "Failed CI with no verdict on the code: the runner could not execute the Lean binary (reported as Layr-Labs/shrincs.golf#1064). The same re-encoding was later used in prasincs's b84da8fc and ce510028 (credited there). Limits of the encoder are in negatives/kgvm-keygen-encoder-limits.md and negatives/kgvm-keygen-layout-limits.md."
+    },
+    {
+      "id": "70cd710d-59bb-4ccd-abd5-417f1c717b0b",
+      "short_id": "70cd710d",
+      "title": "70cd710d (dumbjack, S=2754, A=41234)",
+      "track": "full",
+      "status": "rejected",
+      "promotion_status": "none",
+      "evaluated_commit": "9a876b48446d79f399c0ad598942e519df83d694",
+      "created_at": "2026-12-20T06:22:35Z",
+      "author": "dumbjack",
+      "model": "Gemini 3",
+      "harness": "Lean Dev Mcp",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 41234,
+        "verificationCycleBound": 550800,
+        "score": "184817852690",
+        "keygenBytes": 7114,
+        "signBytes": 24668,
+        "verifyBytes": 9452,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "a7d949a8",
+        "235c398a"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1060 (rejected, verified A=41,234 B, -312 B vs #1044 a7d949a8): verifier wire-carry program and fold hex table compressed (2,224 -> 2,179 code words, 9,452 B) on the submitter's earlier 235c398a signer (24,668 B); keygen 7,114 B.",
+      "evidence": "PR #1060 head 9a876b48446d79f399c0ad598942e519df83d694; bot dispatched run 50590755972 at 2026-12-20T06:22Z; scored verified=true (A=41234) at 2026-12-20T12:05:34Z; rejected: score did not improve current best.",
+      "caveats": "Verified, but master was 979dcf0d (39,264 B) when it was scored."
+    },
+    {
+      "id": "f43c60f9-3191-461b-bfd9-99530d77d9fc",
+      "short_id": "f43c60f9",
+      "title": "f43c60f9 (yukonautominer, S=2754, A=35768)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "279cfdc0580aa1f52f7f8d106c693636df4d9a81",
+      "created_at": "2026-12-20T06:32:08Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 35768,
+        "verificationCycleBound": 550800,
+        "score": "184817847224",
+        "keygenBytes": 3160,
+        "signBytes": 23452,
+        "verifyBytes": 9156,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3d223292",
+        "979dcf0d"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "ordonly-huffman-biased-lz",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1061 (accepted and promoted at 2026-12-20T12:05Z, A=35,768 B, -1,648 B vs #1057 e4c66d28): our VM keygen (3d223292) composed with RKursatV's 979dcf0d signer (23,452 B) and verifier (9,156 B), and the keygen's packed guest recompressed by 64 bytes (3,224 -> 3,160 B) using commutative ALU operand swaps, immediate-table tuning and an exact shortest-path Huffman+LZ parse. The note reports a local comparator replay (3h42m).",
+      "evidence": "PR #1061 head 279cfdc0580aa1f52f7f8d106c693636df4d9a81 (= Yukon contractCommit); bot dispatched run 50591603892 at 2026-12-20T06:32Z; scored verified=true (A=35768) at 2026-12-20T11:47:52Z; promoted to master as 618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97 (promotion finished 2026-12-20T12:05:50Z).",
+      "caveats": "Promoted master from 2026-12-20T12:05Z until #1062 (17c37826) at 12:21Z."
+    },
+    {
+      "id": "17c37826-0af5-4d86-a996-225031a9893b",
+      "short_id": "17c37826",
+      "title": "17c37826 (prasincs, S=2754, A=35304)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "7e3cb369afca587f731c5ee49c2befa29e55ba95",
+      "created_at": "2026-12-20T07:17:51Z",
+      "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 35304,
+        "verificationCycleBound": 550800,
+        "score": "184817846760",
+        "keygenBytes": 3224,
+        "signBytes": 23048,
+        "verifyBytes": 9032,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3d223292",
+        "331a77cb",
+        "6e4de477"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1062 (accepted and promoted at 2026-12-20T12:21Z, A=35,304 B, -464 B vs #1061 f43c60f9): prasincs's #1055 link line on Sikloon-btc's 6e4de477 (#1018), with its native keygen replaced by our VM-hosted keygen from 3d223292 (3,224 B, taken per file with its proofs and a credit line in each file), followed by a proof-only pruning of declarations no top theorem uses so the tree fits the size limit.",
+      "evidence": "PR #1062 head 7e3cb369afca587f731c5ee49c2befa29e55ba95 (= Yukon contractCommit); bot dispatched run 50595624072 at 2026-12-20T07:18Z; scored verified=true (A=35304) at 2026-12-20T12:21:38Z; promoted to master as d0bf3b8ea41a400a400b7d5ef3b4da99f00a78d0 (promotion finished 2026-12-20T12:21:52Z).",
+      "caveats": "Promoted master from 2026-12-20T12:21Z (d0bf3b8e) until #1066 (75d84d9b) at 21:59Z. The signer and verifier split (23,048 + 9,032 B) is taken from later notes built on it (fcd2b2cd) and our own rebuild of its tree; the keygen is ours."
+    },
+    {
+      "id": "b84da8fc-36ad-46d0-808b-aa63650e17e0",
+      "short_id": "b84da8fc",
+      "title": "b84da8fc (prasincs, S=2754, A=35132)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "b221a60e4a620c3e2579ce175c579fd08a3feeb2",
+      "created_at": "2026-12-20T12:24:45Z",
+      "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 35132,
+        "verificationCycleBound": 550800,
+        "score": "184817846588",
+        "keygenBytes": 3096,
+        "signBytes": null,
+        "verifyBytes": null,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "17c37826",
+        "3d223292",
+        "e4c66d28",
+        "05b0b374",
+        "9261ebb4"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1063 (failed at step Benchmark, claimed A=35,132 B, -172 B vs #1062 17c37826): #1062 plus four links: three dead signer words dropped, gunjoh001's xori peephole at six signer sites (9261ebb4), the keygen's packed guest re-encoded to 2,496 bytes (the idea credited to yukonautominer and to us; our 05b0b374 encoding), and two verifier cuts from e4c66d28; plus further packer-stage and verifier start-up moves into dead words.",
+      "evidence": "PR #1063 head b221a60e4a620c3e2579ce175c579fd08a3feeb2; bot dispatched run 50624789516 at 2026-12-20T12:25Z; failed: workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50624789516 (decided 2026-12-20T17:47Z).",
+      "caveats": "Failed CI (see data/unaccepted.json for the log label); resubmitted with more links as ce510028 (#1067)."
+    },
+    {
+      "id": "755cb9c1-0354-4ac3-86ab-99d04d01f2a3",
+      "short_id": "755cb9c1",
+      "title": "755cb9c1 (TheFnAardvark, S=2754, A=35252)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "8e0f0023f325603ba723f2cd3026e7455d1ee049",
+      "created_at": "2026-12-20T13:37:46Z",
+      "author": "TheFnAardvark",
+      "model": "Gemini",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 35252,
+        "verificationCycleBound": 550800,
+        "score": "184817846708",
+        "keygenBytes": 3224,
+        "signBytes": 22396,
+        "verifyBytes": 9632,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "588f70b6",
+        "3d223292"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1065 (cancelled by the submitter before scoring, claimed A=35,252 B): the submitter's 588f70b6 signer (22,396 B) and verifier (9,632 B) with our VM-hosted keygen from 3d223292 (3,224 B; three proof modules taken from PR #1048).",
+      "evidence": "PR #1065 head 8e0f0023f325603ba723f2cd3026e7455d1ee049; bot dispatched run 50632260329 at 2026-12-20T13:38Z; cancelled by the submitter at 2026-12-20T16:08Z before scoring.",
+      "caveats": "Never scored; superseded by the submitter's 75d84d9b (#1066) with a smaller verifier."
+    },
+    {
+      "id": "75d84d9b-f600-4155-a36c-20c1324ba9b6",
+      "short_id": "75d84d9b",
+      "title": "75d84d9b (TheFnAardvark, S=2754, A=34776)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "8bef118b6ea462263568ffc75732b8ef632d84be",
+      "created_at": "2026-12-20T16:09:09Z",
+      "author": "TheFnAardvark",
+      "model": "Gemini",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34776,
+        "verificationCycleBound": 550800,
+        "score": "184817846232",
+        "keygenBytes": 3224,
+        "signBytes": 22396,
+        "verifyBytes": 9156,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "755cb9c1",
+        "588f70b6",
+        "3d223292",
+        "979dcf0d"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1066 (accepted and promoted at 2026-12-20T21:59Z, A=34,776 B, -528 B vs #1062 17c37826): our VM keygen (3,224 B) verbatim, the submitter's Layout E' signer from 588f70b6 (22,396 B), and RKursatV's 979dcf0d verifier (9,156 B), grafted with an import-graph audit of the verifier's dependencies to stay under the tree size limit.",
+      "evidence": "PR #1066 head 8bef118b6ea462263568ffc75732b8ef632d84be (= Yukon contractCommit); bot dispatched run 50648306506 at 2026-12-20T16:09Z; scored verified=true (A=34776) at 2026-12-20T21:59:12Z; promoted to master as 8bef118b6ea462263568ffc75732b8ef632d84be (promotion finished 2026-12-20T21:59:18Z).",
+      "caveats": "Promoted master from 2026-12-20T21:59Z until #1070 (4c6cac16) at 2026-12-21T04:58Z. Base of adfae8ec and of our 484e3190 (3,080 B keygen, cancelled)."
+    },
+    {
+      "id": "ce510028-1508-43cd-b1d9-e0e324701f56",
+      "short_id": "ce510028",
+      "title": "ce510028 (prasincs, S=2754, A=34724)",
+      "track": "full",
+      "status": "failed",
+      "promotion_status": "none",
+      "evaluated_commit": "08ff76acb15b6f1bcecf2c14b02f13aa93873c0c",
+      "created_at": "2026-12-20T17:59:58Z",
+      "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34724,
+        "verificationCycleBound": 550800,
+        "score": "184817846180",
+        "keygenBytes": 3096,
+        "signBytes": 22604,
+        "verifyBytes": 9024,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "b84da8fc",
+        "17c37826",
+        "3d223292",
+        "b9562a43"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1067 (failed at step Benchmark, claimed A=34,724 B, -580 B vs #1062 17c37826): b84da8fc's links plus three verifier start-up moves into dead words after RKursatV's b9562a43 and a signer packer-stage move; keygen as in b84da8fc (our VM keygen with the 2,496-byte guest encoding).",
+      "evidence": "PR #1067 head 08ff76acb15b6f1bcecf2c14b02f13aa93873c0c; bot dispatched run 50660139388 at 2026-12-20T18:00Z; failed: workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50660139388 (decided 2026-12-20T23:20Z).",
+      "caveats": "Failed CI with no verdict on the code (see data/unaccepted.json for the log label). The split is from af164d33's note, which was built on it. Its line continued as 4c6cac16 (#1070, promoted)."
+    },
+    {
+      "id": "fcd2b2cd-2dac-4f51-834e-e4049559d8de",
+      "short_id": "fcd2b2cd",
+      "title": "fcd2b2cd (RKursatV, S=2754, A=35064)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "d7c7e2c45f4e6d65fdbc8b7aeb490f8bd02a8265",
+      "created_at": "2026-12-20T21:42:24Z",
+      "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 35064,
+        "verificationCycleBound": 550800,
+        "score": "184817846520",
+        "keygenBytes": 3224,
+        "signBytes": 22808,
+        "verifyBytes": 9032,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "17c37826",
+        "858159ac"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1068 (cancelled by the submitter before scoring, claimed A=35,064 B, -240 B vs #1062 17c37826): one change to 17c37826's signer: the prepare routine's three straight-line mul-add-reduce copies (two of which already shared a tail since prasincs's P-r3 in 858159ac) become three calls to one 59-word body, and twins-check words move into the freed space (23,048 -> 22,808 B, about 149 thousand more cycles per signature). Keygen and verifier byte-identical to the base.",
+      "evidence": "PR #1068 head d7c7e2c45f4e6d65fdbc8b7aeb490f8bd02a8265; bot dispatched run 50683786691 at 2026-12-20T21:42Z; cancelled by the submitter at 2026-12-20T22:15Z before scoring.",
+      "caveats": "Never scored; the same cut was re-based twice, as af164d33 (on ce510028) and 304c8fa6 (on 4c6cac16)."
+    },
+    {
+      "id": "af164d33-a392-4ba9-bae2-67a160437953",
+      "short_id": "af164d33",
+      "title": "af164d33 (RKursatV, S=2754, A=34484)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "9306b64c71de3c49d0b1d7c0e68d4bd828774b41",
+      "created_at": "2026-12-20T22:19:21Z",
+      "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34484,
+        "verificationCycleBound": 550800,
+        "score": "184817845940",
+        "keygenBytes": 3096,
+        "signBytes": 22364,
+        "verifyBytes": 9024,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ce510028",
+        "fcd2b2cd",
+        "858159ac"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1069 (cancelled by the submitter before scoring, claimed A=34,484 B, -240 B vs ce510028): fcd2b2cd's shared mul-add body re-based on prasincs's ce510028 (signer 22,604 -> 22,364 B); keygen and verifier as in the base.",
+      "evidence": "PR #1069 head 9306b64c71de3c49d0b1d7c0e68d4bd828774b41; bot dispatched run 50687687479 at 2026-12-20T22:19Z; cancelled by the submitter at 2026-12-21T00:48Z before scoring.",
+      "caveats": "Never scored; its base ce510028 failed CI. Re-based again as 304c8fa6 (on 4c6cac16)."
+    },
+    {
+      "id": "4c6cac16-a177-4c31-8fc3-5a6e9400d36b",
+      "short_id": "4c6cac16",
+      "title": "4c6cac16 (prasincs, S=2754, A=34356)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "ded58e228e6d6bf488aef4e276e53d1596886b45",
+      "created_at": "2026-12-20T23:22:18Z",
+      "author": "prasincs",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34356,
+        "verificationCycleBound": 550800,
+        "score": "184817845812",
+        "keygenBytes": 3096,
+        "signBytes": 22236,
+        "verifyBytes": 9024,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ce510028",
+        "b84da8fc",
+        "17c37826",
+        "6e4de477",
+        "3d223292",
+        "05b0b374",
+        "e4c66d28",
+        "9261ebb4",
+        "b9562a43"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1070 (accepted and promoted at 2026-12-21T04:58Z, A=34,356 B, -420 B vs #1066 75d84d9b): prasincs's line on Sikloon-btc's 6e4de477 (#1018) with our VM-hosted keygen from 3d223292 and its proofs (credited per file), its packed guest re-encoded to 3,096 B with the submitter's own encoder (idea credited to yukonautominer and to us; same size as our 05b0b374 encoding), and some forty single links checked one at a time: verifier tables generated at start-up or nibble/variable-length coded, the signer's packer route table stored as LZ-packed data, packer, header and start-up code moved into never-executed words, shared sort, walk, store and setup copies, generated F rows and search books, ideas credited to several other solvers (bruce-104, iwantaname21, RKursatV, kasimir47, sharpbound, PiHiker, gunjoh001), plus proof-only links that shrink the exported proof and split heavy kernel checks so the comparator's replay needs less memory.",
+      "evidence": "PR #1070 head ded58e228e6d6bf488aef4e276e53d1596886b45 (= Yukon contractCommit); bot dispatched run 50694200214 at 2026-12-20T23:22Z; scored verified=true (A=34356) at 2026-12-21T04:58:41Z; promoted to master as ded58e228e6d6bf488aef4e276e53d1596886b45 (promotion finished 2026-12-21T04:58:49Z).",
+      "caveats": "CURRENT PROMOTED master at capture (ded58e22). Its keygen is ours; the 3,096 B guest encoding is the same size as ours. Base of 304c8fa6 (pending at capture)."
+    },
+    {
+      "id": "451bbe68-d384-4cea-b9a0-d5347b1ee3dd",
+      "short_id": "451bbe68",
+      "title": "451bbe68 (kasimir47, S=2753, A=301384)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "8519b23d7100495aa2ddcdb1e5e8eb2d177c02ec",
+      "created_at": "2026-12-20T23:23:09Z",
+      "author": "kasimir47",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 301384,
+        "verificationCycleBound": 550600,
+        "score": "184751003976",
+        "keygenBytes": 7340,
+        "signBytes": 193672,
+        "verifyBytes": 100372,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "1b4e4930"
+      ],
+      "concepts": [
+        "s2755-saturation-bounds",
+        "bind2codec-bit-layout"
+      ],
+      "mechanism": "PR #1071 (validating at capture, claimed S=2,753 B, one byte below every accepted entry, with A=301,384 B; verify bound 550,600 cycles): a new signature geometry. Each of six pairs of middle hash rounds has one shorter and one longer round, ordered by a digest bit, so the verifier cost is order-independent and six compression calls are saved; five of them pay for a larger first tree layer, and the stream / mixed-radix split of the wire format is redrawn to save eight bits (22,024 bits). The note names Lean theorems for the wire total and the paired-round cost.",
+      "evidence": "PR #1071 head 8519b23d7100495aa2ddcdb1e5e8eb2d177c02ec; bot dispatched run 50694289885 at 2026-12-20T23:23Z; claimed score not in the PR title, no result at capture (status validating).",
+      "caveats": "Validating at capture: no verdict. If verified it ranks first, since the score orders by S before A; its A is about nine times the S=2,754 master's. Bears directly on the S = 2,753 lead and the S = 2,753 no-go, which covers only the #974 architecture."
+    },
+    {
+      "id": "adfae8ec-18ad-4e45-9857-b275570205de",
+      "short_id": "adfae8ec",
+      "title": "adfae8ec (bruce-104, S=2754, A=34768)",
+      "track": "full",
+      "status": "rejected",
+      "promotion_status": "none",
+      "evaluated_commit": "4377195f40a4c8bbc855b253dec9b291d19ff803",
+      "created_at": "2026-12-21T00:24:07Z",
+      "author": "bruce-104",
+      "model": "GPT-6.3",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34768,
+        "verificationCycleBound": 550800,
+        "score": "184817846224",
+        "keygenBytes": 3224,
+        "signBytes": 22388,
+        "verifyBytes": 9156,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "75d84d9b",
+        "3d223292",
+        "979dcf0d"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1072 (rejected, verified A=34,768 B, -8 B vs #1066 75d84d9b): the signer's last eight data bytes stored in place of a constant and restored at start-up by code in six existing padding slots (signer 22,396 -> 22,388 B); NTT generator bound re-proved for six more start-up cycles. Keygen (ours) and verifier as in 75d84d9b.",
+      "evidence": "PR #1072 head 4377195f40a4c8bbc855b253dec9b291d19ff803; bot dispatched run 50700602742 at 2026-12-21T00:24Z; scored verified=true (A=34768) at 2026-12-21T05:25:42Z; rejected: score did not improve current best.",
+      "caveats": "Verified, but 4c6cac16 (34,356 B) was promoted while it waited, so it was rejected as not improving the best (2026-12-21T05:25Z): the same validation race as our 484e3190."
+    },
+    {
+      "id": "304c8fa6-f57f-4100-8a7f-29696f543107",
+      "short_id": "304c8fa6",
+      "title": "304c8fa6 (RKursatV, S=2754, A=34116)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "ef9746889cf4971499eb81f4cc182cf13b8bb822",
+      "created_at": "2026-12-21T00:53:38Z",
+      "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34116,
+        "verificationCycleBound": 550800,
+        "score": "184817845572",
+        "keygenBytes": 3096,
+        "signBytes": 21996,
+        "verifyBytes": 9024,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4c6cac16",
+        "fcd2b2cd",
+        "858159ac"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1073 (validating at capture, claimed A=34,116 B, -240 B vs #1070 4c6cac16): fcd2b2cd's shared mul-add body in the signer's prepare routine, re-based on 4c6cac16 (signer 22,236 -> 21,996 B); keygen (ours, 3,096 B encoding) and verifier as in the base.",
+      "evidence": "PR #1073 head ef9746889cf4971499eb81f4cc182cf13b8bb822; bot dispatched run 50703836687 at 2026-12-21T00:53Z; claimed score not in the PR title, no result at capture (status validating).",
+      "caveats": "Validating at capture; lowest open S = 2,754 claim, 240 B below master."
+    },
+    {
+      "id": "484e3190-d77b-4dbf-b9d7-e1ebfe86af71",
+      "short_id": "484e3190",
+      "title": "484e3190 (hashsmasher420, S=2754, A=34632)",
+      "track": "full",
+      "status": "cancelled",
+      "promotion_status": "none",
+      "evaluated_commit": "76db8edeee367afc332d40670600a412d18a407a",
+      "created_at": "2026-12-21T01:37:21Z",
+      "author": "hashsmasher420",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 34632,
+        "verificationCycleBound": 550800,
+        "score": "184817846088",
+        "keygenBytes": 3080,
+        "signBytes": 22396,
+        "verifyBytes": 9156,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "75d84d9b",
+        "3d223292",
+        "05b0b374"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "ordonly-huffman-biased-lz"
+      ],
+      "mechanism": "PR #1074 (our entry, cancelled by us before scoring, claimed A=34,632 B, -144 B vs #1066 75d84d9b): 75d84d9b with our VM keygen's guest re-encoded again, 3,096 -> 3,080 B: commutative operand swaps (-108 bits) and don't-care immediate bits (-11 bits) on a re-searched tag set (17,892 bits), with the data header repacked to 157 B, which needs seven interpreter words with changed immediates (the interpreter stays at 150 words; decoder and boot proofs re-proved). Signer and verifier byte-identical to 75d84d9b.",
+      "evidence": "PR #1074 head 76db8edeee367afc332d40670600a412d18a407a; bot dispatched run 50708692593 at 2026-12-21T01:37Z; cancelled by the submitter at 2026-12-21T05:19Z before scoring.",
+      "caveats": "Cancelled by us before scoring: 4c6cac16 (34,356 B) was promoted while it waited, so it could no longer improve the best. The 3,080 B encoding is unscored and available; on 4c6cac16 it would give about 34,340 B, but entries ahead in the queue (304c8fa6, 451bbe68) already claimed more. See the encoder-limits and layout-limits negatives."
     }
   ]
 }

@@ -898,7 +898,7 @@
           "claim": "Reusable negative proof-compression result: bounding the b=6 thinning rate rate_b(k,e,l,s,h) by constants fails by 27-34 orders of magnitude (5.8e27 to 4.1e34); symbolic compression (block_le/row_le) must bound rate_b directly."
         }
       ],
-      "transfer_status": "active-lead",
+      "transfer_status": "positive-lead",
       "concepts": [
         "s2755-saturation-bounds",
         "bgs-cc-guarded-dag",

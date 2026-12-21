@@ -23,7 +23,7 @@ relations:
 - **Official Status:** `cancelled` · **Promotion Status:** `none`
 - **Evaluated / Head Commit:** `47a59c225909bfd2e584fd82b794d0501b014be6`
 - **Metrics:** `S = 2755 B`, `A = 30654 B`, `C = 551000`, `score = 184884950974` (`claimed_or_local`) (`KG = 5708 B`, `VF = 7825 B`, `SG = 17121 B`)
-- **Verified Yukon Parents:** `[]`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['960cfdbe']`
 
 ## Mechanism & Technical Delta
