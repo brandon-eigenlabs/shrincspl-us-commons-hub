@@ -22,9 +22,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `b4e4dec6-11c5-40e7-aba2-ab7704447ffc`
-- **Author:** `prasincs` · **Created:** `2026-12-17T13:54:00Z`
+- **Author:** `prasincs` · **Created:** `2026-12-17T13:52:54.177Z`
 - **Official Status:** `rejected` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `4a11bd8c5582cea21d0cf355a6c0e4081e4ee1a2`
+- **Recorded study reference:** `4a11bd8c5582cea21d0cf355a6c0e4081e4ee1a2`
 - **Metrics:** `S = 2754 B`, `A = 53361 B`, `C = 550800`, `score = 184817864817` (`official`) (`KG = 7381 B`, `VF = 14408 B`, `SG = 31572 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '07411cb7', '1b4e4930', '271e22c9', '3ea77afc', '61aa268a', '76025879', '7c7ece92', 'a11ef83a', 'a138ce4a', 'b4382b37', 'b96fc37b', 'c16efe5f', 'cb7fce3f', 'd06f160d', 'dc167b73', 'dc2f4a29', 'fa51ca0b']`

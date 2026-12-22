@@ -18,9 +18,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `bb31b5ca-d3cc-4955-8f7d-c4ce6aa9078a`
-- **Author:** `iwantaname21` · **Created:** `2026-12-18T13:49:10Z`
+- **Author:** `iwantaname21` · **Created:** `2026-12-18T13:48:37.827Z`
 - **Official Status:** `cancelled` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `eb245532524e67e84ace2825e9c5c621d8e2cb9b`
+- **Recorded study reference:** `eb245532524e67e84ace2825e9c5c621d8e2cb9b`
 - **Metrics:** `S = 2754 B`, `A = 45041 B`, `C = 550800`, `score = 184817856497` (`claimed_or_local`) (`KG = 7365 B`, `VF = 10520 B`, `SG = 27156 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['14d5b6b5', '7080b0b2', 'ee0d7198', '1faf5c68']`

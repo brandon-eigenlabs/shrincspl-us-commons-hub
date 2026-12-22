@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [demoura2021lean4]
-submissions: [271e22c9, 1770d4f4, 1b4e4930, cb7fce3f, d06f160d, c39279f6]
+submissions: [271e22c9-f20e-412e-aaeb-57421c107acc, 1770d4f4-077d-46e9-849a-589661288c46, 1b4e4930-2b30-4717-b799-b5c2f9ff13ed, cb7fce3f-4927-4dfc-9f2b-1d2f1b7879e5, d06f160d-672d-42b9-8d25-8821b984cf3c, c39279f6-c76e-4916-8cb1-c9787ba30f1f]
 relations:
   - { rel: bounds, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: bounds, target: negatives/codewmeanthy-last-le-oom-exit139.md }
 ---
 
 # Lean 4 Kernel Replay Memory Hygiene (27.7 -> 6.26 GiB Modules)
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

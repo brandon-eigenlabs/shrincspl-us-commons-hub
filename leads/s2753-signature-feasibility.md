@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930, fa51ca0b, aae8d763, 733dc9e1, 451bbe68]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -15,6 +15,8 @@ relations:
 ---
 
 # Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 

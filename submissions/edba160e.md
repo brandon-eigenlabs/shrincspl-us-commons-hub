@@ -18,7 +18,7 @@ relations:
 - **Submission ID:** `edba160e-9168-48ac-ab77-322b761052d1`
 - **Author:** `dadon` · **Created:** `2026-12-03T19:37:17.485Z`
 - **Official Status:** `accepted` · **Promotion Status:** `promoted`
-- **Evaluated / Head Commit:** `cc25945a7da0bdd6a0287bc165d7e3535871a9e6`
+- **Contract commit (official metrics):** `362c9cadb2364b1296448e6bbe258c5faa4fb72f`
 - **Metrics:** `S = 5712 B`, `A = 7224 B`, `C = 1142400`, `score = 383325838392` (`official`) (`KG = 752 B`, `VF = 2560 B`, `SG = 3912 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['aec5ec43']`
@@ -29,5 +29,5 @@ First signature-size reduction (-64 B): rebalances FORS from (k=10, a=13) to (k=
 
 ## Evidence & Caveats
 
-- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit cc25945a7da0bdd6a0287bc165d7e3535871a9e6.
+- **Evidence:** Yukon officialMetrics.contractCommit 362c9cadb2364b1296448e6bbe258c5faa4fb72f at score publication 2026-12-03T22:01:48.113Z. Promotion status promoted. Separate promotion reference cc25945a7da0bdd6a0287bc165d7e3535871a9e6.
 - **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

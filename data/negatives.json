@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-21T23:48:25Z",
+  "as_of": "2026-12-22T08:33:17Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "negatives": [
@@ -248,7 +248,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "cancelled-by-submitter",
-      "rows": 369
+      "rows": 370
     },
     {
       "id": "outcome-failed-ci-step",
@@ -266,12 +266,12 @@
     },
     {
       "id": "outcome-failed-before-any-step",
-      "title": "CI job failed before any step ran",
+      "title": "Yukon reported failure before any step",
       "kind": "outcome-class",
       "page": "negatives/outcome-failed-before-any-step.md",
       "status": "unaccepted-lead",
-      "claim_ruled_out": "That these runs started. Nothing about their approaches was tested.",
-      "revisit_if": "These approaches can be tried again as they are.",
+      "claim_ruled_out": "The literal interpretation that no steps ran. Both jobs reached Benchmark.",
+      "revisit_if": "Revisit the classification if Yukon revises its reasons or GitHub updates the job records.",
       "leads": [],
       "cites": [],
       "submissions": [],

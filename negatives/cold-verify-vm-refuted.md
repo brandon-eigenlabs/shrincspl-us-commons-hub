@@ -5,7 +5,7 @@ role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
 cites: [ernst1997code]
-submissions: [6d5b009a, 96230b51]
+submissions: [6d5b009a-9613-4423-a012-04b2e3189fa8, 96230b51-e969-4ab6-9348-de56b9ba9522]
 relations:
   - { rel: refutes, target: concepts/harvard-kgvm-sgvm-architecture.md }
 ---

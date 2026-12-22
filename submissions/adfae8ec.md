@@ -18,9 +18,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `adfae8ec-18ad-4e45-9857-b275570205de`
-- **Author:** `bruce-104` · **Created:** `2026-12-21T00:24:07Z`
+- **Author:** `bruce-104` · **Created:** `2026-12-21T00:23:35.919Z`
 - **Official Status:** `rejected` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `4377195f40a4c8bbc855b253dec9b291d19ff803`
+- **Recorded study reference:** `4377195f40a4c8bbc855b253dec9b291d19ff803`
 - **Metrics:** `S = 2754 B`, `A = 34768 B`, `C = 550800`, `score = 184817846224` (`official`) (`KG = 3224 B`, `VF = 9156 B`, `SG = 22388 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['75d84d9b']`

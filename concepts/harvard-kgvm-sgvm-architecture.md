@@ -5,16 +5,18 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [ernst1997code, massalin1987superoptimizer, demoura2021lean4]
-submissions: [8c57cd0c, d06f160d, c39279f6, 3ea77afc, fa51ca0b, 07411cb7, 3d223292, e4c66d28, f43c60f9, 17c37826, 05b0b374, 75d84d9b, 4c6cac16, 484e3190, 304c8fa6, 89350212, 9801fd29]
+submissions: [8c57cd0c-30a0-47c1-9a03-12ae01ce6028, d06f160d-672d-42b9-8d25-8821b984cf3c, c39279f6-c76e-4916-8cb1-c9787ba30f1f, 3ea77afc-8b0b-46f6-9adb-023fca63544d, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc, 3d223292-4916-4825-94b5-c723e41fec41, e4c66d28-8d98-46a8-b97e-92f32c65c92c, f43c60f9-3191-461b-bfd9-99530d77d9fc, 17c37826-0af5-4d86-a996-225031a9893b, 05b0b374-9b0a-4261-b376-679991821b0d, 75d84d9b-f600-4155-a36c-20c1324ba9b6, 4c6cac16-a177-4c31-8fc3-5a6e9400d36b, 484e3190-d77b-4dbf-b9d7-e1ebfe86af71, 304c8fa6-f57f-4100-8a7f-29696f543107, 89350212-36c6-4bd9-8ff4-63a84b679439, 9801fd29-2004-492d-89a2-528f7b8e0ded]
 relations:
   - { rel: related, target: negatives/kgvm-keygen-encoder-limits.md }
   - { rel: related, target: negatives/kgvm-keygen-layout-limits.md }
   - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
-  - { rel: depends-on, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: http://purl.org/dc/terms/requires, target: concepts/signer-cycle-budget-mfts.md }
   - { rel: motivates, target: leads/s2754-under-30kb-rvvm-compression.md }
 ---
 
 # Harvard KgVm, Hybrid SgVm, Boot Synthesizers & Native vs. RvVm Gap
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

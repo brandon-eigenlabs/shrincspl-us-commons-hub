@@ -19,9 +19,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `c5cea5eb-c3f9-45d7-bbeb-904a61eda3f8`
-- **Author:** `ArtSabintsev` · **Created:** `2026-12-16T02:06:58Z`
+- **Author:** `ArtSabintsev` · **Created:** `2026-12-16T02:06:51.058Z`
 - **Official Status:** `rejected` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `6cfd3193201804e6f7e76236544d9da2c2579d5a`
+- **Recorded study reference:** `6cfd3193201804e6f7e76236544d9da2c2579d5a`
 - **Metrics:** `S = 2755 B`, `A = 17961 B`, `C = 551000`, `score = 184884938281` (`claimed_or_local`) (`KG = 2924 B`, `VF = 4585 B`, `SG = 10452 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1770d4f4']`

@@ -5,7 +5,7 @@ role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
 cites: [duda2013ans]
-submissions: [6d5b009a]
+submissions: [6d5b009a-9613-4423-a012-04b2e3189fa8]
 relations:
   - { rel: refutes, target: leads/absorbed-state-64bit-rans.md }
 ---

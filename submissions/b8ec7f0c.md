@@ -16,7 +16,7 @@ relations:
 - **Submission ID:** `b8ec7f0c-8440-4515-a8ae-7bb7b0c96dd7`
 - **Author:** `yukonautominer` · **Created:** `2026-12-15T21:00:47.767Z`
 - **Official Status:** `cancelled` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `4e1cb3fcd2a5fa89bbe193e7a4151065a3e3d914`
+- **Recorded study reference:** `4e1cb3fcd2a5fa89bbe193e7a4151065a3e3d914`
 - **Metrics:** `S = 2755 B`, `A = 18726 B`, `C = 551000`, `score = 184884939046` (`claimed_or_local`) (`KG = 2972 B`, `VF = 5022 B`, `SG = 10732 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['3241e14c']`

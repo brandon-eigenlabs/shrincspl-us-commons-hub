@@ -16,9 +16,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `bf67ca9b-f0c3-4895-a46d-dd125b4f93a3`
-- **Author:** `Sikloon-btc` · **Created:** `2026-12-18T17:18:51Z`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-18T17:17:33.377Z`
 - **Official Status:** `cancelled` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `38db2141bab2b6982c8964a55b5293008e7da102`
+- **Recorded study reference:** `38db2141bab2b6982c8964a55b5293008e7da102`
 - **Metrics:** `S = 2754 B`, `A = 44913 B`, `C = 550800`, `score = 184817856369` (`claimed_or_local`) (`KG = 7337 B`, `VF = 10444 B`, `SG = 27132 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['733dc9e1', 'b9562a43']`

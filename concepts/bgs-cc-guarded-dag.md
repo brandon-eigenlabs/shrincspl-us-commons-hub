@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [ren2026bgscc, ren2026bporsfp, wang2026bporscbfp, abri2025porsfp, qin2025cedrus, cover1973enumerative]
-submissions: [dc263c83, 51500e80, 6d5b009a, 1b4e4930]
+submissions: [dc263c83-9bee-4bd6-b5ee-3a2f9be17cf1, 51500e80-16a8-4f5c-93fd-4f18905a11a3, 6d5b009a-9613-4423-a012-04b2e3189fa8, 1b4e4930-2b30-4717-b799-b5c2f9ff13ed]
 relations:
-  - { rel: depends-on, target: concepts/s2755-saturation-bounds.md }
+  - { rel: http://purl.org/dc/terms/requires, target: concepts/s2755-saturation-bounds.md }
   - { rel: extends, target: concepts/matched-sparse-trees.md }
 ---
 
 # BGS-CC Guarded-Sharing DAG, CodeW, and SmallCw
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

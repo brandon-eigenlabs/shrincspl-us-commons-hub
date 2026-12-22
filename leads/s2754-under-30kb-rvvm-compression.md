@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
-submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d, e4c66d28, f43c60f9, 17c37826, 75d84d9b, 4c6cac16, 484e3190, 304c8fa6, 89350212, 9801fd29]
+submissions: [fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc, d06f160d-672d-42b9-8d25-8821b984cf3c, 8c57cd0c-30a0-47c1-9a03-12ae01ce6028, d31e404c-b92f-4ce8-9908-a668f7ad760f, 6a59bab0-adf1-4e01-9e78-5bb149645cb8, 1faf5c68-accc-48f9-9b07-e5aa50f6bd84, 14d5b6b5-b40c-4c51-ab2f-279ef9348aef, 733dc9e1-888e-40ba-9237-1d7a188d8806, 9f8877ef-116f-4eff-b553-cea628274558, ec279080-c1ba-4109-93fc-19f4fa90db31, f97dd127-1c4c-415e-890e-ee1f1bbb2e1c, 3d223292-4916-4825-94b5-c723e41fec41, 979dcf0d-5bb4-4316-a232-04051beb9fad, e4c66d28-8d98-46a8-b97e-92f32c65c92c, f43c60f9-3191-461b-bfd9-99530d77d9fc, 17c37826-0af5-4d86-a996-225031a9893b, 75d84d9b-f600-4155-a36c-20c1324ba9b6, 4c6cac16-a177-4c31-8fc3-5a6e9400d36b, 484e3190-d77b-4dbf-b9d7-e1ebfe86af71, 304c8fa6-f57f-4100-8a7f-29696f543107, 89350212-36c6-4bd9-8ff4-63a84b679439, 9801fd29-2004-492d-89a2-528f7b8e0ded]
 relations:
   - { rel: related, target: negatives/kgvm-keygen-layout-limits.md }
   - { rel: related, target: negatives/kgvm-keygen-encoder-limits.md }
@@ -16,6 +16,8 @@ relations:
 ---
 
 # Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 

@@ -5,7 +5,7 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [bernstein2019sphincsplus, nist2024fips205, ren2026bgscc, kudinov2025shrincs, cohen2026layeredring]
-submissions: [51500e80, 1b4e4930, d06f160d, fa51ca0b, 07411cb7]
+submissions: [51500e80-16a8-4f5c-93fd-4f18905a11a3, 1b4e4930-2b30-4717-b799-b5c2f9ff13ed, d06f160d-672d-42b9-8d25-8821b984cf3c, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc]
 relations:
   - { rel: bounds, target: overview/00-contract-and-thresholds.md }
   - { rel: bounds, target: negatives/s2754-impossibility-boundary.md }
@@ -13,6 +13,8 @@ relations:
 ---
 
 # S = 2,755 Saturation vs. S = 2,754 Master (59,124 B) & S = 2,753 Probe
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

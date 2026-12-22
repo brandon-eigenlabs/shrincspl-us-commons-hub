@@ -19,9 +19,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `dff842df-59b2-48a1-bfa4-d3ecc8b11ad1`
-- **Author:** `hashsmasher420` · **Created:** `2026-12-18T03:19:17Z`
+- **Author:** `hashsmasher420` · **Created:** `2026-12-18T03:18:45.047Z`
 - **Official Status:** `rejected` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `a82f20875fcf06575c07e5142e6c4e2d3d389972`
+- **Recorded study reference:** `a82f20875fcf06575c07e5142e6c4e2d3d389972`
 - **Metrics:** `S = 2754 B`, `A = 47525 B`, `C = 550800`, `score = 184817858981` (`official`) (`KG = 7381 B`, `VF = 11104 B`, `SG = 29040 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['6a59bab0']`

@@ -4,7 +4,7 @@ title: "Whole-Signer Bytecode VM Cannot Meet the 2^36 Termination Bound (Analysi
 role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
-submissions: [a7d949a8, 3d223292]
+submissions: [a7d949a8-bea3-4f47-903a-b49ff7a8aa11, 3d223292-4916-4825-94b5-c723e41fec41]
 relations:
   - { rel: extends, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: related, target: leads/s2754-under-30kb-rvvm-compression.md }

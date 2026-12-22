@@ -19,9 +19,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `c16efe5f-36e6-43ff-8ba6-28939c4a1215`
-- **Author:** `abhay` · **Created:** `2026-12-10T03:30:00Z`
+- **Author:** `abhay` · **Created:** `2026-12-10T04:02:23.476Z`
 - **Official Status:** `accepted` · **Promotion Status:** `superseded`
-- **Evaluated / Head Commit:** `943c543bac225a5e1a8f6c472a5406c487f87271`
+- **Contract commit (official metrics):** `943c543bac225a5e1a8f6c472a5406c487f87271`
 - **Metrics:** `S = 2759 B`, `A = 25264 B`, `C = 551800`, `score = 185153381040` (`official`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['4e516b17', 'f5c4cf25']`
@@ -33,5 +33,5 @@ Breaks S = 2,759 B via 255-rank weighted codebooks across all 15 few-time rounds
 
 ## Evidence & Caveats
 
-- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=superseded); commit 943c543bac225a5e1a8f6c472a5406c487f87271.
+- **Evidence:** Yukon officialMetrics.contractCommit 943c543bac225a5e1a8f6c472a5406c487f87271 at score publication 2026-12-10T10:12:40.752Z. Promotion status superseded.
 - **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

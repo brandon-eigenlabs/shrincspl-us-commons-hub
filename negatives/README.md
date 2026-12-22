@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-21T23:48:25Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-22T08:33:17Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 676 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 211 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 675 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 211 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -70,12 +70,12 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
 | [Verified, but did not beat the best](outcome-not-better-than-best.md) | 211 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
-| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 369 | No. | `unaccepted-lead` |
+| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 370 | No. | `unaccepted-lead` |
 | [CI run failed at a step](outcome-failed-ci-step.md) | 88 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
-| [CI job failed before any step ran](outcome-failed-before-any-step.md) | 2 | No. | `unaccepted-lead` |
+| [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Yukon and the job records disagree. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-3 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+1 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -93,7 +93,7 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- Run logs expire (GitHub keeps them 90 days by default). The hub read the logs it could at capture and kept, per failed run, a one-word label and a short excerpt of the failing step (Public GitHub Actions logs of the Layr-Labs/shrincs.golf benchmark runs that the listing links, read on 2026-12-20 with the hub owner's account: the run's `verifier-logs` artifact (verify.log) where it was kept, otherwise the failing job's log from the jobs API. The label and excerpt are the hub's reading of the failing step; the full logs are kept privately and not published.) 0 failed run(s) have no recorded verdict: their cause is unknown, not refuted.
+- Run logs expire (GitHub keeps them 90 days by default). The hub read the logs cached for edition 012 and kept, per failed run, a one-word label and a short excerpt of the failing step (Public GitHub Actions logs of the Layr-Labs/shrincs.golf benchmark runs that the listing links, read on 2026-12-20 (88 runs), 2026-12-21 (2 runs) UTC and cached with the hub owner's account: the run's `verifier-logs` artifact (verify.log) where it was kept, otherwise the failing job's log from the jobs API. The label and excerpt are the hub's reading of the failing step; the full logs are kept privately and not published.) 0 failed run(s) have no recorded verdict: their cause is unknown, not refuted.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
 - No row names a solver: the submission's pull request on the challenge repository shows who made it.
 - To cite a row, give its submission ID and this edition's tags.

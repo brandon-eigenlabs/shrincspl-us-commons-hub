@@ -5,13 +5,15 @@ role: lead
 status: benchmark-ready
 licence: CC-BY-4.0
 cites: [demoura2021lean4]
-submissions: [fbacfd10, 07411cb7]
+submissions: [fbacfd10-352b-4f4e-81e0-8bc1484c002b, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc]
 relations:
   - { rel: motivates, target: concepts/signer-cycle-budget-mfts.md }
   - { rel: motivates, target: concepts/ctxrc-v5-adaptive-range-coder.md }
 ---
 
 # M_FTS Budget Tuning to Fund Full Cold Demotion on S = 2,754 B
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 

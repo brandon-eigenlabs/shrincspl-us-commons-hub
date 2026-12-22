@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [massalin1987superoptimizer, granlund1994division, solinas1999generalized, warren2012hackers]
-submissions: [d06f160d, 76025879, c39279f6, 3ea77afc, a11ef83a, a138ce4a, fa51ca0b, 07411cb7]
+submissions: [d06f160d-672d-42b9-8d25-8821b984cf3c, 76025879-5024-4b01-8f7e-b13bb8d6ee91, c39279f6-c76e-4916-8cb1-c9787ba30f1f, 3ea77afc-8b0b-46f6-9adb-023fca63544d, a11ef83a-4626-4d18-a501-072c6fc78bd2, a138ce4a-386e-44ab-a42b-4c8b407ed7f1, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc]
 relations:
   - { rel: implements, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: leads/s2754-under-60kb-compression.md }
 ---
 
 # RV64IM Superoptimization, Shared Suffix Loops, Hole Fill, & Micro-Golf Catalog
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

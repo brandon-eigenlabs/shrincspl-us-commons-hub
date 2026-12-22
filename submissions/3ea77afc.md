@@ -16,9 +16,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `3ea77afc-8b0b-46f6-9adb-023fca63544d`
-- **Author:** `PiHiker` · **Created:** `2026-12-16T17:02:17Z`
+- **Author:** `PiHiker` · **Created:** `2026-12-16T17:01:19.891Z`
 - **Official Status:** `accepted` · **Promotion Status:** `promoted`
-- **Evaluated / Head Commit:** `3a035605deb22d0ef7f6c17bbbe36fd54a9a3392`
+- **Contract commit (official metrics):** `3a035605deb22d0ef7f6c17bbbe36fd54a9a3392`
 - **Metrics:** `S = 2754 B`, `A = 70628 B`, `C = 550800`, `score = 184817882084` (`official`) (`KG = 10628 B`, `VF = 22432 B`, `SG = 37568 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '1b4e4930', '76025879', 'b4382b37', 'cb7fce3f', 'd06f160d']`
@@ -30,5 +30,5 @@ PR #984 (PROMOTED @ 33ddd685, 23:53:33Z, score 184,817,882,084, -307,940 B vs #9
 
 ## Evidence & Caveats
 
-- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3a035605deb22d0ef7f6c17bbbe36fd54a9a3392.
+- **Evidence:** Yukon officialMetrics.contractCommit 3a035605deb22d0ef7f6c17bbbe36fd54a9a3392 at score publication 2026-12-16T23:53:12.437Z. Promotion status promoted. Separate promotion reference 33ddd685ff36791510c99912a6533bf65b6c2213.
 - **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

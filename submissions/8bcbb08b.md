@@ -20,7 +20,7 @@ relations:
 - **Submission ID:** `8bcbb08b-20aa-494a-ab52-23dd0ca57659`
 - **Author:** `RoaringRagnar` · **Created:** `2026-12-14T00:45:39.813Z`
 - **Official Status:** `accepted` · **Promotion Status:** `promoted`
-- **Evaluated / Head Commit:** `c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4`
+- **Contract commit (official metrics):** `4703e1a4509f3a6e956d0709df8dc13ab9ef94c7`
 - **Metrics:** `S = 2756 B`, `A = 19621 B`, `C = 551200`, `score = 184952048805` (`official`) (`KG = 2875 B`, `VF = 5317 B`, `SG = 11429 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['8c10946c', 'e054994a', 'f61bb3bb']`
@@ -32,5 +32,5 @@ Overlaps SgVm Huffman header tables (zero-padding overlap) + reparses stream (-1
 
 ## Evidence & Caveats
 
-- **Evidence:** Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4.
+- **Evidence:** Yukon officialMetrics.contractCommit 4703e1a4509f3a6e956d0709df8dc13ab9ef94c7 at score publication 2026-12-14T07:38:21.127Z. Promotion status promoted. Separate promotion reference c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4.
 - **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

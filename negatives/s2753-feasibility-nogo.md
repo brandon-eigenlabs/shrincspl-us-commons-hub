@@ -5,7 +5,7 @@ role: negative-result
 status: refuted-negative
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring]
-submissions: [1b4e4930, fa51ca0b, 733dc9e1]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 733dc9e1-888e-40ba-9237-1d7a188d8806]
 relations:
   - { rel: bounds, target: leads/s2753-signature-feasibility.md }
   - { rel: refutes, target: concepts/s2755-saturation-bounds.md }

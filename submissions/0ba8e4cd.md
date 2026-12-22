@@ -20,9 +20,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `0ba8e4cd-0665-4826-8f45-eb5034fb1fdd`
-- **Author:** `RKursatV` · **Created:** `2026-12-19T04:22:59Z`
+- **Author:** `RKursatV` · **Created:** `2026-12-19T04:21:45.111Z`
 - **Official Status:** `failed` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `1007cb8b20bd9272cf35f745bf10e670cbe836e4`
+- **Recorded study reference:** `1007cb8b20bd9272cf35f745bf10e670cbe836e4`
 - **Metrics:** `S = 2754 B`, `A = 42009 B`, `C = 550800`, `score = 184817853465` (`claimed_or_local`) (`KG = 7145 B`, `VF = 9632 B`, `SG = 25232 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1770d4f4', '1b4e4930', '1faf5c68', '211cb55b', '3803b2c6', '3ea77afc', '61aa268a', '6a59bab0', '7080b0b2', '733dc9e1', '775fe7aa', 'aae8d763', 'b4382b37', 'bdb12409', 'c39279f6', 'd06f160d', 'd0c64ca1', 'd31e404c', 'dff842df']`

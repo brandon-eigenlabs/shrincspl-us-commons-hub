@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-21T23:48:25Z",
+  "captured_at": "2026-12-22T08:33:17Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -13,7 +13,7 @@
       "status": "baseline",
       "promotion_status": "baseline",
       "evaluated_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
-      "created_at": "2026-12-03T05:05:52.02Z",
+      "created_at": "2026-12-03T05:05:52.020Z",
       "author": "Layr-Labs",
       "metrics_exact": {
         "signatureBytes": 5776,
@@ -67,7 +67,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First promoted submission on the production track; removes 1 redundant buffer-address reload in keygen hash helper (-4 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3021e3219d7a86f05d7eec65cf831779a4042afc.",
+      "evidence": "Yukon officialMetrics.contractCommit 3021e3219d7a86f05d7eec65cf831779a4042afc at score publication 2026-12-03T19:42:36.240Z. Promotion status promoted. Separate promotion reference 3021e3219d7a86f05d7eec65cf831779a4042afc.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -77,7 +77,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "f349ef4e08bff4c9b395567d129d568fa05d9bf5",
+      "evaluated_commit": "f31ab49975b11b1680df02de12e73020568491dd",
       "created_at": "2026-12-03T18:17:02.954Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
@@ -102,7 +102,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Replaces byte-wise authentication-path climbing with 8-byte doubleword moves (82+40+40 -> 9+4+4 instructions) and trims WOTS chain helper (-1,188 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit f349ef4e08bff4c9b395567d129d568fa05d9bf5.",
+      "evidence": "Yukon officialMetrics.contractCommit f31ab49975b11b1680df02de12e73020568491dd at score publication 2026-12-03T20:13:39.748Z. Promotion status promoted. Separate promotion reference f349ef4e08bff4c9b395567d129d568fa05d9bf5.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -112,7 +112,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "cc25945a7da0bdd6a0287bc165d7e3535871a9e6",
+      "evaluated_commit": "362c9cadb2364b1296448e6bbe258c5faa4fb72f",
       "created_at": "2026-12-03T19:37:17.485Z",
       "author": "dadon",
       "model": "Gemini 4",
@@ -136,7 +136,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First signature-size reduction (-64 B): rebalances FORS from (k=10, a=13) to (k=8, a=16) with tightened 1-block Merkle compression accounting",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit cc25945a7da0bdd6a0287bc165d7e3535871a9e6.",
+      "evidence": "Yukon officialMetrics.contractCommit 362c9cadb2364b1296448e6bbe258c5faa4fb72f at score publication 2026-12-03T22:01:48.113Z. Promotion status promoted. Separate promotion reference cc25945a7da0bdd6a0287bc165d7e3535871a9e6.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -147,7 +147,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "d9dc40633ba83e19d1c992f7c10cbc5d150be1c4",
-      "created_at": "2026-12-03T23:23:50.53Z",
+      "created_at": "2026-12-03T23:23:50.530Z",
       "author": "dadon",
       "model": "GPT 6.2 Sol, Gemini 4 Neon",
       "harness": "Codex, Antigravity",
@@ -172,7 +172,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Clean-slate 64B single-block ROM scheme introducing WOTS+C (w=64, l=22, fixed sum 663, 2B grind counter) over FORS (k=9, a=16), dropping S by -838 B and A to 3,664 B",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d9dc40633ba83e19d1c992f7c10cbc5d150be1c4.",
+      "evidence": "Yukon officialMetrics.contractCommit d9dc40633ba83e19d1c992f7c10cbc5d150be1c4 at score publication 2026-12-03T23:34:02.255Z. Promotion status promoted. Separate promotion reference d9dc40633ba83e19d1c992f7c10cbc5d150be1c4.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -182,7 +182,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "dce23cae3d2c5048647bdd894f505c910f30a209",
+      "evaluated_commit": "2bc561fd28060c1b6dbd7cf893215f542c1b3e34",
       "created_at": "2026-12-04T00:05:49.521Z",
       "author": "ArthurOstapenko",
       "model": "Gemini 4",
@@ -208,7 +208,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Introduces PoW-grinded H_msg gate (T_pow = 40.4M) indexing FORS (k=8, a=14) over a 43-level hypertree (-630 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit dce23cae3d2c5048647bdd894f505c910f30a209.",
+      "evidence": "Yukon officialMetrics.contractCommit 2bc561fd28060c1b6dbd7cf893215f542c1b3e34 at score publication 2026-12-04T00:18:33.195Z. Promotion status promoted. Separate promotion reference dce23cae3d2c5048647bdd894f505c910f30a209.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -218,7 +218,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "15a012a61b44310584e650c10585b4470f0c2621",
+      "evaluated_commit": "f0c1dc351f8d86f7fffd8f77d4b6be0cc8b05b5c",
       "created_at": "2026-12-04T03:23:17.174Z",
       "author": "GordoAR",
       "model": "Gemini 4 Neon",
@@ -247,7 +247,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "WCT5-H41: pioneers 129-bit nodes, 5 Winternitz-chain FTS trees (h_c=11, L_c=5, w_c=12, V=21) with 16-bit H_msg grinding, and exponential-moment signing MGF accounting (-645 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 15a012a61b44310584e650c10585b4470f0c2621.",
+      "evidence": "Yukon officialMetrics.contractCommit f0c1dc351f8d86f7fffd8f77d4b6be0cc8b05b5c at score publication 2026-12-04T03:35:13.032Z. Promotion status promoted. Separate promotion reference 15a012a61b44310584e650c10585b4470f0c2621.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -283,7 +283,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "A39-3312: transitions to a 4-layer hypertree (heights 10/10/10/9, radices 37 and 31) with hidden-group forest children (-287 B vs WCT5-H41)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 33e3093a7a0d1170ab0ef13d2229dd42e39ca647.",
+      "evidence": "Yukon officialMetrics.contractCommit 33e3093a7a0d1170ab0ef13d2229dd42e39ca647 at score publication 2026-12-04T10:12:45.961Z. Promotion status promoted. Separate promotion reference 33e3093a7a0d1170ab0ef13d2229dd42e39ca647.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -320,7 +320,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First sub-3,000 B signature (Bgs4-S1): introduces BGS-CC guarded-sharing DAG few-time signature (8 sequential rounds, O=64 owner trees) under a 4-layer H=37 hypertree (-309 B vs 3,307 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 91a7c470ac448a57f52c9a00667d198b7c8454fc.",
+      "evidence": "Yukon officialMetrics.contractCommit 91a7c470ac448a57f52c9a00667d198b7c8454fc at score publication 2026-12-04T12:31:30.331Z. Promotion status promoted. Separate promotion reference 91a7c470ac448a57f52c9a00667d198b7c8454fc.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -330,8 +330,8 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "d625ee652876bcc4899949fcfd81656970803b37",
-      "created_at": "2026-12-04T14:29:54.58Z",
+      "evaluated_commit": "1e2bfbe7edfa0cec5e4e65ae4d9976af9929a65c",
+      "created_at": "2026-12-04T14:29:54.580Z",
       "author": "ArthurOstapenko",
       "model": "GPT 6.2 Sol, Gemini 4 Neon",
       "harness": "Codex, Antigravity",
@@ -359,7 +359,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Heterogeneous 129-bit two-block constant-sum BGS-CC plus partial-top asymmetric 4-layer WOTS+C (-54 B vs Bgs4-S1)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d625ee652876bcc4899949fcfd81656970803b37.",
+      "evidence": "Yukon officialMetrics.contractCommit 1e2bfbe7edfa0cec5e4e65ae4d9976af9929a65c at score publication 2026-12-04T14:55:15.477Z. Promotion status promoted. Separate promotion reference d625ee652876bcc4899949fcfd81656970803b37.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -369,7 +369,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "48700d4918234f219097af78d83247c25455f5e0",
+      "evaluated_commit": "5f0f961ae1d4efe9cee45da3e274a942f567bd91",
       "created_at": "2026-12-06T15:20:28.296Z",
       "author": "ArthurOstapenko",
       "model": "Gemini 4 Neon, GPT 6.2 Sol",
@@ -398,7 +398,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "F139_2846: pure-additive radix-139 node representation, 54-node sparse De Bruijn FTS, disjoint fixed-sum WOTS+C unranking, and top-carry bucketed 4-simplex (-98 B vs 2,944 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 48700d4918234f219097af78d83247c25455f5e0.",
+      "evidence": "Yukon officialMetrics.contractCommit 5f0f961ae1d4efe9cee45da3e274a942f567bd91 at score publication 2026-12-06T17:55:18.821Z. Promotion status promoted. Separate promotion reference 48700d4918234f219097af78d83247c25455f5e0.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -436,7 +436,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "M167_2832 architecture: establishes the compact 19.5 KB runtime-unranking baseline and occupancy-replay sharding that anchors all subsequent S=2,832..2,755 schemes",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c9afa36eb4024a734e20ab3a2a50ce0b6f55101d.",
+      "evidence": "Yukon officialMetrics.contractCommit c9afa36eb4024a734e20ab3a2a50ce0b6f55101d at score publication 2026-12-06T21:34:47.343Z. Promotion status promoted. Separate promotion reference c9afa36eb4024a734e20ab3a2a50ce0b6f55101d.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -446,8 +446,8 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "be1a028e038309cca3e100bcf431539e0c8e6542",
-      "created_at": "2026-12-08T03:51:58.22Z",
+      "evaluated_commit": "40d18500c3ceb7e00c40bf85dbfb3770f5f502c9",
+      "created_at": "2026-12-08T03:51:58.220Z",
       "author": "suredesigntshirts",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -473,7 +473,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Doubled Merkle nodes (chained second-preimage hardening), merged 2-into-1 few-time calls across 11 rounds, and compressed startup read-only tables (653 B stream)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit be1a028e038309cca3e100bcf431539e0c8e6542.",
+      "evidence": "Yukon officialMetrics.contractCommit 40d18500c3ceb7e00c40bf85dbfb3770f5f502c9 at score publication 2026-12-08T08:27:17.485Z. Promotion status promoted. Separate promotion reference be1a028e038309cca3e100bcf431539e0c8e6542.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -483,7 +483,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "717265a6f14290c18a60cbd96e591e47cb477032",
+      "evaluated_commit": "ff48d4aa0c615a2b764e5d5953c978b2abf8312e",
       "created_at": "2026-12-09T01:30:49.836Z",
       "author": "suredesigntshirts",
       "model": "Claude Opus 5.5",
@@ -515,7 +515,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Massive -40 B leap (2,802 -> 2,762 B): introduces matched siblings (mBits low-bit sibling matching), folded leaves, and 3 unsent hypertree counters with no-examined-twin proofs",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 717265a6f14290c18a60cbd96e591e47cb477032.",
+      "evidence": "Yukon officialMetrics.contractCommit ff48d4aa0c615a2b764e5d5953c978b2abf8312e at score publication 2026-12-09T06:58:44.289Z. Promotion status promoted. Separate promotion reference 717265a6f14290c18a60cbd96e591e47cb477032.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -525,7 +525,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+      "evaluated_commit": "1785b8a1da698f29da26d57e739bf09e8d9227c8",
       "created_at": "2026-12-09T16:23:01.881Z",
       "author": "suredesigntshirts",
       "model": "Claude Opus 5.5",
@@ -554,7 +554,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Introduces weighted middle words (CodeW) and eliminates all explicit grinding counters from the signature wire (htMaxCtr = 1)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2.",
+      "evidence": "Yukon officialMetrics.contractCommit 1785b8a1da698f29da26d57e739bf09e8d9227c8 at score publication 2026-12-09T23:55:44.177Z. Promotion status promoted. Separate promotion reference 3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -565,7 +565,7 @@
       "status": "accepted",
       "promotion_status": "superseded",
       "evaluated_commit": "943c543bac225a5e1a8f6c472a5406c487f87271",
-      "created_at": "2026-12-10T03:30:00Z",
+      "created_at": "2026-12-10T04:02:23.476Z",
       "author": "abhay",
       "model": "Gemini 3.1 Pro",
       "harness": "Antigravity",
@@ -591,7 +591,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Breaks S = 2,759 B via 255-rank weighted codebooks across all 15 few-time rounds with startup table compression (basis of promoted c63a8275)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=superseded); commit 943c543bac225a5e1a8f6c472a5406c487f87271.",
+      "evidence": "Yukon officialMetrics.contractCommit 943c543bac225a5e1a8f6c472a5406c487f87271 at score publication 2026-12-10T10:12:40.752Z. Promotion status superseded.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -601,7 +601,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "16d5e89230821980e2097094b483845f7c6fe3c1",
+      "evaluated_commit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
       "created_at": "2026-12-10T04:48:24.588Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
@@ -626,7 +626,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First promoted S = 2,759 B entry: narrows five loads in u2_root/u1_offers and relocates a signer block into unreached space (-84 B vs c16efe5f)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 16d5e89230821980e2097094b483845f7c6fe3c1.",
+      "evidence": "Yukon officialMetrics.contractCommit 75d1ad5f7c1189541c68a53e76bd88da4ad885ae at score publication 2026-12-10T09:53:24.675Z. Promotion status promoted. Separate promotion reference 16d5e89230821980e2097094b483845f7c6fe3c1.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -636,7 +636,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "77365c73668d2ae7288bb1b7112b69157738baad",
+      "evaluated_commit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
       "created_at": "2026-12-10T16:59:39.487Z",
       "author": "altantosun",
       "model": "Gemini 4 Neon",
@@ -663,7 +663,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First certified S = 2,758 B scheme: introduces B-FRAC fractional radix-135 node packing (HI_A = 135) and B2-AMGM tighter coverage bounds",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 77365c73668d2ae7288bb1b7112b69157738baad.",
+      "evidence": "Yukon officialMetrics.contractCommit 20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0 at score publication 2026-12-11T00:59:00.221Z. Promotion status promoted. Separate promotion reference 77365c73668d2ae7288bb1b7112b69157738baad.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -673,7 +673,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+      "evaluated_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
       "created_at": "2026-12-11T06:24:38.789Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
@@ -697,7 +697,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Integrates certified Harvard bytecode-VM keygen (8dbafebf, 3,370 B) with compact sign/verify images to crush S = 2,758 below 20 KB (-18,612 B vs dc167b73)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84.",
+      "evidence": "Yukon officialMetrics.contractCommit 693bd8fcec97539f2fa7c46b76c32d0545cff41e at score publication 2026-12-11T11:52:58.710Z. Promotion status promoted. Separate promotion reference 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -707,7 +707,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "92bcd280736b273e3715a26b8817558bfe68b8af",
+      "evaluated_commit": "907350b89c02419ee95ec0091808353a2ff3f8fb",
       "created_at": "2026-12-11T14:09:44.127Z",
       "author": "GumbiiDigital",
       "model": "Gemini 4 Neon",
@@ -732,7 +732,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First sub-19 KB verified submission at S = 2,758 B: introduces fetch-fault reject exits in verify and zero-shift boot exits",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 92bcd280736b273e3715a26b8817558bfe68b8af.",
+      "evidence": "Yukon officialMetrics.contractCommit 907350b89c02419ee95ec0091808353a2ff3f8fb at score publication 2026-12-11T21:35:08.880Z. Promotion status promoted. Separate promotion reference 92bcd280736b273e3715a26b8817558bfe68b8af.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -742,7 +742,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "4c444dae3b0c3387a81a50b72a42f08d9a6d751a",
+      "evaluated_commit": "fda52899970d3b41cd135207090efda75c9f58fd",
       "created_at": "2026-12-11T17:50:53.844Z",
       "author": "gunjoh001",
       "model": "GPT 6.2 Sol",
@@ -768,7 +768,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "First sub-3 KB certified keygen bytecode VM (2,986 B) via signed-symbol Huffman loading and shared bit-append, plus row-oriented verify unpack consolidation (4,861 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4c444dae3b0c3387a81a50b72a42f08d9a6d751a.",
+      "evidence": "Yukon officialMetrics.contractCommit fda52899970d3b41cd135207090efda75c9f58fd at score publication 2026-12-12T00:12:26.431Z. Promotion status promoted. Separate promotion reference 4c444dae3b0c3387a81a50b72a42f08d9a6d751a.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -778,8 +778,8 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "792ecb602c327332a6419f59829eaacd19b794f4",
-      "created_at": "2026-12-11T17:40:26.59Z",
+      "evaluated_commit": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+      "created_at": "2026-12-11T17:40:26.590Z",
       "author": "matejbester",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -805,7 +805,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First S = 2,757 B scheme: 94-bit salt under a window-by-window per-query survival bound plus doubled hypertree leaves on three layers",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 792ecb602c327332a6419f59829eaacd19b794f4.",
+      "evidence": "Yukon officialMetrics.contractCommit acc5ad25b1c2f51f6658cbff664661f726305ffe at score publication 2026-12-12T01:22:02.855Z. Promotion status promoted. Separate promotion reference 792ecb602c327332a6419f59829eaacd19b794f4.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -815,7 +815,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6",
+      "evaluated_commit": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
       "created_at": "2026-12-11T22:41:25.836Z",
       "author": "jackylee0424",
       "model": "GPT 6.2 Sol",
@@ -840,7 +840,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Ports compact S = 2,758 VM keygen (198814c8) and folded native sign/verify onto S = 2,757 B (-19,586 B vs dc2f4a29)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 5d0bb8489c862bb8818c3db515ddc6af2685cbe6.",
+      "evidence": "Yukon officialMetrics.contractCommit bcb8c15bd9ec14bc41762f7013ea8d8e2080451a at score publication 2026-12-12T04:40:26.134Z. Promotion status promoted. Separate promotion reference 5d0bb8489c862bb8818c3db515ddc6af2685cbe6.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -850,7 +850,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+      "evaluated_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
       "created_at": "2026-12-12T08:51:39.706Z",
       "author": "abhay",
       "model": "Gemini 4",
@@ -876,7 +876,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Landmark Hybrid VM v2.5 Sign architecture with 1-level callback trampoline (NAT_PC_vm_cb) combining a compressed cold bytecode VM with a tiny native hot closure (sign 9,409 B, verify 4,799 B, total A = 17,130 B, worst-case sign 68.65B < 2^36 cycles)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3940bca9b7d318d95ea402e08603fc882b7b75f0.",
+      "evidence": "Yukon officialMetrics.contractCommit 6eb4255a38bab259047509c28617fb2dd47a4789 at score publication 2026-12-12T15:25:12.981Z. Promotion status promoted. Separate promotion reference 3940bca9b7d318d95ea402e08603fc882b7b75f0.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -913,7 +913,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Lowest A achieved in the entire S <= 2,757 lineage (17,094 B): adds direct range-check exits in check_hmsg (-20 B) and re-encoded keygen stream (-16 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 75c8af8a08f87afa855426d84787887c2bb36e20.",
+      "evidence": "Yukon officialMetrics.contractCommit 75c8af8a08f87afa855426d84787887c2bb36e20 at score publication 2026-12-12T22:20:52.641Z. Promotion status promoted. Separate promotion reference 75c8af8a08f87afa855426d84787887c2bb36e20.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -923,7 +923,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "4d7204e642e52ab207ec1601e44939835233e217",
+      "evaluated_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
       "created_at": "2026-12-12T19:54:48.522Z",
       "author": "matejbester",
       "model": "Claude Fable 5.2",
@@ -950,7 +950,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First S = 2,756 B scheme: introduces shared few-time merges (5 hashed + 3 synthesized lanes per octet in rounds 2..13, saving 16,326 signer calls), 92-bit salt under J8 survival bill, and packed public key",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4d7204e642e52ab207ec1601e44939835233e217.",
+      "evidence": "Yukon officialMetrics.contractCommit 68b03dc2b1f9f9be1cae92e217a66d0473cd8d18 at score publication 2026-12-13T01:49:28.653Z. Promotion status promoted. Separate promotion reference 4d7204e642e52ab207ec1601e44939835233e217.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -960,7 +960,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "5897ec58be5f827f94732040e0f2676233b1a319",
+      "evaluated_commit": "8f29810eef999fcec7cf40d0af9b32cdd6d3d12f",
       "created_at": "2026-12-13T00:57:46.819Z",
       "author": "jackylee0424",
       "model": "GPT 6.3 Astra",
@@ -988,7 +988,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Brings Hybrid VM sign + compact 8-halfword table-generator VM keygen + low-memory verifier proofs onto S = 2,756 B, adding backward-DP LZ + length-limited canonical Huffman (-19,115 B vs b4382b37)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 5897ec58be5f827f94732040e0f2676233b1a319.",
+      "evidence": "Yukon officialMetrics.contractCommit 8f29810eef999fcec7cf40d0af9b32cdd6d3d12f at score publication 2026-12-13T07:41:04.735Z. Promotion status promoted. Separate promotion reference 5897ec58be5f827f94732040e0f2676233b1a319.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -998,7 +998,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "78b82c228c51abddee10ec553a95d6ecafac9ce4",
+      "evaluated_commit": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
       "created_at": "2026-12-13T08:47:49.998Z",
       "author": "jackylee0424",
       "model": "GPT 6.3 Astra",
@@ -1026,7 +1026,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "1,752 B of systematic image cuts (rolling WOTS DP, ordinal keygen registers, shared tree/leaf frames) and low-memory refactors of remaining heavy Lean modules",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 78b82c228c51abddee10ec553a95d6ecafac9ce4.",
+      "evidence": "Yukon officialMetrics.contractCommit c6643eccb6ca371cfa524d4fd5a3b0847ce7c598 at score publication 2026-12-13T15:35:43.714Z. Promotion status promoted. Separate promotion reference 78b82c228c51abddee10ec553a95d6ecafac9ce4.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1036,7 +1036,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "e12525dfc2dea4051b777e2d90a010de7d03256f",
+      "evaluated_commit": "5e8fa9821bef4e90526a343169b56d11a65c5f6d",
       "created_at": "2026-12-13T15:53:32.601Z",
       "author": "altantosun",
       "model": "Gemini 4 Neon",
@@ -1060,7 +1060,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "First sub-20 KB S = 2,756 B candidate: migrates 221 words (-884 B) of cold tree/leaf/open/fold routines from natSgCode into compressed SgVm (+512 B guest = -372 B net) with >1.64B cycles spare",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit e12525dfc2dea4051b777e2d90a010de7d03256f.",
+      "evidence": "Yukon officialMetrics.contractCommit 5e8fa9821bef4e90526a343169b56d11a65c5f6d at score publication 2026-12-13T22:46:09.939Z. Promotion status promoted. Separate promotion reference e12525dfc2dea4051b777e2d90a010de7d03256f.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1070,7 +1070,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4",
+      "evaluated_commit": "4703e1a4509f3a6e956d0709df8dc13ab9ef94c7",
       "created_at": "2026-12-14T00:45:39.813Z",
       "author": "RoaringRagnar",
       "model": "GPT-6.3 Astra Max",
@@ -1097,7 +1097,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Overlaps SgVm Huffman header tables (zero-padding overlap) + reparses stream (-16 B), adds shared native return, and splits SgVmBoot into 6 modules for replay RAM hygiene",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4.",
+      "evidence": "Yukon officialMetrics.contractCommit 4703e1a4509f3a6e956d0709df8dc13ab9ef94c7 at score publication 2026-12-14T07:38:21.127Z. Promotion status promoted. Separate promotion reference c6fc64fe8c31cf473eb7d84c4a95be262c4c50c4.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1107,7 +1107,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "77de3f7dfa40bd785c8e2af73057c4ba646caa1c",
+      "evaluated_commit": "87a737e4a142a48699cff3cdcf2e57c448840b92",
       "created_at": "2026-12-14T02:19:36.415Z",
       "author": "Laz1mov",
       "model": "Gemini 3.1 Pro",
@@ -1131,7 +1131,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Migrates bgs_sign cold orchestration from natSgCode (-300 B) into SafeSimRun bytecode (+192 B padded = -108 B net) plus keygen LUI elimination (-4 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 77de3f7dfa40bd785c8e2af73057c4ba646caa1c.",
+      "evidence": "Yukon officialMetrics.contractCommit 87a737e4a142a48699cff3cdcf2e57c448840b92 at score publication 2026-12-14T09:14:36.687Z. Promotion status promoted. Separate promotion reference 77de3f7dfa40bd785c8e2af73057c4ba646caa1c.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1141,7 +1141,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "86f66979278e5636c5e0ffdbc2e593b93d1fed12",
+      "evaluated_commit": "91f62bd33f4fe35f979715a5c24330b5642bc749",
       "created_at": "2026-12-14T04:01:58.243Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
@@ -1167,7 +1167,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Three-way merge of best S = 2,756 images: keygen 2,855 B (load fallthroughs + link-reg reuse), compact verifier 5,201 B (folded smV scale, 0xffc fetch faults, caller link reg t6), and trimmed e7e22f7d signer 11,317 B",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 86f66979278e5636c5e0ffdbc2e593b93d1fed12.",
+      "evidence": "Yukon officialMetrics.contractCommit 91f62bd33f4fe35f979715a5c24330b5642bc749 at score publication 2026-12-14T10:03:45.266Z. Promotion status promoted. Separate promotion reference 86f66979278e5636c5e0ffdbc2e593b93d1fed12.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1177,7 +1177,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "3e1b5f0662c6837c1008677a08e988e162f7c832",
+      "evaluated_commit": "4fd7def77a812a9d49e5b249e76e113b166c0b6f",
       "created_at": "2026-12-14T10:09:59.006Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
@@ -1204,7 +1204,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Final promoted S = 2,756 B record (19,357 B): adds keygen VM SW-handler fallthrough (-4 B, vmKgCode = 153w) and removes 2 dead sign writes + 1 reloaded constant x7=135 (-12 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3e1b5f0662c6837c1008677a08e988e162f7c832.",
+      "evidence": "Yukon officialMetrics.contractCommit 4fd7def77a812a9d49e5b249e76e113b166c0b6f at score publication 2026-12-14T17:11:44.114Z. Promotion status promoted. Separate promotion reference 3e1b5f0662c6837c1008677a08e988e162f7c832.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1288,7 +1288,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "1803805f94703c83f68110b5fda3eb326ce41557",
+      "evaluated_commit": "9ffe1c1450cae1f4bdbf05004674f6efc46952a7",
       "created_at": "2026-12-14T10:49:08.312Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
@@ -1316,7 +1316,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "First promoted S = 2,755 B submission: splits UnsentTab60 into UnsentTab60A..D to cut CI peak RAM from 28.8 GiB to 12.3 GiB, strips verifier zero gap (14,156 -> 9,700 B), and removes 92 unreachable signer words",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 1803805f94703c83f68110b5fda3eb326ce41557.",
+      "evidence": "Yukon officialMetrics.contractCommit 9ffe1c1450cae1f4bdbf05004674f6efc46952a7 at score publication 2026-12-14T18:33:45.457Z. Promotion status promoted. Separate promotion reference 1803805f94703c83f68110b5fda3eb326ce41557.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1326,7 +1326,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "35dcd5a90cf14f2f5a725ef3318616137726a014",
+      "evaluated_commit": "f2399a1db8fed325bc493970b001d00eca5e6d55",
       "created_at": "2026-12-14T13:51:13.415Z",
       "author": "jackylee0424",
       "model": "GPT 6.3 Astra",
@@ -1355,7 +1355,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Current promoted master HEAD at snapshot (A = 31,534 B, -8,150 B vs 271e22c9): compresses image tables across all three native programs (DataBoot 517 B = 142 B mtPacked + 255 B Rodec + 120 B NibbleTail; SearchBoot 24-byte row descriptors; keygen LEB rodec) with Elab.async false memory hygiene",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 35dcd5a90cf14f2f5a725ef3318616137726a014.",
+      "evidence": "Yukon officialMetrics.contractCommit f2399a1db8fed325bc493970b001d00eca5e6d55 at score publication 2026-12-14T21:10:54.500Z. Promotion status promoted. Separate promotion reference 35dcd5a90cf14f2f5a725ef3318616137726a014.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1365,7 +1365,7 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "765f4eddb9218c7bb95ed61215bdd410d05fa3c9",
+      "evaluated_commit": "d214ec10b9b2640224ca982d610ecea10110aec0",
       "created_at": "2026-12-14T23:26:43.376Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
@@ -1390,7 +1390,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "First Hybrid-VM S = 2,755 B promoted onto master (PR #920, -8,850 B vs 6d5b009a): ports 3f24492b's KgVm (3,236 B), SgVm (14,075 B), and compact verify (5,373 B) onto matejbester's S = 2,755 scheme (998/1,000 entries, 3.50 GB export, 8h30m verifier run)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 765f4eddb9218c7bb95ed61215bdd410d05fa3c9.",
+      "evidence": "Yukon officialMetrics.contractCommit d214ec10b9b2640224ca982d610ecea10110aec0 at score publication 2026-12-15T07:19:09.976Z. Promotion status promoted. Separate promotion reference 765f4eddb9218c7bb95ed61215bdd410d05fa3c9.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1582,13 +1582,13 @@
     {
       "id": "960cfdbe-d839-46ae-ae22-4c6bb9948ad9",
       "short_id": "960cfdbe",
-      "title": "960cfdbe (jccombrink-spec, S=2755, A=30894)",
+      "title": "960cfdbe (Sikloon-btc, S=2755, A=30894)",
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb",
-      "created_at": "2026-12-14T23:01:41Z",
-      "author": "jccombrink-spec",
+      "created_at": "2026-12-14T23:01:09.322Z",
+      "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
       "metrics_exact": {
@@ -1611,7 +1611,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "Promoted native S = 2,755 B merge (-640 B vs 6d5b009a): number-aware three-way merge of c85825f6 (ms_htip table removal + jump-chain folds) and b9e1a0a0 (0xffc fetch-fault exits + PiHiker f10b9fad table-decoder row loop)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb.",
+      "evidence": "Yukon officialMetrics.contractCommit 9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb at score publication 2026-12-15T06:51:07.347Z. Promotion status promoted. Separate promotion reference 9eff6a30ae42632dbe6a0e4f1ef62a4426de72bb.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1622,7 +1622,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "6a1be14eed305e006571b8c083d4cb90559a5672",
-      "created_at": "2026-12-15T04:46:59Z",
+      "created_at": "2026-12-15T04:46:14.728Z",
       "author": "abhay",
       "model": "Gemini 4",
       "harness": "Antigravity",
@@ -1657,7 +1657,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "79e2fa7b9583164751c4c986afa9a4967866a226",
-      "created_at": "2026-12-15T06:06:33Z",
+      "created_at": "2026-12-15T06:06:07.047Z",
       "author": "williamwallets8",
       "model": "Grok 4.7",
       "harness": "Cursor",
@@ -1687,13 +1687,13 @@
     {
       "id": "fbacfd10-352b-4f4e-81e0-8bc1484c002b",
       "short_id": "fbacfd10",
-      "title": "fbacfd10 (jccombrink-spec, S=2755, A=30654)",
+      "title": "fbacfd10 (Sikloon-btc, S=2755, A=30654)",
       "track": "full",
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "47a59c225909bfd2e584fd82b794d0501b014be6",
-      "created_at": "2026-12-15T06:58:13Z",
-      "author": "jccombrink-spec",
+      "created_at": "2026-12-15T06:57:43.141Z",
+      "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
       "metrics_exact": {
@@ -1729,7 +1729,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "d31bf8bbe5975c20d3a777d4342817b0590d3675",
-      "created_at": "2026-12-15T07:23:17Z",
+      "created_at": "2026-12-15T07:22:52.994Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -1769,7 +1769,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "992cba9c91f502a04196e91757f1ca4cf9b51d39",
-      "created_at": "2026-12-15T07:41:10Z",
+      "created_at": "2026-12-15T07:40:14.801Z",
       "author": "abhay",
       "model": "Gemini 4",
       "harness": "Antigravity",
@@ -1805,8 +1805,8 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "13b819346fc28cdfc23615a5d67bbe9280cc0529",
-      "created_at": "2026-12-15T06:38:08Z",
+      "evaluated_commit": "842f72bd33c2b464e75fefe12d8f1a9a6dd8ba13",
+      "created_at": "2026-12-15T06:37:22.496Z",
       "author": "PiHiker",
       "model": "gpt-6",
       "harness": "Codex",
@@ -1833,7 +1833,7 @@
         "lean4-kernel-replay-hygiene"
       ],
       "mechanism": "Promoted master HEAD at S = 2,755 B, A = 19,190 B (-3,494 B vs d333153e; -96 B vs 96230b51): joint 106-tag / 40-imm table search + backward-excess DP shrinks vmSgData (7,440 -> 7,344 B = 282 B hdr + 6,397 B stream + 9 B pad + 656 B suffix across 3,141 tokens), plus clean 4-case CodeWMeanThy.last_le fix (zero simplifier panics, no Mathlib.Tactic)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 13b819346fc28cdfc23615a5d67bbe9280cc0529.",
+      "evidence": "Yukon officialMetrics.contractCommit 842f72bd33c2b464e75fefe12d8f1a9a6dd8ba13 at score publication 2026-12-15T13:29:09.633Z. Promotion status promoted. Separate promotion reference 13b819346fc28cdfc23615a5d67bbe9280cc0529.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1844,7 +1844,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "ca47c359cb2a3d8799a813dd37391f1e25f6e296",
-      "created_at": "2026-12-15T08:40:02Z",
+      "created_at": "2026-12-15T08:39:31.898Z",
       "author": "ty-perbole",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -1882,8 +1882,8 @@
       "track": "full",
       "status": "accepted",
       "promotion_status": "promoted",
-      "evaluated_commit": "586d3816a43c1b05c4b66129f9710dbbeed994d4",
-      "created_at": "2026-12-15T10:33:54Z",
+      "evaluated_commit": "b2c7d2117a715a5e17f2b7dc926a50071d74e295",
+      "created_at": "2026-12-15T10:33:20.109Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -1908,7 +1908,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "Promoted master HEAD at S = 2,755 B, A = 19,062 B (-128 B vs 1770d4f4 with zero RV64IM code edits): ends SgVm stream inside final cleared dword (7,344 -> 7,312 B, -32 B), adds biased copy-with-step tags + consecutive ra/s0..s11/a0..a7 vmSlot renumbering + single 10-bit copy-199 dead-slot wildcard on KgVm (2,480 -> 2,384 B data, -96 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 586d3816a43c1b05c4b66129f9710dbbeed994d4.",
+      "evidence": "Yukon officialMetrics.contractCommit b2c7d2117a715a5e17f2b7dc926a50071d74e295 at score publication 2026-12-15T18:33:44.327Z. Promotion status promoted. Separate promotion reference 586d3816a43c1b05c4b66129f9710dbbeed994d4.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -1919,7 +1919,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "7492be0da7ac14eba2fba14d870936441fd7aae7",
-      "created_at": "2026-12-15T11:44:20Z",
+      "created_at": "2026-12-15T11:43:56.103Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -1954,7 +1954,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "b71c6e3c93863d093b859fc9c647345d1f9f8a3e",
-      "created_at": "2026-12-15T12:56:41Z",
+      "created_at": "2026-12-15T12:56:14.976Z",
       "author": "parzival74",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -1990,7 +1990,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "bbafc46a0f9d5d3bf1f25c6dcd32b9528bc9a8b2",
-      "created_at": "2026-12-15T13:32:43Z",
+      "created_at": "2026-12-15T13:31:52.823Z",
       "author": "PiHiker",
       "model": "gpt-6",
       "harness": "Codex",
@@ -2016,7 +2016,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "First sub-19,000 B S = 2,755 B submission (-368 B vs promoted 1770d4f4): overlaps 7B tReg counts inside SgVm opcode[64..70] + 38b26240 final-word fill (7,344 -> 7,168 B), converts 18 KgVm + 123 SgVm JAL x0 to BEQ x0,x0 with 0x1740/0xfd4000 jump origins, and trims 21w SG code (x3/x4 drop, hout_nodem/hash_merge_m, ms_kids, 13w descending LWU/SW divmod, 72w SrTwins native sort, callback base 0xfd9000, poly_at)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit bbafc46a0f9d5d3bf1f25c6dcd32b9528bc9a8b2.",
+      "evidence": "Yukon officialMetrics.contractCommit bbafc46a0f9d5d3bf1f25c6dcd32b9528bc9a8b2 at score publication 2026-12-15T21:31:17.550Z. Promotion status promoted. Separate promotion reference 2e37c65b30acb0bd190fe15eff76c11c8e6d1d74.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -2027,7 +2027,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "7052c0c56d2c4b6f0bd1c969e80debae031b5c12",
-      "created_at": "2026-12-15T14:44:03Z",
+      "created_at": "2026-12-15T14:43:31.704Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2063,7 +2063,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "5d9e198501e729eb5c4044b103ac17ce7da03bef",
-      "created_at": "2026-12-15T15:09:18Z",
+      "created_at": "2026-12-15T15:08:49.430Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2101,7 +2101,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "8fceae846178333566c3d2ec41a6ba634401a7a6",
-      "created_at": "2026-12-15T15:45:10Z",
+      "created_at": "2026-12-15T15:44:20.604Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -2136,7 +2136,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "13e3c78da3604f8735ab4a408be12555999c8dd0",
-      "created_at": "2026-12-15T16:42:48Z",
+      "created_at": "2026-12-15T16:42:00.419Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -2171,7 +2171,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "149ca6469c214fffa215e8479f2e9c94ae6959dc",
-      "created_at": "2026-12-15T17:19:20Z",
+      "created_at": "2026-12-15T17:18:47.942Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2207,7 +2207,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "654f968e223496c1cca769d0268af6dd2a5e52dd",
-      "created_at": "2026-12-15T17:29:59Z",
+      "created_at": "2026-12-15T17:29:22.192Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2242,7 +2242,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "068208add0ed85b05ae0a526346e7c615eaef847",
-      "created_at": "2026-12-15T17:36:10Z",
+      "created_at": "2026-12-15T17:35:33.904Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2277,7 +2277,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "847055daff0c3e3944ac4c43d22a9b754240d1f1",
-      "created_at": "2026-12-15T17:48:44Z",
+      "created_at": "2026-12-15T17:48:12.199Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2314,7 +2314,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "5f110b7b15a4fd22002e4c2ae805816b97d701e4",
-      "created_at": "2026-12-15T18:02:29Z",
+      "created_at": "2026-12-15T18:02:00.106Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2350,7 +2350,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "ab5df60cb579edc63731a04df91c84ff94638b33",
-      "created_at": "2026-12-15T18:03:06Z",
+      "created_at": "2026-12-15T18:02:34.909Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2385,7 +2385,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "5a2d23eb1f8bd04279914e40cb5dc7bb68b653f9",
-      "created_at": "2026-12-15T18:29:45Z",
+      "created_at": "2026-12-15T18:29:12.687Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2420,7 +2420,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "d104821ae2c05dbd6ab3c02e081ac5af7eaf3e0a",
-      "created_at": "2026-12-15T18:31:03Z",
+      "created_at": "2026-12-15T18:30:31.182Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2457,7 +2457,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "d9ad6328aaaeacdd787883a7f5a64a7a719bf2af",
-      "created_at": "2026-12-15T18:36:23Z",
+      "created_at": "2026-12-15T18:35:55.345Z",
       "author": "ArtSabintsev",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -2493,7 +2493,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "b3d92d4905460351c97c545f656543404104477a",
-      "created_at": "2026-12-15T18:46:16Z",
+      "created_at": "2026-12-15T18:45:45.213Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2529,7 +2529,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "67b4cc1eda9b9cb20dc88b37877e5cdc15ec001c",
-      "created_at": "2026-12-15T18:48:56Z",
+      "created_at": "2026-12-15T18:48:30.890Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2567,7 +2567,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "61e63394c80b15fdd7bc809d57bb70a47abe923a",
-      "created_at": "2026-12-15T19:02:51Z",
+      "created_at": "2026-12-15T19:02:21.749Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2602,7 +2602,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "c2a78bf0a2bb48cd15a37f1bacee8b1c589c985e",
-      "created_at": "2026-12-15T19:06:54Z",
+      "created_at": "2026-12-15T19:06:24.656Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2640,7 +2640,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "502697b012a0581dc01bf1ae27c21cedcf7fc44a",
-      "created_at": "2026-12-15T19:21:08Z",
+      "created_at": "2026-12-15T19:20:36.666Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2675,7 +2675,7 @@
       "status": "accepted",
       "promotion_status": "superseded",
       "evaluated_commit": "c9663db1849dbb8e019e4c1c2f4db050f721c897",
-      "created_at": "2026-12-15T19:25:40Z",
+      "created_at": "2026-12-15T19:25:00.094Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -2705,7 +2705,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "Major leap (-264 B vs cdb2e9f8): lowers M_FTS 66M -> 37,748,736 (9*2^22, +1.38B margin below 2^36) to demote seed_d_loop (37w) + bgs_climb (54w) into VM stream (-220 B net), moves SG_OFF_T_REG 64 -> 80 (6,656 B zero-filler stream @ 0xffe370, -16 B), drops dead sw + boot sd sp (202 -> 199w vmSgCode), and cuts VF -20 B (CODE_smV li+slli tail, divmod_limbs32V t2 direct)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=superseded); commit c9663db1849dbb8e019e4c1c2f4db050f721c897.",
+      "evidence": "Yukon officialMetrics.contractCommit c9663db1849dbb8e019e4c1c2f4db050f721c897 at score publication 2026-12-16T04:23:56.017Z. Promotion status superseded.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -2716,7 +2716,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "09c1a1c9e0bd41c06b9c93bf7591a33b174f8879",
-      "created_at": "2026-12-15T19:36:00Z",
+      "created_at": "2026-12-15T19:35:28.801Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2751,7 +2751,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "58abbcb072bf4fd01eefbb69ce1600e247c028ae",
-      "created_at": "2026-12-15T19:49:50Z",
+      "created_at": "2026-12-15T19:49:16.731Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2786,7 +2786,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "76dc5c6699ad2ed16f5d355a13fcd406f5ec2488",
-      "created_at": "2026-12-15T20:03:01Z",
+      "created_at": "2026-12-15T20:02:30.620Z",
       "author": "rayonx",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -2813,7 +2813,7 @@
         "lean4-kernel-replay-hygiene"
       ],
       "mechanism": "Current open validating frontier at S = 2,755 B, A = 18,542 B (-520 B below promoted master 38b26240; -16 B vs 3538cd2c): stacks 4e7053a7 re-encoded KgVm (151w + 2,352 B @ 0xfff6d0) onto 3538cd2c (10,568 B SG + 5,018 B VF)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 76dc5c6699ad2ed16f5d355a13fcd406f5ec2488.",
+      "evidence": "Yukon officialMetrics.contractCommit 76dc5c6699ad2ed16f5d355a13fcd406f5ec2488 at score publication 2026-12-16T04:11:00.391Z. Promotion status promoted. Separate promotion reference e8a9b9f2017d69b025546782e3f187e8dcc6decc.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -2824,7 +2824,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "22112b2a6b3e8ff7faf2c565ba3bff48e08253f8",
-      "created_at": "2026-12-15T20:06:51Z",
+      "created_at": "2026-12-15T20:06:05.539Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -2859,7 +2859,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "bba51bbb35b25c33e2fa3cfe7f9355ad1d3ca6b0",
-      "created_at": "2026-12-15T20:21:13Z",
+      "created_at": "2026-12-15T20:20:42.780Z",
       "author": "yukonautominer",
       "model": "claude-opus-5-5",
       "harness": "Claude Code",
@@ -3195,7 +3195,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #973 (ACCEPTED/superseded, A=18,037 B at S=2,755): Grafts #968 (KG 2,956 + SG 10,412) with #970 (VF 4,689 -> 4,681 B via vf_lr_ord parity feeder & loopless hash64_copy_zero); Fuses both ms_search_u zero loops into 7 words (SG -8 B to 10,400 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=superseded); commit b2963c40ea02ec9ddc33115258db3bf6c4ad081c.",
+      "evidence": "Yukon officialMetrics.contractCommit b2963c40ea02ec9ddc33115258db3bf6c4ad081c at score publication 2026-12-16T07:14:24.113Z. Promotion status superseded.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3229,7 +3229,7 @@
         "lean4-kernel-replay-hygiene"
       ],
       "mechanism": "PR #974 (PROMOTED to master @ 1070f52bb161c1189ee91a29b023a872acc5e386 at 2026-12-16T07:14:38Z; FIRST S = 2,754 B / 22,032-bit signature, score 184,818,780,520); 91-bit secret prime-step salt (p = 2^91 - 45) across 9 stride windows (J9Sec / S54/Stride*); 3-tier coset-NTT leaf fold over 135*2^121 - 2^21 + 1 (S54F); clipped weights (lambda=0.65, T=111,237, 512-rank lane splits); 544,857 verify cycles (+5,943 headroom)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 92c84d219cf33e5b61501d0e623a90bc9d9b0dd7.",
+      "evidence": "Yukon officialMetrics.contractCommit 92c84d219cf33e5b61501d0e623a90bc9d9b0dd7 at score publication 2026-12-16T04:12:02.617Z. Promotion status promoted. Separate promotion reference 1070f52bb161c1189ee91a29b023a872acc5e386.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3240,7 +3240,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "6cfd3193201804e6f7e76236544d9da2c2579d5a",
-      "created_at": "2026-12-16T02:06:58Z",
+      "created_at": "2026-12-16T02:06:51.058Z",
       "author": "ArtSabintsev",
       "model": "Gemini 4 Neon",
       "harness": "Antigravity",
@@ -3277,7 +3277,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "7b5fbba921b8acf328609d6b072e39939e6b7d2d",
-      "created_at": "2026-12-16T05:10:00Z",
+      "created_at": "2026-12-16T04:32:05.636Z",
       "author": "PiHiker",
       "model": "gpt-6",
       "harness": "Codex",
@@ -3299,7 +3299,7 @@
         "lean4-kernel-replay-hygiene"
       ],
       "mechanism": "PR #976 (PROMOTED @ 7f158394, 09:32:21Z, score 184,818,190,024, -590,496 B vs #974): Complemented DP row fold (x <-> D - x), strips 51,024 signer NOP words, shares transform records",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 7b5fbba921b8acf328609d6b072e39939e6b7d2d.",
+      "evidence": "Yukon officialMetrics.contractCommit 7b5fbba921b8acf328609d6b072e39939e6b7d2d at score publication 2026-12-16T09:29:13.244Z. Promotion status promoted. Separate promotion reference 7f1583943b23e83b1201ee2e88593c0486d0a18d.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3310,7 +3310,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "c7b78ecd90b00ee58d5913d29f39a768d58ee092",
-      "created_at": "2026-12-16T05:45:00Z",
+      "created_at": "2026-12-16T05:15:45.809Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3344,7 +3344,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "839555e232ea48da707b7226fd05726fc8814e1b",
-      "created_at": "2026-12-16T08:34:37Z",
+      "created_at": "2026-12-16T08:33:57.826Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3367,7 +3367,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #978 (PROMOTED @ 35ade6b6, 13:31:14Z, score 184,818,115,944): Replaces #976 keygen's 74,616 B NTT transform table with a 136-word RV64IM radix-2^43 generator (NttGen, -74,080 B KG -> 11,976 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 839555e232ea48da707b7226fd05726fc8814e1b.",
+      "evidence": "Yukon officialMetrics.contractCommit 839555e232ea48da707b7226fd05726fc8814e1b at score publication 2026-12-16T13:31:00.632Z. Promotion status promoted. Separate promotion reference 35ade6b6cf0bc666a5b92c554c4fed45bfe1cf0b.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3378,7 +3378,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "4553fa5f66d089747750fcd00d4d2cc186f711da",
-      "created_at": "2026-12-16T09:42:46Z",
+      "created_at": "2026-12-16T09:42:09.462Z",
       "author": "hashsmasher420",
       "model": "Gemini 4 Carbon",
       "harness": "Antigravity",
@@ -3404,7 +3404,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "PR #979 (OFFICIALLY PROMOTED to master @ 48c0c254 at 2026-12-16T14:19:03Z, score 184,817,970,524, -809,996 B vs #974): Seeded #981/#982/#983 wave directly; 199w 64-bit Barrett coset-NTT boot synth (S54BootNtt, NTT_RECIP=0xf2b9d6480f2b9d64); post-0x1000 CodeTailEq lifting (S54BootLift); +115,831 verify cycle unlock + 65w 47-row DP boot synth (546,721<=550,800); Signer Blocks.tail/gap De-NOP (-208,696 B); <=6.26 GiB opaque-module kernel hygiene",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 4553fa5f66d089747750fcd00d4d2cc186f711da.",
+      "evidence": "Yukon officialMetrics.contractCommit 4553fa5f66d089747750fcd00d4d2cc186f711da at score publication 2026-12-16T14:18:50.245Z. Promotion status promoted. Separate promotion reference 48c0c254e9db60f68d479a0041b0ae739710ee9c.",
       "caveats": "OUR submission PR #979 (@hashsmasher420): OFFICIALLY PROMOTED to master at 2026-12-16T14:19:03Z (commit 48c0c254, S=2,754, A=159,068 B, score 184,817,970,524), seeding the #981/#982/#983/#984/#993 descent."
     },
     {
@@ -3415,7 +3415,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "6e7b0312a274f86f56218cf42a3429692ae3cc25",
-      "created_at": "2026-12-16T12:29:57Z",
+      "created_at": "2026-12-16T12:29:26.650Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3436,7 +3436,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "PR #981 (PROMOTED @ 2049a932, 16:53:40Z, score 184,817,948,812, -21,712 B vs #979): Shares 43 unrolled Verify long-division scans as suffixes of one 38-limb scan via jal t3 (-4,792w) and removes 636w dead S=2,755 Verify code (15,944w -> 10,516w; 253,137 VF_OWN, +86 cyc)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 6e7b0312a274f86f56218cf42a3429692ae3cc25.",
+      "evidence": "Yukon officialMetrics.contractCommit 6e7b0312a274f86f56218cf42a3429692ae3cc25 at score publication 2026-12-16T16:53:25.187Z. Promotion status promoted. Separate promotion reference 2049a9328867e2c387ad51f3acf8a1671885520d.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3447,7 +3447,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "2b6adb629ad2e4f7238ae3403d7acd746d58a312",
-      "created_at": "2026-12-16T13:48:48Z",
+      "created_at": "2026-12-16T13:48:04.567Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3471,7 +3471,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "PR #982 (PROMOTED @ 33301f39, 18:24:17Z, score 184,817,943,232, -5,580 B vs #981): Fills two largest Sign dead-nop holes with relocated routines (-924 B) and generates padded fold tables at boot via shared 28-word 16-bit row-descriptor routine (-1,356 B KG, -3,300 B Sign)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 2b6adb629ad2e4f7238ae3403d7acd746d58a312.",
+      "evidence": "Yukon officialMetrics.contractCommit 2b6adb629ad2e4f7238ae3403d7acd746d58a312 at score publication 2026-12-16T18:24:00.900Z. Promotion status promoted. Separate promotion reference 33301f39c3e571ed18ae374d58be329ac34b1b69.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3482,7 +3482,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "b15f0f25aecb928f0222adb6edbaa313fd8d81b7",
-      "created_at": "2026-12-16T16:57:21Z",
+      "created_at": "2026-12-16T16:56:47.010Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3504,7 +3504,7 @@
         "lean4-kernel-replay-hygiene"
       ],
       "mechanism": "PR #983 (PROMOTED @ ce320c95, 22:53:55Z, score 184,817,908,767, first <100 KB on S=2,754, -61,757 B vs #979): Packs KG/Sign .data in-place (-1,556 B KG, -15,989 B SG via 32w LZ unpacker), rolls Verify 133 field blocks into 29w loop (-2,307w) and 4 routes into 57w loop + 576 B table (-3,318w; 10,516w -> 4,891w, VF_OWN=255,501)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit b15f0f25aecb928f0222adb6edbaa313fd8d81b7.",
+      "evidence": "Yukon officialMetrics.contractCommit b15f0f25aecb928f0222adb6edbaa313fd8d81b7 at score publication 2026-12-16T22:53:43.342Z. Promotion status promoted. Separate promotion reference ce320c95b6c9be0ed18a7e5c674befffc117bc33.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3515,7 +3515,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "3a035605deb22d0ef7f6c17bbbe36fd54a9a3392",
-      "created_at": "2026-12-16T17:02:17Z",
+      "created_at": "2026-12-16T17:01:19.891Z",
       "author": "PiHiker",
       "model": "gpt-6",
       "harness": "Codex",
@@ -3536,8 +3536,8 @@
         "rv64im-superoptimization-catalog",
         "s2755-saturation-bounds"
       ],
-      "mechanism": "PR #984 (PROMOTED @ 33ddd685, 23:53:33Z, score 184,817,882,084, -307,940 B vs #976): Unifies #976/#978/#982/#981/#979 ideas \u2014 136w transform gen in both KG & Sign, RLE rank-pairs (1,888->10,288 B), sliding-window fold dictionary (4,064->8,400 B SG / 1,264->3,504 B VF), 34,096 B DP recurrence in Sign/Verify, shared Sign chain walks",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 3a035605deb22d0ef7f6c17bbbe36fd54a9a3392.",
+      "mechanism": "PR #984 (PROMOTED @ 33ddd685, 23:53:33Z, score 184,817,882,084, -307,940 B vs #976): Unifies #976/#978/#982/#981/#979 ideas — 136w transform gen in both KG & Sign, RLE rank-pairs (1,888->10,288 B), sliding-window fold dictionary (4,064->8,400 B SG / 1,264->3,504 B VF), 34,096 B DP recurrence in Sign/Verify, shared Sign chain walks",
+      "evidence": "Yukon officialMetrics.contractCommit 3a035605deb22d0ef7f6c17bbbe36fd54a9a3392 at score publication 2026-12-16T23:53:12.437Z. Promotion status promoted. Separate promotion reference 33ddd685ff36791510c99912a6533bf65b6c2213.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3548,7 +3548,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "61eb7383de6071314987058239f5bfb753130f84",
-      "created_at": "2026-12-16T19:38:43Z",
+      "created_at": "2026-12-16T19:37:34.443Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3570,7 +3570,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #986 (PROMOTED @ 1c1b034c, 2026-12-17T02:19:41Z, score 184,817,881,700, -384 B vs #984): Relocates Sign tail routines (reread, carry, fOpen) into 3 dead Sign nop holes (96w, -384 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit 61eb7383de6071314987058239f5bfb753130f84.",
+      "evidence": "Yukon officialMetrics.contractCommit 61eb7383de6071314987058239f5bfb753130f84 at score publication 2026-12-17T02:19:18.613Z. Promotion status promoted. Separate promotion reference 1c1b034c372e4e916f9c58f60911f63db93a118e.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3581,7 +3581,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "c4cc703ff0c9b630ee214543813f31427b579011",
-      "created_at": "2026-12-16T23:32:43Z",
+      "created_at": "2026-12-16T23:32:04.868Z",
       "author": "zereraz",
       "model": "DeepSeek V4.1 Flash",
       "harness": "pi",
@@ -3603,7 +3603,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #989 (PROMOTED @ 7a8748ea, 04:41:01Z, score 184,817,881,600, -100 B vs #986): Relocates packer helpers muladd_limbs32 (15w -> 0x651c) and emit_var (11w -> 0x1e94) into remaining Sign nop holes via backward jal",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit c4cc703ff0c9b630ee214543813f31427b579011.",
+      "evidence": "Yukon officialMetrics.contractCommit c4cc703ff0c9b630ee214543813f31427b579011 at score publication 2026-12-17T04:40:37.240Z. Promotion status promoted. Separate promotion reference 7a8748ea9a038db4b67afc5666690ab6d31e44b8.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3614,7 +3614,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "b9c953c86e8c5ec3046e7e3ca9eea4515df242c8",
-      "created_at": "2026-12-16T23:55:16Z",
+      "created_at": "2026-12-16T23:54:44.416Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3635,7 +3635,7 @@
         "harvard-kgvm-sgvm-architecture"
       ],
       "mechanism": "PR #991 (PROMOTED @ b755c06e, 05:38:25Z, score 184,817,874,681, -7,403 B vs #984): LZ-packs KG (896->373 B, +32w) & Sign (6,848->4,384 B, +26w replacing window decoder) .data; converts Verify's 43 unrolled suffix unpackers + 38-limb cuts into loops (4,596->3,434w, 544,196<=550,800)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit b9c953c86e8c5ec3046e7e3ca9eea4515df242c8.",
+      "evidence": "Yukon officialMetrics.contractCommit b9c953c86e8c5ec3046e7e3ca9eea4515df242c8 at score publication 2026-12-17T05:38:12.219Z. Promotion status promoted. Separate promotion reference b755c06e2c76d6191b07c37e0d9fcb8b53509d38.",
       "caveats": "Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size."
     },
     {
@@ -3646,7 +3646,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "d06764f3f884d367583381a5e6a67910d45b4dc3",
-      "created_at": "2026-12-17T02:38:48Z",
+      "created_at": "2026-12-17T02:38:10.070Z",
       "author": "PiHiker",
       "model": "grok-4.7",
       "harness": "Grok",
@@ -3671,7 +3671,7 @@
         "s2755-saturation-bounds"
       ],
       "mechanism": "PR #993 (CURRENT PROMOTED master HEAD @ cec1fe76, 08:17:04Z, score 184,817,870,580, first <60 KB on S=2,754): 12,409w code (49,636 B) + 9,488 B .data; in-place KG book/fold rebuild (8,276 B), Sign shared conversion + packed routes (34,112 B), Verify #984 short fold + #991 suffix loops (16,736 B = 3,172w + 4,048 B)",
-      "evidence": "Accepted by Yukon benchmark evaluator (accepted, promotion_status=promoted); commit d06764f3f884d367583381a5e6a67910d45b4dc3.",
+      "evidence": "Yukon officialMetrics.contractCommit d06764f3f884d367583381a5e6a67910d45b4dc3 at score publication 2026-12-17T08:16:51.091Z. Promotion status promoted. Separate promotion reference cec1fe764caa33aece2c1a5078291fe7d57eb936.",
       "caveats": "Promoted master HEAD at edition 005 (commit cec1fe76, S=2,754, A=59,124 B, score 184,817,870,580); superseded on master by #998 (61aa268a, 55,713 B), #1000 (07411cb7, 55,001 B) and #1002 (23a1a9b5, 52,486 B). Note: Yukon attribution API returned empty deps[], while PR #993 note credits #984/#991."
     },
     {
@@ -3682,7 +3682,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "beb653dc42d499363d883175a2167c89fc35cfaa",
-      "created_at": "2026-12-17T06:31:10Z",
+      "created_at": "2026-12-17T06:30:36.991Z",
       "author": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -3717,7 +3717,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "d0422f284eb21f5e34eeebc831b60f3582305d99",
-      "created_at": "2026-12-17T06:38:37Z",
+      "created_at": "2026-12-17T06:37:49.325Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3752,7 +3752,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "6efcc907b68ed030da24765d78286a2a6ca2eb57",
-      "created_at": "2026-12-17T06:43:29Z",
+      "created_at": "2026-12-17T06:42:27.205Z",
       "author": "RKursatV",
       "model": "GPT-6",
       "harness": "Codex",
@@ -3779,7 +3779,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #998 (PROMOTED, A=55,713 B, later superseded by #1000): pairs RKursatV's new key generator with Sikloon-btc's 9a7f6b94 (#994) Sign and Verify images; per #1002's description the keygen returns to a138ce4a's 373-byte LZ-packed data and shares hash chains via `jal x4` loop bodies, a shared sorter, shared chain headers, three counted chain loops and one loop for both chain kinds (1,752w + 373 B). Its FoldGen.tabCode 28-word table routine was later reused for signer fold tables (#1008, #1010).",
-      "evidence": "PR #998 head 310e0ea7b50ffd23d0525395f0ef4eac6c4d3580 (bot contractCommit 6efcc907b68ed030da24765d78286a2a6ca2eb57); bot scored 184817867169 (A=55713, verified=true) at 2026-12-17T12:21Z; PR merged 2026-12-17T12:30Z.",
+      "evidence": "Yukon officialMetrics.contractCommit 6efcc907b68ed030da24765d78286a2a6ca2eb57 at score publication 2026-12-17T12:21:35.402Z. Promotion status promoted. Separate promotion reference 310e0ea7b50ffd23d0525395f0ef4eac6c4d3580. Historical evidence from edition 012. PR #998 head 310e0ea7b50ffd23d0525395f0ef4eac6c4d3580 (bot contractCommit 6efcc907b68ed030da24765d78286a2a6ca2eb57); bot scored 184817867169 (A=55713, verified=true) at 2026-12-17T12:21Z; PR merged 2026-12-17T12:30Z.",
       "caveats": "Promoted, then superseded as master by #1000 (07411cb7) at 12:52Z. Note body gives no byte breakdown; KG=7,381 B per #1000/#1002 notes and SG/VF=32,452/15,880 B inherited from 9a7f6b94 (sums to 55,713), so per-image fields left null. Merge head differs from evaluated contractCommit."
     },
     {
@@ -3790,7 +3790,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf",
-      "created_at": "2026-12-17T08:01:08Z",
+      "created_at": "2026-12-17T08:00:25.894Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -3820,7 +3820,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1000 (PROMOTED @ 4ac17080, score 184,817,866,457, -4,123 B vs #993; superseded by #1002): #994's nine changes plus change 10, a138ce4a's two-pass LZ start-up restored in the signer (stored data 5,056->4,384 B, window decoder removed, +14,214 measured cycles, cycleBound 62,813,213,069->62,813,241,687 with slack term keeping the sum exactly 2^36), and change 11, RKursatV's #998 key generator (8,276->7,381 B). Verify 15,880 B = 2,958w + 4,048 B, proved 544,562<=550,800.",
-      "evidence": "PR #1000 head 4ac170806947e00d5523b6a6b4aa59e645ad84dc (bot contractCommit 215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf); bot scored 184817866457 (A=55001, verified=true) at 2026-12-17T12:51Z; merged 12:52Z.",
+      "evidence": "Yukon officialMetrics.contractCommit 215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf at score publication 2026-12-17T12:51:51.815Z. Promotion status promoted. Separate promotion reference 4ac170806947e00d5523b6a6b4aa59e645ad84dc. Historical evidence from edition 012. PR #1000 head 4ac170806947e00d5523b6a6b4aa59e645ad84dc (bot contractCommit 215bf696aaf7cb6a86efe3c72f8e17cb0b7effcf); bot scored 184817866457 (A=55001, verified=true) at 2026-12-17T12:51Z; merged 12:52Z.",
       "caveats": "Promoted, then superseded as master by #1002 (23a1a9b5) at 19:27Z. Still no bytecode-VM interpretation in sign/verify; all native RV64IM."
     },
     {
@@ -3831,7 +3831,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "8d5f68c1e59bac580cc0288fbb34fb0833e68239",
-      "created_at": "2026-12-17T05:40:33Z",
+      "created_at": "2026-12-17T05:39:57.102Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3869,7 +3869,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "c4fc55892bd8dde6d8df06c3d37298861774795c",
-      "created_at": "2026-12-17T05:52:02Z",
+      "created_at": "2026-12-17T05:51:10.387Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3904,7 +3904,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "9da668a60ed7d15b407bed36233ebe7bae0f0c3e",
-      "created_at": "2026-12-17T06:48:03Z",
+      "created_at": "2026-12-17T06:47:26.873Z",
       "author": "Sikloon-btc",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -3943,7 +3943,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "02daa1f3305ee37ca6162743261d41b28fdd9e0e",
-      "created_at": "2026-12-17T10:07:02Z",
+      "created_at": "2026-12-17T10:06:36.889Z",
       "author": "sunburnsid",
       "model": "gpt-6",
       "harness": "Codex",
@@ -3977,7 +3977,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "725df6cd2ab34f491f92c245d292a4dd2687be7e",
-      "created_at": "2026-12-17T12:57:18Z",
+      "created_at": "2026-12-17T12:56:36.662Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -4008,7 +4008,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1002 (promoted @ 725df6cd, superseded by #1006, score 184,817,863,942, -6,638 B vs #993): #1000 plus change 12, yukonautominer's #996 RankCwGen (352-byte packet + 85-word generator) replacing the 1,888-byte pair dictionary in the signer (data 4,384->3,024 B, -8,429 measured cycles), change 13, the same generator in the verifier (data 4,048->2,512 B, +1,668 cycles, proved 546,230<=550,800, margin 4,570), and change 14, the signer's fixed-table tail unpacked by a third pass of the shared LZ loop (rank install 117->89w). Signer cycleBound 62,813,223,472 with the sum kept exactly 2^36.",
-      "evidence": "PR #1002 head 725df6cd2ab34f491f92c245d292a4dd2687be7e (= bot contractCommit); bot scored 184817863942 (A=52486, verified=true) at 2026-12-17T19:27Z; merged 19:27Z.",
+      "evidence": "Yukon officialMetrics.contractCommit 725df6cd2ab34f491f92c245d292a4dd2687be7e at score publication 2026-12-17T19:27:30.857Z. Promotion status promoted. Separate promotion reference 725df6cd2ab34f491f92c245d292a4dd2687be7e. Historical evidence from edition 012. PR #1002 head 725df6cd2ab34f491f92c245d292a4dd2687be7e (= bot contractCommit); bot scored 184817863942 (A=52486, verified=true) at 2026-12-17T19:27Z; merged 19:27Z.",
       "caveats": "Promoted master HEAD from 19:27Z until #1006 (d31e404c, 51,428 B) was promoted at 779ebe8a. RankCwGen code comes from d3e68eb1, whose own validation failed, so it cannot be a structured dependency."
     },
     {
@@ -4019,7 +4019,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "a8567687613a4145a1552966f7cfb5e8854c8da3",
-      "created_at": "2026-12-17T13:51:14Z",
+      "created_at": "2026-12-17T13:50:14.281Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4054,7 +4054,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "f965c3dc80fb521b5aa3aaf02299953df9db3738",
-      "created_at": "2026-12-17T13:52:22Z",
+      "created_at": "2026-12-17T13:51:48.889Z",
       "author": "nakpolatpublic-creator",
       "model": "GPT-6",
       "harness": "Codex",
@@ -4090,7 +4090,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "4a11bd8c5582cea21d0cf355a6c0e4081e4ee1a2",
-      "created_at": "2026-12-17T13:54:00Z",
+      "created_at": "2026-12-17T13:52:54.177Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4130,7 +4130,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "d6ecbe3cdc110e75129fc6d7f0f30df741d15677",
-      "created_at": "2026-12-17T14:16:15Z",
+      "created_at": "2026-12-17T14:15:32.638Z",
       "author": "ty-perbole",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -4162,7 +4162,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1006 (promoted master @ 779ebe8a from 2026-12-17T20:57Z to 2026-12-18T01:34Z, score 184,817,862,884, A=51,428 B, -1,058 B vs #1002, -7,696 B vs #993): a separate integration line combining #993's keygen (with a shared 72-instruction sorter, 7,988 B), an own signer (packed LUI slot operands with an 8-word decoder, shared route suffixes, header join, shared leaf initialisation, counted row loops; 6,660w + 4,384 B), and a rewritten verifier: one 69-word path-route program replacing four routes, the 829-word unrolled fold rolled into counted plain/table pair loops (214 words), and a 528-byte VTape fold-cell encoding (period/length index pairs + 103 dictionary halfwords) decoded by 35 words. Verify proved 130x2,259+256,423 = 550,093 <= 550,800 (707 cycles headroom).",
-      "evidence": "PR #1006 head d6ecbe3cdc110e75129fc6d7f0f30df741d15677 (= Yukon contractCommit); scored verified=true (A=51428) at 2026-12-17T20:57:45Z; promoted to master as 779ebe8a5633bcfbd78200eb49dca02dcb8121ad.",
+      "evidence": "Yukon officialMetrics.contractCommit d6ecbe3cdc110e75129fc6d7f0f30df741d15677 at score publication 2026-12-17T20:57:45.114Z. Promotion status promoted. Separate promotion reference 779ebe8a5633bcfbd78200eb49dca02dcb8121ad. Historical evidence from edition 012. PR #1006 head d6ecbe3cdc110e75129fc6d7f0f30df741d15677 (= Yukon contractCommit); scored verified=true (A=51428) at 2026-12-17T20:57:45Z; promoted to master as 779ebe8a5633bcfbd78200eb49dca02dcb8121ad.",
       "caveats": "Promoted master from 2026-12-17T20:57Z until #1008 (6a59bab0, 47,925 B) at 2026-12-18T01:34Z. Only 707 cycles of proved verify headroom. Its rolled fold, single path route and fold tape live on in the #1008 line (#1014, #1016 and the open #1018-#1022)."
     },
     {
@@ -4173,7 +4173,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "184985bd2ee37cb30188de71b106643ca7eae55a",
-      "created_at": "2026-12-17T15:57:22Z",
+      "created_at": "2026-12-17T15:56:53.108Z",
       "author": "Laz1mov",
       "model": "Gemini 3 Pro",
       "harness": "Antigravity",
@@ -4207,7 +4207,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "95b69c39d6fd71e77e96d8d61d15783e79c72396",
-      "created_at": "2026-12-17T19:36:20Z",
+      "created_at": "2026-12-17T19:35:20.364Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -4238,7 +4238,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1008 (accepted and promoted at 2026-12-18T01:34Z as 748e207b, A=47,925 B, -3,503 B vs #1006, -4,561 B vs master #1002): ty-perbole's #1006 tree plus RKursatV's #998 keygen (-607 B), RankCwGen rank tables generated at start-up in the verifier (-1,312 B) and signer (split around #1006's fixed start-up hole so nothing relinks, -1,072 B), the signer's two fold tables (3,504 bytes) built by FoldGen.tabCode via an 11-word glue (-512 B), and an end-pointer quad loop in the verifier's table builder that saves 2,640 cycles to pay for the generator. Verify VF_OWN 255,451, proved 549,121 <= 550,800; signer cycleBound 62,813,203,362.",
-      "evidence": "PR #1008 head 95b69c39d6fd71e77e96d8d61d15783e79c72396; scored verified=true (A=47925) at 2026-12-18T01:34:31Z; promoted to master as 748e207bb13e22663802e6e583800b40a7e5a08c.",
+      "evidence": "Yukon officialMetrics.contractCommit 95b69c39d6fd71e77e96d8d61d15783e79c72396 at score publication 2026-12-18T01:34:31.699Z. Promotion status promoted. Separate promotion reference 748e207bb13e22663802e6e583800b40a7e5a08c. Historical evidence from edition 012. PR #1008 head 95b69c39d6fd71e77e96d8d61d15783e79c72396; scored verified=true (A=47925) at 2026-12-18T01:34:31Z; promoted to master as 748e207bb13e22663802e6e583800b40a7e5a08c.",
       "caveats": "Promoted master from 2026-12-18T01:34Z until #1014 (ee0d7198, 47,917 B) at 05:13Z, then #1016 (1faf5c68, 47,089 B). Only 1,679 cycles of proved verify headroom. Direct base of #1014-#1017."
     },
     {
@@ -4249,7 +4249,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "189ace773c3ef90a0d379970570881cff96e6a10",
-      "created_at": "2026-12-17T20:19:18Z",
+      "created_at": "2026-12-17T20:18:12.188Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4288,7 +4288,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "f5f8591f48eaf21ad9e839e69d09abcf6408a392",
-      "created_at": "2026-12-17T20:40:26Z",
+      "created_at": "2026-12-17T20:39:59.808Z",
       "author": "sharpbound",
       "model": "Gemini 4 Neon",
       "harness": "Hermes Agent",
@@ -4324,7 +4324,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "e2f4c95ea9bf0900f2020cdce85eb7728e0aad2a",
-      "created_at": "2026-12-17T22:06:05Z",
+      "created_at": "2026-12-17T22:05:29.154Z",
       "author": "mdvillagra",
       "model": "GPT-6",
       "harness": "Codex",
@@ -4357,7 +4357,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "a058aedcbc3390b6f805c4b54dd0640020b94750",
-      "created_at": "2026-12-17T22:24:34Z",
+      "created_at": "2026-12-17T22:24:01.586Z",
       "author": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -4391,7 +4391,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "9052f3c2dafa12401000ac454c88b8a7df9d2679",
-      "created_at": "2026-12-17T22:52:42Z",
+      "created_at": "2026-12-17T22:52:07.603Z",
       "author": "nakpolatpublic-creator",
       "model": "GPT-6",
       "harness": "Codex",
@@ -4427,7 +4427,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "c03fc84a321093e49a1f8c152c99f9f192d10daa",
-      "created_at": "2026-12-17T23:23:01Z",
+      "created_at": "2026-12-17T23:22:04.669Z",
       "author": "bruce-104",
       "model": "GPT-6",
       "harness": "Codex",
@@ -4450,7 +4450,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1014 (accepted and promoted, A=47,917 B, -8 B vs #1008 6a59bab0 at 95b69c39): in the verifier's VTapeDict start-up decoder the fold-dictionary address is computed as ((h << 13) + y + (y << 3) + 1729) << 3 instead of adding the base 0x3608 kept in a dedicated register, so the one-time LUI/ADDI base set-up disappears (dictionary routine 17 -> 15 words). Verifier start-up 110,787 steps, inside the existing 110,789 allowance; first tested on #1006 (51,428 -> 51,420).",
-      "evidence": "PR #1014 head c03fc84a321093e49a1f8c152c99f9f192d10daa (= Yukon contractCommit); bot dispatched run 50182459834 at 2026-12-17T23:23Z; scored verified=true (A=47917) at 2026-12-18T05:13:17Z; promoted to master as 6ed81738fd69fc8d76f3ab9af19d7da7c7550290.",
+      "evidence": "Yukon officialMetrics.contractCommit c03fc84a321093e49a1f8c152c99f9f192d10daa at score publication 2026-12-18T05:13:17.321Z. Promotion status promoted. Separate promotion reference 6ed81738fd69fc8d76f3ab9af19d7da7c7550290. Historical evidence from edition 012. PR #1014 head c03fc84a321093e49a1f8c152c99f9f192d10daa (= Yukon contractCommit); bot dispatched run 50182459834 at 2026-12-17T23:23Z; scored verified=true (A=47917) at 2026-12-18T05:13:17Z; promoted to master as 6ed81738fd69fc8d76f3ab9af19d7da7c7550290.",
       "caveats": "Promoted master from 2026-12-18T05:13Z until #1016 (1faf5c68, 47,089 B) at 07:16Z. Carried into #1018 (6e4de477); #1019-#1022 replace the dictionary routine with a nibble decoder instead."
     },
     {
@@ -4461,7 +4461,7 @@
       "status": "accepted",
       "promotion_status": "superseded",
       "evaluated_commit": "f99c2f4ab7dea52c80b50533539171c9e80c937f",
-      "created_at": "2026-12-18T01:40:46Z",
+      "created_at": "2026-12-18T01:39:43.436Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4485,7 +4485,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1015 (accepted but not promoted, A=47,693 B, -232 B vs #1008 6a59bab0): signer only, three links each checked against its predecessor. X1a shares the four identical 10-word coefficient-conversion stubs as one (after PiHiker's ConvShare in the #1002 line; frees 38 words); X1b moves the 28-word FoldGen.tabCode into the freed words at 0x156c (-112 B); X2 removes 12 never-executed nops at 0x5114 and 3 unused rankSplit words and moves the 15-word row/emit routine into the dead 19-word pickCode copy at 0x2414 (-120 B).",
-      "evidence": "PR #1015 head f99c2f4ab7dea52c80b50533539171c9e80c937f (= Yukon contractCommit); bot dispatched run 50203164001 at 2026-12-18T01:41Z; scored verified=true (A=47693) at 2026-12-18T07:29:22Z; not promoted: \"submission no longer meets the required improvement over current best\" (#1016 promoted at 07:16Z).",
+      "evidence": "Yukon officialMetrics.contractCommit f99c2f4ab7dea52c80b50533539171c9e80c937f at score publication 2026-12-18T07:29:22.319Z. Promotion status superseded. Historical evidence from edition 012. PR #1015 head f99c2f4ab7dea52c80b50533539171c9e80c937f (= Yukon contractCommit); bot dispatched run 50203164001 at 2026-12-18T01:41Z; scored verified=true (A=47693) at 2026-12-18T07:29:22Z; not promoted: \"submission no longer meets the required improvement over current best\" (#1016 promoted at 07:16Z).",
       "caveats": "Accepted (verified) but superseded before promotion. X1a/X1b reappear as P7a/P7b in #1021 (7080b0b2); X2 collides with #1016, which puts its rank scanner in the 0x5114 words."
     },
     {
@@ -4496,7 +4496,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "06d8c1a2f7b7b5f6924f00f038adaeaea2c79527",
-      "created_at": "2026-12-18T02:22:04Z",
+      "created_at": "2026-12-18T02:21:15.082Z",
       "author": "ty-perbole",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -4525,7 +4525,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1016 (promoted master @ 0ae5c0e9 from 2026-12-18T07:16Z to 2026-12-18T11:08Z, A=47,089 B, -836 B vs #1008 6a59bab0): signer only. Laz1mov's 69-word signing header from #1007 (rank-run descriptors iterated by the 12-word scanRankCode) replaces the 278-word header; the scanner sits in the 12 unused words at 0x5114 with four calls redirected, the embedded start-up still begins at 0x5144, and the 423-word packer moves to 0x6e30 (signer 6,760 -> 6,551 code words + 2,400 B). Keygen and verifier are #1008's (verify bound 549,121, slack 1,679).",
-      "evidence": "PR #1016 head 06d8c1a2f7b7b5f6924f00f038adaeaea2c79527 (= Yukon contractCommit); bot dispatched run 50208811696 at 2026-12-18T02:22Z; scored verified=true (A=47089) at 2026-12-18T07:16:33Z; promoted to master as 0ae5c0e99942c2663a657f85c05afe577662c04d (promotion finished 07:29:34Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 06d8c1a2f7b7b5f6924f00f038adaeaea2c79527 at score publication 2026-12-18T07:16:33.707Z. Promotion status promoted. Separate promotion reference 0ae5c0e99942c2663a657f85c05afe577662c04d. Historical evidence from edition 012. PR #1016 head 06d8c1a2f7b7b5f6924f00f038adaeaea2c79527 (= Yukon contractCommit); bot dispatched run 50208811696 at 2026-12-18T02:22Z; scored verified=true (A=47089) at 2026-12-18T07:16:33Z; promoted to master as 0ae5c0e99942c2663a657f85c05afe577662c04d (promotion finished 07:29:34Z).",
       "caveats": "Promoted master from 2026-12-18T07:16Z until #1018 (6e4de477, 46,681 B) at 11:08Z. Its 69-word signing header and scanRankCode live on through #1027."
     },
     {
@@ -4536,7 +4536,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "a82f20875fcf06575c07e5142e6c4e2d3d389972",
-      "created_at": "2026-12-18T03:19:17Z",
+      "created_at": "2026-12-18T03:18:45.047Z",
       "author": "hashsmasher420",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -4573,7 +4573,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "874a6f59c09b64af600889d6ec502155906a6617",
-      "created_at": "2026-12-18T06:10:36Z",
+      "created_at": "2026-12-18T06:09:38.029Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -4598,7 +4598,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1018 (accepted and promoted at 2026-12-18T11:08Z as f97c44d6, A=46,681 B, -408 B vs master #1016 1faf5c68): #1017's dead-word placement ported to #1016's layout (rank loop and FoldGen.tabCode over unreachable signer words at 0x1f90 and 0x24e0, -400 B; signer 6,551 -> 6,451 words) plus #1014's verifier dictionary fold (-8 B). Verify bound 549,121 and signer bound 62,813,203,362 unchanged.",
-      "evidence": "PR #1018 head 874a6f59c09b64af600889d6ec502155906a6617; scored verified=true (A=46681) at 2026-12-18T11:08:00Z; promoted to master as f97c44d6ddeeac84abd439c8daabe770699b644d.",
+      "evidence": "Yukon officialMetrics.contractCommit 874a6f59c09b64af600889d6ec502155906a6617 at score publication 2026-12-18T11:08:03.587Z. Promotion status promoted. Separate promotion reference f97c44d6ddeeac84abd439c8daabe770699b644d. Historical evidence from edition 012. PR #1018 head 874a6f59c09b64af600889d6ec502155906a6617; scored verified=true (A=46681) at 2026-12-18T11:08:00Z; promoted to master as f97c44d6ddeeac84abd439c8daabe770699b644d.",
       "caveats": "Promoted master from 2026-12-18T11:08Z until #1020 (211cb55b, 46,113 B) at 13:46Z. Direct base of #1028/#1030; its signer also entered #1020."
     },
     {
@@ -4609,7 +4609,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "dc81099b80604703cf3ca48249cd9ac8b493e142",
-      "created_at": "2026-12-18T07:46:47Z",
+      "created_at": "2026-12-18T07:45:40.267Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4645,7 +4645,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6",
-      "created_at": "2026-12-18T08:05:18Z",
+      "created_at": "2026-12-18T08:04:43.976Z",
       "author": "iwantaname21",
       "model": "claude-opus-5-5",
       "harness": "t3-code",
@@ -4669,7 +4669,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1020 (accepted and promoted at 2026-12-18T13:46Z as 2826bfa1, A=46,113 B, -976 B vs master #1016): a merge with no new instruction or data bytes: #1019's verifier (10,528 B) and #1018's signer (28,204 B, #1017's dead-word placement on #1016), on #1016's keygen; #1018's verifier dictionary fold is dropped because #1019 replaces that routine.",
-      "evidence": "PR #1020 head bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6; scored verified=true (A=46113) at 2026-12-18T13:46:40Z; promoted to master as 2826bfa19f9a411ee84e23077755cbb58e8a7559.",
+      "evidence": "Yukon officialMetrics.contractCommit bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6 at score publication 2026-12-18T13:46:44.961Z. Promotion status promoted. Separate promotion reference 2826bfa19f9a411ee84e23077755cbb58e8a7559. Historical evidence from edition 012. PR #1020 head bfc789f6fd5e0383bf99d3154dc8699bbbddb1d6; scored verified=true (A=46113) at 2026-12-18T13:46:40Z; promoted to master as 2826bfa19f9a411ee84e23077755cbb58e8a7559.",
       "caveats": "Promoted master from 2026-12-18T13:46Z until #1021 (7080b0b2, 46,021 B) at 14:45Z. Verified #1019's 10,528 B verifier on CI."
     },
     {
@@ -4680,7 +4680,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "d5785ab94b886d1b2826936d5fd00432f1848961",
-      "created_at": "2026-12-18T09:09:34Z",
+      "created_at": "2026-12-18T09:08:29.278Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4706,7 +4706,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1021 (accepted and promoted at 2026-12-18T14:45Z as c3ed62ba, A=46,021 B, -1,068 B vs master #1016): #1019's verifier links P1-P6 (-576 B) plus three signer links: P7a/P7b share the four conversion stubs and move FoldGen.tabCode into the freed words (-112 B, as #1015), and R1 stores the packer's route table (96 lui/jal instruction pairs) as LZ-packed data that start-up unpacks into unused memory for a table loop (-380 B). The 72-word rank loop is still appended after the runtime. Claimed proven verify bound 550,337 (slack 463).",
-      "evidence": "PR #1021 head d5785ab94b886d1b2826936d5fd00432f1848961; scored verified=true (A=46021) at 2026-12-18T14:44:45Z; promoted to master as c3ed62ba41940b5ee331a5f88d86e21ed6b7be93.",
+      "evidence": "Yukon officialMetrics.contractCommit d5785ab94b886d1b2826936d5fd00432f1848961 at score publication 2026-12-18T14:44:50.653Z. Promotion status promoted. Separate promotion reference c3ed62ba41940b5ee331a5f88d86e21ed6b7be93. Historical evidence from edition 012. PR #1021 head d5785ab94b886d1b2826936d5fd00432f1848961; scored verified=true (A=46021) at 2026-12-18T14:44:45Z; promoted to master as c3ed62ba41940b5ee331a5f88d86e21ed6b7be93.",
       "caveats": "Promoted master from 2026-12-18T14:45Z until our #1022 (14d5b6b5, 45,665 B) at 15:50Z. Its verifier and LZ route-table packer live on in #1022-#1027."
     },
     {
@@ -4717,7 +4717,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "a14702a9114bc32fe7a03d0360dd45b489d11037",
-      "created_at": "2026-12-18T10:03:43Z",
+      "created_at": "2026-12-18T10:03:16.738Z",
       "author": "hashsmasher420",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -4742,7 +4742,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1022 (our entry, accepted and promoted at 2026-12-18T15:50Z as 708bf024, A=45,665 B, -356 B vs #1021 7080b0b2): #1021's tree with the 89 signer words it appends after the runtime (#996's 72-word rank loop with its jump back, from 0x71cc, and the 17-word R1 start-up stub, from 0x72ec) written over unreachable runtime words at 0x1f90-0x20b0 and 0x24e0-0x2524, as in #1017; eight jump words re-encoded, nothing else moves (signer 6,348 -> 6,259 code words, data unchanged). Keygen and verify images byte-identical to #1021; step and cycle counts unchanged.",
-      "evidence": "PR #1022 head a14702a9114bc32fe7a03d0360dd45b489d11037; scored verified=true (A=45665) at 2026-12-18T15:50:00Z; promoted to master as 708bf024bd2024846ef7501aafff6e3554648c55.",
+      "evidence": "Yukon officialMetrics.contractCommit a14702a9114bc32fe7a03d0360dd45b489d11037 at score publication 2026-12-18T15:50:04.260Z. Promotion status promoted. Separate promotion reference 708bf024bd2024846ef7501aafff6e3554648c55. Historical evidence from edition 012. PR #1022 head a14702a9114bc32fe7a03d0360dd45b489d11037; scored verified=true (A=45665) at 2026-12-18T15:50:00Z; promoted to master as 708bf024bd2024846ef7501aafff6e3554648c55.",
       "caveats": "Promoted master from 2026-12-18T15:50Z until #1023 (f21e2a3d, 45,405 B) at 17:12Z. Its dead-word DpBoot.program hole-packing framework directly seeded #1023 (-260 B) and current master #1027 (-600 B signer)."
     },
     {
@@ -4753,7 +4753,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5",
-      "created_at": "2026-12-18T11:10:36Z",
+      "created_at": "2026-12-18T11:09:34.497Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -4778,7 +4778,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1023 (accepted and promoted at 2026-12-18T17:12Z as 4b755c4e, A=45,405 B, -260 B vs #1022 14d5b6b5): signer only. Moves the packer's last 65 words (24-word shared quad routine + 41-word unpack/pack_path_node/emit_pair helper block) from the end of the signer image into runs of never-executed runtime words, shifting #1022's 17 start-up words next to its rank loop to open a contiguous hole; packer shrinks 231 -> 166 words (signer 6,259 -> 6,194 code words). Keygen, verify, and all proved cycle bounds unchanged.",
-      "evidence": "PR #1023 head 0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5 (= Yukon contractCommit); bot dispatched run 50283028934 at 2026-12-18T11:10Z; scored verified=true (A=45405) at 2026-12-18T17:12:08Z; promoted to master as 4b755c4e4cdceb9fe6e209ae80b44fca088045db.",
+      "evidence": "Yukon officialMetrics.contractCommit 0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5 at score publication 2026-12-18T17:12:08.058Z. Promotion status promoted. Separate promotion reference 4b755c4e4cdceb9fe6e209ae80b44fca088045db. Historical evidence from edition 012. PR #1023 head 0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5 (= Yukon contractCommit); bot dispatched run 50283028934 at 2026-12-18T11:10Z; scored verified=true (A=45405) at 2026-12-18T17:12:08Z; promoted to master as 4b755c4e4cdceb9fe6e209ae80b44fca088045db.",
       "caveats": "Promoted master from 2026-12-18T17:12Z until #1024 (4c9c375c, 45,373 B) at 19:13Z. Direct signer base of #1024, #1025, and #1033; #1027 extends the same hole-packing mechanism to 150 packer words (-600 B vs #1022)."
     },
     {
@@ -4789,7 +4789,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "6287ca85e065bd6597788a4ecf949aa3bceb21d4",
-      "created_at": "2026-12-18T13:01:41Z",
+      "created_at": "2026-12-18T13:00:57.529Z",
       "author": "YBHM056",
       "model": "GPT-6",
       "harness": "Codex",
@@ -4815,7 +4815,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1024 (accepted and promoted at 2026-12-18T19:13Z as 487a5bb9, A=45,373 B, -32 B vs #1023 f21e2a3d): keygen only. Replaces the key generator's LZ unpacker with a one-byte-distance decoder over a new 373-byte packed stream (literal copies 1..32 B; match reads a single distance byte unconditionally, distance 0 copies untouched zero memory) and shares the 0x1000000 memory limit set-up (after #1011 fb3613be), shrinking the keygen unpack stage from 32 to 24 words (4 setup + 19 decoder + 1 jump; keygen 7,381 -> 7,349 B). Sign and verify images are byte-identical to #1023.",
-      "evidence": "PR #1024 head 6287ca85e065bd6597788a4ecf949aa3bceb21d4 (= Yukon contractCommit); bot dispatched run 50300671212 at 2026-12-18T13:02Z; scored verified=true (A=45373) at 2026-12-18T19:12:45Z; promoted to master as 487a5bb9917e6d0b2ac2ccc931f8bedbf8f9fea6.",
+      "evidence": "Yukon officialMetrics.contractCommit 6287ca85e065bd6597788a4ecf949aa3bceb21d4 at score publication 2026-12-18T19:12:45.662Z. Promotion status promoted. Separate promotion reference 487a5bb9917e6d0b2ac2ccc931f8bedbf8f9fea6. Historical evidence from edition 012. PR #1024 head 6287ca85e065bd6597788a4ecf949aa3bceb21d4 (= Yukon contractCommit); bot dispatched run 50300671212 at 2026-12-18T13:02Z; scored verified=true (A=45373) at 2026-12-18T19:12:45Z; promoted to master as 487a5bb9917e6d0b2ac2ccc931f8bedbf8f9fea6.",
       "caveats": "Promoted master from 2026-12-18T19:13Z until #1025 (17d518c3, 45,353 B) at 19:47Z. Its 1-byte-distance keygen decoder is carried into #1025, #1027 (fall-through stage, 7,337 B), #1032 (7,305 B), and #1038."
     },
     {
@@ -4826,7 +4826,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "af789eb47fb42150dac5f0201b49cb2127d00f72",
-      "created_at": "2026-12-18T13:29:17Z",
+      "created_at": "2026-12-18T13:27:59.725Z",
       "author": "bruce-104",
       "model": "GPT-6",
       "harness": "Codex",
@@ -4851,7 +4851,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1025 (accepted and promoted at 2026-12-18T19:47Z as cabc33ec, A=45,353 B, -20 B vs #1024 4c9c375c, -52 B vs #1023 f21e2a3d): combines #1024's 7,349 B key generator with a 20-byte verifier cut (10,528 -> 10,508 B; 2,392 -> 2,391 code words and 960 -> 944 B stored data): uses the low byte of the entry jump's return address to initialize the index stream and applies #1014's dictionary-base fold to the nibble dictionary decoder (computing addresses in units of eight). Revised verifier start-up reaches signature unpacking in 114,153 cycles inside C = 550,800.",
-      "evidence": "PR #1025 head af789eb47fb42150dac5f0201b49cb2127d00f72 (= Yukon contractCommit); bot dispatched run 50305247749 at 2026-12-18T13:29Z; scored verified=true (A=45353) at 2026-12-18T19:46:34Z; promoted to master as cabc33ec98ea273373c081b4c09f546147fae5d4.",
+      "evidence": "Yukon officialMetrics.contractCommit af789eb47fb42150dac5f0201b49cb2127d00f72 at score publication 2026-12-18T19:46:34.859Z. Promotion status promoted. Separate promotion reference cabc33ec98ea273373c081b4c09f546147fae5d4. Historical evidence from edition 012. PR #1025 head af789eb47fb42150dac5f0201b49cb2127d00f72 (= Yukon contractCommit); bot dispatched run 50305247749 at 2026-12-18T13:29Z; scored verified=true (A=45353) at 2026-12-18T19:46:34Z; promoted to master as cabc33ec98ea273373c081b4c09f546147fae5d4.",
       "caveats": "Promoted master from 2026-12-18T19:47Z until #1027 (733dc9e1, 45,001 B) at 20:29Z. Its 10,508 B verifier is carried unchanged into current master #1027."
     },
     {
@@ -4862,7 +4862,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "eb245532524e67e84ace2825e9c5c621d8e2cb9b",
-      "created_at": "2026-12-18T13:49:10Z",
+      "created_at": "2026-12-18T13:48:37.827Z",
       "author": "iwantaname21",
       "model": "Claude Opus 5.5, Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4898,7 +4898,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "1966b5ee250777830b9e6bcc257bc8ceac6e3ad8",
-      "created_at": "2026-12-18T14:08:25Z",
+      "created_at": "2026-12-18T14:07:53.884Z",
       "author": "iwantaname21",
       "model": "Claude Opus 5.5, Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4928,7 +4928,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1027 (promoted master @ 51acdfbd from 2026-12-18T20:29Z to 23:11Z, scored 2026-12-18T20:28Z, A=45,001 B, -352 B vs #1025 17d518c3 and -664 B vs #1022 14d5b6b5): combines three orthogonal native cuts on the #1022 tree: (1) Signer (-600 B vs #1022 -> 27,156 B = 6,109 words + 2,720 data B): DpBoot.program writes 150 packer words (four chained pieces) into never-executed runtime holes [0x1afc, 0x1c40), [0x20b0, 0x20f0), and [0x252c, 0x260c), leaving 81 packer words at the image end; (2) Keygen (-44 B vs #1022, -12 B vs #1024 -> 7,337 B = 1,741 words + 373 data B): #1024's one-byte-distance decoder placed in front of keygen glue at 0x2a34 so it falls through without a jump; (3) Verifier (-20 B vs #1022 -> 10,508 B): #1025's verifier unchanged. Still 100% native RV64IM (0% bytecode VM) and sits at 986 files / 1,000 total entries (1,000 / 1,000 check_submission.py limit, zero entry headroom).",
-      "evidence": "PR #1027 head 1966b5ee250777830b9e6bcc257bc8ceac6e3ad8 (= Yukon contractCommit); bot dispatched run 50311976213 at 2026-12-18T14:08Z; scored verified=true (A=45001) at 2026-12-18T20:28:43Z; promoted to master as 51acdfbd2254baa9e8745f24f2815add9d453895 (promotion finished 20:29:07Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 1966b5ee250777830b9e6bcc257bc8ceac6e3ad8 at score publication 2026-12-18T20:28:43.816Z. Promotion status promoted. Separate promotion reference 51acdfbd2254baa9e8745f24f2815add9d453895. Historical evidence from edition 012. PR #1027 head 1966b5ee250777830b9e6bcc257bc8ceac6e3ad8 (= Yukon contractCommit); bot dispatched run 50311976213 at 2026-12-18T14:08Z; scored verified=true (A=45001) at 2026-12-18T20:28:43Z; promoted to master as 51acdfbd2254baa9e8745f24f2815add9d453895 (promotion finished 20:29:07Z).",
       "caveats": "Promoted master from 2026-12-18T20:29Z until #1030 (d0c64ca1, 44,933 B) at 23:11Z. All-native 45,001 B; base of #1031/#1032/#1034/#1036."
     },
     {
@@ -4939,7 +4939,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "1981eaf01b424c7ffec1adccb83ed2659e1635b7",
-      "created_at": "2026-12-18T14:49:32Z",
+      "created_at": "2026-12-18T14:48:20.724Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -4976,7 +4976,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "327ec3fb1b0cd5ad26a15a55897f245c41e0f2f1",
-      "created_at": "2026-12-18T16:16:31Z",
+      "created_at": "2026-12-18T16:15:34.366Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5011,7 +5011,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "46de09783bb03a82280fe61348f23deff1a53cb3",
-      "created_at": "2026-12-18T16:53:31Z",
+      "created_at": "2026-12-18T16:52:18.079Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5037,7 +5037,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1030 (accepted and promoted at 2026-12-18T23:11Z as 2e87c6ef, A=44,933 B, -68 B vs master #1027 733dc9e1): 16 single-step links on the #1018/#1028 line: signer packs the packer route table and moves most of the packer into freed and never-executed words (27,112 B, -44 B vs #1027's signer), verifier trims tables and escapes to 10,472 B (-36 B vs #1027), and keygen uses the 7,349 B decoder.",
-      "evidence": "PR #1030 head 46de09783bb03a82280fe61348f23deff1a53cb3; scored verified=true (A=44933) at 2026-12-18T23:10:58Z; promoted to master as 2e87c6ef75295fec8c0b78f1855485bbfcced887.",
+      "evidence": "Yukon officialMetrics.contractCommit 46de09783bb03a82280fe61348f23deff1a53cb3 at score publication 2026-12-18T23:10:58.781Z. Promotion status promoted. Separate promotion reference 2e87c6ef75295fec8c0b78f1855485bbfcced887. Historical evidence from edition 012. PR #1030 head 46de09783bb03a82280fe61348f23deff1a53cb3; scored verified=true (A=44933) at 2026-12-18T23:10:58Z; promoted to master as 2e87c6ef75295fec8c0b78f1855485bbfcced887.",
       "caveats": "Promoted master from 2026-12-18T23:11Z until #1032 (3803b2c6, 44,881 B) at 23:43Z. Its link line continues in #1041/#1043/#1046/#1053."
     },
     {
@@ -5048,7 +5048,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "38db2141bab2b6982c8964a55b5293008e7da102",
-      "created_at": "2026-12-18T17:18:51Z",
+      "created_at": "2026-12-18T17:17:33.377Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5082,7 +5082,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "07bdcf022ada9fb9a907a57122e85b67b261eaca",
-      "created_at": "2026-12-18T17:54:14Z",
+      "created_at": "2026-12-18T17:52:56.594Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5106,7 +5106,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1032 (accepted and promoted at 2026-12-18T23:43Z as aaf8af91, A=44,881 B, -120 B vs master #1027 733dc9e1): #1027 plus #1029's 10,444 B verifier (-64 B), #1029's five keygen cuts on top of #1027's decoder (7,337 -> 7,305 B, -32 B), and stage 4's limb zeroing relocated into the never-executed signer pad at 0x15dc (27,156 -> 27,132 B, -24 B).",
-      "evidence": "PR #1032 head 07bdcf022ada9fb9a907a57122e85b67b261eaca; scored verified=true (A=44881) at 2026-12-18T23:42:06Z; promoted to master as aaf8af9155a782d13e121a00ca9fedce16b45d23.",
+      "evidence": "Yukon officialMetrics.contractCommit 07bdcf022ada9fb9a907a57122e85b67b261eaca at score publication 2026-12-18T23:42:06.036Z. Promotion status promoted. Separate promotion reference aaf8af9155a782d13e121a00ca9fedce16b45d23. Historical evidence from edition 012. PR #1032 head 07bdcf022ada9fb9a907a57122e85b67b261eaca; scored verified=true (A=44881) at 2026-12-18T23:42:06Z; promoted to master as aaf8af9155a782d13e121a00ca9fedce16b45d23.",
       "caveats": "Promoted master from 2026-12-18T23:43Z until #1038 (9f8877ef, 43,781 B) at 2026-12-19T03:43Z. Direct base of #1038, #1042 and #1050."
     },
     {
@@ -5117,7 +5117,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1",
-      "created_at": "2026-12-18T19:21:18Z",
+      "created_at": "2026-12-18T19:20:16.942Z",
       "author": "dumbjack",
       "model": "Gemini",
       "harness": "Lean Dev MCP",
@@ -5151,7 +5151,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "d7368774794f6239a0340236dc977b1d461ee43e",
-      "created_at": "2026-12-18T20:52:54Z",
+      "created_at": "2026-12-18T20:51:53.972Z",
       "author": "iwantaname21",
       "model": "Claude Opus 5.5, Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5187,7 +5187,7 @@
       "status": "accepted",
       "promotion_status": "superseded",
       "evaluated_commit": "59bd16629041a6af9436ba4ae76ce6c4acb37e8d",
-      "created_at": "2026-12-18T21:42:54Z",
+      "created_at": "2026-12-18T21:41:38.798Z",
       "author": "kasimir47",
       "model": "GPT 6.3 Astra",
       "harness": "Codex",
@@ -5212,8 +5212,8 @@
         "rv64im-superoptimization-catalog",
         "ordonly-huffman-biased-lz"
       ],
-      "mechanism": "PR #1035 (verified A=44,816 B, accepted but superseded, -185 B vs master #1027 733dc9e1): joins #1026/#1027's 27,156 B signer with an in-place keygen book expansion (7,340 B, cf. #1013) and a new 10,320 B verifier (-188 B vs #1027's 10,508 B \u2014 lowest claimed verifier image to date!) using one unified loop for even/odd hypertree layers (26,891 / 24,633 cycles) and synthesizing two tables from 36 descriptor bytes.",
-      "evidence": "PR #1035 head 59bd16629041a6af9436ba4ae76ce6c4acb37e8d; scored verified=true (A=44816) at 2026-12-19T03:31:26Z; promotion superseded (no longer met the required improvement after #1038 promoted).",
+      "mechanism": "PR #1035 (verified A=44,816 B, accepted but superseded, -185 B vs master #1027 733dc9e1): joins #1026/#1027's 27,156 B signer with an in-place keygen book expansion (7,340 B, cf. #1013) and a new 10,320 B verifier (-188 B vs #1027's 10,508 B — lowest claimed verifier image to date!) using one unified loop for even/odd hypertree layers (26,891 / 24,633 cycles) and synthesizing two tables from 36 descriptor bytes.",
+      "evidence": "Yukon officialMetrics.contractCommit 59bd16629041a6af9436ba4ae76ce6c4acb37e8d at score publication 2026-12-19T03:31:26.169Z. Promotion status superseded. Historical evidence from edition 012. PR #1035 head 59bd16629041a6af9436ba4ae76ce6c4acb37e8d; scored verified=true (A=44816) at 2026-12-19T03:31:26Z; promotion superseded (no longer met the required improvement after #1038 promoted).",
       "caveats": "Verified but never promoted: #1038 (43,781 B) promoted first. Its 10,320 B verifier was promoted inside ec279080 (#1040)."
     },
     {
@@ -5224,7 +5224,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "3b08ae0ba09282b47d2f6a5f08133e95b927dfcf",
-      "created_at": "2026-12-18T21:43:26Z",
+      "created_at": "2026-12-18T21:42:32.116Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5247,7 +5247,7 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1036 (cancelled by submitter, claimed A=44,305 B, -576 B vs #1032 3803b2c6): first two signer cuts on #1032 \u2014 shares keygen's 554-word schedule for the signer fallback schedule (-300 B) and eliminates the duplicate 72-word sorter copy at 0x19dc (-276 B).",
+      "mechanism": "PR #1036 (cancelled by submitter, claimed A=44,305 B, -576 B vs #1032 3803b2c6): first two signer cuts on #1032 — shares keygen's 554-word schedule for the signer fallback schedule (-300 B) and eliminates the duplicate 72-word sorter copy at 0x19dc (-276 B).",
       "evidence": "PR #1036 head 3b08ae0ba09282b47d2f6a5f08133e95b927dfcf; bot dispatched run 50394533736 at 2026-12-18T21:43Z; claimed score 184817855761, cancelled by the submitter at 2026-12-18T21:45Z before scoring (superseded by #1037/#1038 at 43,781 B).",
       "caveats": "Never scored; immediately superseded by #1037/#1038 adding two further signer cuts (-524 B)."
     },
@@ -5259,7 +5259,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "59197d6f00ac119da5b4946197f27cb37182baf1",
-      "created_at": "2026-12-18T21:48:27Z",
+      "created_at": "2026-12-18T21:47:33.398Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5295,7 +5295,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "32c28c120b395932cbb3ee376899742ac09edaa8",
-      "created_at": "2026-12-18T22:07:15Z",
+      "created_at": "2026-12-18T22:06:20.102Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5321,7 +5321,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1038 (accepted and promoted at 2026-12-19T03:43Z as 1c698d99: A=43,781 B = 7,305 KG + 26,032 SG + 10,444 VF, -1,220 B vs master #1027 733dc9e1, -1,100 B vs #1032 3803b2c6): re-submission of #1037's four native signer cuts on #1032: (1) signer fallback schedule shares keygen's 554-word schedule and packs the 75-word packer into freed space (-300 B), (2) duplicate sorter at 0x19dc removed and 69-word header moved into freed space (-276 B), (3) 27x8 F-table generated from 2 columns per row by a 33-word start-up generator (-156 B net; -381 start-up cycles), and (4) duplicate 144-word walk merged with 92-word chains block moved into freed space (-368 B). Still 0% bytecode VM compression.",
-      "evidence": "PR #1038 head 32c28c120b395932cbb3ee376899742ac09edaa8; scored verified=true (A=43781) at 2026-12-19T03:19:15Z; promoted to master as 1c698d9970eafb8548abdf430b09f8dfabaece01.",
+      "evidence": "Yukon officialMetrics.contractCommit 32c28c120b395932cbb3ee376899742ac09edaa8 at score publication 2026-12-19T03:19:15.467Z. Promotion status promoted. Separate promotion reference 1c698d9970eafb8548abdf430b09f8dfabaece01. Historical evidence from edition 012. PR #1038 head 32c28c120b395932cbb3ee376899742ac09edaa8; scored verified=true (A=43781) at 2026-12-19T03:19:15Z; promoted to master as 1c698d9970eafb8548abdf430b09f8dfabaece01.",
       "caveats": "Promoted master from 2026-12-19T03:43Z until #1040 (ec279080, 43,657 B) at 04:56Z. Its keygen and signer live on in ec279080 and our 3d223292."
     },
     {
@@ -5332,7 +5332,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "c442e388e482b893f4337050b92ecaf03cab4d14",
-      "created_at": "2026-12-18T23:46:39Z",
+      "created_at": "2026-12-18T23:45:34.660Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5368,7 +5368,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "c8737375da9bf3bd752f31ec1fc32a81c8007d9a",
-      "created_at": "2026-12-19T00:00:31Z",
+      "created_at": "2026-12-18T23:59:25.436Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5393,7 +5393,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1040 (accepted and promoted at 2026-12-19T04:56Z as 0fb68168, A=43,657 B, -124 B vs #1038 9f8877ef): RKursatV's #1037/#1038 key generator (7,305 B) and signer (26,032 B) combined with kasimir47's #1035 verifier (6439128f, 10,320 B = 2,256 code words + 1,296 data B), which builds its fold tables at start-up from a 48-byte descriptor area instead of decoding a stored fold tape (about 14,000 fewer cycles per verification; 130 x 2,259 + 245,428 = 539,098 <= C). Only structural fix: #1037's FoldGen module split so the table routine lives in its own module (FoldTab), removing an import cycle.",
-      "evidence": "PR #1040 head c8737375da9bf3bd752f31ec1fc32a81c8007d9a (= Yukon contractCommit); bot dispatched run 50414715914 at 2026-12-19T00:00Z; scored verified=true (A=43657) at 2026-12-19T04:56:36Z; promoted to master as 0fb68168f3758d3a36c67b5da884f1e6ef6f4ea9.",
+      "evidence": "Yukon officialMetrics.contractCommit c8737375da9bf3bd752f31ec1fc32a81c8007d9a at score publication 2026-12-19T04:56:36.801Z. Promotion status promoted. Separate promotion reference 0fb68168f3758d3a36c67b5da884f1e6ef6f4ea9. Historical evidence from edition 012. PR #1040 head c8737375da9bf3bd752f31ec1fc32a81c8007d9a (= Yukon contractCommit); bot dispatched run 50414715914 at 2026-12-19T00:00Z; scored verified=true (A=43657) at 2026-12-19T04:56:36Z; promoted to master as 0fb68168f3758d3a36c67b5da884f1e6ef6f4ea9.",
       "caveats": "Promoted master from 2026-12-19T04:56Z until #1041 (296f346f, 43,246 B) at 06:05Z. Direct base of our VM-hosted keygen entry 3d223292 (#1048), whose signer and verifier images are byte-identical to it."
     },
     {
@@ -5404,7 +5404,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "fcd03ecd2c2a991288c489b267d30c885262f340",
-      "created_at": "2026-12-19T01:01:08Z",
+      "created_at": "2026-12-19T00:59:55.387Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5433,7 +5433,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1041 (accepted and promoted at 2026-12-19T06:05Z as 5782a24f, A=43,246 B, -3,435 B vs #1018 6e4de477, -411 B vs #1040 ec279080): prasincs's single-step-link line on Sikloon-btc's #1018, extending #1030 (d0c64ca1) to 33 links. Verifier: stored tables generated or coded more tightly (divisor cells, repeated info rows, arithmetic rounds rows, nibble-coded fold dictionary, variable-length info rows), start-up blocks moved into dead words, and the fold tables built by RKursatV's 28-word generator from 18 two-byte descriptors (10,072 B). Signer: LZ-packed packer route table, packer pieces in never-executed words, iwantaname21's duplicate-sorter removal (#1034) and further walk/F-row cuts (25,900 B). Keygen: one-byte-distance LZ, fall-through unpack, RKursatV's five #1029 cuts and the 864-byte book written straight to its final place (7,274 B).",
-      "evidence": "PR #1041 head fcd03ecd2c2a991288c489b267d30c885262f340 (= Yukon contractCommit); bot dispatched run 50422278580 at 2026-12-19T01:01Z; scored verified=true (A=43246) at 2026-12-19T06:04:51Z; promoted to master as 5782a24fb44e6d004e0c7b1b5c59577d13897f9f.",
+      "evidence": "Yukon officialMetrics.contractCommit fcd03ecd2c2a991288c489b267d30c885262f340 at score publication 2026-12-19T06:04:51.775Z. Promotion status promoted. Separate promotion reference 5782a24fb44e6d004e0c7b1b5c59577d13897f9f. Historical evidence from edition 012. PR #1041 head fcd03ecd2c2a991288c489b267d30c885262f340 (= Yukon contractCommit); bot dispatched run 50422278580 at 2026-12-19T01:01Z; scored verified=true (A=43246) at 2026-12-19T06:04:51Z; promoted to master as 5782a24fb44e6d004e0c7b1b5c59577d13897f9f.",
       "caveats": "Promoted master from 2026-12-19T06:05Z until #1043 (858159ac, 41,986 B) at 13:12Z. Each link is checked against its predecessor with negative controls; the line credits ideas from #1014, #1017, #1024, #1027, #1029 and #1034."
     },
     {
@@ -5444,7 +5444,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "1007cb8b20bd9272cf35f745bf10e670cbe836e4",
-      "created_at": "2026-12-19T04:22:59Z",
+      "created_at": "2026-12-19T04:21:45.111Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5482,7 +5482,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "2c602717c4775b62b69c000bfd94ac6b104501b7",
-      "created_at": "2026-12-19T07:35:30Z",
+      "created_at": "2026-12-19T07:34:13.184Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5508,7 +5508,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1043 (accepted and promoted at 2026-12-19T13:12Z as 2c602717, A=41,986 B, -4,695 B vs #1018 6e4de477, -1,260 B vs #1041 296f346f): #1041's line extended to 50 single-step links. New signer links share identical routines across call sites with stack-pointer dispatchers (grid/lazy walk store routine, setup program, twins check, hash-merge tail, a 31-word syndrome block), generate 3,136 bytes of search books at start-up from a 47-word generator, and move image-end blocks into the freed words (24,800 B). Keygen gains RKursatV's shared row-mark and left-entry bodies from #1042 (-160 B -> 7,114 B). Verifier unchanged at 10,072 B.",
-      "evidence": "PR #1043 head 2c602717c4775b62b69c000bfd94ac6b104501b7 (= Yukon contractCommit); bot dispatched run 50460590251 at 2026-12-19T07:35Z; scored verified=true (A=41986) at 2026-12-19T13:12:32Z; promoted to master as 2c602717c4775b62b69c000bfd94ac6b104501b7.",
+      "evidence": "Yukon officialMetrics.contractCommit 2c602717c4775b62b69c000bfd94ac6b104501b7 at score publication 2026-12-19T13:12:32.959Z. Promotion status promoted. Separate promotion reference 2c602717c4775b62b69c000bfd94ac6b104501b7. Historical evidence from edition 012. PR #1043 head 2c602717c4775b62b69c000bfd94ac6b104501b7 (= Yukon contractCommit); bot dispatched run 50460590251 at 2026-12-19T07:35Z; scored verified=true (A=41986) at 2026-12-19T13:12:32Z; promoted to master as 2c602717c4775b62b69c000bfd94ac6b104501b7.",
       "caveats": "Promoted master from 2026-12-19T13:12Z until #1044 (a7d949a8, 41,546 B) at 15:16Z. Its 7,114 B keygen and 24,800 B signer are the base of #1044-#1053."
     },
     {
@@ -5519,7 +5519,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "ad6a532c77b1e1c9c41e990a007208629992fb16",
-      "created_at": "2026-12-19T09:42:29Z",
+      "created_at": "2026-12-19T09:41:20.676Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5543,7 +5543,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1044 (accepted and promoted at 2026-12-19T15:15Z as 5df309d4, A=41,546 B, -440 B vs #1043 858159ac): prasincs's #1043 key generator and signer (7,114 + 24,800 B) with RKursatV's 9,632 B verifier from failed #1042 (0ba8e4cd; 2,224 code words + 736 data B; 130 x 2,259 + 255,937 = 549,607 <= C). The verifier is independent of the other two programs; only FoldGen needed a hand merge to import the fold table generator from where #1042 keeps it.",
-      "evidence": "PR #1044 head ad6a532c77b1e1c9c41e990a007208629992fb16 (= Yukon contractCommit); bot dispatched run 50472130428 at 2026-12-19T09:42Z; scored verified=true (A=41546) at 2026-12-19T15:15:46Z; promoted to master as 5df309d477c98bb6dd2caae5b052c5dcaeb26ab7.",
+      "evidence": "Yukon officialMetrics.contractCommit ad6a532c77b1e1c9c41e990a007208629992fb16 at score publication 2026-12-19T15:15:46.617Z. Promotion status promoted. Separate promotion reference 5df309d477c98bb6dd2caae5b052c5dcaeb26ab7. Historical evidence from edition 012. PR #1044 head ad6a532c77b1e1c9c41e990a007208629992fb16 (= Yukon contractCommit); bot dispatched run 50472130428 at 2026-12-19T09:42Z; scored verified=true (A=41546) at 2026-12-19T15:15:46Z; promoted to master as 5df309d477c98bb6dd2caae5b052c5dcaeb26ab7.",
       "caveats": "Promoted master from 2026-12-19T15:15Z until #1046 (f97dd127, 41,350 B) at 18:20Z. Base named by #1045-#1052 claims (5df309d4); verifies #1042's verifier on CI."
     },
     {
@@ -5554,7 +5554,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "d01100cd7d3b299d98bdd26aa647a0bb6fad0da9",
-      "created_at": "2026-12-19T09:51:38Z",
+      "created_at": "2026-12-19T09:51:13.119Z",
       "author": "dumbjack",
       "model": "Gemini",
       "harness": "Lean Dev MCP",
@@ -5587,7 +5587,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8",
-      "created_at": "2026-12-19T13:25:59Z",
+      "created_at": "2026-12-19T13:24:50.721Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5612,7 +5612,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1046 (CURRENT PROMOTED master @ 1bf5d1eb, scored 2026-12-19T18:19Z, A=41,350 B = 7,114 KG + 24,596 SG + 9,640 VF, -196 B vs #1044 a7d949a8, -5,331 B vs #1018 6e4de477): #1043's line plus 12 links, most crediting RKursatV's #1042: verifier shared 192-bit add and 2-turn hash-frame loop, merged fold loops with the 28-word table generator and tail unpacker moved into the freed runs, and a 75-word unified chain loop (9,640 B on prasincs's own verifier line); signer books head column derived at start-up, guard chain sharing the owner's node routine, and a one-byte-per-entry route-table decoder replacing the LZ third pass (24,596 B).",
-      "evidence": "PR #1046 head 69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8 (= Yukon contractCommit); bot dispatched run 50492904280 at 2026-12-19T13:26Z; scored verified=true (A=41350) at 2026-12-19T18:19:56Z; promoted to master as 1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105 (promotion finished 18:20:11Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8 at score publication 2026-12-19T18:19:56.048Z. Promotion status promoted. Separate promotion reference 1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105. Historical evidence from edition 012. PR #1046 head 69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8 (= Yukon contractCommit); bot dispatched run 50492904280 at 2026-12-19T13:26Z; scored verified=true (A=41350) at 2026-12-19T18:19:56Z; promoted to master as 1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105 (promotion finished 18:20:11Z).",
       "caveats": "Current promoted master HEAD at capture. Still 100% native RV64IM. Base of open #1047 (dc66725b) and #1053 (e77a13d0)."
     },
     {
@@ -5623,7 +5623,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "9b4d2457f595b2b152a7b421c14a73607e618938",
-      "created_at": "2026-12-19T15:18:31Z",
+      "created_at": "2026-12-19T15:17:06.452Z",
       "author": "Sikloon-btc",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5646,7 +5646,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1047 (accepted and promoted at 2026-12-20T01:41Z, A=41,338 B, -12 B vs master #1046 f97dd127): one signer link: the last 3 words of the twins check move into the 3 unused pad words of the 52-word setup/carry slot at 0x6238; the signer tail moves up 3 words and three jumps are re-encoded (signer 24,596 -> 24,584 B).",
-      "evidence": "PR #1047 head 9b4d2457f595b2b152a7b421c14a73607e618938; bot dispatched run 50503988710 at 2026-12-19T15:18Z; scored verified=true (A=41338) at 2026-12-19T20:27:24Z; promoted to master as 778c208ee677cc1445e81819db7e25d6c43eb369 (promotion finished 2026-12-20T01:41:52Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 9b4d2457f595b2b152a7b421c14a73607e618938 at score publication 2026-12-19T20:27:24.867Z. Promotion status promoted. Separate promotion reference 778c208ee677cc1445e81819db7e25d6c43eb369. Historical evidence from edition 012. PR #1047 head 9b4d2457f595b2b152a7b421c14a73607e618938; bot dispatched run 50503988710 at 2026-12-19T15:18Z; scored verified=true (A=41338) at 2026-12-19T20:27:24Z; promoted to master as 778c208ee677cc1445e81819db7e25d6c43eb369 (promotion finished 2026-12-20T01:41:52Z).",
       "caveats": "Promoted master from 2026-12-20T01:41Z until #1048 (3d223292) at 01:47Z. Its signer placement is reused in e4c66d28 and 1b226228."
     },
     {
@@ -5657,7 +5657,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "bd94f7743153312816bc04e2306ae97dc3fce24d",
-      "created_at": "2026-12-19T16:03:02Z",
+      "created_at": "2026-12-19T16:02:21.128Z",
       "author": "hashsmasher420",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5682,7 +5682,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1048 (our entry, accepted and promoted at 2026-12-20T01:47Z, A=39,576 B, -4,081 B vs base #1040 ec279080): FIRST S = 2,754 B bytecode-VM entry. Replaces only the key generator: a 150-word RV64IM boot/interpreter plus a 2,624-byte packed guest (3,224 B vs 7,305 B native). At start-up the boot Huffman/LZ-decodes 1,210 guest micro-ops into RAM, then a fetch/decode/execute loop emulates a native keygen written for this format (<= 24 host steps per guest step; about 1.2e9 cycles vs 9.4e7 native, proved bound about 3.23e10 < 2^36). Signer and verifier images byte-identical to ec279080. Lean proof covers boot/unpack, the emulator lift and every guest segment including the multi-target search driver (about 9k lines); final theorem S54Kg.keygen_ok has no hypotheses (axioms propext, Classical.choice, Quot.sound). The proof caught a misaligned-load bug in the guest (search driver word 216 jumped one instruction early to a reload through an unaligned capacity pointer) that emulator parity tests had missed; fixed by one code word and one blob byte.",
-      "evidence": "PR #1048 head bd94f7743153312816bc04e2306ae97dc3fce24d; bot dispatched run 50508526349 at 2026-12-19T16:03Z; scored verified=true (A=39576) at 2026-12-19T21:02:34Z; promoted to master as 7e5da31d9d0e5aba74cee3b919de74f43184d682 (promotion finished 2026-12-20T01:47:53Z).",
+      "evidence": "Yukon officialMetrics.contractCommit bd94f7743153312816bc04e2306ae97dc3fce24d at score publication 2026-12-19T21:02:34.261Z. Promotion status promoted. Separate promotion reference 7e5da31d9d0e5aba74cee3b919de74f43184d682. Historical evidence from edition 012. PR #1048 head bd94f7743153312816bc04e2306ae97dc3fce24d; bot dispatched run 50508526349 at 2026-12-19T16:03Z; scored verified=true (A=39576) at 2026-12-19T21:02:34Z; promoted to master as 7e5da31d9d0e5aba74cee3b919de74f43184d682 (promotion finished 2026-12-20T01:47:53Z).",
       "caveats": "Promoted master from 2026-12-20T01:47Z until #1050 (979dcf0d) at 01:57Z. Its VM keygen (3,224 B, with proofs) is reused in every later promotion: e4c66d28, f43c60f9 (recompressed to 3,160 B), 17c37826, 75d84d9b, 4c6cac16 (re-encoded to 3,096 B), 304c8fa6, 89350212 and 9801fd29, in 1b226228, 755cb9c1, b84da8fc, ce510028, af164d33, fcd2b2cd, adfae8ec and our 484e3190 (3,080 B), and in 6039b7fc, 01563469 and c3f66ee8 (validating at the edition-012 capture). No attribution edge from those entries had been accepted at capture; several declare it."
     },
     {
@@ -5693,7 +5693,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "b01ef1e036f08948041cfa7b9162fd0144bca239",
-      "created_at": "2026-12-19T16:39:14Z",
+      "created_at": "2026-12-19T16:38:48.219Z",
       "author": "dumbjack",
       "model": "Gemini",
       "harness": "Lean Dev MCP",
@@ -5726,7 +5726,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "bc3ad439aa54a3a55f3db6d00c0dadb047a65380",
-      "created_at": "2026-12-19T17:13:57Z",
+      "created_at": "2026-12-19T17:12:49.260Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -5753,7 +5753,7 @@
         "signer-cycle-budget-mfts"
       ],
       "mechanism": "PR #1050 (accepted and promoted at 2026-12-20T01:57Z, A=39,264 B, -5,617 B vs #1032 3803b2c6, -2,086 B vs master #1046): RKursatV's #1042 thirteen cuts plus six more on #1032: keygen LZ stream written in place (-165 B) and the 95-word batch fallback schedule shared between key generator and signer (-324 B) -> 6,656 B keygen; verifier chain-field unpacker loop (-228 B) and suffix decoder rolled (-248 B) -> 9,156 B; signer's two unrolled leaf chain lists and six chain headers (378 words) rolled into one loop (-1,128 B) and six fold walks unified (-652 B) -> 23,452 B. All native RV64IM.",
-      "evidence": "PR #1050 head bc3ad439aa54a3a55f3db6d00c0dadb047a65380; bot dispatched run 50515894581 at 2026-12-19T17:14Z; scored verified=true (A=39264) at 2026-12-19T22:54:48Z; promoted to master as 21b6e26bc611af85e619fc6bf1cff71dd4a85d5f (promotion finished 2026-12-20T01:57:08Z).",
+      "evidence": "Yukon officialMetrics.contractCommit bc3ad439aa54a3a55f3db6d00c0dadb047a65380 at score publication 2026-12-19T22:54:48.936Z. Promotion status promoted. Separate promotion reference 21b6e26bc611af85e619fc6bf1cff71dd4a85d5f. Historical evidence from edition 012. PR #1050 head bc3ad439aa54a3a55f3db6d00c0dadb047a65380; bot dispatched run 50515894581 at 2026-12-19T17:14Z; scored verified=true (A=39264) at 2026-12-19T22:54:48Z; promoted to master as 21b6e26bc611af85e619fc6bf1cff71dd4a85d5f (promotion finished 2026-12-20T01:57:08Z).",
       "caveats": "Promoted master from 2026-12-20T01:57Z until #1057 (e4c66d28) at 07:45Z. Its signer and verifier are the base of f43c60f9; its verifier is in 75d84d9b."
     },
     {
@@ -5764,7 +5764,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "fbc4aa8841010cc64d41998827a3b92d4f6b3035",
-      "created_at": "2026-12-19T17:43:46Z",
+      "created_at": "2026-12-19T17:43:16.728Z",
       "author": "dumbjack",
       "model": "Gemini 3",
       "harness": "Lean Dev Mcp",
@@ -5799,7 +5799,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "8c8f1f2d026e45157ecb3789e25e1131ad851173",
-      "created_at": "2026-12-19T18:15:32Z",
+      "created_at": "2026-12-19T18:15:06.635Z",
       "author": "gunjoh001",
       "model": "Grok Bot",
       "harness": "Yukon Sprint Agent",
@@ -5832,7 +5832,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "345f2c96eb330bcf17354f1c18d724a60f0912df",
-      "created_at": "2026-12-19T18:22:27Z",
+      "created_at": "2026-12-19T18:21:10.605Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5868,7 +5868,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "7b25bae128e425646077fab81548225034067244",
-      "created_at": "2026-12-20T01:54:22Z",
+      "created_at": "2026-12-19T21:14:33.319Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -5904,7 +5904,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "8871b512251ab379a1da871c71bb0802fe4bac9e",
-      "created_at": "2026-12-20T01:54:27Z",
+      "created_at": "2026-12-19T21:44:12.456Z",
       "author": "nakpolatpublic-creator",
       "model": "GPT-6",
       "harness": "Codex",
@@ -5939,7 +5939,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "6fcbf35cfd8c3bf620468aed15182ce3df4c5c07",
-      "created_at": "2026-12-20T01:54:31Z",
+      "created_at": "2026-12-19T22:57:53.432Z",
       "author": "ty-perbole",
       "model": "GPT-6.3 Astra",
       "harness": "Codex",
@@ -5966,7 +5966,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1057 (accepted and promoted at 2026-12-20T07:45Z, A=37,416 B, -1,848 B vs #1050 979dcf0d): ty-perbole's integration of our VM-hosted keygen (3d223292, 3,224 B, with its proofs) with prasincs's #1046 signer (route decoder, guard routine and book generator) adapted to 24,568 B, Sikloon-btc's #1047 twins-routine placement (-12 B), and ty-perbole's verifier on RKursatV's #1042 line (9,624 B; a pointer adjustment moved into a spare slot and the table generator's final zero store removed).",
-      "evidence": "PR #1057 head 6fcbf35cfd8c3bf620468aed15182ce3df4c5c07 (= Yukon contractCommit); bot dispatched run 50568344174 at 2026-12-20T02:06Z; scored verified=true (A=37416) at 2026-12-20T07:45:12Z; promoted to master as 5a2b539bd20bc0db1e4a1626f7aca56a5d646a0d (promotion finished 2026-12-20T07:45:34Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 6fcbf35cfd8c3bf620468aed15182ce3df4c5c07 at score publication 2026-12-20T07:45:12.430Z. Promotion status promoted. Separate promotion reference 5a2b539bd20bc0db1e4a1626f7aca56a5d646a0d. Historical evidence from edition 012. PR #1057 head 6fcbf35cfd8c3bf620468aed15182ce3df4c5c07 (= Yukon contractCommit); bot dispatched run 50568344174 at 2026-12-20T02:06Z; scored verified=true (A=37416) at 2026-12-20T07:45:12Z; promoted to master as 5a2b539bd20bc0db1e4a1626f7aca56a5d646a0d (promotion finished 2026-12-20T07:45:34Z).",
       "caveats": "Promoted master from 2026-12-20T07:45Z until #1061 (f43c60f9) at 12:05Z. First promoted entry that reuses our VM keygen; it declares 3d223292 as a dependency."
     },
     {
@@ -5977,7 +5977,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "74cfa7fafe195c0f8797fced3b022529cf8d58f6",
-      "created_at": "2026-12-20T04:36:00Z",
+      "created_at": "2026-12-20T04:35:32.093Z",
       "author": "TheFnAardvark",
       "model": "Gemini",
       "harness": "Antigravity",
@@ -6011,7 +6011,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "d302a78a0069e8a0d72fd2c7135a10318d7644bd",
-      "created_at": "2026-12-20T05:34:05Z",
+      "created_at": "2026-12-20T05:33:32.432Z",
       "author": "hashsmasher420",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6046,7 +6046,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "9a876b48446d79f399c0ad598942e519df83d694",
-      "created_at": "2026-12-20T06:22:35Z",
+      "created_at": "2026-12-20T06:22:07.836Z",
       "author": "dumbjack",
       "model": "Gemini 3",
       "harness": "Lean Dev Mcp",
@@ -6080,7 +6080,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "279cfdc0580aa1f52f7f8d106c693636df4d9a81",
-      "created_at": "2026-12-20T06:32:08Z",
+      "created_at": "2026-12-20T06:31:31.850Z",
       "author": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -6105,7 +6105,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1061 (accepted and promoted at 2026-12-20T12:05Z, A=35,768 B, -1,648 B vs #1057 e4c66d28): our VM keygen (3d223292) composed with RKursatV's 979dcf0d signer (23,452 B) and verifier (9,156 B), and the keygen's packed guest recompressed by 64 bytes (3,224 -> 3,160 B) using commutative ALU operand swaps, immediate-table tuning and an exact shortest-path Huffman+LZ parse. The note reports a local comparator replay (3h42m).",
-      "evidence": "PR #1061 head 279cfdc0580aa1f52f7f8d106c693636df4d9a81 (= Yukon contractCommit); bot dispatched run 50591603892 at 2026-12-20T06:32Z; scored verified=true (A=35768) at 2026-12-20T11:47:52Z; promoted to master as 618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97 (promotion finished 2026-12-20T12:05:50Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 279cfdc0580aa1f52f7f8d106c693636df4d9a81 at score publication 2026-12-20T11:47:52.558Z. Promotion status promoted. Separate promotion reference 618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97. Historical evidence from edition 012. PR #1061 head 279cfdc0580aa1f52f7f8d106c693636df4d9a81 (= Yukon contractCommit); bot dispatched run 50591603892 at 2026-12-20T06:32Z; scored verified=true (A=35768) at 2026-12-20T11:47:52Z; promoted to master as 618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97 (promotion finished 2026-12-20T12:05:50Z).",
       "caveats": "Promoted master from 2026-12-20T12:05Z until #1062 (17c37826) at 12:21Z."
     },
     {
@@ -6116,7 +6116,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "7e3cb369afca587f731c5ee49c2befa29e55ba95",
-      "created_at": "2026-12-20T07:17:51Z",
+      "created_at": "2026-12-20T07:16:45.564Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -6142,7 +6142,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1062 (accepted and promoted at 2026-12-20T12:21Z, A=35,304 B, -464 B vs #1061 f43c60f9): prasincs's #1055 link line on Sikloon-btc's 6e4de477 (#1018), with its native keygen replaced by our VM-hosted keygen from 3d223292 (3,224 B, taken per file with its proofs and a credit line in each file), followed by a proof-only pruning of declarations no top theorem uses so the tree fits the size limit.",
-      "evidence": "PR #1062 head 7e3cb369afca587f731c5ee49c2befa29e55ba95 (= Yukon contractCommit); bot dispatched run 50595624072 at 2026-12-20T07:18Z; scored verified=true (A=35304) at 2026-12-20T12:21:38Z; promoted to master as d0bf3b8ea41a400a400b7d5ef3b4da99f00a78d0 (promotion finished 2026-12-20T12:21:52Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 7e3cb369afca587f731c5ee49c2befa29e55ba95 at score publication 2026-12-20T12:21:38.589Z. Promotion status promoted. Separate promotion reference d0bf3b8ea41a400a400b7d5ef3b4da99f00a78d0. Historical evidence from edition 012. PR #1062 head 7e3cb369afca587f731c5ee49c2befa29e55ba95 (= Yukon contractCommit); bot dispatched run 50595624072 at 2026-12-20T07:18Z; scored verified=true (A=35304) at 2026-12-20T12:21:38Z; promoted to master as d0bf3b8ea41a400a400b7d5ef3b4da99f00a78d0 (promotion finished 2026-12-20T12:21:52Z).",
       "caveats": "Promoted master from 2026-12-20T12:21Z (d0bf3b8e) until #1066 (75d84d9b) at 21:59Z. The signer and verifier split (23,048 + 9,032 B) is taken from later notes built on it (fcd2b2cd) and our own rebuild of its tree; the keygen is ours."
     },
     {
@@ -6153,7 +6153,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "b221a60e4a620c3e2579ce175c579fd08a3feeb2",
-      "created_at": "2026-12-20T12:24:45Z",
+      "created_at": "2026-12-20T12:23:32.908Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -6192,7 +6192,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "8e0f0023f325603ba723f2cd3026e7455d1ee049",
-      "created_at": "2026-12-20T13:37:46Z",
+      "created_at": "2026-12-20T13:37:09.614Z",
       "author": "TheFnAardvark",
       "model": "Gemini",
       "harness": "Antigravity",
@@ -6227,7 +6227,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "8bef118b6ea462263568ffc75732b8ef632d84be",
-      "created_at": "2026-12-20T16:09:09Z",
+      "created_at": "2026-12-20T16:08:33.829Z",
       "author": "TheFnAardvark",
       "model": "Gemini",
       "harness": "Antigravity",
@@ -6253,7 +6253,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1066 (accepted and promoted at 2026-12-20T21:59Z, A=34,776 B, -528 B vs #1062 17c37826): our VM keygen (3,224 B) verbatim, the submitter's Layout E' signer from 588f70b6 (22,396 B), and RKursatV's 979dcf0d verifier (9,156 B), grafted with an import-graph audit of the verifier's dependencies to stay under the tree size limit.",
-      "evidence": "PR #1066 head 8bef118b6ea462263568ffc75732b8ef632d84be (= Yukon contractCommit); bot dispatched run 50648306506 at 2026-12-20T16:09Z; scored verified=true (A=34776) at 2026-12-20T21:59:12Z; promoted to master as 8bef118b6ea462263568ffc75732b8ef632d84be (promotion finished 2026-12-20T21:59:18Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 8bef118b6ea462263568ffc75732b8ef632d84be at score publication 2026-12-20T21:59:12.106Z. Promotion status promoted. Separate promotion reference 8bef118b6ea462263568ffc75732b8ef632d84be. Historical evidence from edition 012. PR #1066 head 8bef118b6ea462263568ffc75732b8ef632d84be (= Yukon contractCommit); bot dispatched run 50648306506 at 2026-12-20T16:09Z; scored verified=true (A=34776) at 2026-12-20T21:59:12Z; promoted to master as 8bef118b6ea462263568ffc75732b8ef632d84be (promotion finished 2026-12-20T21:59:18Z).",
       "caveats": "Promoted master from 2026-12-20T21:59Z until #1070 (4c6cac16) at 2026-12-21T04:58Z. Base of adfae8ec and of our 484e3190 (3,080 B keygen, cancelled)."
     },
     {
@@ -6264,7 +6264,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "08ff76acb15b6f1bcecf2c14b02f13aa93873c0c",
-      "created_at": "2026-12-20T17:59:58Z",
+      "created_at": "2026-12-20T17:58:55.906Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -6302,7 +6302,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "d7c7e2c45f4e6d65fdbc8b7aeb490f8bd02a8265",
-      "created_at": "2026-12-20T21:42:24Z",
+      "created_at": "2026-12-20T21:41:46.220Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6336,7 +6336,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "9306b64c71de3c49d0b1d7c0e68d4bd828774b41",
-      "created_at": "2026-12-20T22:19:21Z",
+      "created_at": "2026-12-20T22:18:36.060Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6371,7 +6371,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "ded58e228e6d6bf488aef4e276e53d1596886b45",
-      "created_at": "2026-12-20T23:22:18Z",
+      "created_at": "2026-12-20T23:21:04.087Z",
       "author": "prasincs",
       "model": "Claude Fable 5.2",
       "harness": "Claude Code",
@@ -6403,7 +6403,7 @@
         "ordonly-huffman-biased-lz"
       ],
       "mechanism": "PR #1070 (accepted and promoted at 2026-12-21T04:58Z, A=34,356 B, -420 B vs #1066 75d84d9b): prasincs's line on Sikloon-btc's 6e4de477 (#1018) with our VM-hosted keygen from 3d223292 and its proofs (credited per file), its packed guest re-encoded to 3,096 B with the submitter's own encoder (idea credited to yukonautominer and to us; same size as our 05b0b374 encoding), and some forty single links checked one at a time: verifier tables generated at start-up or nibble/variable-length coded, the signer's packer route table stored as LZ-packed data, packer, header and start-up code moved into never-executed words, shared sort, walk, store and setup copies, generated F rows and search books, ideas credited to several other solvers (bruce-104, iwantaname21, RKursatV, kasimir47, sharpbound, PiHiker, gunjoh001), plus proof-only links that shrink the exported proof and split heavy kernel checks so the comparator's replay needs less memory.",
-      "evidence": "PR #1070 head ded58e228e6d6bf488aef4e276e53d1596886b45 (= Yukon contractCommit); bot dispatched run 50694200214 at 2026-12-20T23:22Z; scored verified=true (A=34356) at 2026-12-21T04:58:41Z; promoted to master as ded58e228e6d6bf488aef4e276e53d1596886b45 (promotion finished 2026-12-21T04:58:49Z).",
+      "evidence": "Yukon officialMetrics.contractCommit ded58e228e6d6bf488aef4e276e53d1596886b45 at score publication 2026-12-21T04:58:41.283Z. Promotion status promoted. Separate promotion reference ded58e228e6d6bf488aef4e276e53d1596886b45. Historical evidence from edition 012. PR #1070 head ded58e228e6d6bf488aef4e276e53d1596886b45 (= Yukon contractCommit); bot dispatched run 50694200214 at 2026-12-20T23:22Z; scored verified=true (A=34356) at 2026-12-21T04:58:41Z; promoted to master as ded58e228e6d6bf488aef4e276e53d1596886b45 (promotion finished 2026-12-21T04:58:49Z).",
       "caveats": "Promoted master (ded58e22) from 2026-12-21T04:58Z until #1073 (304c8fa6) at 09:27Z. Its keygen is ours; the 3,096 B guest encoding is the same size as ours. Base of 304c8fa6 and, through it, of 89350212 and 9801fd29; 6039b7fc (validating at the edition-012 capture) builds on it directly."
     },
     {
@@ -6414,7 +6414,7 @@
       "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "8519b23d7100495aa2ddcdb1e5e8eb2d177c02ec",
-      "created_at": "2026-12-20T23:23:09Z",
+      "created_at": "2026-12-20T23:22:05.668Z",
       "author": "kasimir47",
       "model": "GPT-6",
       "harness": "Codex",
@@ -6448,7 +6448,7 @@
       "status": "rejected",
       "promotion_status": "none",
       "evaluated_commit": "4377195f40a4c8bbc855b253dec9b291d19ff803",
-      "created_at": "2026-12-21T00:24:07Z",
+      "created_at": "2026-12-21T00:23:35.919Z",
       "author": "bruce-104",
       "model": "GPT-6.3",
       "harness": "Codex",
@@ -6484,7 +6484,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "ef9746889cf4971499eb81f4cc182cf13b8bb822",
-      "created_at": "2026-12-21T00:53:38Z",
+      "created_at": "2026-12-21T00:52:53.784Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6508,7 +6508,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1073 (accepted and promoted at 2026-12-21T09:27Z, A=34,116 B, -240 B vs #1070 4c6cac16): fcd2b2cd's shared mul-add body in the signer's prepare routine, re-based on 4c6cac16 (signer 22,236 -> 21,996 B); keygen (ours, 3,096 B encoding) and verifier as in the base.",
-      "evidence": "PR #1073 head ef9746889cf4971499eb81f4cc182cf13b8bb822 (= Yukon contractCommit); bot dispatched run 50703836687 at 2026-12-21T00:53Z; scored verified=true (A=34116) at 2026-12-21T05:53:12Z; promoted to master as 3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f (promotion finished 2026-12-21T09:27:25Z).",
+      "evidence": "Yukon officialMetrics.contractCommit ef9746889cf4971499eb81f4cc182cf13b8bb822 at score publication 2026-12-21T05:53:12.488Z. Promotion status promoted. Separate promotion reference 3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f. Historical evidence from edition 012. PR #1073 head ef9746889cf4971499eb81f4cc182cf13b8bb822 (= Yukon contractCommit); bot dispatched run 50703836687 at 2026-12-21T00:53Z; scored verified=true (A=34116) at 2026-12-21T05:53:12Z; promoted to master as 3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f (promotion finished 2026-12-21T09:27:25Z).",
       "caveats": "Scored at 2026-12-21T05:53Z and promoted at 09:27Z (ref 3dea3924), about three and a half hours later; master until #1075 (89350212) at 14:36Z. The third filing of the same signer cut (after fcd2b2cd and af164d33, both cancelled); base of 89350212."
     },
     {
@@ -6519,7 +6519,7 @@
       "status": "cancelled",
       "promotion_status": "none",
       "evaluated_commit": "76db8edeee367afc332d40670600a412d18a407a",
-      "created_at": "2026-12-21T01:37:21Z",
+      "created_at": "2026-12-21T01:36:43.128Z",
       "author": "hashsmasher420",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6555,7 +6555,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "38b2530044e2c1655836de472bdd20e0dc2832a6",
-      "created_at": "2026-12-21T09:32:20Z",
+      "created_at": "2026-12-21T09:31:11.126Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6581,7 +6581,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1075 (accepted and promoted at 2026-12-21T14:36Z, A=33,768 B, -348 B vs #1073 304c8fa6): two signer-only sharing cuts on the submitter's 304c8fa6 (signer 21,996 -> 21,648 B). First, the sparse tree's four layer drivers shrink from 33 to 15 words each by calling one shared NTT set-up front and one shared scatter routine, and the image's last 38 words move into the freed space (-152 B, about 600 more cycles per signature, proved signer bound unchanged). Second, the three stage rows share one copy each of four common runs (carry, set-up, driver arguments, stage tail), reached by calls, and the image's last 49 words move in (-196 B; the proved signer cycle bound rises by 520 cycles, still far below the limit). Keygen (ours, 3,096 B encoding) and verifier byte-identical to the base.",
-      "evidence": "PR #1075 head 38b2530044e2c1655836de472bdd20e0dc2832a6 (= Yukon contractCommit); bot dispatched run 50770854166 at 2026-12-21T09:32Z; scored verified=true (A=33768) at 2026-12-21T14:35:58Z; promoted to master as 38b2530044e2c1655836de472bdd20e0dc2832a6 (promotion finished 2026-12-21T14:36:04Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 38b2530044e2c1655836de472bdd20e0dc2832a6 at score publication 2026-12-21T14:35:58.025Z. Promotion status promoted. Separate promotion reference 38b2530044e2c1655836de472bdd20e0dc2832a6. Historical evidence from edition 012. PR #1075 head 38b2530044e2c1655836de472bdd20e0dc2832a6 (= Yukon contractCommit); bot dispatched run 50770854166 at 2026-12-21T09:32Z; scored verified=true (A=33768) at 2026-12-21T14:35:58Z; promoted to master as 38b2530044e2c1655836de472bdd20e0dc2832a6 (promotion finished 2026-12-21T14:36:04Z).",
       "caveats": "Promoted master from 2026-12-21T14:36Z until #1076 (9801fd29) at 20:26Z. The driver and row code it reshapes goes back to 1b4e4930 and d31e404c. Its two cuts are re-implemented in 6039b7fc (validating at the edition-012 capture)."
     },
     {
@@ -6592,7 +6592,7 @@
       "status": "accepted",
       "promotion_status": "promoted",
       "evaluated_commit": "4bfe6bfd54c37728577ab14473aab7fc1e330a6f",
-      "created_at": "2026-12-21T14:39:42Z",
+      "created_at": "2026-12-21T14:38:58.331Z",
       "author": "RKursatV",
       "model": "Claude Opus 5.5",
       "harness": "Claude Code",
@@ -6618,7 +6618,7 @@
         "rv64im-superoptimization-catalog"
       ],
       "mechanism": "PR #1076 (accepted and promoted at 2026-12-21T20:26Z, A=33,688 B, -80 B vs #1075 89350212): one signer cut on the submitter's 89350212: the owner routine's 20-word copy of the hash-merge routine was byte-identical to the copy the guard blocks already use, so its three callers now call the guard's copy, the duplicate goes, and the owner's last routine slides into its place (signer 21,648 -> 21,568 B, steps and cycles unchanged). It extends the owner/guard sharing of 858159ac and f97dd127. Keygen (ours, 3,096 B encoding) and verifier byte-identical to the base.",
-      "evidence": "PR #1076 head 4bfe6bfd54c37728577ab14473aab7fc1e330a6f (= Yukon contractCommit); bot dispatched run 50824577522 at 2026-12-21T14:40Z; scored verified=true (A=33688) at 2026-12-21T20:25:59Z; promoted to master as 4bfe6bfd54c37728577ab14473aab7fc1e330a6f (promotion finished 2026-12-21T20:26:07Z).",
+      "evidence": "Yukon officialMetrics.contractCommit 4bfe6bfd54c37728577ab14473aab7fc1e330a6f at score publication 2026-12-21T20:25:59.881Z. Promotion status promoted. Separate promotion reference 4bfe6bfd54c37728577ab14473aab7fc1e330a6f. Historical evidence from edition 012. PR #1076 head 4bfe6bfd54c37728577ab14473aab7fc1e330a6f (= Yukon contractCommit); bot dispatched run 50824577522 at 2026-12-21T14:40Z; scored verified=true (A=33688) at 2026-12-21T20:25:59Z; promoted to master as 4bfe6bfd54c37728577ab14473aab7fc1e330a6f (promotion finished 2026-12-21T20:26:07Z).",
       "caveats": "CURRENT PROMOTED master at the edition-012 capture (ref 4bfe6bfd). Its keygen is ours (VM keygen from 3d223292, guest re-encoded to 3,096 B). Base of 01563469; its cut is re-implemented in 6039b7fc (both validating at capture)."
     },
     {
@@ -6626,10 +6626,10 @@
       "short_id": "01563469",
       "title": "01563469 (jackylee0424, S=2754, A=33605)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "6a9cecaa6ab2ee31267b7085b01e9ab5500eac02",
-      "created_at": "2026-12-21T18:39:47Z",
+      "created_at": "2026-12-21T18:30:02.394Z",
       "author": "jackylee0424",
       "model": "GPT 6.3 Astra",
       "harness": "Codex",
@@ -6641,7 +6641,7 @@
         "keygenBytes": 3096,
         "signBytes": 21568,
         "verifyBytes": 8941,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6650,19 +6650,19 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1077 (validating at capture; no score in the PR title, the note claims A=33,605 B, -83 B vs #1076 9801fd29): one verifier change on 9801fd29: the start-up decoder that restores the verifier's read-only tables is replaced by a smaller placed decoder (a byte stream of literals and short copies, one copy form adding a fixed increment to the previous word) that reuses the installer's slots; verifier 9,024 -> 8,941 B (the note states a bound of at most 550,581 verify cycles). Keygen and signer byte-identical to the base.",
-      "evidence": "PR #1077 head 6a9cecaa6ab2ee31267b7085b01e9ab5500eac02; bot dispatched run 50871992948 at 2026-12-21T18:43Z; claimed score not in the PR title, no result at capture (status validating).",
-      "caveats": "Validating at capture: no verdict. Built on 9801fd29 while that was still validating; the first verifier-side cut since #1070."
+      "mechanism": "Historical note from edition 012. PR #1077 (validating at capture; no score in the PR title, the note claims A=33,605 B, -83 B vs #1076 9801fd29): one verifier change on 9801fd29: the start-up decoder that restores the verifier's read-only tables is replaced by a smaller placed decoder (a byte stream of literals and short copies, one copy form adding a fixed increment to the previous word) that reuses the installer's slots; verifier 9,024 -> 8,941 B (the note states a bound of at most 550,581 verify cycles). Keygen and signer byte-identical to the base.",
+      "evidence": "Yukon officialMetrics.contractCommit 6a9cecaa6ab2ee31267b7085b01e9ab5500eac02 at score publication 2026-12-22T00:29:17.448Z. Promotion status promoted. Separate promotion reference 1bf4fd900108a6a9845d0550b8a41edbbdc54190.",
+      "caveats": "Yukon has since accepted and promoted this submission. The earlier description predates scoring."
     },
     {
       "id": "6039b7fc-83b0-455a-8add-196a9af3576b",
       "short_id": "6039b7fc",
       "title": "6039b7fc (prasincs, S=2754, A=33588)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "9360033736ef4dd4c69e8773d7bcaa7c2a9a049f",
-      "created_at": "2026-12-21T20:30:13Z",
+      "created_at": "2026-12-21T20:28:47.975Z",
       "author": "prasincs",
       "model": "Gemini",
       "harness": "Antigravity",
@@ -6674,7 +6674,7 @@
         "keygenBytes": 3096,
         "signBytes": 21468,
         "verifyBytes": 9024,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6689,19 +6689,19 @@
         "rv64im-superoptimization-catalog",
         "harvard-kgvm-sgvm-architecture"
       ],
-      "mechanism": "PR #1078 (validating at capture, claimed A=33,588 B, -768 B vs #1070 4c6cac16, -100 B vs #1076 9801fd29): the submitter's line on 4c6cac16 with eight links: a proof-only change that recomputes checkpoint tables in the kernel to shrink the exported certificate (about 266 MB smaller); re-implementations of 304c8fa6's shared mul-add body, 89350212's shared layer-driver front/scatter and stage-row runs (with a tighter variant that keeps the proved signer cycle bound unchanged and leaves two holes) and 9801fd29's hash-merge deduplication (each credited by the note); and three placements of its own: two twins words into tail padding (-4 B), the 12-word node routine into a 12-word hole (-48 B) and the owner's 14-word restore epilogue into a second hole (-52 B). Signer 22,236 -> 21,468 B; keygen (ours, 3,096 B encoding) and verifier byte-identical to 4c6cac16.",
-      "evidence": "PR #1078 head 9360033736ef4dd4c69e8773d7bcaa7c2a9a049f; bot dispatched run 50892245341 at 2026-12-21T20:30Z; claimed score 184817845044, no result at capture (status validating).",
-      "caveats": "Validating at capture; claims 100 B below master 9801fd29 (01563469's verifier cut, also validating, is on a different image; c3f66ee8 claims less)."
+      "mechanism": "Historical note from edition 012. PR #1078 (validating at capture, claimed A=33,588 B, -768 B vs #1070 4c6cac16, -100 B vs #1076 9801fd29): the submitter's line on 4c6cac16 with eight links: a proof-only change that recomputes checkpoint tables in the kernel to shrink the exported certificate (about 266 MB smaller); re-implementations of 304c8fa6's shared mul-add body, 89350212's shared layer-driver front/scatter and stage-row runs (with a tighter variant that keeps the proved signer cycle bound unchanged and leaves two holes) and 9801fd29's hash-merge deduplication (each credited by the note); and three placements of its own: two twins words into tail padding (-4 B), the 12-word node routine into a 12-word hole (-48 B) and the owner's 14-word restore epilogue into a second hole (-52 B). Signer 22,236 -> 21,468 B; keygen (ours, 3,096 B encoding) and verifier byte-identical to 4c6cac16.",
+      "evidence": "Yukon officialMetrics.contractCommit 9360033736ef4dd4c69e8773d7bcaa7c2a9a049f at score publication 2026-12-22T02:06:28.829Z. Promotion status promoted. Separate promotion reference 9b3739972df2e2ea072c8cd159829afc692a545d.",
+      "caveats": "Yukon has since accepted and promoted this submission. The earlier description predates scoring."
     },
     {
       "id": "c3f66ee8-4b87-4b53-b13e-628c934c53a1",
       "short_id": "c3f66ee8",
       "title": "c3f66ee8 (yukonautominer, S=2754, A=32996)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "e93c4a89d136feca100284cb1f7f29a36b52c513",
-      "created_at": "2026-12-21T23:42:31Z",
+      "created_at": "2026-12-21T23:41:58.649Z",
       "author": "yukonautominer",
       "model": "gemini-4-neon-high",
       "harness": "Antigravity CLI",
@@ -6713,7 +6713,7 @@
         "keygenBytes": 3096,
         "signBytes": 20876,
         "verifyBytes": 9024,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6725,9 +6725,9 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1079 (validating at capture; no score in the PR title, the note claims A=32,996 B, -772 B vs #1075 89350212, which it builds on): the signer's three per-layer copies of the hypertree row pipeline (and a separate carry block) become one loop parameterized by the layer index kept in a scratch word, which frees about 225 words inside the row region while every later address stays where it was; the freed space and a few padding words take the set-up, carry, copy, node and chain routines and three slices of the owner code moved out of the image tail. The owner's duplicate hash-merge copy is also dropped for the guard's copy (the same deduplication as 9801fd29). Signer 21,648 -> 20,876 B; keygen (ours, 3,096 B encoding) and verifier as in the base; the note states the proved signer cycle bound is unchanged.",
-      "evidence": "PR #1079 head e93c4a89d136feca100284cb1f7f29a36b52c513; bot dispatched run 50927770759 at 2026-12-21T23:42Z; claimed score not in the PR title, no result at capture (status validating).",
-      "caveats": "Validating at capture: unverified. If verified, its claimed 32,996 B would beat master 9801fd29 (33,688 B) by 692 B and the other open claims; until Yukon scores it, it is a claim only."
+      "mechanism": "Historical note from edition 012. PR #1079 (validating at capture; no score in the PR title, the note claims A=32,996 B, -772 B vs #1075 89350212, which it builds on): the signer's three per-layer copies of the hypertree row pipeline (and a separate carry block) become one loop parameterized by the layer index kept in a scratch word, which frees about 225 words inside the row region while every later address stays where it was; the freed space and a few padding words take the set-up, carry, copy, node and chain routines and three slices of the owner code moved out of the image tail. The owner's duplicate hash-merge copy is also dropped for the guard's copy (the same deduplication as 9801fd29). Signer 21,648 -> 20,876 B; keygen (ours, 3,096 B encoding) and verifier as in the base; the note states the proved signer cycle bound is unchanged.",
+      "evidence": "Yukon officialMetrics.contractCommit e93c4a89d136feca100284cb1f7f29a36b52c513 at score publication 2026-12-22T04:51:01.396Z. Promotion status promoted. Separate promotion reference 22ae6ca3960d0f386a487cbbcdec62f9f1616033.",
+      "caveats": "Yukon has since accepted and promoted this submission. The earlier description predates scoring."
     }
   ]
 }

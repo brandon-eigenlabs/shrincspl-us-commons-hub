@@ -16,9 +16,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `cdab1b7b-f582-4785-8e4e-749fc83be7d1`
-- **Author:** `dumbjack` · **Created:** `2026-12-18T19:21:18Z`
+- **Author:** `dumbjack` · **Created:** `2026-12-18T19:20:16.942Z`
 - **Official Status:** `rejected` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1`
+- **Recorded study reference:** `c6e120d01fc8bf6f248a3ae3241bb982b0cf1ec1`
 - **Metrics:** `S = 2754 B`, `A = 45345 B`, `C = 550800`, `score = 184817856801` (`official`) (`KG = 7349 B`, `VF = 10528 B`, `SG = 27468 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['4c9c375c', 'f21e2a3d']`

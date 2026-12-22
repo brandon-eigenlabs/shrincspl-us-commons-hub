@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, lekatsas1999samc, demoura2021lean4]
-submissions: [d06f160d, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d, ee0d7198, 1faf5c68, dff842df, 036d2e8c, 7080b0b2, 14d5b6b5, fa431878, f21e2a3d, 4c9c375c, 17d518c3, 733dc9e1, d0c64ca1, 3803b2c6, 6439128f, 9f8877ef, ec279080, 296f346f, 858159ac, a7d949a8, f97dd127, 979dcf0d, e77a13d0, e4c66d28, f43c60f9, 17c37826, 588f70b6, 75d84d9b, 4c6cac16, 304c8fa6, 89350212, 9801fd29, 6039b7fc, 01563469, c3f66ee8]
+submissions: [d06f160d-672d-42b9-8d25-8821b984cf3c, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc, 61aa268a-0154-4ea0-8105-1acf7a0ae170, 23a1a9b5-624e-4bff-8708-3bde4e3a1be7, d31e404c-b92f-4ce8-9908-a668f7ad760f, 6a59bab0-adf1-4e01-9e78-5bb149645cb8, 77a6697d-1b76-4332-819a-aa22df6fa783, ee0d7198-2dd0-4b2b-833c-f50ad2767b0f, 1faf5c68-accc-48f9-9b07-e5aa50f6bd84, dff842df-59b2-48a1-bfa4-d3ecc8b11ad1, 036d2e8c-1188-4c9f-8d50-10be0edabbd9, 7080b0b2-2b46-47f6-b742-0bf802c2feba, 14d5b6b5-b40c-4c51-ab2f-279ef9348aef, fa431878-b0b2-4c97-9e04-31ad896336bc, f21e2a3d-9ec4-4254-85be-f55871cda9d4, 4c9c375c-cb33-4a2b-8459-f0ff5a50298f, 17d518c3-b50f-464e-b64d-bd3d9c3d3f90, 733dc9e1-888e-40ba-9237-1d7a188d8806, d0c64ca1-7672-48c7-82f8-b5807b5539b2, 3803b2c6-9c75-44b5-b7a4-b70b848d4945, 6439128f-5b55-49e3-ac88-061c72cbd8da, 9f8877ef-116f-4eff-b553-cea628274558, ec279080-c1ba-4109-93fc-19f4fa90db31, 296f346f-77f9-4642-b847-f46ecf6afc72, 858159ac-e75f-4bf6-8adc-1d618af4318b, a7d949a8-bea3-4f47-903a-b49ff7a8aa11, f97dd127-1c4c-415e-890e-ee1f1bbb2e1c, 979dcf0d-5bb4-4316-a232-04051beb9fad, e77a13d0-b002-4778-a32d-1d97508d45b0, e4c66d28-8d98-46a8-b97e-92f32c65c92c, f43c60f9-3191-461b-bfd9-99530d77d9fc, 17c37826-0af5-4d86-a996-225031a9893b, 588f70b6-ee28-4f15-940b-c2c5af85ca7c, 75d84d9b-f600-4155-a36c-20c1324ba9b6, 4c6cac16-a177-4c31-8fc3-5a6e9400d36b, 304c8fa6-f57f-4100-8a7f-29696f543107, 89350212-36c6-4bd9-8ff4-63a84b679439, 9801fd29-2004-492d-89a2-528f7b8e0ded, 6039b7fc-83b0-455a-8add-196a9af3576b, 01563469-f375-424f-a238-5c49a4134169, c3f66ee8-4b87-4b53-b13e-628c934c53a1]
 relations:
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
@@ -13,6 +13,8 @@ relations:
 ---
 
 # Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 33,688 B Master #1076 with the VM Keygen)
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 

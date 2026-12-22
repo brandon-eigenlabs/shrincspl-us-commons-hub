@@ -5,13 +5,15 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [duda2009ans, duda2013ans]
-submissions: [6d5b009a, fa51ca0b]
+submissions: [6d5b009a-9613-4423-a012-04b2e3189fa8, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9]
 relations:
   - { rel: motivates, target: concepts/bind2codec-bit-layout.md }
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
 ---
 
 # 64-Bit Absorbed-State rANS Replacing 40-Limb FracCodec
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 

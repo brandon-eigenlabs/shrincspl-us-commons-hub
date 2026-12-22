@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [huelsing2022recovering, koelbl2022note, fluhrer2024smaller]
-submissions: [fbacfd10, 3538cd2c, 7725f64b, 07411cb7]
+submissions: [fbacfd10-352b-4f4e-81e0-8bc1484c002b, 3538cd2c-e3b7-4600-8d68-dc9e60f586dd, 7725f64b-897e-4843-9a72-7d7149f7382a, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc]
 relations:
   - { rel: bounds, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: leads/code-coefs-seed-d-vm-demotion.md }
 ---
 
 # < 2^36 Signer Cycle Ceiling and M_FTS Cycle Conversion
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

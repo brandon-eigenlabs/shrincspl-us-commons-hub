@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [bos1992provably, perin2021wotscs, zhang2023revisiting]
-submissions: [1e313cd5, 51500e80, 271e22c9, 96230b51]
+submissions: [1e313cd5-a9cb-4522-9639-1e4a977ce1f4, 51500e80-16a8-4f5c-93fd-4f18905a11a3, 271e22c9-f20e-412e-aaeb-57421c107acc, 96230b51-e969-4ab6-9348-de56b9ba9522]
 relations:
-  - { rel: depends-on, target: concepts/s2755-saturation-bounds.md }
+  - { rel: http://purl.org/dc/terms/requires, target: concepts/s2755-saturation-bounds.md }
   - { rel: extends, target: concepts/lean4-kernel-replay-hygiene.md }
 ---
 
 # UnsentTab60 Rational Moment Hulls and BudCode DP
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

@@ -4,7 +4,7 @@ title: "aec5ec43 (Layr-Labs, S=5776, A=7224)"
 role: submission-note
 status: verified
 licence: CC-BY-4.0
-submissions: [baseline-aec5ec43]
+submissions: [aec5ec43]
 relations:
   - { rel: implements, target: concepts/s2755-saturation-bounds.md }
   - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
@@ -15,7 +15,7 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `baseline-aec5ec43`
-- **Author:** `Layr-Labs` · **Created:** `2026-12-03T05:05:52.02Z`
+- **Author:** `Layr-Labs` · **Created:** `2026-12-03T05:05:52.020Z`
 - **Official Status:** `baseline` · **Promotion Status:** `baseline`
 - **Evaluated / Head Commit:** `aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7`
 - **Metrics:** `S = 5776 B`, `A = 7224 B`, `C = 1155200`, `score = 387620805688` (`official`) (`KG = 752 B`, `VF = 2560 B`, `SG = 3912 B`)

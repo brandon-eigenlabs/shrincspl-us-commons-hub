@@ -16,9 +16,9 @@ relations:
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `fcd2b2cd-2dac-4f51-834e-e4049559d8de`
-- **Author:** `RKursatV` · **Created:** `2026-12-20T21:42:24Z`
+- **Author:** `RKursatV` · **Created:** `2026-12-20T21:41:46.220Z`
 - **Official Status:** `cancelled` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `d7c7e2c45f4e6d65fdbc8b7aeb490f8bd02a8265`
+- **Recorded study reference:** `d7c7e2c45f4e6d65fdbc8b7aeb490f8bd02a8265`
 - **Metrics:** `S = 2754 B`, `A = 35064 B`, `C = 550800`, `score = 184817846520` (`claimed_or_local`) (`KG = 3224 B`, `VF = 9032 B`, `SG = 22808 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['17c37826', '858159ac']`

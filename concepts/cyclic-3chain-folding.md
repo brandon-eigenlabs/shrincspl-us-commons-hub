@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [bos1992provably, perin2021wotscs, solinas1999generalized]
-submissions: [746a44d7, 1b4e4930, d06f160d, fa51ca0b]
+submissions: [746a44d7-3d38-4b47-bfc2-1c1f0e443e80, 1b4e4930-2b30-4717-b799-b5c2f9ff13ed, d06f160d-672d-42b9-8d25-8821b984cf3c, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9]
 relations:
-  - { rel: depends-on, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: http://purl.org/dc/terms/requires, target: concepts/wots-plus-c-zero-counters.md }
   - { rel: bounds, target: negatives/cold-run-fold-2pow36-overflow.md }
 ---
 
 # Staggered 3-Chain Cyclic WOTS Folding & Three-Tier Coset-NTT Leaf Fold
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

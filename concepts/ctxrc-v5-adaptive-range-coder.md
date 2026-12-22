@@ -5,13 +5,15 @@ role: concept
 status: verified
 licence: CC-BY-4.0
 cites: [lekatsas1999samc, pavlov1999lzma, christensen2013shrinkler, moffat1998arithmetic]
-submissions: [d333153e, 96230b51, d06f160d, fa51ca0b]
+submissions: [d333153e-6f85-4b57-9601-e8b823f8a74d, 96230b51-e969-4ab6-9348-de56b9ba9522, d06f160d-672d-42b9-8d25-8821b984cf3c, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9]
 relations:
   - { rel: extends, target: concepts/ordonly-huffman-biased-lz.md }
   - { rel: motivates, target: leads/s2754-under-30kb-rvvm-compression.md }
 ---
 
 # CtxRC-v5 Adaptive Context Range Coding Above N* ≈ 2,200 Uops
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](../overview/00-contract-and-thresholds.md) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

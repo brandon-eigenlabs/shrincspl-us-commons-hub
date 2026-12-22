@@ -1,6 +1,6 @@
 ---
 id: fbacfd10
-title: "fbacfd10 (jccombrink-spec, S=2755, A=30654)"
+title: "fbacfd10 (Sikloon-btc, S=2755, A=30654)"
 role: submission-note
 status: unaccepted-lead
 licence: CC-BY-4.0
@@ -14,14 +14,15 @@ relations:
   - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
 ---
 
-# fbacfd10 (jccombrink-spec, S=2755, A=30654)
+# fbacfd10 (Sikloon-btc, S=2755, A=30654)
 
 > **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
 
 - **Submission ID:** `fbacfd10-352b-4f4e-81e0-8bc1484c002b`
-- **Author:** `jccombrink-spec` · **Created:** `2026-12-15T06:58:13Z`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-15T06:57:43.141Z`
+- **Previous study credit:** `jccombrink-spec`. The captured Yukon username differs. Identity continuity is unconfirmed.
 - **Official Status:** `cancelled` · **Promotion Status:** `none`
-- **Evaluated / Head Commit:** `47a59c225909bfd2e584fd82b794d0501b014be6`
+- **Recorded study reference:** `47a59c225909bfd2e584fd82b794d0501b014be6`
 - **Metrics:** `S = 2755 B`, `A = 30654 B`, `C = 551000`, `score = 184884950974` (`claimed_or_local`) (`KG = 5708 B`, `VF = 7825 B`, `SG = 17121 B`)
 - **Verified Yukon Parents (accepted attribution edges):** `[]`
 - **Editorial Related Ancestors:** `['960cfdbe']`

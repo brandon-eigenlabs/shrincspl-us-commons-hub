@@ -1,6 +1,6 @@
 ---
 id: outcome-failed-before-any-step
-title: "CI job failed before any step ran"
+title: "Yukon reported failure before any step"
 role: negative-result
 status: unaccepted-lead
 licence: CC-BY-4.0
@@ -11,9 +11,9 @@ relations:
 
 [Home](../README.md) · [All negative results](README.md) · [Every unaccepted submission](../data/unaccepted.json)
 
-# CI job failed before any step ran
+# Yukon reported failure before any step
 
-**Claim ruled out.** That these runs started. Nothing about their approaches was tested.
+**Claim ruled out.** The literal interpretation that no steps ran. Both jobs reached Benchmark.
 
 2 submissions, created 2026-12-04 to 2026-12-04. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
@@ -27,15 +27,15 @@ Case studies of rows in this class: none.
 
 ## What this shows
 
-GitHub failed the job before any step ran. Yukon's reason says that GitHub reports the cause only in the run's annotations; the hub does not state a cause, and these runs say nothing about the submitted code.
+Yukon grouped these runs under a pre-step failure. Each linked GitHub job lists 16 steps and a failed Benchmark step. The original reasons remain in the rows for reproducibility. The two cached log labels are lean-error and timeout.
 
 ## When to revisit
 
-These approaches can be tried again as they are.
+Revisit the classification if Yukon revises its reasons or GitHub updates the job records.
 
 ## What remains open
 
-Everything these runs would have measured.
+The cause of the discrepancy between the listing and the job records remains unknown.
 
 If you tested one of these approaches, or know why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
