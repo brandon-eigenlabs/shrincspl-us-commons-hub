@@ -117,14 +117,24 @@ cd ../timestamp-reader
 commons help anchor headers sync
 ```
 
-Supply a file of contiguous 80-byte mainnet headers through a recent tip that includes block 981150. For a new header database, choose a trusted retarget boundary before that block. Independently establish the first 11 headers and the cumulative chainwork **below** that boundary. These inputs determine your trust starting point. Set `HEADERS` to the file path, `HEIGHT` to the starting height and `WORK` to that chainwork in hex.
+The two worktrees share a Commons header database. Run `commons anchor status` to check `configured`. Set `HEADERS` to the path of a file of contiguous 80-byte mainnet headers.
+
+- **Existing database (`yes`).** Extend the current chain with connecting headers using `commons anchor headers sync --from "$HEADERS"`. Omit both bootstrap flags. Use a separate clone if you want a different trust root.
+- **New database (`no`, exit 3).** Choose a trusted retarget boundary before block 981150. Independently establish the first 11 headers and the cumulative chainwork **below** that boundary. Set `HEIGHT` to the starting height and `WORK` to that chainwork in hex. Run this command only for the first sync.
 
 ```sh
 commons anchor headers sync --from "$HEADERS" --bootstrap-height "$HEIGHT" --bootstrap-work "$WORK"
+```
+
+After either sync, verify the same approval in `timestamp-reader`.
+
+```sh
 commons verify c523e2bbd731b166213d077231dcba692bdca83c5ad5b109104d0c4c27fd2594 --json
 ```
 
-Check the JSON `time` object for `time_state` equal to `verified`, `quality` equal to `bitcoin`, `network` equal to `mainnet` and `block_height` equal to `981150`. The confirmation count depends on your header tip. A valid edition approval alone does not establish Bitcoin time.
+Check the JSON `time` object for `time_state` equal to `verified`, `quality` equal to `bitcoin`, `network` equal to `mainnet` and `block_height` equal to `981150`. A valid approval alone does not establish Bitcoin time.
+
+Block 981150 needs at least six confirmations, so the tip must reach 981155 or later. If `time_state` is `verified-historical`, check `commons anchor status` and sync through a fresh tip. Below 144 confirmations, the [pinned defaults](https://github.com/research-common/research-commons/blob/9acf9885ec22147fa160745b83bc6400daf23ac4/internal/btctime/verify.go#L47-L48) require a tip no more than six hours old and a successful sync within the past hour.
 
 ## Licensing
 
