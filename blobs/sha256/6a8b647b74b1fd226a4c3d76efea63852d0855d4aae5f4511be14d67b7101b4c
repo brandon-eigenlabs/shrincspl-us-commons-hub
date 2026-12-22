@@ -1,0 +1,35 @@
+---
+id: 036d2e8c
+title: "036d2e8c (prasincs, S=2754, A=46513)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [036d2e8c-1188-4c9f-8d50-10be0edabbd9]
+relations:
+  - { rel: extends, target: submissions/1faf5c68.md }
+  - { rel: extends, target: submissions/bdb12409.md }
+  - { rel: extends, target: submissions/77a6697d.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 036d2e8c (prasincs, S=2754, A=46513)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `036d2e8c-1188-4c9f-8d50-10be0edabbd9`
+- **Author:** `prasincs` · **Created:** `2026-12-18T07:45:40.267Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Recorded study reference:** `dc81099b80604703cf3ca48249cd9ac8b493e142`
+- **Metrics:** `S = 2754 B`, `A = 46513 B`, `C = 550800`, `score = 184817857969` (`claimed_or_local`) (`KG = 7381 B`, `VF = 10528 B`, `SG = 28604 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['1faf5c68', 'bdb12409', '77a6697d']`
+
+## Mechanism & Technical Delta
+
+PR #1019 (cancelled, claimed A=46,513 B, -576 B vs master #1016 1faf5c68): verifier only, six links. P1 stores 12 of the 44 divisor cells and fills the rest at start-up (dictionary loop to an end pointer, -88 B); P2 copies info rows 32-47 from rows 0-15 (-64 B); P3 generates rounds rows 2-13 as an arithmetic series (-40 B); P5 stores the fold dictionary as a nibble code (-184 B); P6 stores the info rows as a variable-length stream (-200 B); P4 is #1009's proof-only W2a tightening (-2,150 cycles) that pays for the extra start-up work. Claimed proven bound 550,337 (slack 463).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1019 head dc81099b80604703cf3ca48249cd9ac8b493e142; bot dispatched run 50250945642 at 2026-12-18T07:47Z; claimed score 184817857969, cancelled by the submitter at 09:08Z before a result.
+- **Caveats:** Never scored. Its verifier is reused byte-for-byte by #1020 (211cb55b) and #1021 (7080b0b2); only 463 cycles of claimed verify slack remain.

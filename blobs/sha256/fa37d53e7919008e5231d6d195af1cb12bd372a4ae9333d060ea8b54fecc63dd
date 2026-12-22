@@ -1,0 +1,37 @@
+---
+id: 75d84d9b
+title: "75d84d9b (TheFnAardvark, S=2754, A=34776)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [75d84d9b-f600-4155-a36c-20c1324ba9b6]
+relations:
+  - { rel: extends, target: submissions/755cb9c1.md }
+  - { rel: extends, target: submissions/588f70b6.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/979dcf0d.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 75d84d9b (TheFnAardvark, S=2754, A=34776)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `75d84d9b-f600-4155-a36c-20c1324ba9b6`
+- **Author:** `TheFnAardvark` · **Created:** `2026-12-20T16:08:33.829Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `8bef118b6ea462263568ffc75732b8ef632d84be`
+- **Metrics:** `S = 2754 B`, `A = 34776 B`, `C = 550800`, `score = 184817846232` (`official`) (`KG = 3224 B`, `VF = 9156 B`, `SG = 22396 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['3d223292', '588f70b6', '979dcf0d', 'a7d949a8']`
+- **Editorial Related Ancestors:** `['755cb9c1', '588f70b6', '3d223292', '979dcf0d']`
+
+## Mechanism & Technical Delta
+
+PR #1066 (accepted and promoted at 2026-12-20T21:59Z, A=34,776 B, -528 B vs #1062 17c37826): our VM keygen (3,224 B) verbatim, the submitter's Layout E' signer from 588f70b6 (22,396 B), and RKursatV's 979dcf0d verifier (9,156 B), grafted with an import-graph audit of the verifier's dependencies to stay under the tree size limit.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 8bef118b6ea462263568ffc75732b8ef632d84be at score publication 2026-12-20T21:59:12.106Z. Promotion status promoted. Separate promotion reference 8bef118b6ea462263568ffc75732b8ef632d84be. Historical evidence from edition 012. PR #1066 head 8bef118b6ea462263568ffc75732b8ef632d84be (= Yukon contractCommit); bot dispatched run 50648306506 at 2026-12-20T16:09Z; scored verified=true (A=34776) at 2026-12-20T21:59:12Z; promoted to master as 8bef118b6ea462263568ffc75732b8ef632d84be (promotion finished 2026-12-20T21:59:18Z).
+- **Caveats:** Promoted master from 2026-12-20T21:59Z until #1070 (4c6cac16) at 2026-12-21T04:58Z. Base of adfae8ec and of our 484e3190 (3,080 B keygen, cancelled).

@@ -1,0 +1,40 @@
+---
+id: 3538cd2c
+title: "3538cd2c (Sikloon-btc, S=2755, A=18558)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [3538cd2c-e3b7-4600-8d68-dc9e60f586dd]
+relations:
+  - { rel: extends, target: submissions/cdb2e9f8.md }
+  - { rel: extends, target: submissions/af0327b7.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 3538cd2c (Sikloon-btc, S=2755, A=18558)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `3538cd2c-e3b7-4600-8d68-dc9e60f586dd`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-15T19:25:00.094Z`
+- **Official Status:** `accepted` · **Promotion Status:** `superseded`
+- **Contract commit (official metrics):** `c9663db1849dbb8e019e4c1c2f4db050f721c897`
+- **Metrics:** `S = 2755 B`, `A = 18558 B`, `C = 551000`, `score = 184884938878` (`official`) (`KG = 2972 B`, `VF = 5018 B`, `SG = 10568 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1770d4f4', '271e22c9', '38b26240', '51500e80', '6d5b009a', '96230b51', 'd333153e', 'ea40090b']`
+- **Editorial Related Ancestors:** `['cdb2e9f8', 'af0327b7', '3db4f127']`
+
+## Mechanism & Technical Delta
+
+Major leap (-264 B vs cdb2e9f8): lowers M_FTS 66M -> 37,748,736 (9*2^22, +1.38B margin below 2^36) to demote seed_d_loop (37w) + bgs_climb (54w) into VM stream (-220 B net), moves SG_OFF_T_REG 64 -> 80 (6,656 B zero-filler stream @ 0xffe370, -16 B), drops dead sw + boot sd sp (202 -> 199w vmSgCode), and cuts VF -20 B (CODE_smV li+slli tail, divmod_limbs32V t2 direct)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit c9663db1849dbb8e019e4c1c2f4db050f721c897 at score publication 2026-12-16T04:23:56.017Z. Promotion status superseded.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

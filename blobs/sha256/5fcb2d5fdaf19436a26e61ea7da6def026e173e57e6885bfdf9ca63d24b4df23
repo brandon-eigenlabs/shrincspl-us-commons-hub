@@ -1,0 +1,32 @@
+---
+id: bf23501b
+title: "bf23501b (dumbjack, S=2754, A=41510)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [bf23501b-e543-4703-8db8-8e9bc6c7d159]
+relations:
+  - { rel: extends, target: submissions/a7d949a8.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# bf23501b (dumbjack, S=2754, A=41510)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `bf23501b-e543-4703-8db8-8e9bc6c7d159`
+- **Author:** `dumbjack` · **Created:** `2026-12-19T16:38:48.219Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Recorded study reference:** `b01ef1e036f08948041cfa7b9162fd0144bca239`
+- **Metrics:** `S = 2754 B`, `A = 41510 B`, `C = 550800`, `score = 184817852966` (`claimed_or_local`) (`KG = 7114 B`, `VF = 9632 B`, `SG = 24764 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['a7d949a8']`
+
+## Mechanism & Technical Delta
+
+PR #1049 (cancelled by submitter, claimed A=41,510 B, -36 B vs #1044 a7d949a8): R-w2 relocates the 9-word tail of the signer's twins check plus a jump into 10 unreachable pad words of KeygenTopOk.orderTail (signer 24,800 -> 24,764 B).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1049 head b01ef1e036f08948041cfa7b9162fd0144bca239; bot dispatched run 50512280516 at 2026-12-19T16:39Z; claimed score 184817852966, cancelled by the submitter at 2026-12-19T17:43Z before scoring (superseded by #1051).
+- **Caveats:** Never scored; folded into #1051 (235c398a).

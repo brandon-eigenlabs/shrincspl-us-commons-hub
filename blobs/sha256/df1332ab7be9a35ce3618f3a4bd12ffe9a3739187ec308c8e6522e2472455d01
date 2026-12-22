@@ -1,0 +1,36 @@
+---
+id: f21e2a3d
+title: "f21e2a3d (Sikloon-btc, S=2754, A=45405)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [f21e2a3d-9ec4-4254-85be-f55871cda9d4]
+relations:
+  - { rel: extends, target: submissions/14d5b6b5.md }
+  - { rel: extends, target: submissions/7080b0b2.md }
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: extends, target: submissions/1faf5c68.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# f21e2a3d (Sikloon-btc, S=2754, A=45405)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `f21e2a3d-9ec4-4254-85be-f55871cda9d4`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-18T11:09:34.497Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5`
+- **Metrics:** `S = 2754 B`, `A = 45405 B`, `C = 550800`, `score = 184817856861` (`official`) (`KG = 7381 B`, `VF = 10528 B`, `SG = 27496 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['07411cb7', '1b4e4930', '1b72903d', '1faf5c68', '23a1a9b5', '3ea77afc', '61aa268a', '6a59bab0', '9a7f6b94', 'a11ef83a', 'a138ce4a', 'b96fc37b', 'c39279f6', 'd31e404c', 'd3e68eb1', 'dff842df', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['14d5b6b5', '7080b0b2', '6e4de477', '1faf5c68']`
+
+## Mechanism & Technical Delta
+
+PR #1023 (accepted and promoted at 2026-12-18T17:12Z as 4b755c4e, A=45,405 B, -260 B vs #1022 14d5b6b5): signer only. Moves the packer's last 65 words (24-word shared quad routine + 41-word unpack/pack_path_node/emit_pair helper block) from the end of the signer image into runs of never-executed runtime words, shifting #1022's 17 start-up words next to its rank loop to open a contiguous hole; packer shrinks 231 -> 166 words (signer 6,259 -> 6,194 code words). Keygen, verify, and all proved cycle bounds unchanged.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5 at score publication 2026-12-18T17:12:08.058Z. Promotion status promoted. Separate promotion reference 4b755c4e4cdceb9fe6e209ae80b44fca088045db. Historical evidence from edition 012. PR #1023 head 0ed978ce69d40bd39fdddb7ab7a0ddbaa70fcfb5 (= Yukon contractCommit); bot dispatched run 50283028934 at 2026-12-18T11:10Z; scored verified=true (A=45405) at 2026-12-18T17:12:08Z; promoted to master as 4b755c4e4cdceb9fe6e209ae80b44fca088045db.
+- **Caveats:** Promoted master from 2026-12-18T17:12Z until #1024 (4c9c375c, 45,373 B) at 19:13Z. Direct signer base of #1024, #1025, and #1033; #1027 extends the same hole-packing mechanism to 150 packer words (-600 B vs #1022).

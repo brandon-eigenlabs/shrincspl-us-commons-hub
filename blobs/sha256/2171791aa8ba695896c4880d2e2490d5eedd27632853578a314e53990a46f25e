@@ -1,0 +1,36 @@
+---
+id: fa431878
+title: "fa431878 (nakpolatpublic-creator, S=2754, A=50780)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [fa431878-b0b2-4c97-9e04-31ad896336bc]
+relations:
+  - { rel: extends, target: submissions/d31e404c.md }
+  - { rel: extends, target: submissions/61aa268a.md }
+  - { rel: extends, target: submissions/07411cb7.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# fa431878 (nakpolatpublic-creator, S=2754, A=50780)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `fa431878-b0b2-4c97-9e04-31ad896336bc`
+- **Author:** `nakpolatpublic-creator` · **Created:** `2026-12-17T22:52:07.603Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Recorded study reference:** `9052f3c2dafa12401000ac454c88b8a7df9d2679`
+- **Metrics:** `S = 2754 B`, `A = 50780 B`, `C = 550800`, `score = 184817862236` (`official`) (`KG = 7340 B`, `VF = 12416 B`, `SG = 31024 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['07411cb7', '61aa268a', 'a138ce4a', 'd31e404c']`
+- **Editorial Related Ancestors:** `['d31e404c', '61aa268a', '07411cb7']`
+
+## Mechanism & Technical Delta
+
+PR #1013 (scored and rejected, A=50,780 B, -648 B vs #1006 d31e404c at 779ebe8a): keygen only. Adopts the #998-derived 7,381 B key generator (-607 B) and then decodes its 864-byte search book directly at its final address instead of copying it: the packed stream is placed so the destination is one signed ADDI from sp, zero-distance LZ copies emit zeros from untouched memory, and the stream's last byte doubles as the first fold-table descriptor byte (-9 words, -5 data bytes; keygen 1,743 words + 368 B = 7,340 B).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1013 head 9052f3c2dafa12401000ac454c88b8a7df9d2679; bot dispatched run 50177382512 at 2026-12-17T22:53Z; scored verified=true (A=50780) at 2026-12-18T04:02:54Z; then rejected: score did not improve current best (#1008, 184,817,859,381).
+- **Caveats:** Off-frontier, but its 41-byte in-place book saving is relative to the same 7,381 B keygen that every current S = 2,754 leader (#1008 line) carries, so it looks composable; no port exists yet.

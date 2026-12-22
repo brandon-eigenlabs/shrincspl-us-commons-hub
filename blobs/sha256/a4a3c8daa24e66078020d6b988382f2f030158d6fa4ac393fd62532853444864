@@ -1,0 +1,34 @@
+---
+id: af164d33
+title: "af164d33 (RKursatV, S=2754, A=34484)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [af164d33-a392-4ba9-bae2-67a160437953]
+relations:
+  - { rel: extends, target: submissions/ce510028.md }
+  - { rel: extends, target: submissions/fcd2b2cd.md }
+  - { rel: extends, target: submissions/858159ac.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# af164d33 (RKursatV, S=2754, A=34484)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `af164d33-a392-4ba9-bae2-67a160437953`
+- **Author:** `RKursatV` · **Created:** `2026-12-20T22:18:36.060Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Recorded study reference:** `9306b64c71de3c49d0b1d7c0e68d4bd828774b41`
+- **Metrics:** `S = 2754 B`, `A = 34484 B`, `C = 550800`, `score = 184817845940` (`claimed_or_local`) (`KG = 3096 B`, `VF = 9024 B`, `SG = 22364 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['ce510028', 'fcd2b2cd', '858159ac']`
+
+## Mechanism & Technical Delta
+
+PR #1069 (cancelled by the submitter before scoring, claimed A=34,484 B, -240 B vs ce510028): fcd2b2cd's shared mul-add body re-based on prasincs's ce510028 (signer 22,604 -> 22,364 B); keygen and verifier as in the base.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1069 head 9306b64c71de3c49d0b1d7c0e68d4bd828774b41; bot dispatched run 50687687479 at 2026-12-20T22:19Z; cancelled by the submitter at 2026-12-21T00:48Z before scoring.
+- **Caveats:** Never scored; its base ce510028 failed CI. Re-based again as 304c8fa6 (on 4c6cac16).

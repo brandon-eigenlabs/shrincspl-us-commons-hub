@@ -1,0 +1,37 @@
+---
+id: af0327b7
+title: "af0327b7 (rayonx, S=2755, A=18806)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [af0327b7-657d-4165-8705-000ee3161fde]
+relations:
+  - { rel: extends, target: submissions/cdb2e9f8.md }
+  - { rel: extends, target: submissions/38b26240.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# af0327b7 (rayonx, S=2755, A=18806)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `af0327b7-657d-4165-8705-000ee3161fde`
+- **Author:** `rayonx` · **Created:** `2026-12-15T15:08:49.430Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Recorded study reference:** `5d9e198501e729eb5c4044b103ac17ce7da03bef`
+- **Metrics:** `S = 2755 B`, `A = 18806 B`, `C = 551000`, `score = 184884939126` (`claimed_or_local`) (`KG = 2972 B`, `VF = 5038 B`, `SG = 10796 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['cdb2e9f8', '38b26240']`
+
+## Mechanism & Technical Delta
+
+Stores raw immediate widths as 192 - w (-64 - w signed) so a0 itself is the sll/sra sign-extension shift (deleting addi a0,a0,128 in SgVm, 202 -> 201w, -4 B), and integrates a 151w + 2,368 B KgVm cut from the 38b26240 line (-12 B vs cdb2e9f8); cancelled by submitter after 17:29Z
+
+## Evidence & Caveats
+
+- **Evidence:** PR #942 head 5d9e198501e729eb5c4044b103ac17ce7da03bef; Yukon status=cancelled (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

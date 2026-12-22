@@ -1,0 +1,36 @@
+---
+id: 38b26240
+title: "38b26240 (Sikloon-btc, S=2755, A=19062)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [38b26240-1588-4873-acc1-735acf8833c9]
+relations:
+  - { rel: extends, target: submissions/1770d4f4.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# 38b26240 (Sikloon-btc, S=2755, A=19062)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `38b26240-1588-4873-acc1-735acf8833c9`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-15T10:33:20.109Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `b2c7d2117a715a5e17f2b7dc926a50071d74e295`
+- **Metrics:** `S = 2755 B`, `A = 19062 B`, `C = 551000`, `score = 184884939382` (`official`) (`KG = 2996 B`, `VF = 5038 B`, `SG = 11028 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['271e22c9', '51500e80', '6d5b009a', '96230b51', 'ea40090b']`
+- **Editorial Related Ancestors:** `['1770d4f4']`
+
+## Mechanism & Technical Delta
+
+Promoted master HEAD at S = 2,755 B, A = 19,062 B (-128 B vs 1770d4f4 with zero RV64IM code edits): ends SgVm stream inside final cleared dword (7,344 -> 7,312 B, -32 B), adds biased copy-with-step tags + consecutive ra/s0..s11/a0..a7 vmSlot renumbering + single 10-bit copy-199 dead-slot wildcard on KgVm (2,480 -> 2,384 B data, -96 B)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit b2c7d2117a715a5e17f2b7dc926a50071d74e295 at score publication 2026-12-15T18:33:44.327Z. Promotion status promoted. Separate promotion reference 586d3816a43c1b05c4b66129f9710dbbeed994d4.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

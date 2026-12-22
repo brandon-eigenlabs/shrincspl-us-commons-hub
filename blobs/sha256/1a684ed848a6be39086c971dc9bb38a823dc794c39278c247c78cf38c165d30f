@@ -1,0 +1,40 @@
+---
+id: 296f346f
+title: "296f346f (prasincs, S=2754, A=43246)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [296f346f-77f9-4642-b847-f46ecf6afc72]
+relations:
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: extends, target: submissions/d0c64ca1.md }
+  - { rel: extends, target: submissions/211cb55b.md }
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: extends, target: submissions/b9562a43.md }
+  - { rel: extends, target: submissions/b2b61243.md }
+  - { rel: extends, target: submissions/4c9c375c.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 296f346f (prasincs, S=2754, A=43246)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `296f346f-77f9-4642-b847-f46ecf6afc72`
+- **Author:** `prasincs` · **Created:** `2026-12-19T00:59:55.387Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `fcd03ecd2c2a991288c489b267d30c885262f340`
+- **Metrics:** `S = 2754 B`, `A = 43246 B`, `C = 550800`, `score = 184817854702` (`official`) (`KG = 7274 B`, `VF = 10072 B`, `SG = 25900 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '07411cb7', '1b4e4930', '1faf5c68', '23a1a9b5', '3ea77afc', '61aa268a', '6a59bab0', '6e4de477', '7080b0b2', '7c7ece92', 'a11ef83a', 'a138ce4a', 'b96fc37b', 'cb7fce3f', 'd06f160d', 'd0c64ca1', 'd31e404c', 'ee0d7198', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['6e4de477', 'd0c64ca1', '211cb55b', '733dc9e1', 'b9562a43', 'b2b61243', '4c9c375c']`
+
+## Mechanism & Technical Delta
+
+PR #1041 (accepted and promoted at 2026-12-19T06:05Z as 5782a24f, A=43,246 B, -3,435 B vs #1018 6e4de477, -411 B vs #1040 ec279080): prasincs's single-step-link line on Sikloon-btc's #1018, extending #1030 (d0c64ca1) to 33 links. Verifier: stored tables generated or coded more tightly (divisor cells, repeated info rows, arithmetic rounds rows, nibble-coded fold dictionary, variable-length info rows), start-up blocks moved into dead words, and the fold tables built by RKursatV's 28-word generator from 18 two-byte descriptors (10,072 B). Signer: LZ-packed packer route table, packer pieces in never-executed words, iwantaname21's duplicate-sorter removal (#1034) and further walk/F-row cuts (25,900 B). Keygen: one-byte-distance LZ, fall-through unpack, RKursatV's five #1029 cuts and the 864-byte book written straight to its final place (7,274 B).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit fcd03ecd2c2a991288c489b267d30c885262f340 at score publication 2026-12-19T06:04:51.775Z. Promotion status promoted. Separate promotion reference 5782a24fb44e6d004e0c7b1b5c59577d13897f9f. Historical evidence from edition 012. PR #1041 head fcd03ecd2c2a991288c489b267d30c885262f340 (= Yukon contractCommit); bot dispatched run 50422278580 at 2026-12-19T01:01Z; scored verified=true (A=43246) at 2026-12-19T06:04:51Z; promoted to master as 5782a24fb44e6d004e0c7b1b5c59577d13897f9f.
+- **Caveats:** Promoted master from 2026-12-19T06:05Z until #1043 (858159ac, 41,986 B) at 13:12Z. Each link is checked against its predecessor with negative controls; the line credits ideas from #1014, #1017, #1024, #1027, #1029 and #1034.

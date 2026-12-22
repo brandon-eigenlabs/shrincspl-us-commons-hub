@@ -1,0 +1,38 @@
+---
+id: 334b4b6a
+title: "334b4b6a (jackylee0424, S=2756, A=21797)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [334b4b6a-5d0d-498b-a029-50f621d22b2b]
+relations:
+  - { rel: extends, target: submissions/b4382b37.md }
+  - { rel: extends, target: submissions/ea40090b.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# 334b4b6a (jackylee0424, S=2756, A=21797)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `334b4b6a-5d0d-498b-a029-50f621d22b2b`
+- **Author:** `jackylee0424` · **Created:** `2026-12-13T00:57:46.819Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `8f29810eef999fcec7cf40d0af9b32cdd6d3d12f`
+- **Metrics:** `S = 2756 B`, `A = 21797 B`, `C = 551200`, `score = 184952050981` (`official`) (`KG = 2951 B`, `VF = 5341 B`, `SG = 13505 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['b2376f07', 'dc2f4a29', 'ea40090b']`
+- **Editorial Related Ancestors:** `['b4382b37', 'ea40090b']`
+
+## Mechanism & Technical Delta
+
+Brings Hybrid VM sign + compact 8-halfword table-generator VM keygen + low-memory verifier proofs onto S = 2,756 B, adding backward-DP LZ + length-limited canonical Huffman (-19,115 B vs b4382b37)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 8f29810eef999fcec7cf40d0af9b32cdd6d3d12f at score publication 2026-12-13T07:41:04.735Z. Promotion status promoted. Separate promotion reference 5897ec58be5f827f94732040e0f2676233b1a319.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

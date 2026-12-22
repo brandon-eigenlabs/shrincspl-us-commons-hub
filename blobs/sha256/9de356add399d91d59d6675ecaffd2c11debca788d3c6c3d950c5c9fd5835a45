@@ -1,0 +1,38 @@
+---
+id: ce510028
+title: "ce510028 (prasincs, S=2754, A=34724)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [ce510028-1508-43cd-b1d9-e0e324701f56]
+relations:
+  - { rel: extends, target: submissions/b84da8fc.md }
+  - { rel: extends, target: submissions/17c37826.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/b9562a43.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# ce510028 (prasincs, S=2754, A=34724)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `ce510028-1508-43cd-b1d9-e0e324701f56`
+- **Author:** `prasincs` · **Created:** `2026-12-20T17:58:55.906Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Recorded study reference:** `08ff76acb15b6f1bcecf2c14b02f13aa93873c0c`
+- **Metrics:** `S = 2754 B`, `A = 34724 B`, `C = 550800`, `score = 184817846180` (`claimed_or_local`) (`KG = 3096 B`, `VF = 9024 B`, `SG = 22604 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '07411cb7', '17c37826', '1b4e4930', '1faf5c68', '23a1a9b5', '3d223292', '3ea77afc', '61aa268a', '6439128f', '6a59bab0', '6e4de477', '7080b0b2', '979dcf0d', '9f8877ef', 'a138ce4a', 'dc66725b', 'e4c66d28', 'ee0d7198', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['b84da8fc', '17c37826', '3d223292', 'b9562a43']`
+
+## Mechanism & Technical Delta
+
+PR #1067 (failed at step Benchmark, claimed A=34,724 B, -580 B vs #1062 17c37826): b84da8fc's links plus three verifier start-up moves into dead words after RKursatV's b9562a43 and a signer packer-stage move; keygen as in b84da8fc (our VM keygen with the 2,496-byte guest encoding).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1067 head 08ff76acb15b6f1bcecf2c14b02f13aa93873c0c; bot dispatched run 50660139388 at 2026-12-20T18:00Z; failed: workflow run concluded failure at step "Benchmark": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50660139388 (decided 2026-12-20T23:20Z).
+- **Caveats:** Failed CI with no verdict on the code (see data/unaccepted.json for the log label). The split is from af164d33's note, which was built on it. Its line continued as 4c6cac16 (#1070, promoted).

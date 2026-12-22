@@ -1,0 +1,35 @@
+---
+id: f48b7081
+title: "f48b7081 (stutxo, S=2756, A=18669)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [f48b7081-7035-42ee-bdcd-e3d390f283b8]
+relations:
+  - { rel: implements, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+---
+
+# f48b7081 (stutxo, S=2756, A=18669)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `f48b7081-7035-42ee-bdcd-e3d390f283b8`
+- **Author:** `stutxo` · **Created:** `2026-12-14T12:39:27.288Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Recorded study reference:** `295bb369434aa400288a0eb17b2faf3e50ec9c06`
+- **Metrics:** `S = 2756 B`, `A = 18669 B`, `C = 551200`, `score = 184952047853` (`claimed_or_local`) (`KG = 2863 B`, `VF = 5341 B`, `SG = 10465 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['8c10946c']`
+- **Editorial Related Ancestors:** `['8c10946c']`
+
+## Mechanism & Technical Delta
+
+Superseded by S = 2,755 promotion before acceptance, but demonstrated warm sign-routine VM migration (SgMerge, bbo outer, coefs, run_fold outer, cf_digs outer -> sign 10,465 B) enabled by tightening NAT_try_loop to 234 cyc/trial and per-round ownK bounds
+
+## Evidence & Caveats
+
+- **Evidence:** PR #? head 295bb369434aa400288a0eb17b2faf3e50ec9c06; Yukon status=rejected (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

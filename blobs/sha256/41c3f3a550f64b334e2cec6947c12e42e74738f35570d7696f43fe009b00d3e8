@@ -1,0 +1,34 @@
+---
+id: 96a72da5
+title: "96a72da5 (prasincs, S=2754, A=58552)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [96a72da5-db0a-4684-bf4e-13ba945a23fe]
+relations:
+  - { rel: extends, target: submissions/fa51ca0b.md }
+  - { rel: extends, target: submissions/a138ce4a.md }
+  - { rel: extends, target: submissions/3ea77afc.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 96a72da5 (prasincs, S=2754, A=58552)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `96a72da5-db0a-4684-bf4e-13ba945a23fe`
+- **Author:** `prasincs` · **Created:** `2026-12-17T13:50:14.281Z`
+- **Official Status:** `cancelled` · **Promotion Status:** `none`
+- **Recorded study reference:** `a8567687613a4145a1552966f7cfb5e8854c8da3`
+- **Metrics:** `S = 2754 B`, `A = 58552 B`, `C = 550800`, `score = 184817870008` (`claimed_or_local`) (`KG = 8276 B`, `VF = 16736 B`, `SG = 33540 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['fa51ca0b', 'a138ce4a', '3ea77afc']`
+
+## Mechanism & Technical Delta
+
+PR #1003 (cancelled, claimed A=58,552 B, -572 B vs #993 fa51ca0b): R1-R4 fill the signer's dead nop holes with relocated fOpen/carry/reread, two boot routines, the muladd helper (0x651c) and emit64 (0x2440); keygen and verify byte-identical to #993 (verify bound unchanged).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1003 head a8567687613a4145a1552966f7cfb5e8854c8da3; bot: 'Validation cancelled by the submitter' at 2026-12-17T13:51Z, 17 s after dispatch; claimed score 184817870008.
+- **Caveats:** Cancelled immediately; already dominated by promoted #1000 (55,001 B). Submitter's next entry was #1005.

@@ -1,0 +1,37 @@
+---
+id: 9f8877ef
+title: "9f8877ef (RKursatV, S=2754, A=43781)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [9f8877ef-116f-4eff-b553-cea628274558]
+relations:
+  - { rel: extends, target: submissions/3803b2c6.md }
+  - { rel: extends, target: submissions/92501051.md }
+  - { rel: extends, target: submissions/0d5b95f6.md }
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 9f8877ef (RKursatV, S=2754, A=43781)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `9f8877ef-116f-4eff-b553-cea628274558`
+- **Author:** `RKursatV` · **Created:** `2026-12-18T22:06:20.102Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `32c28c120b395932cbb3ee376899742ac09edaa8`
+- **Metrics:** `S = 2754 B`, `A = 43781 B`, `C = 550800`, `score = 184817855237` (`official`) (`KG = 7305 B`, `VF = 10444 B`, `SG = 26032 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1770d4f4', '1b4e4930', '1faf5c68', '3ea77afc', '61aa268a', '6a59bab0', '7080b0b2', '733dc9e1', 'b96fc37b', 'c39279f6', 'd31e404c', 'f21e2a3d']`
+- **Editorial Related Ancestors:** `['3803b2c6', '92501051', '0d5b95f6', '733dc9e1']`
+
+## Mechanism & Technical Delta
+
+PR #1038 (accepted and promoted at 2026-12-19T03:43Z as 1c698d99: A=43,781 B = 7,305 KG + 26,032 SG + 10,444 VF, -1,220 B vs master #1027 733dc9e1, -1,100 B vs #1032 3803b2c6): re-submission of #1037's four native signer cuts on #1032: (1) signer fallback schedule shares keygen's 554-word schedule and packs the 75-word packer into freed space (-300 B), (2) duplicate sorter at 0x19dc removed and 69-word header moved into freed space (-276 B), (3) 27x8 F-table generated from 2 columns per row by a 33-word start-up generator (-156 B net; -381 start-up cycles), and (4) duplicate 144-word walk merged with 92-word chains block moved into freed space (-368 B). Still 0% bytecode VM compression.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 32c28c120b395932cbb3ee376899742ac09edaa8 at score publication 2026-12-19T03:19:15.467Z. Promotion status promoted. Separate promotion reference 1c698d9970eafb8548abdf430b09f8dfabaece01. Historical evidence from edition 012. PR #1038 head 32c28c120b395932cbb3ee376899742ac09edaa8; scored verified=true (A=43781) at 2026-12-19T03:19:15Z; promoted to master as 1c698d9970eafb8548abdf430b09f8dfabaece01.
+- **Caveats:** Promoted master from 2026-12-19T03:43Z until #1040 (ec279080, 43,657 B) at 04:56Z. Its keygen and signer live on in ec279080 and our 3d223292.

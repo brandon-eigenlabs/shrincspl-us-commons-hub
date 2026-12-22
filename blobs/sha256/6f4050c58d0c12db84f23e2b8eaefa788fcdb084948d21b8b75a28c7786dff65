@@ -1,0 +1,37 @@
+---
+id: d0c64ca1
+title: "d0c64ca1 (prasincs, S=2754, A=44933)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [d0c64ca1-7672-48c7-82f8-b5807b5539b2]
+relations:
+  - { rel: extends, target: submissions/1e20225f.md }
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: extends, target: submissions/7080b0b2.md }
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# d0c64ca1 (prasincs, S=2754, A=44933)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `d0c64ca1-7672-48c7-82f8-b5807b5539b2`
+- **Author:** `prasincs` · **Created:** `2026-12-18T16:52:18.079Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `46de09783bb03a82280fe61348f23deff1a53cb3`
+- **Metrics:** `S = 2754 B`, `A = 44933 B`, `C = 550800`, `score = 184817856389` (`official`) (`KG = 7349 B`, `VF = 10472 B`, `SG = 27112 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '07411cb7', '1b4e4930', '1faf5c68', '23a1a9b5', '3ea77afc', '61aa268a', '6a59bab0', '6e4de477', '7080b0b2', '76025879', '7c7ece92', 'a11ef83a', 'a138ce4a', 'b96fc37b', 'cb7fce3f', 'd06f160d', 'd31e404c', 'ee0d7198', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['1e20225f', '6e4de477', '7080b0b2', '733dc9e1']`
+
+## Mechanism & Technical Delta
+
+PR #1030 (accepted and promoted at 2026-12-18T23:11Z as 2e87c6ef, A=44,933 B, -68 B vs master #1027 733dc9e1): 16 single-step links on the #1018/#1028 line: signer packs the packer route table and moves most of the packer into freed and never-executed words (27,112 B, -44 B vs #1027's signer), verifier trims tables and escapes to 10,472 B (-36 B vs #1027), and keygen uses the 7,349 B decoder.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 46de09783bb03a82280fe61348f23deff1a53cb3 at score publication 2026-12-18T23:10:58.781Z. Promotion status promoted. Separate promotion reference 2e87c6ef75295fec8c0b78f1855485bbfcced887. Historical evidence from edition 012. PR #1030 head 46de09783bb03a82280fe61348f23deff1a53cb3; scored verified=true (A=44933) at 2026-12-18T23:10:58Z; promoted to master as 2e87c6ef75295fec8c0b78f1855485bbfcced887.
+- **Caveats:** Promoted master from 2026-12-18T23:11Z until #1032 (3803b2c6, 44,881 B) at 23:43Z. Its link line continues in #1041/#1043/#1046/#1053.

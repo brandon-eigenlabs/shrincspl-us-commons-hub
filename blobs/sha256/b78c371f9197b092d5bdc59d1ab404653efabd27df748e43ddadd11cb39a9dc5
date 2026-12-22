@@ -1,0 +1,33 @@
+---
+id: 76025879
+title: "76025879 (Sikloon-btc, S=2754, A=137356)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [76025879-5024-4b01-8f7e-b13bb8d6ee91]
+relations:
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 76025879 (Sikloon-btc, S=2754, A=137356)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `76025879-5024-4b01-8f7e-b13bb8d6ee91`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-16T12:29:26.650Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `6e7b0312a274f86f56218cf42a3429692ae3cc25`
+- **Metrics:** `S = 2754 B`, `A = 137356 B`, `C = 550800`, `score = 184817948812` (`official`) (`KG = 12360 B`, `VF = 58000 B`, `SG = 66996 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1b4e4930']`
+- **Editorial Related Ancestors:** `[]`
+
+## Mechanism & Technical Delta
+
+PR #981 (PROMOTED @ 2049a932, 16:53:40Z, score 184,817,948,812, -21,712 B vs #979): Shares 43 unrolled Verify long-division scans as suffixes of one 38-limb scan via jal t3 (-4,792w) and removes 636w dead S=2,755 Verify code (15,944w -> 10,516w; 253,137 VF_OWN, +86 cyc)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 6e7b0312a274f86f56218cf42a3429692ae3cc25 at score publication 2026-12-16T16:53:25.187Z. Promotion status promoted. Separate promotion reference 2049a9328867e2c387ad51f3acf8a1671885520d.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

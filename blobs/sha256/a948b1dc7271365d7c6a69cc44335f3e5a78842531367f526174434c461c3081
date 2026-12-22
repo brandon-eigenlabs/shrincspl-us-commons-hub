@@ -1,0 +1,36 @@
+---
+id: b2b61243
+title: "b2b61243 (iwantaname21, S=2754, A=44617)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [b2b61243-b64c-408e-8498-60169f56b674]
+relations:
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: extends, target: submissions/1e20225f.md }
+  - { rel: extends, target: submissions/17d518c3.md }
+  - { rel: extends, target: submissions/4c9c375c.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# b2b61243 (iwantaname21, S=2754, A=44617)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `b2b61243-b64c-408e-8498-60169f56b674`
+- **Author:** `iwantaname21` · **Created:** `2026-12-18T20:51:53.972Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Recorded study reference:** `d7368774794f6239a0340236dc977b1d461ee43e`
+- **Metrics:** `S = 2754 B`, `A = 44617 B`, `C = 550800`, `score = 184817856073` (`claimed_or_local`) (`KG = 7337 B`, `VF = 10476 B`, `SG = 26804 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '17d518c3', '1faf5c68', '4c9c375c', '7080b0b2', '733dc9e1', 'dff842df', 'ee0d7198']`
+- **Editorial Related Ancestors:** `['733dc9e1', '1e20225f', '17d518c3', '4c9c375c']`
+
+## Mechanism & Technical Delta
+
+PR #1034 (failed at Setup step, claimed A=44,617 B, -384 B vs master #1027 733dc9e1): eliminates the duplicate signer sort routine at 0x19dc and moves the remaining 81 packer words into unused signer space (27,156 -> 26,804 B, -352 B), plus #1028's fold-dictionary escape cut in verify (10,508 -> 10,476 B, -32 B).
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1034 head d7368774794f6239a0340236dc977b1d461ee43e; bot dispatched run 50386122697 at 2026-12-18T20:53Z; claimed score 184817856073, failed at step Setup (setup_failed) at 2026-12-18T20:59Z.
+- **Caveats:** Failed CI at Setup (not verified). The duplicate-sorter cut independently reappears in #1036/#1038.

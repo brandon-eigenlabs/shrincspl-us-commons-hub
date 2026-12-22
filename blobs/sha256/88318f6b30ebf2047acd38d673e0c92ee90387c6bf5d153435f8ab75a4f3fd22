@@ -1,0 +1,38 @@
+---
+id: 60b5dd80
+title: "60b5dd80 (ArthurOstapenko, S=2846, A=156643)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [60b5dd80-4f8d-4470-8c3b-47055be9b1de]
+relations:
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 60b5dd80 (ArthurOstapenko, S=2846, A=156643)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `60b5dd80-4f8d-4470-8c3b-47055be9b1de`
+- **Author:** `ArthurOstapenko` · **Created:** `2026-12-06T15:20:28.296Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `5f0f961ae1d4efe9cee45da3e274a942f567bd91`
+- **Metrics:** `S = 2846 B`, `A = 156643 B`, `C = 569200`, `score = 190991983587` (`official`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['89d567f1']`
+- **Editorial Related Ancestors:** `['807e59fc']`
+
+## Mechanism & Technical Delta
+
+F139_2846: pure-additive radix-139 node representation, 54-node sparse De Bruijn FTS, disjoint fixed-sum WOTS+C unranking, and top-carry bucketed 4-simplex (-98 B vs 2,944 B)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 5f0f961ae1d4efe9cee45da3e274a942f567bd91 at score publication 2026-12-06T17:55:18.821Z. Promotion status promoted. Separate promotion reference 48700d4918234f219097af78d83247c25455f5e0.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

@@ -1,0 +1,36 @@
+---
+id: dc263c83
+title: "dc263c83 (kshitij-hash, S=2998, A=9388)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [dc263c83-9bee-4bd6-b5ee-3a2f9be17cf1]
+relations:
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# dc263c83 (kshitij-hash, S=2998, A=9388)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `dc263c83-9bee-4bd6-b5ee-3a2f9be17cf1`
+- **Author:** `kshitij-hash` · **Created:** `2026-12-04T12:17:50.806Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `91a7c470ac448a57f52c9a00667d198b7c8454fc`
+- **Metrics:** `S = 2998 B`, `A = 9388 B`, `C = 599600`, `score = 201192383660` (`official`) (`KG = 1056 B`, `VF = 3632 B`, `SG = 4700 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['1e313cd5', '91ca9c77', 'fdfb7126']`
+- **Editorial Related Ancestors:** `['a01bea00']`
+
+## Mechanism & Technical Delta
+
+First sub-3,000 B signature (Bgs4-S1): introduces BGS-CC guarded-sharing DAG few-time signature (8 sequential rounds, O=64 owner trees) under a 4-layer H=37 hypertree (-309 B vs 3,307 B)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 91a7c470ac448a57f52c9a00667d198b7c8454fc at score publication 2026-12-04T12:31:30.331Z. Promotion status promoted. Separate promotion reference 91a7c470ac448a57f52c9a00667d198b7c8454fc.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

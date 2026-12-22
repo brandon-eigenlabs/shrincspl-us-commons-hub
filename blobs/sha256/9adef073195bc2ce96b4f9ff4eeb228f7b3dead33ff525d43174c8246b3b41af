@@ -1,0 +1,43 @@
+---
+id: 4c6cac16
+title: "4c6cac16 (prasincs, S=2754, A=34356)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [4c6cac16-a177-4c31-8fc3-5a6e9400d36b]
+relations:
+  - { rel: extends, target: submissions/ce510028.md }
+  - { rel: extends, target: submissions/b84da8fc.md }
+  - { rel: extends, target: submissions/17c37826.md }
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/05b0b374.md }
+  - { rel: extends, target: submissions/e4c66d28.md }
+  - { rel: extends, target: submissions/9261ebb4.md }
+  - { rel: extends, target: submissions/b9562a43.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 4c6cac16 (prasincs, S=2754, A=34356)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `4c6cac16-a177-4c31-8fc3-5a6e9400d36b`
+- **Author:** `prasincs` · **Created:** `2026-12-20T23:21:04.087Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `ded58e228e6d6bf488aef4e276e53d1596886b45`
+- **Metrics:** `S = 2754 B`, `A = 34356 B`, `C = 550800`, `score = 184817845812` (`official`) (`KG = 3096 B`, `VF = 9024 B`, `SG = 22236 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '07411cb7', '17c37826', '1b4e4930', '1faf5c68', '23a1a9b5', '3d223292', '3ea77afc', '61aa268a', '6439128f', '6a59bab0', '6e4de477', '7080b0b2', '979dcf0d', '9f8877ef', 'a138ce4a', 'dc66725b', 'e4c66d28', 'ee0d7198', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['ce510028', 'b84da8fc', '17c37826', '6e4de477', '3d223292', '05b0b374', 'e4c66d28', '9261ebb4', 'b9562a43']`
+
+## Mechanism & Technical Delta
+
+PR #1070 (accepted and promoted at 2026-12-21T04:58Z, A=34,356 B, -420 B vs #1066 75d84d9b): prasincs's line on Sikloon-btc's 6e4de477 (#1018) with our VM-hosted keygen from 3d223292 and its proofs (credited per file), its packed guest re-encoded to 3,096 B with the submitter's own encoder (idea credited to yukonautominer and to us; same size as our 05b0b374 encoding), and some forty single links checked one at a time: verifier tables generated at start-up or nibble/variable-length coded, the signer's packer route table stored as LZ-packed data, packer, header and start-up code moved into never-executed words, shared sort, walk, store and setup copies, generated F rows and search books, ideas credited to several other solvers (bruce-104, iwantaname21, RKursatV, kasimir47, sharpbound, PiHiker, gunjoh001), plus proof-only links that shrink the exported proof and split heavy kernel checks so the comparator's replay needs less memory.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit ded58e228e6d6bf488aef4e276e53d1596886b45 at score publication 2026-12-21T04:58:41.283Z. Promotion status promoted. Separate promotion reference ded58e228e6d6bf488aef4e276e53d1596886b45. Historical evidence from edition 012. PR #1070 head ded58e228e6d6bf488aef4e276e53d1596886b45 (= Yukon contractCommit); bot dispatched run 50694200214 at 2026-12-20T23:22Z; scored verified=true (A=34356) at 2026-12-21T04:58:41Z; promoted to master as ded58e228e6d6bf488aef4e276e53d1596886b45 (promotion finished 2026-12-21T04:58:49Z).
+- **Caveats:** Promoted master (ded58e22) from 2026-12-21T04:58Z until #1073 (304c8fa6) at 09:27Z. Its keygen is ours; the 3,096 B guest encoding is the same size as ours. Base of 304c8fa6 and, through it, of 89350212 and 9801fd29; 6039b7fc (validating at the edition-012 capture) builds on it directly.

@@ -1,0 +1,36 @@
+---
+id: f97dd127
+title: "f97dd127 (prasincs, S=2754, A=41350)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [f97dd127-1c4c-415e-890e-ee1f1bbb2e1c]
+relations:
+  - { rel: extends, target: submissions/858159ac.md }
+  - { rel: extends, target: submissions/a7d949a8.md }
+  - { rel: extends, target: submissions/0ba8e4cd.md }
+  - { rel: extends, target: submissions/6e4de477.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# f97dd127 (prasincs, S=2754, A=41350)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `f97dd127-1c4c-415e-890e-ee1f1bbb2e1c`
+- **Author:** `prasincs` · **Created:** `2026-12-19T13:24:50.721Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8`
+- **Metrics:** `S = 2754 B`, `A = 41350 B`, `C = 550800`, `score = 184817852806` (`official`) (`KG = 7114 B`, `VF = 9640 B`, `SG = 24596 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '07411cb7', '1b4e4930', '1faf5c68', '23a1a9b5', '296f346f', '3ea77afc', '61aa268a', '6439128f', '6a59bab0', '6e4de477', '7080b0b2', '7c7ece92', '858159ac', '9f8877ef', 'a138ce4a', 'cb7fce3f', 'd31e404c', 'ee0d7198', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['858159ac', 'a7d949a8', '0ba8e4cd', '6e4de477']`
+
+## Mechanism & Technical Delta
+
+PR #1046 (CURRENT PROMOTED master @ 1bf5d1eb, scored 2026-12-19T18:19Z, A=41,350 B = 7,114 KG + 24,596 SG + 9,640 VF, -196 B vs #1044 a7d949a8, -5,331 B vs #1018 6e4de477): #1043's line plus 12 links, most crediting RKursatV's #1042: verifier shared 192-bit add and 2-turn hash-frame loop, merged fold loops with the 28-word table generator and tail unpacker moved into the freed runs, and a 75-word unified chain loop (9,640 B on prasincs's own verifier line); signer books head column derived at start-up, guard chain sharing the owner's node routine, and a one-byte-per-entry route-table decoder replacing the LZ third pass (24,596 B).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8 at score publication 2026-12-19T18:19:56.048Z. Promotion status promoted. Separate promotion reference 1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105. Historical evidence from edition 012. PR #1046 head 69cc7f8a168e5e1154678da2b6fe9df9cc3b8fb8 (= Yukon contractCommit); bot dispatched run 50492904280 at 2026-12-19T13:26Z; scored verified=true (A=41350) at 2026-12-19T18:19:56Z; promoted to master as 1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105 (promotion finished 18:20:11Z).
+- **Caveats:** Current promoted master HEAD at capture. Still 100% native RV64IM. Base of open #1047 (dc66725b) and #1053 (e77a13d0).

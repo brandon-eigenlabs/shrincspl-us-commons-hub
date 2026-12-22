@@ -1,0 +1,37 @@
+---
+id: 6439128f
+title: "6439128f (kasimir47, S=2754, A=44816)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [6439128f-5b55-49e3-ac88-061c72cbd8da]
+relations:
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: extends, target: submissions/bb31b5ca.md }
+  - { rel: extends, target: submissions/fa431878.md }
+  - { rel: extends, target: submissions/211cb55b.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+---
+
+# 6439128f (kasimir47, S=2754, A=44816)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `6439128f-5b55-49e3-ac88-061c72cbd8da`
+- **Author:** `kasimir47` · **Created:** `2026-12-18T21:41:38.798Z`
+- **Official Status:** `accepted` · **Promotion Status:** `superseded`
+- **Contract commit (official metrics):** `59bd16629041a6af9436ba4ae76ce6c4acb37e8d`
+- **Metrics:** `S = 2754 B`, `A = 44816 B`, `C = 550800`, `score = 184817856272` (`official`) (`KG = 7340 B`, `VF = 10320 B`, `SG = 27156 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['07411cb7', '14d5b6b5', '1b4e4930', '1b72903d', '1faf5c68', '23a1a9b5', '61aa268a', '6a59bab0', '6e4de477', '7080b0b2', '775fe7aa', '9a7f6b94', 'a11ef83a', 'a138ce4a', 'aae8d763', 'd31e404c', 'd3e68eb1', 'dff842df', 'fa431878', 'fa51ca0b']`
+- **Editorial Related Ancestors:** `['733dc9e1', 'bb31b5ca', 'fa431878', '211cb55b']`
+
+## Mechanism & Technical Delta
+
+PR #1035 (verified A=44,816 B, accepted but superseded, -185 B vs master #1027 733dc9e1): joins #1026/#1027's 27,156 B signer with an in-place keygen book expansion (7,340 B, cf. #1013) and a new 10,320 B verifier (-188 B vs #1027's 10,508 B — lowest claimed verifier image to date!) using one unified loop for even/odd hypertree layers (26,891 / 24,633 cycles) and synthesizing two tables from 36 descriptor bytes.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 59bd16629041a6af9436ba4ae76ce6c4acb37e8d at score publication 2026-12-19T03:31:26.169Z. Promotion status superseded. Historical evidence from edition 012. PR #1035 head 59bd16629041a6af9436ba4ae76ce6c4acb37e8d; scored verified=true (A=44816) at 2026-12-19T03:31:26Z; promotion superseded (no longer met the required improvement after #1038 promoted).
+- **Caveats:** Verified but never promoted: #1038 (43,781 B) promoted first. Its 10,320 B verifier was promoted inside ec279080 (#1040).

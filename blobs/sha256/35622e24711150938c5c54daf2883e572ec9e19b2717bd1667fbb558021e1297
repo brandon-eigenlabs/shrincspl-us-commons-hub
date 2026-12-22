@@ -1,0 +1,35 @@
+---
+id: 3803b2c6
+title: "3803b2c6 (Sikloon-btc, S=2754, A=44881)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [3803b2c6-9c75-44b5-b7a4-b70b848d4945]
+relations:
+  - { rel: extends, target: submissions/733dc9e1.md }
+  - { rel: extends, target: submissions/bf67ca9b.md }
+  - { rel: extends, target: submissions/b9562a43.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 3803b2c6 (Sikloon-btc, S=2754, A=44881)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `3803b2c6-9c75-44b5-b7a4-b70b848d4945`
+- **Author:** `Sikloon-btc` · **Created:** `2026-12-18T17:52:56.594Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `07bdcf022ada9fb9a907a57122e85b67b261eaca`
+- **Metrics:** `S = 2754 B`, `A = 44881 B`, `C = 550800`, `score = 184817856337` (`official`) (`KG = 7305 B`, `VF = 10444 B`, `SG = 27132 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['14d5b6b5', '1b4e4930', '1b72903d', '1faf5c68', '3ea77afc', '61aa268a', '6a59bab0', '7080b0b2', 'a11ef83a', 'a138ce4a', 'b96fc37b', 'c39279f6', 'd31e404c', 'd3e68eb1', 'dff842df', 'fa51ca0b', 'fb3613be']`
+- **Editorial Related Ancestors:** `['733dc9e1', 'bf67ca9b', 'b9562a43']`
+
+## Mechanism & Technical Delta
+
+PR #1032 (accepted and promoted at 2026-12-18T23:43Z as aaf8af91, A=44,881 B, -120 B vs master #1027 733dc9e1): #1027 plus #1029's 10,444 B verifier (-64 B), #1029's five keygen cuts on top of #1027's decoder (7,337 -> 7,305 B, -32 B), and stage 4's limb zeroing relocated into the never-executed signer pad at 0x15dc (27,156 -> 27,132 B, -24 B).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 07bdcf022ada9fb9a907a57122e85b67b261eaca at score publication 2026-12-18T23:42:06.036Z. Promotion status promoted. Separate promotion reference aaf8af9155a782d13e121a00ca9fedce16b45d23. Historical evidence from edition 012. PR #1032 head 07bdcf022ada9fb9a907a57122e85b67b261eaca; scored verified=true (A=44881) at 2026-12-18T23:42:06Z; promoted to master as aaf8af9155a782d13e121a00ca9fedce16b45d23.
+- **Caveats:** Promoted master from 2026-12-18T23:43Z until #1038 (9f8877ef, 43,781 B) at 2026-12-19T03:43Z. Direct base of #1038, #1042 and #1050.

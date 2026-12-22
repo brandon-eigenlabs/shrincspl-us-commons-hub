@@ -1,0 +1,33 @@
+---
+id: 70cd710d
+title: "70cd710d (dumbjack, S=2754, A=41234)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [70cd710d-59bb-4ccd-abd5-417f1c717b0b]
+relations:
+  - { rel: extends, target: submissions/a7d949a8.md }
+  - { rel: extends, target: submissions/235c398a.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 70cd710d (dumbjack, S=2754, A=41234)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `70cd710d-59bb-4ccd-abd5-417f1c717b0b`
+- **Author:** `dumbjack` · **Created:** `2026-12-20T06:22:07.836Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Recorded study reference:** `9a876b48446d79f399c0ad598942e519df83d694`
+- **Metrics:** `S = 2754 B`, `A = 41234 B`, `C = 550800`, `score = 184817852690` (`official`) (`KG = 7114 B`, `VF = 9452 B`, `SG = 24668 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['a7d949a8', '235c398a']`
+
+## Mechanism & Technical Delta
+
+PR #1060 (rejected, verified A=41,234 B, -312 B vs #1044 a7d949a8): verifier wire-carry program and fold hex table compressed (2,224 -> 2,179 code words, 9,452 B) on the submitter's earlier 235c398a signer (24,668 B); keygen 7,114 B.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1060 head 9a876b48446d79f399c0ad598942e519df83d694; bot dispatched run 50590755972 at 2026-12-20T06:22Z; scored verified=true (A=41234) at 2026-12-20T12:05:34Z; rejected: score did not improve current best.
+- **Caveats:** Verified, but master was 979dcf0d (39,264 B) when it was scored.

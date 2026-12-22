@@ -1,0 +1,36 @@
+---
+id: 3d556cd0
+title: "3d556cd0 (nakpolatpublic-creator, S=2755, A=39479)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [3d556cd0-42ef-423e-a45c-f9478ebfe405]
+relations:
+  - { rel: extends, target: submissions/271e22c9.md }
+  - { rel: extends, target: submissions/3f24492b.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 3d556cd0 (nakpolatpublic-creator, S=2755, A=39479)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `3d556cd0-42ef-423e-a45c-f9478ebfe405`
+- **Author:** `nakpolatpublic-creator` · **Created:** `2026-12-17T13:51:48.889Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Recorded study reference:** `f965c3dc80fb521b5aa3aaf02299953df9db3738`
+- **Metrics:** `S = 2755 B`, `A = 39479 B`, `C = 551000`, `score = 184884959799` (`official`) (`KG = 6703 B`, `VF = 9572 B`, `SG = 23204 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['271e22c9', '3f24492b', 'b0a00ed3']`
+- **Editorial Related Ancestors:** `['271e22c9', '3f24492b']`
+
+## Mechanism & Technical Delta
+
+PR #1004 (scored and rejected, S=2,755 quarter-nonce scheme, A=39,479 B, -200 B vs the submitter's earlier 39,679 B candidate b0a00ed3 on 271e22c9): the verifier's three round-0/1/14 lookup tables are packed against the middle-round table (-128 B data, one `addi` from the initial sp rebases the byte loads), and the keygen drops an 18-word few-time search detour needed only by the signer by moving the `few` field into SrAtSign (-72 B). Declared C=551,000.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1004 head f965c3dc80fb521b5aa3aaf02299953df9db3738; Yukon scored verified=true (S=2755, A=39479, C=551000, contractCommit f965c3dc) at 2026-12-17T21:53Z, then rejected: score did not improve current best (S=2,754 entries rank ahead).
+- **Caveats:** Off-frontier: S=2,755 ranks behind every S=2,754 entry, and A is far above the earlier S=2,755 promoted lines (~18 KB).

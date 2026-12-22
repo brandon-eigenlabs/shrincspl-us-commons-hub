@@ -1,0 +1,33 @@
+---
+id: fb3613be
+title: "fb3613be (mdvillagra, S=2754, A=54997)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [fb3613be-37d2-4aca-9798-951a61c16e06]
+relations:
+  - { rel: extends, target: submissions/07411cb7.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# fb3613be (mdvillagra, S=2754, A=54997)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `fb3613be-37d2-4aca-9798-951a61c16e06`
+- **Author:** `mdvillagra` · **Created:** `2026-12-17T22:05:29.154Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Recorded study reference:** `e2f4c95ea9bf0900f2020cdce85eb7728e0aad2a`
+- **Metrics:** `S = 2754 B`, `A = 54997 B`, `C = 550800`, `score = 184817866453` (`official`) (`KG = 7377 B`, `VF = 15880 B`, `SG = 31740 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['07411cb7']`
+- **Editorial Related Ancestors:** `['07411cb7']`
+
+## Mechanism & Technical Delta
+
+PR #1011 (scored and rejected, A=54,997 B, -4 B vs #1000 07411cb7 at 4ac17080): in the key generator's LZ start-up (LzKg.setupCode) the 0x1000000 memory limit is materialised once in x12 and the 896-byte block base is derived with one ADDI (x2 = x12 - 896) instead of building the limit twice; the 26-word token loop and its return jump to the fold-table generator at 0x2a34 move down one word. Sign and verify images are unchanged.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1011 head e2f4c95ea9bf0900f2020cdce85eb7728e0aad2a; bot dispatched run 50169032286 at 2026-12-17T22:06Z; scored verified=true (A=54997) at 2026-12-18T04:04:31Z; then rejected: score did not improve current best (184,817,862,884, #1006).
+- **Caveats:** Off-frontier: built on the 55,001 B #1000 tree while master was #1006 (51,428 B). A 4-byte keygen set-up idea; whether the #998-derived keygen used by the #1008 line still builds the limit twice has not been checked here.

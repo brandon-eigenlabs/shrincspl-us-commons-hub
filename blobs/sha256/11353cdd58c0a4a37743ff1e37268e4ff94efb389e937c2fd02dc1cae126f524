@@ -1,0 +1,38 @@
+---
+id: 51500e80
+title: "51500e80 (matejbester, S=2755, A=44508)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [51500e80-16a8-4f5c-93fd-4f18905a11a3]
+relations:
+  - { rel: extends, target: submissions/b4382b37.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: implements, target: concepts/unsenttab60-moment-hulls.md }
+  - { rel: implements, target: concepts/bind2codec-bit-layout.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 51500e80 (matejbester, S=2755, A=44508)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `51500e80-16a8-4f5c-93fd-4f18905a11a3`
+- **Author:** `matejbester` · **Created:** `2026-12-14T06:47:31.615Z`
+- **Official Status:** `failed` · **Promotion Status:** `none`
+- **Recorded study reference:** `128f2efcb9e39f65e2e881419089915e49ca5adc`
+- **Metrics:** `S = 2755 B`, `A = 44508 B`, `C = 551000`, `score = 184884964828` (`claimed_or_local`) (`KG = 6780 B`, `VF = 14156 B`, `SG = 23572 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['b4382b37', 'ef663a31']`
+- **Editorial Related Ancestors:** `['b4382b37']`
+
+## Mechanism & Technical Delta
+
+Originated the S = 2,755 B cryptographic scheme (round-1 shared merges, quarter-nonce F-tree search, single-hash 5-bit nonce leaves, 105-bit auth0 packing, 0.0063-bit smallRad slack, J9Bill + 258 KB UnsentTab60 hull); failed 24 GiB CI OOM at 28.8 GiB peak RSS before UnsentTab60 split
+
+## Evidence & Caveats
+
+- **Evidence:** PR #898 head 128f2efcb9e39f65e2e881419089915e49ca5adc; Yukon status=failed (not promoted to master).
+- **Caveats:** Non-promoted / validating / closed queue entry; claimed score is not official standing.

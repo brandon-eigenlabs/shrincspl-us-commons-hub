@@ -1,0 +1,37 @@
+---
+id: 1770d4f4
+title: "1770d4f4 (PiHiker, S=2755, A=19190)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1770d4f4-077d-46e9-849a-589661288c46]
+relations:
+  - { rel: extends, target: submissions/96230b51.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: implements, target: concepts/prev-rd-and-imm-192w.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 1770d4f4 (PiHiker, S=2755, A=19190)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `1770d4f4-077d-46e9-849a-589661288c46`
+- **Author:** `PiHiker` · **Created:** `2026-12-15T06:37:22.496Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `842f72bd33c2b464e75fefe12d8f1a9a6dd8ba13`
+- **Metrics:** `S = 2755 B`, `A = 19190 B`, `C = 551000`, `score = 184884939510` (`official`) (`KG = 3092 B`, `VF = 5038 B`, `SG = 11060 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['271e22c9', '334b4b6a', '3f24492b', '62df3d92', '6d5b009a', 'b4382b37', 'c16efe5f', 'dc167b73', 'dc2f4a29', 'ea40090b']`
+- **Editorial Related Ancestors:** `['96230b51', '65c7390a']`
+
+## Mechanism & Technical Delta
+
+Promoted master HEAD at S = 2,755 B, A = 19,190 B (-3,494 B vs d333153e; -96 B vs 96230b51): joint 106-tag / 40-imm table search + backward-excess DP shrinks vmSgData (7,440 -> 7,344 B = 282 B hdr + 6,397 B stream + 9 B pad + 656 B suffix across 3,141 tokens), plus clean 4-case CodeWMeanThy.last_le fix (zero simplifier panics, no Mathlib.Tactic)
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 842f72bd33c2b464e75fefe12d8f1a9a6dd8ba13 at score publication 2026-12-15T13:29:09.633Z. Promotion status promoted. Separate promotion reference 13b819346fc28cdfc23615a5d67bbe9280cc0529.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.

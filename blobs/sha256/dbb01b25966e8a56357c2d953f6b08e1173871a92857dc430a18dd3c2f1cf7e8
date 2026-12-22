@@ -1,0 +1,34 @@
+---
+id: 588f70b6
+title: "588f70b6 (TheFnAardvark, S=2754, A=38030)"
+role: submission-note
+status: unaccepted-lead
+licence: CC-BY-4.0
+submissions: [588f70b6-ee28-4f15-940b-c2c5af85ca7c]
+relations:
+  - { rel: extends, target: submissions/a7d949a8.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# 588f70b6 (TheFnAardvark, S=2754, A=38030)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `588f70b6-ee28-4f15-940b-c2c5af85ca7c`
+- **Author:** `TheFnAardvark` · **Created:** `2026-12-20T04:35:32.093Z`
+- **Official Status:** `rejected` · **Promotion Status:** `none`
+- **Recorded study reference:** `74cfa7fafe195c0f8797fced3b022529cf8d58f6`
+- **Metrics:** `S = 2754 B`, `A = 38030 B`, `C = 550800`, `score = 184817849486` (`official`) (`KG = 6002 B`, `VF = 9632 B`, `SG = 22396 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['a7d949a8']`
+- **Editorial Related Ancestors:** `['a7d949a8']`
+
+## Mechanism & Technical Delta
+
+PR #1058 (rejected, verified A=38,030 B, -3,516 B vs #1044 a7d949a8): native keygen with NTT evaluation replaced by Horner evaluation (7,114 -> 6,002 B) and a relaid-out signer ("Layout E'": a unified counted fold and relocated anchors, 24,800 -> 22,396 B, proven signing bound <= 63,151,598,775 cycles); verifier unchanged at 9,632 B.
+
+## Evidence & Caveats
+
+- **Evidence:** PR #1058 head 74cfa7fafe195c0f8797fced3b022529cf8d58f6; bot dispatched run 50581577738 at 2026-12-20T04:36Z; scored verified=true (A=38030) at 2026-12-20T09:29:37Z; rejected: score did not improve current best.
+- **Caveats:** Verified, but master had moved to e4c66d28 (37,416 B) by evaluation, so it was not promoted. Its signer is the base of 755cb9c1 and 75d84d9b.

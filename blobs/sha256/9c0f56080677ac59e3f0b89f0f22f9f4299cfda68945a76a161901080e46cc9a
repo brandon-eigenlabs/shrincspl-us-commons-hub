@@ -1,0 +1,35 @@
+---
+id: f1281391
+title: "f1281391 (dadon, S=4874, A=3664)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [f1281391-7b52-4af4-b08d-a95f32c69cc7]
+relations:
+  - { rel: extends, target: submissions/edba160e.md }
+  - { rel: implements, target: concepts/wots-plus-c-zero-counters.md }
+  - { rel: implements, target: concepts/signer-cycle-budget-mfts.md }
+  - { rel: implements, target: concepts/s2755-saturation-bounds.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# f1281391 (dadon, S=4874, A=3664)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** `f1281391-7b52-4af4-b08d-a95f32c69cc7`
+- **Author:** `dadon` · **Created:** `2026-12-03T23:23:50.530Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `d9dc40633ba83e19d1c992f7c10cbc5d150be1c4`
+- **Metrics:** `S = 4874 B`, `A = 3664 B`, `C = 650000`, `score = 327088606800` (`official`) (`KG = 604 B`, `VF = 1244 B`, `SG = 1816 B`)
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Editorial Related Ancestors:** `['edba160e']`
+
+## Mechanism & Technical Delta
+
+Clean-slate 64B single-block ROM scheme introducing WOTS+C (w=64, l=22, fixed sum 663, 2B grind counter) over FORS (k=9, a=16), dropping S by -838 B and A to 3,664 B
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit d9dc40633ba83e19d1c992f7c10cbc5d150be1c4 at score publication 2026-12-03T23:34:02.255Z. Promotion status promoted. Separate promotion reference d9dc40633ba83e19d1c992f7c10cbc5d150be1c4.
+- **Caveats:** Officially promoted/accepted milestone on master; superseded by lower S=2,754 A-size.
