@@ -14,7 +14,7 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 - **Collection resource ID:** `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`
 - **Current edition ID:** `f1099b90a68c858a4f64c834edabb472805ddf8d718a7aea16a4dc963bcd8dc5` (approval statement `c523e2bbd731b166213d077231dcba692bdca83c5ad5b109104d0c4c27fd2594`)
 - **Signed inventory (`inventory.json`):** `sha256:45ba51df41f6143c3ab33ddccfa6b25a7f7fa92a81388cf362ddc3921955b867`
-- **OpenTimestamps** recorded a pending proof for the approval at publication. Anchor statement `07e02080e049a2af9b312787947fe11fbb9dfb75775faf4f8d7ba2a5dc7fc35c`. Bitcoin confirmation is a separate upgrade.
+- **OpenTimestamps** recorded a pending proof for the approval at publication. Anchor statement `07e02080e049a2af9b312787947fe11fbb9dfb75775faf4f8d7ba2a5dc7fc35c`. The [subsequent upgrade](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/commit/87ca9630c5fb60e277a0c0d2a816ac6254d1fd1c) anchors this approval in Bitcoin block 981150. [Verify the timestamp](#verify-the-bitcoin-timestamp).
 - **Coverage** includes 359 accepted submissions plus the baseline, 675 other outcomes and 140 selected studies. Six submissions joined the accepted standings since edition 012. Five were promoted and one was superseded.
 - **Curator authority:** `Tier 1 isolated per-hub bare key (ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4)` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
@@ -70,6 +70,10 @@ The full playbook is [§4 of the guide's collaborator workflow](https://github.c
 
 Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
+Start with the approval statement. Its verified edition selects the inventory and the other 239 members. Compare the identifiers above with the verification output. The README and Git tags help locate the data, while the signatures establish who approved it.
+
+### With Git
+
 ```sh
 git clone --branch edition-013 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
 cd shrincspl-us-commons-hub
@@ -87,6 +91,50 @@ To check the complete wiki tree, including missing and extra files, use a truste
 git fetch origin refs/tags/wiki-013:refs/tags/wiki-013
 python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --strict-history --wiki-git-ref wiki-013 --pin c523e2bbd731b166213d077231dcba692bdca83c5ad5b109104d0c4c27fd2594
 ```
+
+### Without Git
+
+Download the [edition-013 ZIP](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/archive/refs/tags/edition-013.zip) and extract it. From the directory containing the extracted folder, run the following commands. Adjust the folder name if needed so it points to the directory containing `rc-store`.
+
+```sh
+commons init reader
+cd reader
+commons pull ../shrincspl-us-commons-hub-edition-013
+commons fsck
+commons verify c523e2bbd731b166213d077231dcba692bdca83c5ad5b109104d0c4c27fd2594
+```
+
+Use the extracted folder because GitHub wraps the store in an extra directory inside the ZIP. Commons may report the README and other control files as unapplied. That is expected.
+
+### Verify the Bitcoin timestamp
+
+The edition tag preserves the initial calendar promise. For the completed proof, use a fresh checkout of [the upgrade commit on `next`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/87ca9630c5fb60e277a0c0d2a816ac6254d1fd1c). From the Git checkout above, create a separate worktree so the original checkout stays at its tag.
+
+```sh
+git fetch origin next
+git worktree add --detach ../timestamp-reader 87ca9630c5fb60e277a0c0d2a816ac6254d1fd1c
+cd ../timestamp-reader
+commons help anchor headers sync
+```
+
+The two worktrees share a Commons header database. Run `commons anchor status` to check `configured`. Set `HEADERS` to the path of a file of contiguous 80-byte mainnet headers.
+
+- **Existing database (`yes`).** Extend the current chain with connecting headers using `commons anchor headers sync --from "$HEADERS"`. Omit both bootstrap flags. Use a separate clone if you want a different trust root.
+- **New database (`no`, exit 3).** Choose a trusted retarget boundary before block 981150. Independently establish the first 11 headers and the cumulative chainwork **below** that boundary. Set `HEIGHT` to the starting height and `WORK` to that chainwork in hex. Run this command only for the first sync.
+
+```sh
+commons anchor headers sync --from "$HEADERS" --bootstrap-height "$HEIGHT" --bootstrap-work "$WORK"
+```
+
+After either sync, verify the same approval in `timestamp-reader`.
+
+```sh
+commons verify c523e2bbd731b166213d077231dcba692bdca83c5ad5b109104d0c4c27fd2594 --json
+```
+
+Check the JSON `time` object for `time_state` equal to `verified`, `quality` equal to `bitcoin`, `network` equal to `mainnet` and `block_height` equal to `981150`. A valid approval alone does not establish Bitcoin time.
+
+Block 981150 needs at least six confirmations, so the tip must reach 981155 or later. If `time_state` is `verified-historical`, check `commons anchor status` and sync through a fresh tip. Below 144 confirmations, the [pinned defaults](https://github.com/research-common/research-commons/blob/9acf9885ec22147fa160745b83bc6400daf23ac4/internal/btctime/verify.go#L47-L48) require a tip no more than six hours old and a successful sync within the past hour.
 
 ## Licensing
 
