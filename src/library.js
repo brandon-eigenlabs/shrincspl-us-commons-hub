@@ -347,8 +347,23 @@ function home() {
  const has1fa = index.has('s/1faf5c68');
  const has733 = index.has('s/733dc9e1');
  const hasF97 = index.has('s/f97dd127');
+ const has980 = index.has('s/9801fd29');
  const has4c6 = index.has('s/4c6cac16');
- const alertCard = has4c6 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+ const alertCard = has980 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
+  '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
+  '<ul class="frontierList">' +
+   '<li><strong>Three Promotions (<code>34,356 B &rarr; 33,688 B</code> on <code>S = 2,754 B</code>):</strong> signer cuts by @RKursatV that keep the VM keygen: ' + link('#s/304c8fa6', '#1073 (34,116 B)') + ', ' + link('#s/89350212', '#1075 (33,768 B)') + ' and current <code>master</code> ' + link('#s/9801fd29', '9801fd29 (#1076, 33,688 B)') + '.</li>' +
+   '<li><strong>The First <code>S = 2,753 B</code> Claim Did Not Verify:</strong> ' + link('#s/451bbe68', '451bbe68 (#1071)') + ' failed at CI step Benchmark after 600 minutes with exit code 1; the public log does not show the cause. An outcome, not a refutation (' + link('#q/s2753-signature-feasibility', 'S = 2,753 lead') + ').</li>' +
+   '<li><strong>Open at Capture:</strong> ' + link('#s/c3f66ee8', 'c3f66ee8 (#1079, 32,996 B claim)') + ', ' + link('#s/6039b7fc', '6039b7fc (#1078, 33,588 B claim)') + ' and ' + link('#s/01563469', '01563469 (#1077)') + '; all unverified until scored.</li>' +
+  '</ul>' +
+  '<div class="frontierLinks">' +
+   link('#o/01-frontier-chronicle', 'Frontier Chronicle →') +
+   link('#s/9801fd29', '9801fd29 (#1076 Master) →') +
+   link('#s/3d223292', '3d223292 (VM keygen) →') +
+   link('#q/s2753-signature-feasibility', 'S = 2,753 Lead →') +
+   link('#budget', 'Score & Byte Lab →') +
+  '</div></section>'
+ : has4c6 ? '<section class="frontierAlert" aria-label="Frontier Alert — Latest Delta">' +
   '<div class="frontierAlertHead"><strong>Frontier Alert &mdash; Latest Delta (Edition ' + esc(code) + ')</strong><span class="pill tag warn">Edition ' + esc(code) + ' delta</span></div>' +
   '<ul class="frontierList">' +
    '<li><strong>Eight Promotions (<code>41,350 B &rarr; 34,356 B</code> on <code>S = 2,754 B</code>):</strong> ' + link('#s/dc66725b', '#1047 (41,338 B)') + ', our ' + link('#s/3d223292', '#1048 (39,576 B, first VM keygen)') + ', ' + link('#s/979dcf0d', '#1050 (39,264 B)') + ', ' + link('#s/e4c66d28', '#1057 (37,416 B)') + ', ' + link('#s/f43c60f9', '#1061 (35,768 B)') + ', ' + link('#s/17c37826', '#1062 (35,304 B)') + ', ' + link('#s/75d84d9b', '#1066 (34,776 B)') + ' and current <code>master</code> ' + link('#s/4c6cac16', '4c6cac16 (#1070, @prasincs, 34,356 B)') + '. Every promotion after #1048 carries the VM keygen (' + link('#c/harvard-kgvm-sgvm-architecture', 'KgVm concept') + ').</li>' +
