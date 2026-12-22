@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-21T05:33:57Z",
+  "as_of": "2026-12-21T23:48:25Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "negatives": [
@@ -262,7 +262,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-ci-step",
-      "rows": 87
+      "rows": 88
     },
     {
       "id": "outcome-failed-before-any-step",

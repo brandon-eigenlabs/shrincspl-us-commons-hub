@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
-submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d, e4c66d28, f43c60f9, 17c37826, 75d84d9b, 4c6cac16, 484e3190]
+submissions: [fa51ca0b, 07411cb7, d06f160d, 8c57cd0c, d31e404c, 6a59bab0, 1faf5c68, 14d5b6b5, 733dc9e1, 9f8877ef, ec279080, f97dd127, 3d223292, 979dcf0d, e4c66d28, f43c60f9, 17c37826, 75d84d9b, 4c6cac16, 484e3190, 304c8fa6, 89350212, 9801fd29]
 relations:
   - { rel: related, target: negatives/kgvm-keygen-layout-limits.md }
   - { rel: related, target: negatives/kgvm-keygen-encoder-limits.md }
@@ -61,3 +61,7 @@ Edition 011 update: the Keygen VM half of this lead is realized and adopted. [`3
 ### Lead limit: the `3,080 B` keygen encoding was built but not scored (edition 011)
 
 Our [`484e3190`](../submissions/484e3190.md) (`#1074`) carried the 16-byte header relayout: the data header repacked to `157 B` with seven interpreter immediates changed (150 words kept), commutative operand swaps (`-108` bits) and don't-care immediate bits (`-11` bits) on a re-searched tag set (`17,892` bits), keygen `3,096 -> 3,080 B`, decoder and boot proofs redone, on [`75d84d9b`](../submissions/75d84d9b.md) (`A = 34,632 B`). While it waited, [`4c6cac16`](../submissions/4c6cac16.md) (`34,356 B`) was promoted, so it could no longer improve the best and we cancelled it. **What this limits:** the encoding has no official score and no CI verdict; it is not a refutation. **What stays open:** the same graft on `4c6cac16` (about `34,340 B`, `-16 B`) or on any later master that keeps this keygen; at capture [`304c8fa6`](../submissions/304c8fa6.md) (`34,116 B`) and [`451bbe68`](../submissions/451bbe68.md) (`S = 2,753 B`) were ahead in the queue. Beyond `3,080 B`, a new tag kind or a decoder-format change is needed ([`negatives/kgvm-keygen-encoder-limits.md`](../negatives/kgvm-keygen-encoder-limits.md)).
+
+## Edition 012 Update
+
+Edition 012 update: `master` is [`9801fd29`](../submissions/9801fd29.md) (`#1076`, `33,688 B`), `3,688 B` above this lead's `30,000 B` target, after three signer-only promotions on 2026-12-21 ([`304c8fa6`](../submissions/304c8fa6.md), [`89350212`](../submissions/89350212.md), `9801fd29`) that each carry the VM keygen unchanged. Native sharing of duplicated signer code (shared bodies, deduplicated routines, code moved into freed words) cut `668 B` in a day, so the native route is not exhausted; the open entries at capture claim about `100 B` more ([`6039b7fc`](../submissions/6039b7fc.md), signer) and `83 B` ([`01563469`](../submissions/01563469.md), verifier); [`c3f66ee8`](../submissions/c3f66ee8.md) claims `692 B` below master with one parameterized signing loop (unverified). The `3,080 B` keygen encoding above is still unscored; on `9801fd29` it would give about `33,672 B`. The cold-code signer hybrid remains the only VM route toward `30,000 B`; the stop criterion is unchanged.

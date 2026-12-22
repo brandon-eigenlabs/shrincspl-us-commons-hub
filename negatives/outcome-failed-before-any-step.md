@@ -27,7 +27,7 @@ Case studies of rows in this class: none.
 
 ## What this shows
 
-GitHub failed the job before any step ran. Yukon's reason says that GitHub reports the cause only in the run's annotations; this is probably an infrastructure or policy refusal and says nothing about the submitted code.
+GitHub failed the job before any step ran. Yukon's reason says that GitHub reports the cause only in the run's annotations; the hub does not state a cause, and these runs say nothing about the submitted code.
 
 ## When to revisit
 

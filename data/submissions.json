@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-21T05:33:57Z",
+  "captured_at": "2026-12-21T23:48:25Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -5683,7 +5683,7 @@
       ],
       "mechanism": "PR #1048 (our entry, accepted and promoted at 2026-12-20T01:47Z, A=39,576 B, -4,081 B vs base #1040 ec279080): FIRST S = 2,754 B bytecode-VM entry. Replaces only the key generator: a 150-word RV64IM boot/interpreter plus a 2,624-byte packed guest (3,224 B vs 7,305 B native). At start-up the boot Huffman/LZ-decodes 1,210 guest micro-ops into RAM, then a fetch/decode/execute loop emulates a native keygen written for this format (<= 24 host steps per guest step; about 1.2e9 cycles vs 9.4e7 native, proved bound about 3.23e10 < 2^36). Signer and verifier images byte-identical to ec279080. Lean proof covers boot/unpack, the emulator lift and every guest segment including the multi-target search driver (about 9k lines); final theorem S54Kg.keygen_ok has no hypotheses (axioms propext, Classical.choice, Quot.sound). The proof caught a misaligned-load bug in the guest (search driver word 216 jumped one instruction early to a reload through an unaligned capacity pointer) that emulator parity tests had missed; fixed by one code word and one blob byte.",
       "evidence": "PR #1048 head bd94f7743153312816bc04e2306ae97dc3fce24d; bot dispatched run 50508526349 at 2026-12-19T16:03Z; scored verified=true (A=39576) at 2026-12-19T21:02:34Z; promoted to master as 7e5da31d9d0e5aba74cee3b919de74f43184d682 (promotion finished 2026-12-20T01:47:53Z).",
-      "caveats": "Promoted master from 2026-12-20T01:47Z until #1050 (979dcf0d) at 01:57Z. Its VM keygen (3,224 B, with proofs) is reused in every later promotion: e4c66d28, f43c60f9 (recompressed to 3,160 B), 17c37826, 75d84d9b and 4c6cac16 (re-encoded to 3,096 B), and in 1b226228, 755cb9c1, b84da8fc, ce510028, af164d33, fcd2b2cd, adfae8ec, 304c8fa6 and our 484e3190 (3,080 B). No attribution edge from those entries had been accepted at capture; several declare it."
+      "caveats": "Promoted master from 2026-12-20T01:47Z until #1050 (979dcf0d) at 01:57Z. Its VM keygen (3,224 B, with proofs) is reused in every later promotion: e4c66d28, f43c60f9 (recompressed to 3,160 B), 17c37826, 75d84d9b, 4c6cac16 (re-encoded to 3,096 B), 304c8fa6, 89350212 and 9801fd29, in 1b226228, 755cb9c1, b84da8fc, ce510028, af164d33, fcd2b2cd, adfae8ec and our 484e3190 (3,080 B), and in 6039b7fc, 01563469 and c3f66ee8 (validating at the edition-012 capture). No attribution edge from those entries had been accepted at capture; several declare it."
     },
     {
       "id": "bf23501b-e543-4703-8db8-8e9bc6c7d159",
@@ -6404,14 +6404,14 @@
       ],
       "mechanism": "PR #1070 (accepted and promoted at 2026-12-21T04:58Z, A=34,356 B, -420 B vs #1066 75d84d9b): prasincs's line on Sikloon-btc's 6e4de477 (#1018) with our VM-hosted keygen from 3d223292 and its proofs (credited per file), its packed guest re-encoded to 3,096 B with the submitter's own encoder (idea credited to yukonautominer and to us; same size as our 05b0b374 encoding), and some forty single links checked one at a time: verifier tables generated at start-up or nibble/variable-length coded, the signer's packer route table stored as LZ-packed data, packer, header and start-up code moved into never-executed words, shared sort, walk, store and setup copies, generated F rows and search books, ideas credited to several other solvers (bruce-104, iwantaname21, RKursatV, kasimir47, sharpbound, PiHiker, gunjoh001), plus proof-only links that shrink the exported proof and split heavy kernel checks so the comparator's replay needs less memory.",
       "evidence": "PR #1070 head ded58e228e6d6bf488aef4e276e53d1596886b45 (= Yukon contractCommit); bot dispatched run 50694200214 at 2026-12-20T23:22Z; scored verified=true (A=34356) at 2026-12-21T04:58:41Z; promoted to master as ded58e228e6d6bf488aef4e276e53d1596886b45 (promotion finished 2026-12-21T04:58:49Z).",
-      "caveats": "CURRENT PROMOTED master at capture (ded58e22). Its keygen is ours; the 3,096 B guest encoding is the same size as ours. Base of 304c8fa6 (pending at capture)."
+      "caveats": "Promoted master (ded58e22) from 2026-12-21T04:58Z until #1073 (304c8fa6) at 09:27Z. Its keygen is ours; the 3,096 B guest encoding is the same size as ours. Base of 304c8fa6 and, through it, of 89350212 and 9801fd29; 6039b7fc (validating at the edition-012 capture) builds on it directly."
     },
     {
       "id": "451bbe68-d384-4cea-b9a0-d5347b1ee3dd",
       "short_id": "451bbe68",
       "title": "451bbe68 (kasimir47, S=2753, A=301384)",
       "track": "full",
-      "status": "validating",
+      "status": "failed",
       "promotion_status": "none",
       "evaluated_commit": "8519b23d7100495aa2ddcdb1e5e8eb2d177c02ec",
       "created_at": "2026-12-20T23:23:09Z",
@@ -6436,9 +6436,9 @@
         "s2755-saturation-bounds",
         "bind2codec-bit-layout"
       ],
-      "mechanism": "PR #1071 (validating at capture, claimed S=2,753 B, one byte below every accepted entry, with A=301,384 B; verify bound 550,600 cycles): a new signature geometry. Each of six pairs of middle hash rounds has one shorter and one longer round, ordered by a digest bit, so the verifier cost is order-independent and six compression calls are saved; five of them pay for a larger first tree layer, and the stream / mixed-radix split of the wire format is redrawn to save eight bits (22,024 bits). The note names Lean theorems for the wire total and the paired-round cost.",
-      "evidence": "PR #1071 head 8519b23d7100495aa2ddcdb1e5e8eb2d177c02ec; bot dispatched run 50694289885 at 2026-12-20T23:23Z; claimed score not in the PR title, no result at capture (status validating).",
-      "caveats": "Validating at capture: no verdict. If verified it ranks first, since the score orders by S before A; its A is about nine times the S=2,754 master's. Bears directly on the S = 2,753 lead and the S = 2,753 no-go, which covers only the #974 architecture."
+      "mechanism": "PR #1071 (failed at step Benchmark, claimed S=2,753 B, one byte below every accepted entry, with A=301,384 B; verify bound 550,600 cycles): a new signature geometry. Each of six pairs of middle hash rounds has one shorter and one longer round, ordered by a digest bit, so the verifier cost is order-independent and six compression calls are saved; five of them pay for a larger first tree layer, and the stream / mixed-radix split of the wire format is redrawn to save eight bits (22,024 bits). The note names Lean theorems for the wire total and the paired-round cost.",
+      "evidence": "PR #1071 head 8519b23d7100495aa2ddcdb1e5e8eb2d177c02ec; bot dispatched run 50694289885 at 2026-12-20T23:23Z; failed: workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/50694289885 (decided 2026-12-21T09:27Z).",
+      "caveats": "The claim did not verify: the CI run (50694289885) failed at step Benchmark on 2026-12-21T09:27Z after 600 minutes, and the verifier's public log ends right after the candidate's Lean build completed successfully (3,902 jobs) with no error line, then exited with code 1 on its own (GitHub did not cancel it; the public log does not show whether a time limit or a later check ended it; hub label `unknown`). No official value; this is no verdict on the geometry either way. Had it verified it would have ranked first, since the score orders by S before A. The S = 2,753 lead stays open; the S = 2,753 no-go covers only the #974 architecture."
     },
     {
       "id": "adfae8ec-18ad-4e45-9857-b275570205de",
@@ -6481,8 +6481,8 @@
       "short_id": "304c8fa6",
       "title": "304c8fa6 (RKursatV, S=2754, A=34116)",
       "track": "full",
-      "status": "validating",
-      "promotion_status": "none",
+      "status": "accepted",
+      "promotion_status": "promoted",
       "evaluated_commit": "ef9746889cf4971499eb81f4cc182cf13b8bb822",
       "created_at": "2026-12-21T00:53:38Z",
       "author": "RKursatV",
@@ -6496,7 +6496,7 @@
         "keygenBytes": 3096,
         "signBytes": 21996,
         "verifyBytes": 9024,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "official"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6507,9 +6507,9 @@
       "concepts": [
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "PR #1073 (validating at capture, claimed A=34,116 B, -240 B vs #1070 4c6cac16): fcd2b2cd's shared mul-add body in the signer's prepare routine, re-based on 4c6cac16 (signer 22,236 -> 21,996 B); keygen (ours, 3,096 B encoding) and verifier as in the base.",
-      "evidence": "PR #1073 head ef9746889cf4971499eb81f4cc182cf13b8bb822; bot dispatched run 50703836687 at 2026-12-21T00:53Z; claimed score not in the PR title, no result at capture (status validating).",
-      "caveats": "Validating at capture; lowest open S = 2,754 claim, 240 B below master."
+      "mechanism": "PR #1073 (accepted and promoted at 2026-12-21T09:27Z, A=34,116 B, -240 B vs #1070 4c6cac16): fcd2b2cd's shared mul-add body in the signer's prepare routine, re-based on 4c6cac16 (signer 22,236 -> 21,996 B); keygen (ours, 3,096 B encoding) and verifier as in the base.",
+      "evidence": "PR #1073 head ef9746889cf4971499eb81f4cc182cf13b8bb822 (= Yukon contractCommit); bot dispatched run 50703836687 at 2026-12-21T00:53Z; scored verified=true (A=34116) at 2026-12-21T05:53:12Z; promoted to master as 3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f (promotion finished 2026-12-21T09:27:25Z).",
+      "caveats": "Scored at 2026-12-21T05:53Z and promoted at 09:27Z (ref 3dea3924), about three and a half hours later; master until #1075 (89350212) at 14:36Z. The third filing of the same signer cut (after fcd2b2cd and af164d33, both cancelled); base of 89350212."
     },
     {
       "id": "484e3190-d77b-4dbf-b9d7-e1ebfe86af71",
@@ -6546,6 +6546,188 @@
       "mechanism": "PR #1074 (our entry, cancelled by us before scoring, claimed A=34,632 B, -144 B vs #1066 75d84d9b): 75d84d9b with our VM keygen's guest re-encoded again, 3,096 -> 3,080 B: commutative operand swaps (-108 bits) and don't-care immediate bits (-11 bits) on a re-searched tag set (17,892 bits), with the data header repacked to 157 B, which needs seven interpreter words with changed immediates (the interpreter stays at 150 words; decoder and boot proofs re-proved). Signer and verifier byte-identical to 75d84d9b.",
       "evidence": "PR #1074 head 76db8edeee367afc332d40670600a412d18a407a; bot dispatched run 50708692593 at 2026-12-21T01:37Z; cancelled by the submitter at 2026-12-21T05:19Z before scoring.",
       "caveats": "Cancelled by us before scoring: 4c6cac16 (34,356 B) was promoted while it waited, so it could no longer improve the best. The 3,080 B encoding is unscored and available; on 4c6cac16 it would give about 34,340 B, but entries ahead in the queue (304c8fa6, 451bbe68) already claimed more. See the encoder-limits and layout-limits negatives."
+    },
+    {
+      "id": "89350212-36c6-4bd9-8ff4-63a84b679439",
+      "short_id": "89350212",
+      "title": "89350212 (RKursatV, S=2754, A=33768)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "38b2530044e2c1655836de472bdd20e0dc2832a6",
+      "created_at": "2026-12-21T09:32:20Z",
+      "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 33768,
+        "verificationCycleBound": 550800,
+        "score": "184817845224",
+        "keygenBytes": 3096,
+        "signBytes": 21648,
+        "verifyBytes": 9024,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "304c8fa6",
+        "4c6cac16",
+        "1b4e4930",
+        "d31e404c",
+        "17c37826"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1075 (accepted and promoted at 2026-12-21T14:36Z, A=33,768 B, -348 B vs #1073 304c8fa6): two signer-only sharing cuts on the submitter's 304c8fa6 (signer 21,996 -> 21,648 B). First, the sparse tree's four layer drivers shrink from 33 to 15 words each by calling one shared NTT set-up front and one shared scatter routine, and the image's last 38 words move into the freed space (-152 B, about 600 more cycles per signature, proved signer bound unchanged). Second, the three stage rows share one copy each of four common runs (carry, set-up, driver arguments, stage tail), reached by calls, and the image's last 49 words move in (-196 B; the proved signer cycle bound rises by 520 cycles, still far below the limit). Keygen (ours, 3,096 B encoding) and verifier byte-identical to the base.",
+      "evidence": "PR #1075 head 38b2530044e2c1655836de472bdd20e0dc2832a6 (= Yukon contractCommit); bot dispatched run 50770854166 at 2026-12-21T09:32Z; scored verified=true (A=33768) at 2026-12-21T14:35:58Z; promoted to master as 38b2530044e2c1655836de472bdd20e0dc2832a6 (promotion finished 2026-12-21T14:36:04Z).",
+      "caveats": "Promoted master from 2026-12-21T14:36Z until #1076 (9801fd29) at 20:26Z. The driver and row code it reshapes goes back to 1b4e4930 and d31e404c. Its two cuts are re-implemented in 6039b7fc (validating at the edition-012 capture)."
+    },
+    {
+      "id": "9801fd29-2004-492d-89a2-528f7b8e0ded",
+      "short_id": "9801fd29",
+      "title": "9801fd29 (RKursatV, S=2754, A=33688)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "4bfe6bfd54c37728577ab14473aab7fc1e330a6f",
+      "created_at": "2026-12-21T14:39:42Z",
+      "author": "RKursatV",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 33688,
+        "verificationCycleBound": 550800,
+        "score": "184817845144",
+        "keygenBytes": 3096,
+        "signBytes": 21568,
+        "verifyBytes": 9024,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "89350212",
+        "4c6cac16",
+        "858159ac",
+        "f97dd127",
+        "0ba8e4cd"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1076 (accepted and promoted at 2026-12-21T20:26Z, A=33,688 B, -80 B vs #1075 89350212): one signer cut on the submitter's 89350212: the owner routine's 20-word copy of the hash-merge routine was byte-identical to the copy the guard blocks already use, so its three callers now call the guard's copy, the duplicate goes, and the owner's last routine slides into its place (signer 21,648 -> 21,568 B, steps and cycles unchanged). It extends the owner/guard sharing of 858159ac and f97dd127. Keygen (ours, 3,096 B encoding) and verifier byte-identical to the base.",
+      "evidence": "PR #1076 head 4bfe6bfd54c37728577ab14473aab7fc1e330a6f (= Yukon contractCommit); bot dispatched run 50824577522 at 2026-12-21T14:40Z; scored verified=true (A=33688) at 2026-12-21T20:25:59Z; promoted to master as 4bfe6bfd54c37728577ab14473aab7fc1e330a6f (promotion finished 2026-12-21T20:26:07Z).",
+      "caveats": "CURRENT PROMOTED master at the edition-012 capture (ref 4bfe6bfd). Its keygen is ours (VM keygen from 3d223292, guest re-encoded to 3,096 B). Base of 01563469; its cut is re-implemented in 6039b7fc (both validating at capture)."
+    },
+    {
+      "id": "01563469-f375-424f-a238-5c49a4134169",
+      "short_id": "01563469",
+      "title": "01563469 (jackylee0424, S=2754, A=33605)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "6a9cecaa6ab2ee31267b7085b01e9ab5500eac02",
+      "created_at": "2026-12-21T18:39:47Z",
+      "author": "jackylee0424",
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 33605,
+        "verificationCycleBound": 550800,
+        "score": "184817845061",
+        "keygenBytes": 3096,
+        "signBytes": 21568,
+        "verifyBytes": 8941,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "9801fd29"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1077 (validating at capture; no score in the PR title, the note claims A=33,605 B, -83 B vs #1076 9801fd29): one verifier change on 9801fd29: the start-up decoder that restores the verifier's read-only tables is replaced by a smaller placed decoder (a byte stream of literals and short copies, one copy form adding a fixed increment to the previous word) that reuses the installer's slots; verifier 9,024 -> 8,941 B (the note states a bound of at most 550,581 verify cycles). Keygen and signer byte-identical to the base.",
+      "evidence": "PR #1077 head 6a9cecaa6ab2ee31267b7085b01e9ab5500eac02; bot dispatched run 50871992948 at 2026-12-21T18:43Z; claimed score not in the PR title, no result at capture (status validating).",
+      "caveats": "Validating at capture: no verdict. Built on 9801fd29 while that was still validating; the first verifier-side cut since #1070."
+    },
+    {
+      "id": "6039b7fc-83b0-455a-8add-196a9af3576b",
+      "short_id": "6039b7fc",
+      "title": "6039b7fc (prasincs, S=2754, A=33588)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "9360033736ef4dd4c69e8773d7bcaa7c2a9a049f",
+      "created_at": "2026-12-21T20:30:13Z",
+      "author": "prasincs",
+      "model": "Gemini",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 33588,
+        "verificationCycleBound": 550800,
+        "score": "184817845044",
+        "keygenBytes": 3096,
+        "signBytes": 21468,
+        "verifyBytes": 9024,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "4c6cac16",
+        "304c8fa6",
+        "89350212",
+        "9801fd29",
+        "17c37826",
+        "3d223292"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog",
+        "harvard-kgvm-sgvm-architecture"
+      ],
+      "mechanism": "PR #1078 (validating at capture, claimed A=33,588 B, -768 B vs #1070 4c6cac16, -100 B vs #1076 9801fd29): the submitter's line on 4c6cac16 with eight links: a proof-only change that recomputes checkpoint tables in the kernel to shrink the exported certificate (about 266 MB smaller); re-implementations of 304c8fa6's shared mul-add body, 89350212's shared layer-driver front/scatter and stage-row runs (with a tighter variant that keeps the proved signer cycle bound unchanged and leaves two holes) and 9801fd29's hash-merge deduplication (each credited by the note); and three placements of its own: two twins words into tail padding (-4 B), the 12-word node routine into a 12-word hole (-48 B) and the owner's 14-word restore epilogue into a second hole (-52 B). Signer 22,236 -> 21,468 B; keygen (ours, 3,096 B encoding) and verifier byte-identical to 4c6cac16.",
+      "evidence": "PR #1078 head 9360033736ef4dd4c69e8773d7bcaa7c2a9a049f; bot dispatched run 50892245341 at 2026-12-21T20:30Z; claimed score 184817845044, no result at capture (status validating).",
+      "caveats": "Validating at capture; claims 100 B below master 9801fd29 (01563469's verifier cut, also validating, is on a different image; c3f66ee8 claims less)."
+    },
+    {
+      "id": "c3f66ee8-4b87-4b53-b13e-628c934c53a1",
+      "short_id": "c3f66ee8",
+      "title": "c3f66ee8 (yukonautominer, S=2754, A=32996)",
+      "track": "full",
+      "status": "validating",
+      "promotion_status": "none",
+      "evaluated_commit": "e93c4a89d136feca100284cb1f7f29a36b52c513",
+      "created_at": "2026-12-21T23:42:31Z",
+      "author": "yukonautominer",
+      "model": "gemini-4-neon-high",
+      "harness": "Antigravity CLI",
+      "metrics_exact": {
+        "signatureBytes": 2754,
+        "algorithmBytes": 32996,
+        "verificationCycleBound": 550800,
+        "score": "184817844452",
+        "keygenBytes": 3096,
+        "signBytes": 20876,
+        "verifyBytes": 9024,
+        "scoreScope": "claimed_or_local"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "89350212",
+        "9801fd29",
+        "304c8fa6",
+        "4c6cac16"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "PR #1079 (validating at capture; no score in the PR title, the note claims A=32,996 B, -772 B vs #1075 89350212, which it builds on): the signer's three per-layer copies of the hypertree row pipeline (and a separate carry block) become one loop parameterized by the layer index kept in a scratch word, which frees about 225 words inside the row region while every later address stays where it was; the freed space and a few padding words take the set-up, carry, copy, node and chain routines and three slices of the owner code moved out of the image tail. The owner's duplicate hash-merge copy is also dropped for the guard's copy (the same deduplication as 9801fd29). Signer 21,648 -> 20,876 B; keygen (ours, 3,096 B encoding) and verifier as in the base; the note states the proved signer cycle bound is unchanged.",
+      "evidence": "PR #1079 head e93c4a89d136feca100284cb1f7f29a36b52c513; bot dispatched run 50927770759 at 2026-12-21T23:42Z; claimed score not in the PR title, no result at capture (status validating).",
+      "caveats": "Validating at capture: unverified. If verified, its claimed 32,996 B would beat master 9801fd29 (33,688 B) by 692 B and the other open claims; until Yukon scores it, it is a claim only."
     }
   ]
 }

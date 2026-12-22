@@ -1,18 +1,18 @@
 ---
 id: s2754-under-60kb-compression
-title: "Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 34,356 B Master #1070 with the VM Keygen)"
+title: "Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 33,688 B Master #1076 with the VM Keygen)"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, lekatsas1999samc, demoura2021lean4]
-submissions: [d06f160d, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d, ee0d7198, 1faf5c68, dff842df, 036d2e8c, 7080b0b2, 14d5b6b5, fa431878, f21e2a3d, 4c9c375c, 17d518c3, 733dc9e1, d0c64ca1, 3803b2c6, 6439128f, 9f8877ef, ec279080, 296f346f, 858159ac, a7d949a8, f97dd127, 979dcf0d, e77a13d0, e4c66d28, f43c60f9, 17c37826, 588f70b6, 75d84d9b, 4c6cac16]
+submissions: [d06f160d, fa51ca0b, 07411cb7, 61aa268a, 23a1a9b5, d31e404c, 6a59bab0, 77a6697d, ee0d7198, 1faf5c68, dff842df, 036d2e8c, 7080b0b2, 14d5b6b5, fa431878, f21e2a3d, 4c9c375c, 17d518c3, 733dc9e1, d0c64ca1, 3803b2c6, 6439128f, 9f8877ef, ec279080, 296f346f, 858159ac, a7d949a8, f97dd127, 979dcf0d, e77a13d0, e4c66d28, f43c60f9, 17c37826, 588f70b6, 75d84d9b, 4c6cac16, 304c8fa6, 89350212, 9801fd29, 6039b7fc, 01563469, c3f66ee8]
 relations:
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
   - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
   - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
 ---
 
-# Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 34,356 B Master #1070 with the VM Keygen)
+# Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 33,688 B Master #1076 with the VM Keygen)
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
 
@@ -52,3 +52,7 @@ Edition 009 update: eight more promotions took `master` from `45,001 B` to `41,3
 ## Edition 011 Update
 
 Edition 011 update: this lead's stop criterion ("retire once VM compression pushes `S = 2,754 B` cleanly below `40,000 B`") was met on 2026-12-20: `3d223292` (`39,576 B`) and then `17c37826` (`35,304 B`), `75d84d9b` (`34,776 B`) and `4c6cac16` (`34,356 B`, 2026-12-21) use the VM keygen. Native work continues in the signer and verifier, where it still pays: `979dcf0d`'s signer and verifier (`23,452 + 9,156 B`), `588f70b6`'s relaid-out signer (`22,396 B`, verified at `38,030 B` but scored after the best had moved) and prasincs's packer, table and start-up links (`17c37826`, `4c6cac16`); pending at capture, a shared mul-add body in the signer (`304c8fa6`, `-240 B`) and an eight-byte signer data cut (`adfae8ec`, verified at `34,768 B` but rejected because `4c6cac16` had moved the best). The lead now tracks those native signer and verifier cuts on top of the VM keygen; its new stop criterion is in [`data/leads.json`](../data/leads.json).
+
+## Edition 012 Update
+
+Edition 012 update: three native signer cuts were promoted on 2026-12-21, so the stop criterion (two consecutive editions with no promoted native signer or verifier cut) is not met: [`304c8fa6`](../submissions/304c8fa6.md) (`34,116 B`, one shared mul-add body in the prepare routine), [`89350212`](../submissions/89350212.md) (`33,768 B`, four layer drivers sharing one front and one scatter routine, three stage rows sharing four runs, the freed words filled with the image's tail) and [`9801fd29`](../submissions/9801fd29.md) (`33,688 B`, a byte-identical hash-merge copy removed). The pattern is the same in all three: find code that is duplicated or nearly so, keep one copy, and move the end of the image into the freed words so the image shrinks. Open at capture: [`6039b7fc`](../submissions/6039b7fc.md) (signer, claims `33,588 B`, with hole placements of its own) and [`01563469`](../submissions/01563469.md) (verifier start-up decoder, its note claims `33,605 B`); [`c3f66ee8`](../submissions/c3f66ee8.md) (signer, one loop for the three per-layer row copies, its note claims `32,996 B`, which would beat master by `692 B` if it verifies).

@@ -4,7 +4,7 @@ title: "CI run failed at a step"
 role: negative-result
 status: unaccepted-lead
 licence: CC-BY-4.0
-submissions: [51500e80-16a8-4f5c-93fd-4f18905a11a3, 96230b51-e969-4ab6-9348-de56b9ba9522, 90955dd8-c33b-4ed9-9bae-f8418f49c606, 9c930c20-1942-4b86-b392-77d8ea24e76e, 9a7f6b94-26dd-4131-aa53-32e262b4dd06, ab1b45e2-aef2-4e6f-95c2-40722d6e5953, d3e68eb1-c0e5-4831-b7ee-96ed3b720708, aae8d763-6749-40e8-bedc-5e2662638915, b2b61243-b64c-408e-8498-60169f56b674, 92501051-1e1a-4078-9655-cf3670f065b4, 91db8914-d2e9-4aab-97aa-8c7af0faf89a, 0ba8e4cd-0665-4826-8f45-eb5034fb1fdd, 1b226228-61c5-4fc2-b416-a2707439e66f, 05b0b374-9b0a-4261-b376-679991821b0d, b84da8fc-36ad-46d0-808b-aa63650e17e0, ce510028-1508-43cd-b1d9-e0e324701f56]
+submissions: [51500e80-16a8-4f5c-93fd-4f18905a11a3, 96230b51-e969-4ab6-9348-de56b9ba9522, 90955dd8-c33b-4ed9-9bae-f8418f49c606, 9c930c20-1942-4b86-b392-77d8ea24e76e, 9a7f6b94-26dd-4131-aa53-32e262b4dd06, ab1b45e2-aef2-4e6f-95c2-40722d6e5953, d3e68eb1-c0e5-4831-b7ee-96ed3b720708, aae8d763-6749-40e8-bedc-5e2662638915, b2b61243-b64c-408e-8498-60169f56b674, 92501051-1e1a-4078-9655-cf3670f065b4, 91db8914-d2e9-4aab-97aa-8c7af0faf89a, 0ba8e4cd-0665-4826-8f45-eb5034fb1fdd, 1b226228-61c5-4fc2-b416-a2707439e66f, 05b0b374-9b0a-4261-b376-679991821b0d, b84da8fc-36ad-46d0-808b-aa63650e17e0, ce510028-1508-43cd-b1d9-e0e324701f56, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd]
 relations:
   - { rel: derives-from, target: data/unaccepted.json }
 ---
@@ -15,20 +15,20 @@ relations:
 
 **Claim ruled out.** That these runs finished. A failed run is not a verdict on its approach until its log is read.
 
-87 submissions, created 2026-12-03 to 2026-12-20. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+88 submissions, created 2026-12-03 to 2026-12-20. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| workflow run concluded failure at step "<step>": <run link> | 86 | 2026-12-03 | 2026-12-20 |
+| workflow run concluded failure at step "<step>": <run link> | 87 | 2026-12-03 | 2026-12-20 |
 | workflow run concluded failure in job "<step>": <run link> | 1 | 2026-12-03 | 2026-12-03 |
 
-Case studies of rows in this class: [`51500e80`](../submissions/51500e80.md), [`96230b51`](../submissions/96230b51.md), [`90955dd8`](../submissions/90955dd8.md), [`9c930c20`](../submissions/9c930c20.md), [`9a7f6b94`](../submissions/9a7f6b94.md), [`ab1b45e2`](../submissions/ab1b45e2.md), [`d3e68eb1`](../submissions/d3e68eb1.md), [`aae8d763`](../submissions/aae8d763.md), [`b2b61243`](../submissions/b2b61243.md), [`92501051`](../submissions/92501051.md), [`91db8914`](../submissions/91db8914.md), [`0ba8e4cd`](../submissions/0ba8e4cd.md), [`1b226228`](../submissions/1b226228.md), [`05b0b374`](../submissions/05b0b374.md), [`b84da8fc`](../submissions/b84da8fc.md), [`ce510028`](../submissions/ce510028.md).
+Case studies of rows in this class: [`51500e80`](../submissions/51500e80.md), [`96230b51`](../submissions/96230b51.md), [`90955dd8`](../submissions/90955dd8.md), [`9c930c20`](../submissions/9c930c20.md), [`9a7f6b94`](../submissions/9a7f6b94.md), [`ab1b45e2`](../submissions/ab1b45e2.md), [`d3e68eb1`](../submissions/d3e68eb1.md), [`aae8d763`](../submissions/aae8d763.md), [`b2b61243`](../submissions/b2b61243.md), [`92501051`](../submissions/92501051.md), [`91db8914`](../submissions/91db8914.md), [`0ba8e4cd`](../submissions/0ba8e4cd.md), [`1b226228`](../submissions/1b226228.md), [`05b0b374`](../submissions/05b0b374.md), [`b84da8fc`](../submissions/b84da8fc.md), [`ce510028`](../submissions/ce510028.md), [`451bbe68`](../submissions/451bbe68.md).
 
 ## What this shows
 
-Each of these runs failed at a named CI step. The hub read every public log the host still kept at capture and gave each row a one-word label: `unknown` 43, `infrastructure` 22, `lean-error` 11, `timeout` 8, `policy` 3, `out-of-memory` 1, `crash` 1. `infrastructure` means the runner could not run the build (for example "could not execute external process" for the Lean binary, or a network fetch that timed out): the code was not tested. `lean-error`, `timeout`, `crash` and `out-of-memory` are failures of the submitted proof or build, and say something about that tree, not about the idea behind it. `policy` means the archive held a file the benchmark does not admit. `unknown` means the log shows no decisive line: 6 of those stopped at the step's 600-minute mark (probably the step time limit) and 21 ended right after a successful build, during the checks that follow it.
+Each of these runs failed at a named CI step. The hub read every public log the host still kept at capture and gave each row a one-word label: `unknown` 44, `infrastructure` 22, `lean-error` 11, `timeout` 8, `policy` 3, `out-of-memory` 1, `crash` 1. `infrastructure` means the runner could not run the build (for example "could not execute external process" for the Lean binary, or a network fetch that timed out): the code was not tested. `lean-error`, `timeout`, `crash` and `out-of-memory` are failures of the submitted proof or build, and say something about that tree, not about the idea behind it. `policy` means the archive held a file the benchmark does not admit. `unknown` means the log shows no decisive line: 7 of those stopped at the step's 600-minute mark (the step exited with code 1 on its own; GitHub did not cancel it, so the public log does not show whether a time limit or a later check ended it) and 22 ended right after a successful build, during the checks that follow it.
 
 ## When to revisit
 
@@ -139,3 +139,4 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Submissions a
 | 2026-12-20T05:33 | `05b0b374-9b0a-4261-b376-679991821b0d` | 184817848744 | 184817850720 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50586581229) | infrastructure | yes |
 | 2026-12-20T12:23 | `b84da8fc-36ad-46d0-808b-aa63650e17e0` | 184817846588 | 184817846760 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50624789516) | unknown |  |
 | 2026-12-20T17:58 | `ce510028-1508-43cd-b1d9-e0e324701f56` | 184817846180 | 184817846760 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50660139388) | unknown |  |
+| 2026-12-20T23:22 | `451bbe68-d384-4cea-b9a0-d5347b1ee3dd` |  | 184817846232 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50694289885) | unknown |  |

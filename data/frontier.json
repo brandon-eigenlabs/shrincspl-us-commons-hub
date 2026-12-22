@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2026-12-21T05:33:57Z",
+  "captured_at": "2026-12-21T23:48:25Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -7394,6 +7394,69 @@
       },
       "metrics_float64": {
         "score_float64": 184817845812.0
+      }
+    },
+    {
+      "submission_id": "304c8fa6-f57f-4100-8a7f-29696f543107",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-21T00:52:53.784Z",
+      "evaluated_at": "2026-12-21T05:53:12.488Z",
+      "evaluated_commit": "ef9746889cf4971499eb81f4cc182cf13b8bb822",
+      "evaluation_source_ref": "3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f",
+      "solver": "RKursatV",
+      "metrics_exact": {
+        "score": "184817845572",
+        "signatureBytes": 2754,
+        "algorithmBytes": 34116,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817845572.0
+      }
+    },
+    {
+      "submission_id": "89350212-36c6-4bd9-8ff4-63a84b679439",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-21T09:31:11.126Z",
+      "evaluated_at": "2026-12-21T14:35:58.025Z",
+      "evaluated_commit": "38b2530044e2c1655836de472bdd20e0dc2832a6",
+      "evaluation_source_ref": "38b2530044e2c1655836de472bdd20e0dc2832a6",
+      "solver": "RKursatV",
+      "metrics_exact": {
+        "score": "184817845224",
+        "signatureBytes": 2754,
+        "algorithmBytes": 33768,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817845224.0
+      }
+    },
+    {
+      "submission_id": "9801fd29-2004-492d-89a2-528f7b8e0ded",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-21T14:38:58.331Z",
+      "evaluated_at": "2026-12-21T20:25:59.881Z",
+      "evaluated_commit": "4bfe6bfd54c37728577ab14473aab7fc1e330a6f",
+      "evaluation_source_ref": "4bfe6bfd54c37728577ab14473aab7fc1e330a6f",
+      "solver": "RKursatV",
+      "metrics_exact": {
+        "score": "184817845144",
+        "signatureBytes": 2754,
+        "algorithmBytes": 33688,
+        "verificationCycles": 550800
+      },
+      "metrics_float64": {
+        "score_float64": 184817845144.0
       }
     }
   ]

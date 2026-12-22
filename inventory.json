@@ -1,27 +1,27 @@
 {
-  "captured_at": "2026-12-21T05:33:57Z",
+  "captured_at": "2026-12-21T23:48:25Z",
   "challenge": "eigenlabs/shrincspl-us/full",
   "collection": "0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1",
   "files": [
     {
-      "content": "sha256:1245bbfa73aa6944131f62394918ce25071f4fd845473933a7c4481ada166d08",
+      "content": "sha256:f65db54f2e1971ebbb8d332f9dfa96f6c4ce17cf095ca3a5f2cd936d6118cf05",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "COMMONS.md",
       "role": "contract",
-      "size": 16254,
-      "supersedes": "sha256:791dfc1f282ac01f85204abeb4ad22b9575de36bb360a5442e0b5a973118ab2e",
+      "size": 16427,
+      "supersedes": "sha256:1245bbfa73aa6944131f62394918ce25071f4fd845473933a7c4481ada166d08",
       "title": "COMMONS.md: SHRINCS+ on RV64IM (`eigenlabs/shrincspl-us/full`)",
       "type": "report"
     },
     {
-      "content": "sha256:9a1811f1687f9e16bbaaa6456527b427bdc94e3ab518c652f5e54d1acf05ef9b",
+      "content": "sha256:70f112e1fb5030fdb34cbc5882ee3ecacd41d02bfb41a67845c8f951bcba2677",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "README.md",
       "role": "guide",
-      "size": 7128,
-      "supersedes": "sha256:824a0d557a764fc5dfc0f9e4b47a390e52f9e344a53a40545f8ca07d1a295cc8",
+      "size": 7544,
+      "supersedes": "sha256:9a1811f1687f9e16bbaaa6456527b427bdc94e3ab518c652f5e54d1acf05ef9b",
       "title": "SHRINCS+ on RV64IM (`shrincspl-us`) Research Commons Wiki",
       "type": "synthesis"
     },
@@ -69,13 +69,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:b1d0a3a6efca8bce202957ecf839bfe6f03b025aeff706ec56a9bc838507d813",
+      "content": "sha256:b2d3d01abf7a5652f41ff058797f2ff31a4e5e697d9a82eabd9ce5d3f1f1a8ac",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "concepts/harvard-kgvm-sgvm-architecture.md",
       "role": "concept",
-      "size": 6181,
-      "supersedes": "sha256:175efa643144ed7ad9bfe59c7f10f1ddfe17e5d4483d33c206508b190d85b124",
+      "size": 6770,
+      "supersedes": "sha256:b1d0a3a6efca8bce202957ecf839bfe6f03b025aeff706ec56a9bc838507d813",
       "title": "Harvard KgVm, Hybrid SgVm, Boot Synthesizers & Native vs. RvVm Gap",
       "type": "synthesis"
     },
@@ -222,66 +222,68 @@
       "type": "dataset"
     },
     {
-      "content": "sha256:2f0ce63a2ef1f9448b290da9969fb916cb6c3faecb115a89a470579e1aac9a7d",
+      "content": "sha256:7c38876418edad143d0506ddfaeb9bb114df70263b830ee1217f525e963bb817",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/frontier.json",
       "role": "frontier-data",
-      "size": 262141,
-      "supersedes": "sha256:8673f643b35143f634f9372a3de457b4f64a07f043345f3a026af36a723f936b",
+      "size": 264367,
+      "supersedes": "sha256:2f0ce63a2ef1f9448b290da9969fb916cb6c3faecb115a89a470579e1aac9a7d",
       "title": "frontier.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:d5942e29865a33c69965aa5b15e18d13faf010a3fded886a1af8e448b8769def",
+      "content": "sha256:0294d9f1234fbf39599febd1381e8bb31c7aa60122986176bd810bbbd49c3c65",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/leads.json",
       "role": "leads-data",
-      "size": 18541,
-      "supersedes": "sha256:e07722d153c1cbff2808ac22313b1e055521ef3b96a4979c2000cfcabc7b78a1",
+      "size": 19719,
+      "supersedes": "sha256:d5942e29865a33c69965aa5b15e18d13faf010a3fded886a1af8e448b8769def",
       "title": "leads.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:bc16baf1720ba0964db910d5a5091eb8ba03c440c66dfec7167da3fbc8ca66b6",
+      "content": "sha256:6710ce139a790fef039ad8f3b3b11b70a76640041ab29df91ea6abb6a3271731",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/negatives.json",
       "role": "leads-data",
       "size": 14196,
+      "supersedes": "sha256:bc16baf1720ba0964db910d5a5091eb8ba03c440c66dfec7167da3fbc8ca66b6",
       "title": "negatives.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:eb452deb5c823e23b8758519030e425d543f6ef4d2ecd36d000d239ff47de78e",
+      "content": "sha256:3e6eeed64ab72c60b71539dc8e5215e3c05752541aaf46b373c4f077c1ac888d",
       "licence": "CC0-1.0",
       "media_type": "application/ld+json",
       "path": "data/semantic-graph.jsonld",
       "role": "semantic-graph",
-      "size": 376061,
-      "supersedes": "sha256:faa5bd51a879262097d10bad2bb79a1ae6aba92d530955076e903e89dac7f91d",
+      "size": 386655,
+      "supersedes": "sha256:eb452deb5c823e23b8758519030e425d543f6ef4d2ecd36d000d239ff47de78e",
       "title": "eigenlabs/shrincspl-us/full Semantic Graph (edition-005)",
       "type": "dataset"
     },
     {
-      "content": "sha256:137801c93bd0c83e8cf73a50140d100720c5393a1b1dd4985974cfcb06ddaece",
+      "content": "sha256:7332b175f6e41efe06b58b00e8d0273220086508fbd98bc3174eeae08d85ac54",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/submissions.json",
       "role": "lineage-data",
-      "size": 300521,
-      "supersedes": "sha256:83ec6cff827ff8c912f5974e49ecfd48edf0f9d660f9c4684425c73c13ca1ffb",
+      "size": 312335,
+      "supersedes": "sha256:137801c93bd0c83e8cf73a50140d100720c5393a1b1dd4985974cfcb06ddaece",
       "title": "submissions.json",
       "type": "dataset"
     },
     {
-      "content": "sha256:1caf2ee099e5fd0414acc0ca47d620dad667bbb94129904a3a276ab32d2559b4",
+      "content": "sha256:d9c73d02a4b6def57f321f4a465950e6741fc36b84ba7f08f04a45f0d2d67d36",
       "licence": "CC0-1.0",
       "media_type": "application/json",
       "path": "data/unaccepted.json",
       "role": "lineage-data",
-      "size": 498447,
+      "size": 499970,
+      "supersedes": "sha256:1caf2ee099e5fd0414acc0ca47d620dad667bbb94129904a3a276ab32d2559b4",
       "title": "unaccepted.json",
       "type": "dataset"
     },
@@ -319,45 +321,46 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:ebab3cf4a00f4b71585e1590abe48fd696372870e82942c1bc8cec964e102b29",
+      "content": "sha256:95c4a65acb3b7c6c79ac30025aafd083dc9d0c86aec6fbcfe6892bf029daa3df",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2753-signature-feasibility.md",
       "role": "lead",
-      "size": 6150,
-      "supersedes": "sha256:7161239f9db0508a983d8f9de141d5ae6ce1a92c7937cf119a7e9c378e3d8e3a",
+      "size": 7642,
+      "supersedes": "sha256:ebab3cf4a00f4b71585e1590abe48fd696372870e82942c1bc8cec964e102b29",
       "title": "Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:0c35f3a348258ad3711e45ee531322610e9144b87b68da956efdde778445b3fe",
+      "content": "sha256:c426e7549f26a6e4af20693267d174aa354b6b5aa8128355fc28038495178d0b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2754-under-30kb-rvvm-compression.md",
       "role": "lead",
-      "size": 8405,
-      "supersedes": "sha256:71f2e2370d833cccc4dd0c9e7ff4eeac11562bf3dffcea0e4fe924c2662a15da",
+      "size": 9453,
+      "supersedes": "sha256:0c35f3a348258ad3711e45ee531322610e9144b87b68da956efdde778445b3fe",
       "title": "Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:7099daa29211c8cbf283b6d0be2b92fefab9baf9bf5b9a474e073a7442b3b6a7",
+      "content": "sha256:97517d81f09eeadd92ebd659d2b56f34ac8da4f3e42b5e49961729ccd93d809c",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "leads/s2754-under-60kb-compression.md",
       "role": "lead",
-      "size": 5742,
-      "supersedes": "sha256:679daeea433d74a52014e1b9fbd0abf58deb2b47516ad41479769069dce100da",
-      "title": "Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 34,356 B Master #1070 with the VM Keygen)",
+      "size": 6975,
+      "supersedes": "sha256:7099daa29211c8cbf283b6d0be2b92fefab9baf9bf5b9a474e073a7442b3b6a7",
+      "title": "Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 33,688 B Master #1076 with the VM Keygen)",
       "type": "synthesis"
     },
     {
-      "content": "sha256:d9bf5773d5fbfd16ef8e304bd4b7f015d91cfd31587d636b98dec0acecff3299",
+      "content": "sha256:805c2bb811f33e294a42c64e5342a9e6a4f40ec879953f93deb193e05775dd0b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/README.md",
       "role": "guide",
-      "size": 10747,
+      "size": 10759,
+      "supersedes": "sha256:d9bf5773d5fbfd16ef8e304bd4b7f015d91cfd31587d636b98dec0acecff3299",
       "title": "Negative results and unaccepted submissions",
       "type": "synthesis"
     },
@@ -432,22 +435,24 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:062e8168f9fbbe15020c5634e7e36cf480b9851d3df88b6fc31ada64aaef426d",
+      "content": "sha256:9eca651557014aeca724a567792f64804946db1635e1a613e33041e18cae2dfc",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/outcome-failed-before-any-step.md",
       "role": "negative-result",
-      "size": 2404,
+      "size": 2393,
+      "supersedes": "sha256:062e8168f9fbbe15020c5634e7e36cf480b9851d3df88b6fc31ada64aaef426d",
       "title": "CI job failed before any step ran",
       "type": "synthesis"
     },
     {
-      "content": "sha256:2f91dad48e601c5db8b5922853d7ec5fedb43657cce0d5c7c17b7e508fff9386",
+      "content": "sha256:bc8aeb190c53902f39f881ca0e2dd05e1bbbe4cf36b06c260997b67e4694f7ba",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "negatives/outcome-failed-ci-step.md",
       "role": "negative-result",
-      "size": 20621,
+      "size": 20998,
+      "supersedes": "sha256:2f91dad48e601c5db8b5922853d7ec5fedb43657cce0d5c7c17b7e508fff9386",
       "title": "CI run failed at a step",
       "type": "synthesis"
     },
@@ -524,14 +529,14 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:c18286bb636973ef201522e82b33896470a8210ab835439b378394b4c8659632",
+      "content": "sha256:ff144fe691fab7bd78d7b1c258199706aaaaddb31df008bd8027228ecf9caeac",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "overview/01-frontier-chronicle.md",
       "role": "overview",
-      "size": 14350,
-      "supersedes": "sha256:040d820cb082e71836310a2d700045ba1dd4df674bdd5f302ed64fd9a0aa5fd0",
-      "title": "Chronicle of the S and A Pareto Frontier (S=2,754 Master #1070 34,356 B with the VM Keygen, S=2,753 Claim Pending)",
+      "size": 17354,
+      "supersedes": "sha256:c18286bb636973ef201522e82b33896470a8210ab835439b378394b4c8659632",
+      "title": "Chronicle of the S and A Pareto Frontier (S=2,754 Master #1076 33,688 B with the VM Keygen, S=2,753 Claim Failed CI)",
       "type": "synthesis"
     },
     {
@@ -1073,6 +1078,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:19810c347480292450b4824d908854bcb7111f3d4cd77e8370a4b6bbe40e9789",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/01563469.md",
+      "role": "submission-note",
+      "size": 1952,
+      "title": "01563469 (jackylee0424, S=2754, A=33605)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:122feff74e9583cc6182d0245a78f4a41de45dae8b0f9006165270cd5f809e0a",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1312,12 +1327,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:eabc024c4a0341dcff4912c16be61342d5d45c3c0aa27c75b18df0078726c70c",
+      "content": "sha256:c0dfdc4d352bfcdbefafdc5b4c9cae1a753fe8a8c63246b48fbcd50f99cdaaa3",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/304c8fa6.md",
       "role": "submission-note",
-      "size": 1746,
+      "size": 2186,
+      "supersedes": "sha256:eabc024c4a0341dcff4912c16be61342d5d45c3c0aa27c75b18df0078726c70c",
       "title": "304c8fa6 (RKursatV, S=2754, A=34116)",
       "type": "synthesis"
     },
@@ -1387,13 +1403,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:728be5a5b5948975b1d133ff2a526838bcf8894a8d953cf8803fd08730b9753b",
+      "content": "sha256:efb1094e01c5ed2a100553a7232b21bca6c1fbf38e6507106218c61da0fc463b",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/3d223292.md",
       "role": "submission-note",
-      "size": 3199,
-      "supersedes": "sha256:00347bb5c56d8f9c23dce6b2775403e6a074d0462dbf379a393a3f229e8ddc2d",
+      "size": 3295,
+      "supersedes": "sha256:728be5a5b5948975b1d133ff2a526838bcf8894a8d953cf8803fd08730b9753b",
       "title": "3d223292 (hashsmasher420, S=2754, A=39576)",
       "type": "synthesis"
     },
@@ -1431,12 +1447,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:fc9a1d79c37c286ef7a0dd4ec2107d95ba78c8b37768a21e51ba16c6a94ed6fd",
+      "content": "sha256:cd41d9bb8e5e9bf38b52367f0c6de03f1ec9554122349d80e3036ab937818001",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/451bbe68.md",
       "role": "submission-note",
-      "size": 2173,
+      "size": 2913,
+      "supersedes": "sha256:fc9a1d79c37c286ef7a0dd4ec2107d95ba78c8b37768a21e51ba16c6a94ed6fd",
       "title": "451bbe68 (kasimir47, S=2753, A=301384)",
       "type": "synthesis"
     },
@@ -1462,12 +1479,13 @@
       "type": "synthesis"
     },
     {
-      "content": "sha256:bbf67a6a2b8342e75658a23cb7cbb7d6a37a66719438ecf47dace7caaab500ba",
+      "content": "sha256:b04605a8025b7d41caea6f4e6ff8858140fdb8722ab12908891aa188124a7f76",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
       "path": "submissions/4c6cac16.md",
       "role": "submission-note",
-      "size": 3484,
+      "size": 3614,
+      "supersedes": "sha256:bbf67a6a2b8342e75658a23cb7cbb7d6a37a66719438ecf47dace7caaab500ba",
       "title": "4c6cac16 (prasincs, S=2754, A=34356)",
       "type": "synthesis"
     },
@@ -1534,6 +1552,16 @@
       "role": "submission-note",
       "size": 1958,
       "title": "588f70b6 (TheFnAardvark, S=2754, A=38030)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d87f86e02a4d5f3968c03627fa657c9835ffe11afb2b1d4d5812a48804fb9021",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6039b7fc.md",
+      "role": "submission-note",
+      "size": 2700,
+      "title": "6039b7fc (prasincs, S=2754, A=33588)",
       "type": "synthesis"
     },
     {
@@ -1776,6 +1804,16 @@
       "type": "synthesis"
     },
     {
+      "content": "sha256:fa1b5b1f2090c5179ac4974a344d6264750a82b43c0952dc501e1b1dc2d7a372",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/89350212.md",
+      "role": "submission-note",
+      "size": 2896,
+      "title": "89350212 (RKursatV, S=2754, A=33768)",
+      "type": "synthesis"
+    },
+    {
       "content": "sha256:b43631a162901b37d44324f2c10b3b0e97fc16f24be21ad119632aeacd815c0d",
       "licence": "CC-BY-4.0",
       "media_type": "text/markdown",
@@ -1883,6 +1921,16 @@
       "size": 2762,
       "supersedes": "sha256:91b1bd50969f1e80d6456fb241d75ec8d06426ba789ef92a2d3cd1b9859c55a1",
       "title": "979dcf0d (RKursatV, S=2754, A=39264)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fdbff7901401e791a38be32ab8becdabbef288e7d187e52f3059a34bc3065ca2",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/9801fd29.md",
+      "role": "submission-note",
+      "size": 2619,
+      "title": "9801fd29 (RKursatV, S=2754, A=33688)",
       "type": "synthesis"
     },
     {
@@ -2166,6 +2214,16 @@
       "size": 1841,
       "supersedes": "sha256:17718aab7e918296721d950cd3ccb5be993f1c8d6bfc933f7f3819852a5e40e0",
       "title": "c39279f6 (Sikloon-btc, S=2754, A=97311)",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0984224344e4ce627bf95ad8b1d38278b56dd0bbf89987550d7f6d8e88ddf52c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c3f66ee8.md",
+      "role": "submission-note",
+      "size": 2506,
+      "title": "c3f66ee8 (yukonautominer, S=2754, A=32996)",
       "type": "synthesis"
     },
     {
@@ -2539,8 +2597,8 @@
       "type": "synthesis"
     }
   ],
-  "prev_edition": "a24c19707952f4f9536f126779d62f0d453e3baf1ac1f590e7cc9740c6f32f5c",
+  "prev_edition": "e67ae36801e5e749c7b9aa6b76eb38a4ffcba58e9c55423b549f33a2739ef395",
   "schema": "yukon-commons-inventory/1",
   "self_role": "inventory",
-  "tag": "edition-011"
+  "tag": "edition-012"
 }
