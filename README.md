@@ -4,7 +4,19 @@
 
 This standalone static library synthesizes primary literature, Yukon standings, submission provenance (`verified_parents` vs `editorial_related`), open leads, and quantified negative results for **`eigenlabs/shrincspl-us/full`** (`Layr-Labs/shrincs.golf`).
 
-Every record, numeric table, and Markdown synthesis embedded in the HTML is cryptographically tied offline to the paired `edition-NNN` and `wiki-NNN` Git tags in this repository. Each file (`editions/001/index.html` through `editions/012/index.html`, and root `index.html`) inlines its verified JSON snapshot, CSS, and JavaScript under a strict Content Security Policy (`default-src 'none'; connect-src 'none'`), so it works 100% offline when saved locally.
+The live reader is an unsigned presentation of selected fields from the paired edition and wiki tags. The build checks the approval, the complete wiki path set and every member against its signed digest and store blob. The historical HTML files under `editions/` remain unchanged. Save the root HTML for offline reading.
+
+## Rebuild the live reader
+
+Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core 1.61.1 and Chromium. Set CHROME to a local Chromium executable if needed.
+
+```sh
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 12
+node src/smoke.cjs build/index.html
+cmp build/index.html index.html
+```
+
+The corrected reader uses standings and outcome timestamps, shows differing study references separately, and labels historical examples. The signed sources still contain the original prose. See the [edition notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/next#edition-012-reading-notes) for corrections.
 
 ## Edition 012 Highlights (`Frontier Alert`)
 

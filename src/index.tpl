@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
   <meta name="theme-color" content="#f8f7f2">
   <title>SHRINCS+ on RV64IM · Research library</title>
-  <meta name="description" content="Self-certifying, offline-verified research library linking stateless hash-based signature papers, Lean 4 certificates, RV64IM compression labs, and Yukon submissions.">
+  <meta name="description" content="Unsigned offline research library linking stateless hash-based signature papers, Lean 4 certificates, RV64IM compression labs, and Yukon submissions.">
   <style>@@CSS@@</style>
 </head>
 <body>

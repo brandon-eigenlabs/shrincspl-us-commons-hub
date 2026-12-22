@@ -1,6 +1,7 @@
 """Create the standalone offline Research Library HTML from paired verified tags (zero network access)."""
 from __future__ import annotations
 
+import functools
 import hashlib
 import json
 import os
@@ -26,17 +27,40 @@ def at(ref: str, file_path: str) -> bytes:
     return git("show", f"{ref}:{file_path}")
 
 
-tag = git("cat-file", "-p", store).decode("utf-8")
-collection = re.search(r"\nCollection ([0-9a-f]{64})\n", tag)[1]
-edition = re.search(r"\nEdition ([0-9a-f]{64})\n", tag)[1]
-approval = re.search(r"\nApproval ([0-9a-f]{64})\n", tag)[1]
+if not __debug__:
+    raise SystemExit("Run Python without -O so validation is enabled")
+
+
+def stanza(name: str) -> dict[str, str]:
+    ref = "refs/tags/" + name
+    assert git("cat-file", "-t", ref).strip() == b"tag", "Expected annotated tag"
+    text = git("cat-file", "-p", ref).decode()
+    pairs = re.findall(r"^(Collection|Edition|Approval|Inventory|Store|Reader) (\S+)$", text, re.M)
+    assert len(pairs) == len(dict(pairs)) == 6, f"Incomplete or duplicate stanza in {name}"
+    return dict(pairs)
+
+
+tags = stanza(store)
+assert tags == stanza(wiki), "Tag stanzas disagree"
+for key, name in (("Store", store), ("Reader", wiki)):
+    assert tags[key] == git("rev-parse", f"refs/tags/{name}^{{commit}}").decode().strip()
+store, wiki = tags["Store"], tags["Reader"]
+collection, edition, approval = tags["Collection"], tags["Edition"], tags["Approval"]
+assert collection == "0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1"
+assert all(re.fullmatch("[0-9a-f]{64}", value) for value in (edition, approval))
+report = json.loads(subprocess.check_output(["commons", "verify", approval, "--json"], cwd=repo))
+pin = report["pinned_edition"]
+assert pin["state"] == "edition" and pin["edition"] == edition
+assert any(a["statement"] == approval and a["counted"] == "counted" for a in pin["approvals"])
 sig = [
     p
     for p in git("ls-tree", "-r", "--name-only", store).decode("utf-8").splitlines()
     if p.endswith("/" + approval)
 ]
 assert len(sig) == 1, f"Expected single statement file matching approval {approval}, found {sig}"
-stmt_obj = json.loads(at(store, sig[0]).decode("utf-8"))
+approved = at(store, sig[0])
+assert approved == (repo / sig[0]).read_bytes(), "Tagged approval differs from verified store"
+stmt_obj = json.loads(approved)
 body = stmt_obj["body"]
 assert body["resource"] == collection, "Edition statement resource does not match tag Collection"
 if ed >= 2:
@@ -57,10 +81,12 @@ def mapfiles(inv_bytes: bytes, signed: list[dict[str, str]]) -> dict[str, str]:
 
 inv_bytes = at(wiki, "inventory.json")
 members = mapfiles(inv_bytes, body["contents"]["members"])
-assert f"\nInventory {members['inventory.json']}\n" in tag, "Tag Inventory line mismatch"
-assert at(store, "blobs/sha256/" + members["inventory.json"][7:]) == inv_bytes, "Store blob mismatch for inventory.json"
+assert tags["Inventory"] == members["inventory.json"], "Tag Inventory line mismatch"
+paths = git("ls-tree", "-rz", "--name-only", wiki).decode().rstrip("\0").split("\0")
+assert sorted(paths) == sorted(members), "Wiki tree differs from inventory"
 
 
+@functools.cache
 def get_bytes(rel_path: str) -> bytes:
     assert rel_path in members, f"Missing {rel_path} in signed inventory"
     raw = at(wiki, rel_path)
@@ -98,7 +124,10 @@ def split_frontmatter(text: str) -> tuple[dict[str, str], str]:
     return meta, prose
 
 
-# Verify and load structured datasets
+# Include members with no dedicated view, even when new formats are added.
+for path in members:
+    get_bytes(path)
+
 inv_meta = json.loads(inv_bytes.decode("utf-8"))
 graph = get_json("data/semantic-graph.jsonld")
 bib = get_json("data/bibliography.json")
@@ -108,7 +137,7 @@ leads = get_json("data/leads.json")
 _ = get_bytes("data/bibliography.bib")
 _ = get_bytes("data/bibliography.csl.json")
 
-# Verify EVERY remaining Markdown file in inventory so 100% of edition members are checked
+# Read Markdown from the verified cache.
 inv_by_path = {m["path"]: m for m in inv_meta["files"]}
 notes_by_path: dict[str, dict] = {}
 for path in sorted(inv_by_path):
@@ -127,7 +156,13 @@ for path in sorted(inv_by_path):
 # Verify cross-references against signed datasets
 paper_ids = {p["id"] for p in bib["entries"]}
 lead_ids = {q["id"] for q in leads["leads"]}
-sub_nodes_by_short = {n["short_id"]: n for n in subs["nodes"]}
+outcomes = get_json("data/unaccepted.json")["rows"]
+outcome_by_id = {r["submission_id"]: r for r in outcomes}
+all_ids = [r["submission_id"] for r in frontier["accepted_submissions"] + outcomes]
+short_ids = {("aec5ec43" if uid.startswith("baseline-") else uid[:8]): uid for uid in all_ids}
+assert len(short_ids) == len(all_ids), "Ambiguous or duplicate submission"
+assert len({n["id"] for n in subs["nodes"]}) == len(subs["nodes"]), "Duplicate study"
+assert all(short_ids[n["short_id"]] == n["id"] for n in subs["nodes"]), "Unknown lineage ID"
 assert all(f"papers/{pid}.md" in notes_by_path for pid in paper_ids), "Missing paper Markdown note"
 assert all(f"leads/{lid}.md" in notes_by_path for lid in lead_ids), "Missing lead Markdown note"
 
@@ -150,6 +185,7 @@ for path, rec in sorted(notes_by_path.items()):
     elif path.startswith("negatives/"):
         negatives.append(
             {
+                "role": rec["role"],
                 "id": rec["id"],
                 "title": rec["title"],
                 "status": rec["status"],
@@ -168,7 +204,7 @@ for path, rec in sorted(notes_by_path.items()):
             }
         )
     elif path.startswith("submissions/"):
-        sub_notes[rec["id"]] = rec["prose"]
+        sub_notes[rec["id"]] = (path, rec["prose"])
 
 # Attach concept cross-links from JSON-LD graph / structured data
 slug_by_digest = {
@@ -220,13 +256,13 @@ for n in negatives:
 
 papers_out = []
 for p in bib["entries"]:
-    p_copy = dict(p)
+    p_copy = dict(p, path=f"papers/{p['id']}.md")
     p_copy["prose"] = notes_by_path[f"papers/{p['id']}.md"]["prose"]
     papers_out.append(p_copy)
 
 leads_out = []
 for q in leads["leads"]:
-    q_copy = dict(q)
+    q_copy = dict(q, path=f"leads/{q['id']}.md")
     q_copy["prose"] = notes_by_path[f"leads/{q['id']}.md"]["prose"]
     leads_out.append(q_copy)
 
@@ -269,11 +305,12 @@ for node in subs["nodes"]:
         "id": node["id"],
         "short": sid,
         "title": node["title"],
-        "author": node["author"],
+        "author": prev.get("author", node["author"]),
         "status": node["status"],
         "promotion_status": node["promotion_status"],
-        "created_at": node["created_at"],
-        "evaluated_commit": node["evaluated_commit"],
+        "created_at": prev["created_at"] if prev else outcome_by_id[node["id"]]["created_at"],
+        "evaluated_commit": prev.get("evaluated_commit", node["evaluated_commit"]),
+        "alternate_source": node["evaluated_commit"] if prev and prev["evaluated_commit"] != node["evaluated_commit"] else None,
         "S": me["signatureBytes"],
         "A": me["algorithmBytes"],
         "C": me["verificationCycleBound"],
@@ -291,7 +328,11 @@ for node in subs["nodes"]:
         "study": has_study,
     }
     if has_study:
-        merged["prose"] = sub_notes[sid]
+        merged["path"], merged["prose"] = sub_notes[sid]
+    # Use official standings for overlapping fields. Keep study-only metadata.
+    if prev:
+        for field in ("S", "A", "C", "score", "status", "promotion_status", "scoreScope"):
+            merged[field] = prev[field]
     subs_by_short[sid] = merged
 
 submissions_out = sorted(
