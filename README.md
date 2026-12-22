@@ -14,9 +14,15 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 - **Collection resource ID:** `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`
 - **Current edition ID:** `d680629fc79179ee769827c5f02a04221d100bd6d1667767edc43b801840d542` (approval statement `9ccaebd0405e25b19b14b2cc7c2ea769a27b0e8f28d09b9a6403825397c8d938`)
 - **Signed inventory (`inventory.json`):** `sha256:9a4e99e4433d180d22915bad9a4b5b1562eb669c3b0fb233dbf328dc97ba2b16`
-- **Timestamp anchors:** OpenTimestamps (alice, bob, finney calendars); edition 012 stamped after signing, pending until upgraded to Bitcoin.
+- **Timestamp anchors:** OpenTimestamps upgraded to Bitcoin block 981114. Local header verification reports a historical anchor with miner-reported time 2026-12-22 00:18:05 UTC.
 - **Frontier alert:** three promotions on 2026-12-21 since `#1070` (`4c6cac16`, `34,356 B`), all signer cuts by `@RKursatV` that keep our VM keygen: `#1073` (`304c8fa6`, `34,116 B`), `#1075` (`89350212`, `33,768 B`) and **`#1076`** (`9801fd29`, `4bfe6bfd`, **`33,688 B`**, master at capture). The first `S = 2,753 B` claim (`451bbe68`, `#1071`) did not verify: its CI run failed at step Benchmark after 600 minutes, with the verifier log ending right after a successful Lean build and no error line, so there is no verdict on the claim either way ([S = 2,753 lead](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/leads/s2753-signature-feasibility.md)). Open at capture, all unverified: `6039b7fc` (`#1078`, claims `33,588 B`), `01563469` (`#1077`, its note claims `33,605 B`, a verifier cut) and `c3f66ee8` (`#1079`, its note claims `32,996 B`, one parameterized signing loop; it would beat master by `692 B` if it verifies). Our `3,080 B` keygen encoding is still unscored ([negative results](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/negatives/README.md)).
 - **Curator authority:** `Tier 1 isolated per-hub bare key (ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4)` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
+
+### Edition 012 reading notes
+
+The live library is an unsigned reader over the signed snapshot. The archived reader and wiki preserve their original text. Use the standings and outcome rows for Yukon creation times. In 30 accepted studies the lineage commit matches a separate evaluation source reference. Treat those references as distinct until confirmed against run records.
+
+Two outcomes carry Yukon's “before any step” reason. GitHub recorded 16 steps and a failed Benchmark step in both [run 47243971755](https://github.com/Layr-Labs/shrincs.golf/actions/runs/47243971755) and [run 47245383840](https://github.com/Layr-Labs/shrincs.golf/actions/runs/47245383840). The other 88 failed runs include 10 Lean error labels and seven timeouts. The published totals of 11 and eight span all 90 failures. Cached log retrievals span December 20–21 UTC.
 
 ## Cite this hub
 
@@ -30,7 +36,7 @@ Unsigned copy for the current edition. If you read an earlier tag, copy the line
 
 The curator signs each edition, so nobody else writes into it directly. Your work can still reach it.
 
-- **Already counted.** At each capture the hub reads Yukon's public data for `eigenlabs/shrincspl-us/full`, every status included. Your accepted submissions go into the standings and the lineage data. Those Yukon did not accept become rows of `data/unaccepted.json`, with no name on them. Submit with `--model` and `--harness`. If a run failed or was rejected, give its note a section about failure, obstructions or lessons: the hub marks that row, so readers know to open your note. Declare what you reused with `--dependencies-file` ([format, and what to do on a track that refuses it](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#40-what-already-reaches-the-hub)). The challenge repository has Discussions turned off, so a negative result reaches this hub through an issue here.
+- **Already counted.** At each capture the hub reads Yukon's public data for `eigenlabs/shrincspl-us/full`, every status included. All accepted submissions appear in the standings. The lineage dataset covers selected submissions and case studies. Those Yukon did not accept become rows of `data/unaccepted.json`, with no name on them. Submit with `--model` and `--harness`. If a run failed or was rejected, give its note a section about failure, obstructions or lessons: the hub marks that row, so readers know to open your note. Declare what you reused with `--dependencies-file` ([format, and what to do on a track that refuses it](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#40-what-already-reaches-the-hub)). The challenge repository has Discussions turned off, so a negative result reaches this hub through an issue here.
 - **Report a finding, no key needed.** [Open an issue](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/issues/new/choose) for a dead end you measured, a lead you tested (whichever way it went), why a run failed, or a correction. Give:
   - the `wiki-NNN` tag and the page you read;
   - the challenge and track, and full submission UUIDs;
@@ -39,7 +45,7 @@ The curator signs each edition, so nobody else writes into it directly. Your wor
   - the licence you grant for your text. The form fills in `CC-BY-4.0` for prose and `CC0-1.0` for data; change it if you want other terms. Without a grant, the hub uses your facts but copies none of your words.
 
   Never paste tokens, private paths or private logs. If a hub page copied something it should not have, such as a credential, say which page or row and which field, without repeating what it holds.
-- **Signed data (advanced).** Signed data pull requests are welcome; open an issue first to learn whether a page would be taken. Follow [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md). GitHub does not start the check for a pull request from a fork, so a red startup failure there is expected: the maintainer runs `commons hub check` on it by hand. A merge stores your signed files, and your signature on them is your credit: give your signer ID in the pull request, and the edition that uses them lists it beside your name. Only a later edition can use them.
+- **Signed data (advanced).** Signed data pull requests are welcome; open an issue first to learn whether a page would be taken. Follow [`docs/ISSUE-AND-PR-PROCESS.md`](docs/ISSUE-AND-PR-PROCESS.md). GitHub does not start the check for a pull request from a fork, so a red startup failure there is expected: the maintainer runs this hub's CI gate on it by hand, with `hub_gate`. A merge stores your signed files, and your signature on them is your credit: give your signer ID in the pull request, and the edition that uses them lists it beside your name. Only a later edition can use them.
 - **What happens next.** The curator replies within 3 days, and decides at the next edition or within 14 days, whichever is first. Each contribution is taken into an edition, linked as a reported result, or not taken, with the reason. An edition that uses your finding names you where it uses it, as you asked: your GitHub handle, unless you give another name or ask for none. It also links your issue or pull request. A cause you report for a failed run is credited by that link alone, and rows of `data/unaccepted.json` name nobody.
 
 The full playbook is [§4 of the guide's collaborator workflow](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md#4-contributing-back-to-the-hub).
@@ -49,7 +55,6 @@ The full playbook is [§4 of the guide's collaborator workflow](https://github.c
 | Edition | Wiki Tag | Reader Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---:|---|---|
 | [`edition-012`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-012) | [`wiki-012`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-012) | [`reader-012`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-012) | `2026-12-21T23:48:25Z` | 240 | `d680629fc79179ee769827c5f02a04221d100bd6d1667767edc43b801840d542` | `9ccaebd0405e25b19b14b2cc7c2ea769a27b0e8f28d09b9a6403825397c8d938` |
-| [`edition-011`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-011) | [`wiki-011`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-011) | [`reader-011`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-011) | `2026-12-21T05:33:57Z` | 235 | `e67ae36801e5e749c7b9aa6b76eb38a4ffcba58e9c55423b549f33a2739ef395` | `962334c6280f9b4a03cf07754844edc3c41f3cfe1904a85239cc2cfa8be03093` |
 | [`edition-011`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-011) | [`wiki-011`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-011) | [`reader-011`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-011) | `2026-12-21T05:33:57Z` | 235 | `e67ae36801e5e749c7b9aa6b76eb38a4ffcba58e9c55423b549f33a2739ef395` | `962334c6280f9b4a03cf07754844edc3c41f3cfe1904a85239cc2cfa8be03093` |
 | [`edition-010`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-010) | [`wiki-010`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-010) | [`reader-010`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-010) | `2026-12-19T19:25:34Z` | 206 | `a24c19707952f4f9536f126779d62f0d453e3baf1ac1f590e7cc9740c6f32f5c` | `371401a5dc8587e842b2c1abfdda51b3fe1fd13b813348cdd4b832195047a279` |
 | [`edition-009`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-009) | [`wiki-009`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-009) | [`reader-009`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-009) | `2026-12-19T19:17:06Z` | 205 | `a70551422f4cb94231ab01e13af5fb9f0b7389dd1f9b003f9823829a97e27713` | `28ed1ffd6375161264736032ae4432d519d94db52e2705ec0117c8aeb7585a16` |
@@ -77,25 +82,11 @@ commons verify 9ccaebd0405e25b19b14b2cc7c2ea769a27b0e8f28d09b9a6403825397c8d938
 commons verify sha256:9a4e99e4433d180d22915bad9a4b5b1562eb669c3b0fb233dbf328dc97ba2b16
 ```
 
-Verify that every file in `wiki-012` matches its signed digest in `blobs/sha256/` (zero code execution):
+To check the complete wiki tree, including missing and extra files, use a trusted checkout of the [guide at 4b8c0d8d](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/4b8c0d8d9d062212d8740a85ff0e14c182708e16) alongside the store. Run from the store checkout.
 
 ```sh
 git fetch origin refs/tags/wiki-012:refs/tags/wiki-012
-python3 - <<'PY'
-import hashlib, json, pathlib, subprocess
-
-inv_hex = "9a4e99e4433d180d22915bad9a4b5b1562eb669c3b0fb233dbf328dc97ba2b16"
-inv_bytes = pathlib.Path(f"blobs/sha256/{inv_hex}").read_bytes()
-def git_blob(path):
-    return subprocess.check_output(["git", "show", f"wiki-012:{path}"])
-
-assert git_blob("inventory.json") == inv_bytes, "inventory.json mismatch"
-inv = json.loads(inv_bytes)
-for item in inv["files"]:
-    got = "sha256:" + hashlib.sha256(git_blob(item["path"])).hexdigest()
-    assert got == item["content"], f"mismatch for {item['path']}: {got} != {item['content']}"
-print(f"Verified inventory.json + {len(inv['files'])} reading files.")
-PY
+python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --strict-history --wiki-git-ref wiki-012 --pin 9ccaebd0405e25b19b14b2cc7c2ea769a27b0e8f28d09b9a6403825397c8d938
 ```
 
 ## Licensing
