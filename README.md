@@ -11,28 +11,28 @@ The live reader is an unsigned presentation of selected fields from the paired e
 Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core 1.61.1 and Chromium. Set CHROME to a local Chromium executable if needed.
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 13
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 14
 node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 013
+## Edition 014
 
-The December 22 snapshot includes 359 accepted submissions, 675 other outcomes and 140 selected studies. Three studies that were still validating in edition 012 have since been accepted and promoted. See the [changes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-013/README.md#changes-since-edition-012) and [evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-013/COMMONS.md#edition-013-corrections).
+364 accepted submissions plus the baseline, 681 other outcomes and 140 selected studies. New acceptances since edition 013 total 5 (5 promoted). [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-014/COMMONS.md).
 
 ## Interactive SHRINCS+ Labs
 
 - **[`#budget`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#budget)** — **Score & Byte-Budget / Entropy-Coder Crossover Lab**
 - **[`#cycles`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#cycles)** — **`< 2^36` `HybRun` Cycle & `M_FTS` Salt-Retry Feasibility Lab**
 
-## Reproduce archived editions 001–012 offline
+## Reproduce archived editions 001–013 offline
 
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-012
-HUB="$PWD" DEST=build python3 src/build.py 12
-cmp build/index.html editions/012/index.html
+git switch --detach reader-013
+HUB="$PWD" DEST=build python3 src/build.py 13
+cmp build/index.html editions/013/index.html
 ```
 
-Replace `12` / `012` with `1` / `001`..`11` / `011` at the matching `reader-NNN` tag to verify archived editions.
+Use the corresponding number and reader tag to verify older editions.
