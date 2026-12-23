@@ -15,20 +15,20 @@ relations:
 
 **Claim ruled out.** That these runs finished. A failed run is not a verdict on its approach until its log is read.
 
-88 submissions, created 2026-12-03 to 2026-12-20. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+91 submissions, created 2026-12-03 to 2026-12-23. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| workflow run concluded failure at step "<step>": <run link> | 87 | 2026-12-03 | 2026-12-20 |
+| workflow run concluded failure at step "<step>": <run link> | 90 | 2026-12-03 | 2026-12-23 |
 | workflow run concluded failure in job "<step>": <run link> | 1 | 2026-12-03 | 2026-12-03 |
 
 Case studies of rows in this class: [`51500e80`](../submissions/51500e80.md), [`96230b51`](../submissions/96230b51.md), [`90955dd8`](../submissions/90955dd8.md), [`9c930c20`](../submissions/9c930c20.md), [`9a7f6b94`](../submissions/9a7f6b94.md), [`ab1b45e2`](../submissions/ab1b45e2.md), [`d3e68eb1`](../submissions/d3e68eb1.md), [`aae8d763`](../submissions/aae8d763.md), [`b2b61243`](../submissions/b2b61243.md), [`92501051`](../submissions/92501051.md), [`91db8914`](../submissions/91db8914.md), [`0ba8e4cd`](../submissions/0ba8e4cd.md), [`1b226228`](../submissions/1b226228.md), [`05b0b374`](../submissions/05b0b374.md), [`b84da8fc`](../submissions/b84da8fc.md), [`ce510028`](../submissions/ce510028.md), [`451bbe68`](../submissions/451bbe68.md).
 
 ## What this shows
 
-Each of these runs failed at a named CI step. The hub used the cached public logs from the previous capture and gave each row a one-word label: `unknown` 44, `infrastructure` 22, `lean-error` 10, `timeout` 7, `policy` 3, `out-of-memory` 1, `crash` 1. `infrastructure` means the runner could not run the build (for example "could not execute external process" for the Lean binary, or a network fetch that timed out): the code was not tested. `lean-error`, `timeout`, `crash` and `out-of-memory` are failures of the submitted proof or build, and say something about that tree, not about the idea behind it. `policy` means the archive held a file the benchmark does not admit. `unknown` means the log shows no decisive line: 7 of those stopped at the step's 600-minute mark (the step exited with code 1 on its own; GitHub did not cancel it, so the public log does not show whether a time limit or a later check ended it) and 22 ended right after a successful build, during the checks that follow it.
+The listing reports a failed CI step. Labels from this capture include `unknown` 45, `infrastructure` 24, `lean-error` 10, `timeout` 7, `policy` 3, `out-of-memory` 1, `crash` 1. An unknown label means the log did not establish a cause. Missing logs have no verdict.
 
 ## When to revisit
 
@@ -140,3 +140,6 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Submissions a
 | 2026-12-20T12:23 | `b84da8fc-36ad-46d0-808b-aa63650e17e0` | 184817846588 | 184817846760 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50624789516) | unknown |  |
 | 2026-12-20T17:58 | `ce510028-1508-43cd-b1d9-e0e324701f56` | 184817846180 | 184817846760 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50660139388) | unknown |  |
 | 2026-12-20T23:22 | `451bbe68-d384-4cea-b9a0-d5347b1ee3dd` |  | 184817846232 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50694289885) | unknown |  |
+| 2026-12-22T20:19 | `ca36133c-78f3-4430-a836-c33087d25366` |  | 184817842529 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/51160304736) | unknown | yes |
+| 2026-12-23T04:11 | `4450742a-8211-4bcc-93f8-a77ad334bd95` |  | 184817842389 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/51244629462) | infrastructure |  |
+| 2026-12-23T04:34 | `7043ea56-d65c-4de7-b5b3-9d840895c0a1` | 184817842149 | 184817842389 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/51248369462) | infrastructure |  |

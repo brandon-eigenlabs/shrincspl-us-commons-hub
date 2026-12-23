@@ -13,7 +13,7 @@ relations:
 
 # Benchmark Contract, Resource Thresholds, and Exact Margin Sheet (`eigenlabs/shrincspl-us/full`)
 
-> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 014 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Frontier Chronicle](01-frontier-chronicle.md) · [Frontier JSON](../data/frontier.json) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 

@@ -17,7 +17,7 @@ relations:
 
 # Chronicle of the S and A Pareto Frontier (S=2,754 Master #1076 33,688 B with the VM Keygen, S=2,753 Claim Failed CI)
 
-> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 014 snapshot](../README.md) for subsequent outcomes.
 
 > **Navigation:** [Home](../README.md) · [Contract & Thresholds](00-contract-and-thresholds.md) · [Lineage JSON](../data/submissions.json) · [`S = 2,753` NO-GO](../negatives/s2753-feasibility-nogo.md) · [`cohen2026ringgolf`](../papers/cohen2026ringgolf.md)
 

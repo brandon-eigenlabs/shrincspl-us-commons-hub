@@ -15,19 +15,19 @@ relations:
 
 **Claim ruled out.** That these verified scores beat the best accepted score when Yukon decided them.
 
-211 submissions, created 2026-12-03 to 2026-12-21. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+213 submissions, created 2026-12-03 to 2026-12-22. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| score did not improve current best | 211 | 2026-12-03 | 2026-12-21 |
+| score did not improve current best | 213 | 2026-12-03 | 2026-12-22 |
 
 Case studies of rows in this class: [`f48b7081`](../submissions/f48b7081.md), [`c5cea5eb`](../submissions/c5cea5eb.md), [`83a6a068`](../submissions/83a6a068.md), [`16ad79f2`](../submissions/16ad79f2.md), [`3d556cd0`](../submissions/3d556cd0.md), [`b4e4dec6`](../submissions/b4e4dec6.md), [`1b72903d`](../submissions/1b72903d.md), [`fb3613be`](../submissions/fb3613be.md), [`775fe7aa`](../submissions/775fe7aa.md), [`fa431878`](../submissions/fa431878.md), [`dff842df`](../submissions/dff842df.md), [`cdab1b7b`](../submissions/cdab1b7b.md), [`56b46bc5`](../submissions/56b46bc5.md), [`235c398a`](../submissions/235c398a.md), [`9261ebb4`](../submissions/9261ebb4.md), [`588f70b6`](../submissions/588f70b6.md), [`70cd710d`](../submissions/70cd710d.md), [`adfae8ec`](../submissions/adfae8ec.md).
 
 ## What this shows
 
-Yukon verified each of these submissions and published an official score, but the score was not below the best accepted score when the row was decided, so it was not promoted. The status `refuted-negative` applies to that one claim. 73 of the 211 rows claimed a score that beat the best when they were submitted; the best moved while they waited (see `best_at_submission` and `best_at_outcome`). These approaches were measured and passed verification: an idea in one of them can still be reused on a newer base. Check the challenge version and the base each was measured against before you reuse one.
+Yukon verified each of these submissions and published an official score, but the score was not below the best accepted score when the row was decided, so it was not promoted. The status `refuted-negative` applies to that one claim. 74 of the 213 rows claimed a score that beat the best when they were submitted; the best moved while they waited (see `best_at_submission` and `best_at_outcome`). These approaches were measured and passed verification: an idea in one of them can still be reused on a newer base. Check the challenge version and the base each was measured against before you reuse one.
 
 ## When to revisit
 
@@ -35,7 +35,7 @@ Reuse an approach from these rows when it composes with the current best (a cut 
 
 ## What remains open
 
-Which of these cuts are disjoint from the promoted line and would stack on it. Of the 211 rows, 209 scored below the published baseline.
+Which of these cuts are disjoint from the promoted line and would stack on it. Of the 213 rows, 211 scored below the published baseline.
 
 If you tested one of these approaches, or know why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
@@ -262,3 +262,5 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Submissions a
 | 2026-12-20T04:35 | `588f70b6-ee28-4f15-940b-c2c5af85ca7c` | 184817849486 | 184817850720 | 184817849486 |  |  |  |
 | 2026-12-20T06:22 | `70cd710d-59bb-4ccd-abd5-417f1c717b0b` | 184817852690 | 184817850720 | 184817852690 |  |  |  |
 | 2026-12-21T00:23 | `adfae8ec-18ad-4e45-9857-b275570205de` | 184817846224 | 184817846232 | 184817846224 |  |  |  |
+| 2026-12-22T11:58 | `a33b1f98-8eaa-43a3-918e-cc8edf5de1c0` |  | 184817843536 | 184817843520 |  |  |  |
+| 2026-12-22T16:26 | `eee7361c-dcc9-411f-998b-1b97f64ce65f` | 184817842449 | 184817842545 | 184817842449 |  |  |  |

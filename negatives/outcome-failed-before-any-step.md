@@ -13,7 +13,7 @@ relations:
 
 # Yukon reported failure before any step
 
-**Claim ruled out.** The literal interpretation that no steps ran. Both jobs reached Benchmark.
+**Claim ruled out.** Yukon reported a failure before any step ran.
 
 2 submissions, created 2026-12-04 to 2026-12-04. Rows name no one. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
@@ -27,7 +27,7 @@ Case studies of rows in this class: none.
 
 ## What this shows
 
-Yukon grouped these runs under a pre-step failure. Each linked GitHub job lists 16 steps and a failed Benchmark step. The original reasons remain in the rows for reproducibility. The two cached log labels are lean-error and timeout.
+The listing reported a pre-step failure for 2 runs. GitHub recorded a failed Benchmark step for 2 of them. The original platform reasons remain in the data. The label counts are lean-error 1, timeout 1.
 
 ## When to revisit
 

@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-22T08:33:17Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-23T09:24:17Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 675 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 211 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 681 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 213 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -25,10 +25,9 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 
 ## Before you submit
 
-- Read the run log before you call a failed run a refutation: 22 of the failed runs here stopped because the runner could not start Lean, and say nothing about their code.
-- A claim must beat the best when it is verified, not when it is submitted: 73 verified rows claimed a score that beat the best at submission and were rejected because the best moved while they waited.
+- Read the run log before you call a failed run a refutation: 24 of the failed runs here stopped because the runner could not start Lean, and say nothing about their code.
+- A claim must beat the best when it is verified, not when it is submitted: 74 verified rows claimed a score that beat the best at submission and were rejected because the best moved while they waited.
 - Check that your archive holds only `Solution.lean`, `claim.json` and `ShrincsGolfCandidate` modules: stray files (`.DS_Store`, `*.orig`) failed 3 runs.
-- Expect the benchmark step to run for hours; 7 failed runs stopped at its 600-minute mark with no error line.
 - Read the dead ends below before a keygen, signer-VM or entropy-coding attempt: each one names what was measured and when to revisit it.
 
 ## Ideas ruled out by the hub
@@ -69,10 +68,10 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
-| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 211 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
-| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 370 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 88 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
-| [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Yukon and the job records disagree. | `unaccepted-lead` |
+| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 213 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
+| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 371 | No. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 91 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
 1 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
@@ -93,7 +92,7 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- Run logs expire (GitHub keeps them 90 days by default). The hub read the logs cached for edition 012 and kept, per failed run, a one-word label and a short excerpt of the failing step (Public GitHub Actions logs of the Layr-Labs/shrincs.golf benchmark runs that the listing links, read on 2026-12-20 (88 runs), 2026-12-21 (2 runs) UTC and cached with the hub owner's account: the run's `verifier-logs` artifact (verify.log) where it was kept, otherwise the failing job's log from the jobs API. The label and excerpt are the hub's reading of the failing step; the full logs are kept privately and not published.) 0 failed run(s) have no recorded verdict: their cause is unknown, not refuted.
+- The Hub checked 93 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 93 logs from 2026-12-23T09:24:35Z to 2026-12-23T09:26:15Z. The verifier artifact or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
 - No row names a solver: the submission's pull request on the challenge repository shows who made it.
 - To cite a row, give its submission ID and this edition's tags.
