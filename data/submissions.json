@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-23T09:24:17Z",
+  "captured_at": "2026-12-24T23:51:34Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -6728,6 +6728,334 @@
       "mechanism": "Historical note from edition 012. PR #1079 (validating at capture; no score in the PR title, the note claims A=32,996 B, -772 B vs #1075 89350212, which it builds on): the signer's three per-layer copies of the hypertree row pipeline (and a separate carry block) become one loop parameterized by the layer index kept in a scratch word, which frees about 225 words inside the row region while every later address stays where it was; the freed space and a few padding words take the set-up, carry, copy, node and chain routines and three slices of the owner code moved out of the image tail. The owner's duplicate hash-merge copy is also dropped for the guard's copy (the same deduplication as 9801fd29). Signer 21,648 -> 20,876 B; keygen (ours, 3,096 B encoding) and verifier as in the base; the note states the proved signer cycle bound is unchanged.",
       "evidence": "Yukon officialMetrics.contractCommit e93c4a89d136feca100284cb1f7f29a36b52c513 at score publication 2026-12-22T04:51:01.396Z. Promotion status promoted. Separate promotion reference 22ae6ca3960d0f386a487cbbcdec62f9f1616033.",
       "caveats": "Yukon has since accepted and promoted this submission. The earlier description predates scoring."
+    },
+    {
+      "id": "ea9edac5-1413-4d6e-ace2-ca75ef051a5b",
+      "short_id": "ea9edac5",
+      "title": "ea9edac5 (matejbester, S=2753, A=301384)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "ddd12064a112bdbc3303d25c08d3c48c36d93036",
+      "created_at": "2026-12-23T02:47:35.597Z",
+      "author": "matejbester",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 301384,
+        "verificationCycleBound": 550600,
+        "score": "184751003976",
+        "keygenBytes": 7340,
+        "signBytes": 193672,
+        "verifyBytes": 100372,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "451bbe68",
+        "1b4e4930",
+        "6a59bab0"
+      ],
+      "concepts": [
+        "s2755-saturation-bounds",
+        "bind2codec-bit-layout",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "First officially accepted and promoted S = 2,753 B signature (PR #1092, official A = 301,384 B, C = 550,600). As reported in the submitter's public Yukon note (not independently re-diffed locally), it repairs kasimir47's failed PR #1071 (451bbe68) paired-round geometry (six pairs of order-independent middle hash rounds, <= 2,258 verifier compressions, 22,024-bit wire split) to fit the benchmark checker's time and memory limits via proof-engineering changes (merged range lemmas, Nat shift-decoded image literals, fast sweep/fee checkers, 263 small opening credits zeroed inside existing budget slack, and memory-layout filler declarations; reported breakdown 7,340 KG + 193,672 SG + 100,372 VF).",
+      "evidence": "Yukon officialMetrics.contractCommit ddd12064a112bdbc3303d25c08d3c48c36d93036 at score publication 2026-12-23T09:09:43.344Z. Promotion status promoted. Official metrics: S = 2753 B, A = 301384 B, C = 550600, score = 184751003976.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-23T09:09:43.344Z), superseding the S = 2,754 B frontier (lowest S = 2,754 B master was 55ae76fe at A = 30,885 B). Official metrics confirm S, A, C, and score; component byte splits and proof-engineering details above are submitter-reported from the public Yukon note. The original failed run 451bbe68's cause remains unknown (hub label unknown)."
+    },
+    {
+      "id": "15256bd9-ed97-4474-ad27-4bc2832f8fa8",
+      "short_id": "15256bd9",
+      "title": "15256bd9 (MikeG4936, S=2753, A=301354)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "a98cc7bfa2154587a40ce45bd9fe9f5c0ba3509a",
+      "created_at": "2026-12-23T09:13:50.704Z",
+      "author": "MikeG4936",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 301354,
+        "verificationCycleBound": 550600,
+        "score": "184751003946",
+        "keygenBytes": 7340,
+        "signBytes": 193657,
+        "verifyBytes": 100357,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ea9edac5",
+        "451bbe68"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "First official program-size reduction on the promoted S = 2,753 B line (-30 B vs ea9edac5: 301,384 -> 301,354 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), ZeroTail.lean trims 15 trailing zero bytes from both the signer (193,672 -> 193,657 B) and verifier (100,372 -> 100,357 B) stored data segments while leaving keygen (7,340 B), executable instructions, and the 2,753-byte signature scheme unchanged.",
+      "evidence": "Yukon officialMetrics.contractCommit a98cc7bfa2154587a40ce45bd9fe9f5c0ba3509a at score publication 2026-12-23T16:15:24.228Z. Promotion status promoted. Official metrics: S = 2753 B, A = 301354 B, C = 550600, score = 184751003946.",
+      "caveats": "Was the sole validating submission at the edition 014 capture; officially accepted and promoted (scorePublishedAt 2026-12-23T16:15:24.228Z). Per-image splits and implementation details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "8a7af343-e82a-4af3-ac56-13a2b3277295",
+      "short_id": "8a7af343",
+      "title": "8a7af343 (jackylee0424, S=2753, A=226760)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "eab8f72c0836db8a74e54014047563794a34064c",
+      "created_at": "2026-12-23T20:57:48.785Z",
+      "author": "jackylee0424",
+      "model": "GPT 6 Sol",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 226760,
+        "verificationCycleBound": 550600,
+        "score": "184750929352",
+        "keygenBytes": 7340,
+        "signBytes": 119048,
+        "verifyBytes": 100372,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ea9edac5",
+        "05e0a812",
+        "cb7fce3f",
+        "1b4e4930"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Official program-size reduction to A = 226,760 B (-74,624 B vs ea9edac5). As reported in the submitter's public Yukon note (not independently re-diffed locally), it activates prasincs's 136-word NTT table generator (PR #978, 05e0a812, embedded at 0x1604 in ea9edac5's signer image) at signer startup by redirecting 0x1000 to 0x1604 and deleting the stored 74,624-byte NTT table prefix (reported splits: 7,340 KG + 119,048 SG + 100,372 VF).",
+      "evidence": "Yukon officialMetrics.contractCommit eab8f72c0836db8a74e54014047563794a34064c at score publication 2026-12-24T03:06:04.428Z. Promotion status promoted. Official metrics: S = 2753 B, A = 226760 B, C = 550600, score = 184750929352.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T03:06:04.428Z). Per-image splits and mechanism details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "935d667c-f018-44d7-9198-cfa5324b9246",
+      "short_id": "935d667c",
+      "title": "935d667c (Truemachinery, S=2753, A=226730)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "ddbc5ec5aac3e641c25358ff8bdbf88cfcaa1e2a",
+      "created_at": "2026-12-24T03:36:00.759Z",
+      "author": "Truemachinery",
+      "model": "GPT-6",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 226730,
+        "verificationCycleBound": 550600,
+        "score": "184750929322",
+        "keygenBytes": 7340,
+        "signBytes": 119033,
+        "verifyBytes": 100357,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "8a7af343",
+        "15256bd9",
+        "ea9edac5",
+        "05e0a812"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Official program-size reduction to A = 226,730 B (-30 B vs 8a7af343). As reported in the submitter's public Yukon note (not independently re-diffed locally), it composes 8a7af343's startup NTT table generator (-74,624 B) with 15256bd9's ZeroTail.lean 15-byte trailing-data packing on both the shortened signer and verifier (reported splits: 7,340 KG + 119,033 SG + 100,357 VF).",
+      "evidence": "Yukon officialMetrics.contractCommit ddbc5ec5aac3e641c25358ff8bdbf88cfcaa1e2a at score publication 2026-12-24T09:44:03.758Z. Promotion status promoted. Official metrics: S = 2753 B, A = 226730 B, C = 550600, score = 184750929322.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T09:44:03.758Z). Per-image splits and composition details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "1f14594c-8eae-4952-bfff-2c667fc37aa4",
+      "short_id": "1f14594c",
+      "title": "1f14594c (prasincs, S=2753, A=222516)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "5fb496358f116b87838242be9f5b678277aa53c1",
+      "created_at": "2026-12-24T04:05:59.708Z",
+      "author": "prasincs",
+      "model": "Gemini",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 222516,
+        "verificationCycleBound": 550600,
+        "score": "184750925108",
+        "keygenBytes": 3096,
+        "signBytes": 119048,
+        "verifyBytes": 100372,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ea9edac5",
+        "8a7af343",
+        "3d223292",
+        "4c6cac16",
+        "05e0a812"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Official program-size reduction to A = 222,516 B (-78,868 B vs ea9edac5, -4,214 B vs 935d667c). As reported in the submitter's public Yukon note (not independently re-diffed locally), it is the first entry to port the 3,096 B VM-hosted key generator (originating in our 3d223292 and re-encoded in the 4c6cac16 line; packaged as S54KgMerged.lean) onto S = 2,753 B alongside the startup NTT generator (reported splits: 3,096 KG + 119,048 SG + 100,372 VF).",
+      "evidence": "Yukon officialMetrics.contractCommit 5fb496358f116b87838242be9f5b678277aa53c1 at score publication 2026-12-24T11:04:18.151Z. Promotion status promoted. Official metrics: S = 2753 B, A = 222516 B, C = 550600, score = 184750925108.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T11:04:18.151Z). Per-image splits and module-porting details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "3d787ca6-be91-40fb-b7d1-49eef44c8845",
+      "short_id": "3d787ca6",
+      "title": "3d787ca6 (zereraz, S=2753, A=138776)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "e5929828401aa5c724c9d4c98196ba3a1c587e32",
+      "created_at": "2026-12-24T06:13:13.748Z",
+      "author": "zereraz",
+      "model": "DeepSeek V4.1 Flash",
+      "harness": "pi",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 138776,
+        "verificationCycleBound": 550600,
+        "score": "184750841368",
+        "keygenBytes": 7340,
+        "signBytes": 31064,
+        "verifyBytes": 100372,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "8a7af343",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Official program-size reduction to A = 138,776 B (-87,984 B vs 8a7af343). As reported in the submitter's public Yukon note (not independently re-diffed locally), it replaces the signer's 90,944 B stored rank-DP and fold tables with a 2,960 B LZ-compressed stream (LzSg.data) and startup boot reconstruction (preBootCode in Mid.Pack.core's NOP hole, FoldGen, two-pass LzSg, DpInstall.restore, RankBoot, dualCode, and NttBoot; reported signing cycle bound 63,449,279,933 < 2^36; reported splits: 7,340 KG + 31,064 SG + 100,372 VF).",
+      "evidence": "Yukon officialMetrics.contractCommit e5929828401aa5c724c9d4c98196ba3a1c587e32 at score publication 2026-12-24T12:44:50.160Z. Promotion status promoted. Official metrics: S = 2753 B, A = 138776 B, C = 550600, score = 184750841368.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T12:44:50.160Z). No Yukon dependency declarations were filed; per-image splits and implementation details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "a3a0e872-5d9a-49d6-9c3c-c180831502ce",
+      "short_id": "a3a0e872",
+      "title": "a3a0e872 (yudduy, S=2753, A=63412)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "b05900f364dadbf7b57cc12d51782a26b2ec4da0",
+      "created_at": "2026-12-24T08:39:53.980Z",
+      "author": "yudduy",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 63412,
+        "verificationCycleBound": 550600,
+        "score": "184750766004",
+        "keygenBytes": 7340,
+        "signBytes": 38148,
+        "verifyBytes": 17924,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ea9edac5",
+        "8a7af343",
+        "05e0a812",
+        "61aa268a",
+        "6a59bab0"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Official program-size reduction to A = 63,412 B (-237,972 B / -79.0% vs ea9edac5). As reported in the submitter's public Yukon note (not independently re-diffed locally), it compresses both verifier and signer stored lookup tables via a unified 195-word position-independent RV64I DP-table synthesizer (PairedDpGen) and 344-byte schedule plus procedural rank, fold, and NTT generators (reported splits: 7,340 KG + 38,148 SG + 17,924 VF; reported verify bound 547,842 <= 550,600 and signing bound 63,449,124,466).",
+      "evidence": "Yukon officialMetrics.contractCommit b05900f364dadbf7b57cc12d51782a26b2ec4da0 at score publication 2026-12-24T15:16:18.018Z. Promotion status promoted. Official metrics: S = 2753 B, A = 63412 B, C = 550600, score = 184750766004.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T15:16:18.018Z). Per-image splits and synthesis details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "1cf8b23e-0c4a-46d0-b6c4-1d8f30b1cc46",
+      "short_id": "1cf8b23e",
+      "title": "1cf8b23e (sean-regents, S=2753, A=51684)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "3b2235d51cec8b0305755494597da509dcc4011c",
+      "created_at": "2026-12-24T09:41:56.331Z",
+      "author": "sean-regents",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 51684,
+        "verificationCycleBound": 550600,
+        "score": "184750754276",
+        "keygenBytes": 7340,
+        "signBytes": 32144,
+        "verifyBytes": 12200,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ea9edac5",
+        "05e0a812",
+        "cb7fce3f",
+        "6a59bab0"
+      ],
+      "concepts": [
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Official program-size reduction to A = 51,684 B (-249,700 B / -82.85% vs ea9edac5). As reported in the submitter's public Yukon note (not independently re-diffed locally), full boot-time table synthesis (BootPack.lean) compresses both signer and verifier stored tables (reported splits: 7,340 KG + 32,144 SG [7,372 words + 2,656 B data] + 12,200 VF [2,662 words + 1,552 B data], C = 550,600).",
+      "evidence": "Yukon officialMetrics.contractCommit 3b2235d51cec8b0305755494597da509dcc4011c at score publication 2026-12-24T16:24:59.352Z. Promotion status promoted. Official metrics: S = 2753 B, A = 51684 B, C = 550600, score = 184750754276.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T16:24:59.352Z). Per-image splits and boot-synthesis details are submitter-reported from the public Yukon note."
+    },
+    {
+      "id": "8429c644-414d-4029-88e9-69a72aa6fb12",
+      "short_id": "8429c644",
+      "title": "8429c644 (jackylee0424, S=2753, A=46328)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "200f78b5ee37f72c7f042ca32201e120d8102ec0",
+      "created_at": "2026-12-24T13:02:29.256Z",
+      "author": "jackylee0424",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 46328,
+        "verificationCycleBound": 550600,
+        "score": "184750748920",
+        "keygenBytes": 3096,
+        "signBytes": 31496,
+        "verifyBytes": 11736,
+        "scoreScope": "official"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "1cf8b23e",
+        "1f14594c",
+        "ea9edac5",
+        "3d223292",
+        "f43c60f9",
+        "05b0b374",
+        "c39279f6"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Best promoted submission at the edition 015 capture (official S = 2,753 B, A = 46,328 B, C = 550,600, score 184,750,748,920; -255,056 B / -84.6% vs ea9edac5). As reported in the submitter's public Yukon note (not independently re-diffed locally), it builds on 1cf8b23e (51,684 B; validating at filing time, therefore credited in note prose rather than declared dependencies) and stacks three cuts: (1) porting 1f14594c's 3,096 B VM-hosted key generator S54KgMerged.lean (7,340 -> 3,096 B, -4,244 B), (2) placing the 117-word verifier rank generator RankBoot.sgCode into 118 NOP words in Mid.Pack.verifyCore (12,200 -> 11,736 B, -464 B; reported verify bound 547,790 <= 550,600, +2,810 spare), and (3) placing linear signer boot glue into 173 NOP words in Mid.Pack.core (32,144 -> 31,496 B, -648 B; reported signing cycle bound 63,449,124,466).",
+      "evidence": "Yukon officialMetrics.contractCommit 200f78b5ee37f72c7f042ca32201e120d8102ec0 at score publication 2026-12-24T20:35:17.826Z. Promotion status promoted. Official metrics: S = 2753 B, A = 46328 B, C = 550600, score = 184750748920.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-24T20:35:17.826Z). Official metrics confirm S, A, C, and score; per-image splits, claimed byte-identical module reuse, and base ancestry on 1cf8b23e are submitter-reported from the public Yukon note (1cf8b23e is editorial-related rather than in declared_deps because it was validating at filing time). Three validating S = 2,753 B entries (25966d1c, 0816116c claiming A = 45,636 B, and acdc275d whose note claims A = 44,664 B) were in flight at capture."
     }
   ]
 }

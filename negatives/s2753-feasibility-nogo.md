@@ -18,6 +18,8 @@ relations:
 
 ## Verdict: **NO-GO within the `#974` (`S = 2,754 B`) Architecture**
 
+> **Edition 015 Scope Clarification:** This negative result applies **strictly to parameter re-tuning within the `#974` (`S = 2,754 B`) architecture** and remains valid for `#974`. As anticipated below, a **new round geometry** (six pairs of order-independent middle hash rounds, introduced in [`451bbe68`](../submissions/451bbe68.md) and repaired to pass CI in [`ea9edac5`](../submissions/ea9edac5.md)) officially achieved and promoted **`S = 2,753 B`** on `2026-12-23`, and eight subsequent promotions have compressed it to `A = 46,328 B` ([`8429c644`](../submissions/8429c644.md)).
+
 Breaking `S = 2,753 B` (`22,024` bits, `-8` bits below verified `S = 2,754 B` / `22,032`-bit submissions `#974`–`#1027`) is **mathematically blocked** within the `#974` stateless hash-based signature architecture under the competition contract (`ShrincsGolf/Parameters.lean`, `ShrincsGolf/Statements.lean`). Every active constraint surface is simultaneously tight to **< 0.1% slack**:
 
 | Constraint Surface | Value at `S = 2,754 B` | Limit (`S = 2,754 B`) | Limit (`S = 2,753 B`) | Observed Slack |
@@ -52,4 +54,4 @@ Breaking `S = 2,753 B` (`22,024` bits, `-8` bits below verified `S = 2,754 B` / 
 
 ## Implication for the Competition Frontier
 
-The `#974` architecture is strictly saturated at `S = 2,754 B`. Reaching `S = 2,753 B` requires a **new FTS cryptographic geometry** — making [`bramcohen/shrincsplus-ring-golf`](../papers/cohen2026ringgolf.md) (`Uniform12` layered-ring FTS) the primary active `S = 2,753 B` research direction, while native/bytecode-VM `A`-compression remains the immediate verified frontier at `S = 2,754 B`.
+The `#974` architecture is strictly saturated at `S = 2,754 B`. Reaching `S = 2,753 B` required a **new cryptographic round geometry**, which was officially achieved outside `#974` by the paired middle-round construction ([`451bbe68`](../submissions/451bbe68.md) / [`ea9edac5`](../submissions/ea9edac5.md), now at `A = 46,328 B` in [`8429c644`](../submissions/8429c644.md)). Native and bytecode-VM `A`-compression now operate on the promoted `S = 2,753 B` line, while independent FTS families such as [`bramcohen/shrincsplus-ring-golf`](../papers/cohen2026ringgolf.md) (`Uniform12`) remain candidates for `S <= 2,752 B`.

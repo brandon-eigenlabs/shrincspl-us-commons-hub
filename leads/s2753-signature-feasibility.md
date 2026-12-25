@@ -1,11 +1,11 @@
 ---
 id: s2753-signature-feasibility
-title: "Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)"
+title: "S = 2,753 B Achieved (ea9edac5 -> 8429c644) & Remaining New-Geometry / S <= 2,752 B Frontier"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -16,7 +16,7 @@ relations:
 
 # Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)
 
-> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
+> **Status update (edition 015):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to `A = 46,328 B` in [`8429c644`](../submissions/8429c644.md)). See the **Edition 015 Update** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -55,3 +55,11 @@ Edition 011 update: [`451bbe68`](../submissions/451bbe68.md) (`#1071`, `@kasimir
 ## Edition 012 Update
 
 Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `Benchmark` ([run 50694289885](https://github.com/Layr-Labs/shrincs.golf/actions/runs/50694289885), decided `2026-12-21T09:27Z`). The public log shows the step running for 600 minutes (`23:26Z` on 2026-12-20 to `09:26Z` on 2026-12-21) and ending with exit code 1. The verifier's own log ends right after the candidate's Lean build completed successfully (`3,902` jobs), with no error line, and the run's result record repeats that tail as its reason. The log does not show which check after the build was running when the step ended. The step exited with code 1 on its own after 10h00m; GitHub did not cancel it, so the public evidence does not show whether a time limit or a later check ended it. The hub labels it `unknown` (no decisive line). No official value was published. **Outcome, not refutation:** the run ended with no verdict on the claim, so `S = 2,753 B` is neither shown possible nor ruled out by it; no accepted entry has `S < 2,754 B`. What this leaves open: whether the paired-round geometry holds up under the full check (the submitter's note names Lean theorems for the wire total and the paired-round cost), and whether its proof can be checked inside the benchmark's time limit. A resubmission, or a lighter proof of the same geometry, would answer the first. The obligations above and the [`#974`-family no-go](../negatives/s2753-feasibility-nogo.md) are unchanged.
+
+## Edition 015 Update (`S = 2,753 B` Achieved & Compressed `301,384 -> 46,328 B`)
+
+**`S = 2,753 B` (`22,024` bits, `C <= 550,600`, `N_verify <= 2,258`) is now officially verified and promoted.**
+
+1. **Breakthrough (`ea9edac5`, `scorePublishedAt` `2026-12-23T09:09Z`):** [`ea9edac5`](../submissions/ea9edac5.md) (`@matejbester`, PR `#1092`, official `A = 301,384 B`, score `184,751,003,976`) repaired [`451bbe68`](../submissions/451bbe68.md)'s paired-round geometry (six pairs of order-independent middle hash rounds) through submitter-reported proof-engineering changes so the unchanged signature scheme and theorem claims passed the checker inside time and memory limits (note-reported: `23,845 s` local verify, `996` entries, `30.39 MiB` / `31,868,912` bytes of `32 MiB`). This confirms that the [`#974`-family NO-GO](../negatives/s2753-feasibility-nogo.md) applies strictly to parameter re-tuning within `#974` and not to new FTS/round geometries.
+2. **Rapid `A`-Compression Sprint (`301,384 -> 46,328 B`):** Eight consecutive promotions compressed official `A` by **`-255,056 B` (`-84.6%`)** through submitter-reported startup NTT generation ([`8a7af343`](../submissions/8a7af343.md), `226,760 B`), VM-hosted keygen porting ([`1f14594c`](../submissions/1f14594c.md), `222,516 B`), signer LZ compression ([`3d787ca6`](../submissions/3d787ca6.md), `138,776 B`), unified signer+verifier DP table synthesis ([`a3a0e872`](../submissions/a3a0e872.md) `63,412 B`, [`1cf8b23e`](../submissions/1cf8b23e.md) `51,684 B`), and current leader **[`8429c644`](../submissions/8429c644.md)** (`@jackylee0424`, official `A = 46,328 B`, `scorePublishedAt` `2026-12-24T20:35Z`; note-reported splits `3,096 KG + 31,496 SG + 11,736 VF`). Three further `S = 2,753 B` entries (`25966d1c`, `0816116c` claiming `45,636 B`, `acdc275d` note claiming `44,664 B`) are validating at capture.
+3. **What Remains Open (`S <= 2,752 B`):** Pushing below `S = 2,753 B` to `S <= 2,752 B` (`22,016` bits, `N_verify <= 2,257`, `C <= 550,400`, `<= 1,000` entries, `<= 32 MiB`) via an independent FTS family (such as [`cohen2026ringgolf`](../papers/cohen2026ringgolf.md) `Uniform12`) or a further paired-round refinement; no `S <= 2,752 B` submission has been filed yet.

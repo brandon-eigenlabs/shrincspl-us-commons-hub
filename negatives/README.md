@@ -10,16 +10,16 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-23T09:24:17Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-24T23:51:34Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 681 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 213 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 686 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 213 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
-Rows name no one.
+[Public submission credits](../data/submission-credits.json) identify the submitter and coauthors of each attempt where available.
 
 To report a negative result or why a run failed, see [Contribute back](../COMMONS.md#contribute-back).
 
@@ -40,7 +40,7 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 | [VM Keygen Guest Encoding: Encoder Changes Alone Stop 92 Bits Short of the Next 32-Byte Step (Measured)](kgvm-keygen-encoder-limits.md) | That the 150-word VM keygen's packed guest shrinks further by encoder changes alone: optimal parsing, operand swaps beyond the fixed point, eq/ne swaps and an extra immediate code each save 0-55 bits, and the greedy tag search stops at 17,892 bits, 92 bits short of the next 32-byte step. | The interpreter or the decoder format changes (a new tag kind or a code-word edit). |
 | [VM Keygen Data Layout: No 16-Byte Steps or Trailing-Byte Trims Without Code Changes (Measured)](kgvm-keygen-layout-limits.md) | That the VM keygen's data can shrink in 16-byte steps, or lose its trailing bytes, without code changes: a 16-byte move rotates the register map (+646 to +717 bits), relabelling slots is worse (18,631 vs 18,541 bits), and the blob ends in 16 non-zero guest bytes. | The interpreter is rewritten; the one header relayout with code-word changes (layout C, -16 B) is now ported and proved in 484e3190, unscored. |
 | [Entropy Coding of 256-Byte Inverse-CDF Tables (mtPacked) Is Net-Negative](mtpacked-rans-net-negative.md) | That entropy coding the four 256-byte inverse-CDF tables (mtPacked) saves bytes (14-22 B possible gain against 120-240 B of decoder code). | A decoder already in the image can be reused for these tables at no code cost. |
-| [S = 2,753 B (#974-Family) Feasibility NO-GO (7.995-Bit Deficit & Saturated Constraints)](s2753-feasibility-nogo.md) | That `S = 2,753 B` is reachable inside the `#974` (`S = 2,754 B`) architecture: the wire-state count is 7.99 bits short and the verify-compression budget has no slack. | A different signature geometry changes the state count (see the S = 2,753 lead). |
+| [S = 2,753 B (#974-Family) Feasibility NO-GO (7.995-Bit Deficit & Saturated Constraints)](s2753-feasibility-nogo.md) | That `S = 2,753 B` is reachable by parameter re-tuning inside the `#974` (`S = 2,754 B`) architecture: the wire-state count is 7.99 bits short and the verify-compression budget has no slack. (A different paired-round geometry reached `S = 2,753 B` in `ea9edac5`, confirming this NO-GO applies to `#974` only.) | Only if a new signature geometry changes the state count (as `ea9edac5` did via paired middle rounds; see the S = 2,753 lead). |
 | [Local Knobs at S <= 2,754 Fail Without Secret-Step Salt & 3-Tier Coset-NTT Fold](s2754-impossibility-boundary.md) | That a single local knob (HI_A, salt truncation, extra grinding) on the uniform-salt, 2-stage fold scheme reaches `S = 2,754 B`; it took three global changes (`#974`). | Only for a scheme other than the uniform-salt, 2-stage fold. |
 | [Whole-Signer Bytecode VM Cannot Meet the 2^36 Termination Bound (Analysis, 4-9x Over)](s2754-whole-signer-vm-cycle-nogo.md) | That a bytecode VM can host the whole signer within the `2^36` signing bound (the proven worst case is already 91% of it; about 24x VM overhead puts it 4-9x over). | The signer's proven worst case drops below about 1/24 of `2^36`, or a cold-code hybrid is certified. |
 | [Refuted Classical Code Compression Families Below Crossover N* ≈ 2,200-2,400 Uops](static-rans-split-zx0-crossover.md) | That MTF/MRU register caches, split streams, static rANS, ZX0/Exp-Golomb or Re-Pair shrink a micro-op stream below about 2,200-2,400 uops (each measured +3 to +1,641 B). | The stream to compress grows past about 2,400 uops. |
@@ -50,7 +50,7 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 | Lead | Route ruled out | Revisit if |
 | --- | --- | --- |
 | [Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)](../leads/s2754-under-30kb-rvvm-compression.md) | The whole-signer VM route of this lead: a VM hosting the entire signer exceeds the `2^36` signing bound 4-9x; the cold-code hybrid route stays open. | A cold-code hybrid or a smaller proven signing bound makes emulation affordable. |
-| [Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)](../leads/s2754-under-30kb-rvvm-compression.md) | That our 3,080 B keygen encoding (484e3190, A=34,632 on 75d84d9b) could be scored as submitted: 4c6cac16 (34,356 B) was promoted while it waited, so it could not improve the best and we cancelled it. No verdict on the code; the encoding stays available. | A master that keeps this VM keygen is open to a -16 B graft (about 34,340 B on 4c6cac16) with no better claim ahead of it in the queue. |
+| [Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)](../leads/s2754-under-30kb-rvvm-compression.md) | That our 3,080 B keygen encoding (484e3190, A=34,632 on 75d84d9b) could be scored as submitted: 4c6cac16 (34,356 B) was promoted while it waited, so it could not improve the best and we cancelled it. No verdict on the code; the encoding stays available. | A master that keeps this VM keygen (now also ported onto S = 2,753 B in 1f14594c and 8429c644) is open to a -16 B graft with no better claim ahead of it in the queue. |
 
 Each open lead's stop criteria (`stop_criteria` in [`data/leads.json`](../data/leads.json)) say when to give it up.
 
@@ -69,12 +69,12 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
 | [Verified, but did not beat the best](outcome-not-better-than-best.md) | 213 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
-| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 371 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 91 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 372 | No. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 93 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-1 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+3 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -92,7 +92,7 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- The Hub checked 93 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 93 logs from 2026-12-23T09:24:35Z to 2026-12-23T09:26:15Z. The verifier artifact or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
+- The Hub checked 95 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 95 logs from 2026-12-24T23:52:20Z to 2026-12-24T23:54:00Z. The verifier artifact or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- No row names a solver: the submission's pull request on the challenge repository shows who made it.
+- Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-23T09:24:17Z",
+  "as_of": "2026-12-24T23:51:34Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "negatives": [
@@ -119,8 +119,8 @@
       "kind": "counterexample",
       "page": "negatives/s2753-feasibility-nogo.md",
       "status": "refuted-negative",
-      "claim_ruled_out": "That `S = 2,753 B` is reachable inside the `#974` (`S = 2,754 B`) architecture: the wire-state count is 7.99 bits short and the verify-compression budget has no slack.",
-      "revisit_if": "A different signature geometry changes the state count (see the S = 2,753 lead).",
+      "claim_ruled_out": "That `S = 2,753 B` is reachable by parameter re-tuning inside the `#974` (`S = 2,754 B`) architecture: the wire-state count is 7.99 bits short and the verify-compression budget has no slack. (A different paired-round geometry reached `S = 2,753 B` in `ea9edac5`, confirming this NO-GO applies to `#974` only.)",
+      "revisit_if": "Only if a new signature geometry changes the state count (as `ea9edac5` did via paired middle rounds; see the S = 2,753 lead).",
       "leads": [
         "s2753-signature-feasibility"
       ],
@@ -215,7 +215,7 @@
       "page": "leads/s2754-under-30kb-rvvm-compression.md",
       "status": "active-lead",
       "claim_ruled_out": "That our 3,080 B keygen encoding (484e3190, A=34,632 on 75d84d9b) could be scored as submitted: 4c6cac16 (34,356 B) was promoted while it waited, so it could not improve the best and we cancelled it. No verdict on the code; the encoding stays available.",
-      "revisit_if": "A master that keeps this VM keygen is open to a -16 B graft (about 34,340 B on 4c6cac16) with no better claim ahead of it in the queue.",
+      "revisit_if": "A master that keeps this VM keygen (now also ported onto S = 2,753 B in 1f14594c and 8429c644) is open to a -16 B graft with no better claim ahead of it in the queue.",
       "leads": [
         "s2754-under-30kb-rvvm-compression"
       ],
@@ -248,7 +248,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "cancelled-by-submitter",
-      "rows": 371
+      "rows": 372
     },
     {
       "id": "outcome-failed-ci-step",
@@ -262,7 +262,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-ci-step",
-      "rows": 91
+      "rows": 93
     },
     {
       "id": "outcome-failed-before-any-step",
