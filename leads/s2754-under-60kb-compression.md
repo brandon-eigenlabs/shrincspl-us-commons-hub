@@ -66,3 +66,7 @@ Before `S = 2,753 B` landed, five further `S = 2,754 B` native promotions (`580a
 ## Edition 016 Update (`0816116c` Reaches `45,636 B`)
 
 [`0816116c`](../submissions/0816116c.md) (`@prasincs`, official `A = 45,636 B`, `-692 B` vs [`8429c644`](../submissions/8429c644.md)) pushed native `S = 2,753 B` compression further via note-reported Tier-1 NOP-hole and unreachable-slot boot-code relocations (`3,096 KG + 30,856 SG + 11,684 VF`). One newer native `S = 2,753 B` entry (`f007fd0f`, `@jackylee0424`, claiming `44,552 B`) is validating at capture.
+
+## Edition 017 Update (`f007fd0f` Failed Comparator Replay)
+
+`f007fd0f` (`@jackylee0424`, claiming `A = 44,552 B`) failed at `Benchmark` (run `51697193018`, `2026-12-25T07:25Z`): after all `3,902` Lake build jobs succeeded, Comparator's Lean default-kernel replay rejected `ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4` (`(kernel) application type mismatch`, labelled `lean-error`). [`0816116c`](../submissions/0816116c.md) (`official A = 45,636 B`) remains the active `S = 2,753 B` base with `0` entries validating.

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-25T04:38:30Z",
+  "captured_at": "2026-12-25T10:42:40Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -7077,7 +7077,8 @@
         "keygenBytes": 3096,
         "signBytes": 30856,
         "verifyBytes": 11684,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -7096,9 +7097,9 @@
         "harvard-kgvm-sgvm-architecture",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "Best promoted submission at the edition 016 capture (official S = 2,753 B, A = 45,636 B, C = 550,600, score 184,750,748,228; -692 B / -1.49% vs previous leader 8429c644 at 46,328 B, -6,048 B / -11.70% vs 1cf8b23e at 51,684 B, and -255,748 B / -84.86% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), it builds on 1cf8b23e (51,684 B) and combines two sets of cuts: (1) porting S54KgMerged.lean from 1f14594c to replace the 7,340 B key generator with the 3,096 B VM-hosted key generator (150 code words + 2,496 B packed guest stream, -4,244 B), and (2) Tier-1 RV64IM NOP-hole and unreachable-slot boot-code relocations on both verifier (V1: 117-word RankBoot.sgCode into CodeWDigB.verifyCore's 118-word NOP hole; V2: 12 words of copyWordsCode + vfExitCode into Img.helpersHex's 13-word NOP run; verifier 12,200 -> 11,684 B, -516 B) and signer (S1: bootDpSub + sgFold2 into Mid.Pack.core's 173-word NOP hole; S2: signMainCode + RankBoot.sgCode + signExitCode + sgLz1 into DpLink's 146-word unreachable pre-0x538c slot; S3: sgFold1 into IfaceSign.conversionPost's 10-word NOP hole; signer 32,144 -> 30,856 B, -1,288 B; note-reported totals 3,096 KG + 30,856 SG + 11,684 VF = 45,636 B).",
+      "mechanism": "Best promoted submission at the edition 016 and edition 017 captures (official S = 2,753 B, A = 45,636 B, C = 550,600, score 184,750,748,228; -692 B / -1.49% vs previous leader 8429c644 at 46,328 B, -6,048 B / -11.70% vs 1cf8b23e at 51,684 B, and -255,748 B / -84.86% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), it builds on 1cf8b23e (51,684 B) and combines two sets of cuts: (1) porting S54KgMerged.lean from 1f14594c to replace the 7,340 B key generator with the 3,096 B VM-hosted key generator (150 code words + 2,496 B packed guest stream, -4,244 B), and (2) Tier-1 RV64IM NOP-hole and unreachable-slot boot-code relocations on both verifier (V1: 117-word RankBoot.sgCode into CodeWDigB.verifyCore's 118-word NOP hole; V2: 12 words of copyWordsCode + vfExitCode into Img.helpersHex's 13-word NOP run; verifier 12,200 -> 11,684 B, -516 B) and signer (S1: bootDpSub + sgFold2 into Mid.Pack.core's 173-word NOP hole; S2: signMainCode + RankBoot.sgCode + signExitCode + sgLz1 into DpLink's 146-word unreachable pre-0x538c slot; S3: sgFold1 into IfaceSign.conversionPost's 10-word NOP hole; signer 32,144 -> 30,856 B, -1,288 B; note-reported totals 3,096 KG + 30,856 SG + 11,684 VF = 45,636 B).",
       "evidence": "Yukon officialMetrics.contractCommit 4d497b44bc6354aca5ef664e1e633a89caacd7d6 at score publication 2026-12-25T04:29:27.865Z. Promotion status promoted. Official metrics: S = 2753 B, A = 45636 B, C = 550600, score = 184750748228.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-25T04:29:27.865Z, contractCommit 4d497b44bc6354aca5ef664e1e633a89caacd7d6). Official metrics confirm S, A, C, and score; per-image splits (3,096 KG + 30,856 SG + 11,684 VF), module-reuse details, and archive size (998 / 1,000 entries, 32,757,924 B / 31.24 MiB of 32 MiB reported by check_submission.py) are submitter-reported from the public Yukon note. Nine dependencies were declared to Yukon and remain pending (verified_parents is empty). One newer S = 2,753 B entry (f007fd0f by jackylee0424, claiming score 184,750,747,144 / A = 44,552 B) was validating at capture."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-25T04:29:27.865Z, contractCommit 4d497b44bc6354aca5ef664e1e633a89caacd7d6). Official metrics confirm S, A, C, and score; per-image splits (3,096 KG + 30,856 SG + 11,684 VF), module-reuse details, and archive size (998 / 1,000 entries, 32,757,924 B / 31.24 MiB of 32 MiB reported by check_submission.py) are submitter-reported from the public Yukon note. Nine dependencies were declared to Yukon and remain pending (verified_parents is empty). The sole newer S = 2,753 B entry (f007fd0f by jackylee0424, claiming score 184,750,747,144 / A = 44,552 B) subsequently failed at Benchmark on 2026-12-25T07:25Z (Comparator default-kernel replay rejection in ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4), leaving 0 validating entries at edition 017."
     }
   ]
 }

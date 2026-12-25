@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2026-12-25T04:38:30Z",
+  "captured_at": "2026-12-25T10:42:40Z",
   "licence": "CC0-1.0",
   "tracks": [
     {

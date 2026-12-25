@@ -16,7 +16,7 @@ relations:
 
 # S = 2,753 B Achieved (`ea9edac5` -> `0816116c`) & Remaining `S <= 2,752 B` Frontier
 
-> **Status update (edition 016):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 45,636 B`** in [`0816116c`](../submissions/0816116c.md)). See the **Edition 015 & 016 Updates** below; earlier sections are retained as historical record.
+> **Status update (edition 017):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 45,636 B`** in [`0816116c`](../submissions/0816116c.md), the tenth `S = 2,753 B` promotion overall / ninth since `ea9edac5`). See the **Edition 015–017 Updates** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -69,3 +69,9 @@ Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `
 - **New `#1` promoted leader ([`0816116c`](../submissions/0816116c.md), `scorePublishedAt` `2026-12-25T04:29:27Z`):** `@prasincs` lowered official `S = 2,753 B` program size to **`A = 45,636 B`** (`C = 550,600`, score `184,750,748,228`; `-692 B` / `-1.49%` vs [`8429c644`](../submissions/8429c644.md) and `-255,748 B` / `-84.86%` vs [`ea9edac5`](../submissions/ea9edac5.md)). Its public note reports (not independently re-diffed locally) `3,096 B` VM keygen + `30,856 B` signer + `11,684 B` verifier via Tier-1 NOP-hole and unreachable-slot boot-code relocations on `1cf8b23e`.
 - **Other edition 015 queue outcomes & new validating entry:** `25966d1c` (`@yudduy`) verified at official `S = 2,753 B, A = 49,852 B` and was rejected as `not-better-than-best` (`8429c644` promoted while it waited); `acdc275d` (`@zereraz`) failed at CI step `Benchmark` (`unknown`: `verify.log` ended at `Build completed successfully (3902 jobs).` with no error line). One newer `S = 2,753 B` entry, `f007fd0f` (`@jackylee0424`, claiming `A = 44,552 B`), is validating at capture.
 - **`S <= 2,752 B` remains untouched:** No `S <= 2,752 B` submission has been filed.
+
+## Edition 017 Update (`f007fd0f` Comparator Kernel Rejection; Queue Empty at `2026-12-25T10:42:40Z`)
+
+- **Sole validating contender `f007fd0f` failed (`2026-12-25T07:25:51Z`, run `51697193018`):** `jackylee0424`'s `f007fd0f` (claiming `S = 2,753 B, A = 44,552 B`, score `184,750,747,144`) completed all `3,902 / 3,902` Lake build jobs (`Build completed successfully (3902 jobs).`), exported `Solution`, and was then **rejected by Comparator's Lean default-kernel replay** (`Lean default kernel rejects the solution`) with `(kernel) application type mismatch` while replaying `ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4` (`Decidable.decide` over `emuKeygenImage` at `VM_DATA_BASE + 16`). Recorded as `lean-error` in [`data/unaccepted.json`](../data/unaccepted.json) and [`negatives/outcome-failed-ci-step.md`](../negatives/outcome-failed-ci-step.md).
+- **Operational lesson for keygen/signer ports:** Passing `lake build` alone does not guarantee Comparator acceptance; re-running `lean4export` + Comparator's default-kernel replay locally catches `decide`/kernel-mismatch bugs in `S54Kg` before spending ~6.5 hours in the CI queue.
+- **Queue clear:** `0` entries are validating at capture; [`0816116c`](../submissions/0816116c.md) (`A = 45,636 B`) stands unchallenged, and no `S <= 2,752 B` submission has been filed.

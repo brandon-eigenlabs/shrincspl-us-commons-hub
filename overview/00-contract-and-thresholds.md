@@ -13,7 +13,7 @@ relations:
 
 # Benchmark Contract, Resource Thresholds, and Exact Margin Sheet (`eigenlabs/shrincspl-us/full`)
 
-> **Current standing (edition 016):** `S = 2,753 B` (`C <= 550,600`, `N_verify <= 2,258`) is **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md), now at **`A = 45,636 B`** in [`0816116c`](../submissions/0816116c.md)). See Section 3 below and the [edition 016 snapshot](../README.md).
+> **Current standing (edition 017):** `S = 2,753 B` (`C <= 550,600`, `N_verify <= 2,258`) is **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md), now at **`A = 45,636 B`** in [`0816116c`](../submissions/0816116c.md), unchallenged after `f007fd0f` failed Comparator replay). See Section 3 below and the [edition 017 snapshot](../README.md).
 
 > **Navigation:** [Home](../README.md) · [Frontier Chronicle](01-frontier-chronicle.md) · [Frontier JSON](../data/frontier.json) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
@@ -44,7 +44,7 @@ flowchart LR
   V1000 --> P2["Prize 2: RvVm Hybrid VM -> A < 30,000 B"]
 ```
 
-## 3. Verified `S = 2,753 B` Frontier Margins (Edition 016)
+## 3. Verified `S = 2,753 B` Frontier Margins (Edition 017)
 
 - **Promoted breakthrough (`ea9edac5`, `scorePublishedAt` `2026-12-23T09:09Z`):** official `S = 2,753 B`, `A = 301,384 B`, `C = 550,600` (`N_verify <= 2,258`; note-reported splits `7,340 KG + 193,672 SG + 100,372 VF`).
 - **Previous promoted leader (`8429c644`, `scorePublishedAt` `2026-12-24T20:35Z`):** official `S = 2,753 B`, **`A = 46,328 B`**, `C = 550,600`, score `184,750,748,920`. Its public note reports (not independently re-diffed locally) component splits `3,096 KG + 31,496 SG + 11,736 VF`, verifier worst-case `130 * 2,258 + 254,250 = 547,790 <= 550,600` (`+2,810` cycles spare), signer worst-case `63,449,124,466 < 2^36` (`+5.27 B` cycles spare), and `verifier/check_submission.py` archive size `998 / 1,000` entries and **`31.87 MiB / 32 MiB`** (`33,412,985 / 33,554,432` bytes; `141,447 B` / `0.13 MiB` headroom).
