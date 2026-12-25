@@ -11,28 +11,28 @@ The live reader is an unsigned presentation of selected fields from the paired e
 Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core and Chromium. Set CHROME to a local Chromium executable if needed.
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 15
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 16
 node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 015
+## Edition 016
 
-372 accepted submissions plus the baseline, 686 other outcomes and 149 selected studies. New acceptances since edition 014 total 8 (8 promoted). [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-015/COMMONS.md).
+373 accepted submissions plus the baseline, 686 other outcomes and 150 selected studies. New acceptances since edition 015 total 1 (1 promoted: `0816116c` at `S = 2,753 B, A = 45,636 B`). [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-016/COMMONS.md).
 
 ## Interactive SHRINCS+ Labs
 
 - **[`#budget`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#budget)** — **Score & Byte-Budget / Entropy-Coder Crossover Lab**
 - **[`#cycles`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#cycles)** — **`< 2^36` `HybRun` Cycle & `M_FTS` Salt-Retry Feasibility Lab**
 
-## Reproduce archived editions 001–014 offline
+## Reproduce archived editions 001–015 offline
 
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-014
-HUB="$PWD" DEST=build python3 src/build.py 14
-cmp build/index.html editions/014/index.html
+git switch --detach reader-015
+HUB="$PWD" DEST=build python3 src/build.py 15
+cmp build/index.html editions/015/index.html
 ```
 
 Use the corresponding number and reader tag to verify older editions.
