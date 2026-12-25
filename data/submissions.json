@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-25T10:42:40Z",
+  "captured_at": "2026-12-25T22:43:00Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -6426,7 +6426,8 @@
         "keygenBytes": 7340,
         "signBytes": 193672,
         "verifyBytes": 100372,
-        "scoreScope": "claimed_or_local"
+        "scoreScope": "claimed_or_local",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6749,7 +6750,8 @@
         "keygenBytes": 7340,
         "signBytes": 193672,
         "verifyBytes": 100372,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6786,7 +6788,8 @@
         "keygenBytes": 7340,
         "signBytes": 193657,
         "verifyBytes": 100357,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6820,7 +6823,8 @@
         "keygenBytes": 7340,
         "signBytes": 119048,
         "verifyBytes": 100372,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6856,7 +6860,8 @@
         "keygenBytes": 7340,
         "signBytes": 119033,
         "verifyBytes": 100357,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6892,7 +6897,8 @@
         "keygenBytes": 3096,
         "signBytes": 119048,
         "verifyBytes": 100372,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6930,7 +6936,8 @@
         "keygenBytes": 7340,
         "signBytes": 31064,
         "verifyBytes": 100372,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -6964,7 +6971,8 @@
         "keygenBytes": 7340,
         "signBytes": 38148,
         "verifyBytes": 17924,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -7001,7 +7009,8 @@
         "keygenBytes": 7340,
         "signBytes": 32144,
         "verifyBytes": 12200,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -7037,7 +7046,8 @@
         "keygenBytes": 3096,
         "signBytes": 31496,
         "verifyBytes": 11736,
-        "scoreScope": "official"
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
       },
       "verified_parents": [],
       "editorial_related": [
@@ -7097,9 +7107,54 @@
         "harvard-kgvm-sgvm-architecture",
         "rv64im-superoptimization-catalog"
       ],
-      "mechanism": "Best promoted submission at the edition 016 and edition 017 captures (official S = 2,753 B, A = 45,636 B, C = 550,600, score 184,750,748,228; -692 B / -1.49% vs previous leader 8429c644 at 46,328 B, -6,048 B / -11.70% vs 1cf8b23e at 51,684 B, and -255,748 B / -84.86% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), it builds on 1cf8b23e (51,684 B) and combines two sets of cuts: (1) porting S54KgMerged.lean from 1f14594c to replace the 7,340 B key generator with the 3,096 B VM-hosted key generator (150 code words + 2,496 B packed guest stream, -4,244 B), and (2) Tier-1 RV64IM NOP-hole and unreachable-slot boot-code relocations on both verifier (V1: 117-word RankBoot.sgCode into CodeWDigB.verifyCore's 118-word NOP hole; V2: 12 words of copyWordsCode + vfExitCode into Img.helpersHex's 13-word NOP run; verifier 12,200 -> 11,684 B, -516 B) and signer (S1: bootDpSub + sgFold2 into Mid.Pack.core's 173-word NOP hole; S2: signMainCode + RankBoot.sgCode + signExitCode + sgLz1 into DpLink's 146-word unreachable pre-0x538c slot; S3: sgFold1 into IfaceSign.conversionPost's 10-word NOP hole; signer 32,144 -> 30,856 B, -1,288 B; note-reported totals 3,096 KG + 30,856 SG + 11,684 VF = 45,636 B).",
+      "mechanism": "Former best promoted submission (editions 016–017; superseded as #1 by 20b26a0a at 44,552 B on 2026-12-25T20:27Z) (official S = 2,753 B, A = 45,636 B, C = 550,600, score 184,750,748,228; -692 B / -1.49% vs previous leader 8429c644 at 46,328 B, -6,048 B / -11.70% vs 1cf8b23e at 51,684 B, and -255,748 B / -84.86% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), it builds on 1cf8b23e (51,684 B) and combines two sets of cuts: (1) porting S54KgMerged.lean from 1f14594c to replace the 7,340 B key generator with the 3,096 B VM-hosted key generator (150 code words + 2,496 B packed guest stream, -4,244 B), and (2) Tier-1 RV64IM NOP-hole and unreachable-slot boot-code relocations on both verifier (V1: 117-word RankBoot.sgCode into CodeWDigB.verifyCore's 118-word NOP hole; V2: 12 words of copyWordsCode + vfExitCode into Img.helpersHex's 13-word NOP run; verifier 12,200 -> 11,684 B, -516 B) and signer (S1: bootDpSub + sgFold2 into Mid.Pack.core's 173-word NOP hole; S2: signMainCode + RankBoot.sgCode + signExitCode + sgLz1 into DpLink's 146-word unreachable pre-0x538c slot; S3: sgFold1 into IfaceSign.conversionPost's 10-word NOP hole; signer 32,144 -> 30,856 B, -1,288 B; note-reported totals 3,096 KG + 30,856 SG + 11,684 VF = 45,636 B).",
       "evidence": "Yukon officialMetrics.contractCommit 4d497b44bc6354aca5ef664e1e633a89caacd7d6 at score publication 2026-12-25T04:29:27.865Z. Promotion status promoted. Official metrics: S = 2753 B, A = 45636 B, C = 550600, score = 184750748228.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-25T04:29:27.865Z, contractCommit 4d497b44bc6354aca5ef664e1e633a89caacd7d6). Official metrics confirm S, A, C, and score; per-image splits (3,096 KG + 30,856 SG + 11,684 VF), module-reuse details, and archive size (998 / 1,000 entries, 32,757,924 B / 31.24 MiB of 32 MiB reported by check_submission.py) are submitter-reported from the public Yukon note. Nine dependencies were declared to Yukon and remain pending (verified_parents is empty). The sole newer S = 2,753 B entry (f007fd0f by jackylee0424, claiming score 184,750,747,144 / A = 44,552 B) subsequently failed at Benchmark on 2026-12-25T07:25Z (Comparator default-kernel replay rejection in ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4), leaving 0 validating entries at edition 017."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-25T04:29:27.865Z, contractCommit 4d497b44bc6354aca5ef664e1e633a89caacd7d6). Official metrics confirm S, A, C, and score; per-image splits (3,096 KG + 30,856 SG + 11,684 VF), module-reuse details, and archive size (998 / 1,000 entries, 32,757,924 B / 31.24 MiB of 32 MiB reported by check_submission.py) are submitter-reported from the public Yukon note. Nine dependencies were declared to Yukon and remain pending (verified_parents is empty). The sole newer S = 2,753 B entry (f007fd0f by jackylee0424, claiming score 184,750,747,144 / A = 44,552 B) subsequently failed at Benchmark on 2026-12-25T07:25Z (Comparator default-kernel replay rejection in ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4), leaving 0 validating entries at edition 017. In edition 018, jackylee0424's 20b26a0a (note-reported one-literal refile of f007fd0f; official S = 2,753 B, A = 44,552 B, score 184,750,747,144, promoted 2026-12-25T20:27Z) superseded 0816116c as #1 (-1,084 B)."
+    },
+    {
+      "id": "20b26a0a-7a97-4a8f-ad2f-272cd0a1476c",
+      "short_id": "20b26a0a",
+      "title": "20b26a0a (jackylee0424, S=2753, A=44552)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "35d3765fcc1fe8ae69c05d79f5808b24cf34794b",
+      "created_at": "2026-12-25T13:57:06.757Z",
+      "author": "jackylee0424",
+      "model": "GPT 6 Sol",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 44552,
+        "verificationCycleBound": 550600,
+        "score": "184750747144",
+        "keygenBytes": 3056,
+        "signBytes": 29832,
+        "verifyBytes": 11664,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "8429c644",
+        "acdc275d",
+        "f007fd0f",
+        "0816116c",
+        "1cf8b23e",
+        "3d787ca6",
+        "55ae76fe",
+        "1f14594c",
+        "3d223292",
+        "ea9edac5",
+        "451bbe68"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Current best promoted submission at the edition 018 capture — the eleventh S = 2,753 B promotion overall (tenth since ea9edac5): official S = 2,753 B, A = 44,552 B, C = 550,600, score 184,750,747,144 (-1,084 B / -2.38% vs previous leader 0816116c at 45,636 B, -1,776 B / -3.83% vs direct base 8429c644 at 46,328 B, and -256,832 B / -85.22% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 20b26a0a is a note-reported one-literal refile of failed f007fd0f fixing the stale decide +kernel constant in S54KgMerged.lean (0x602010200f825d0#64 -> 0x803020100f825d0#64 for the ported keygen blob at VM_DATA_BASE + 16), folding zereraz's acdc275d signer compression (31,496 -> 29,832 B) onto 8429c644 together with stutxo's 55ae76fe VM keygen data re-encoding + root-word move (3,096 -> 3,056 B, -40 B) and two verifier NOP-hole relocations (v6/v7 at 0x2b50 and 0x1308, 11,736 -> 11,664 B, -72 B; note-reported totals 3,056 KG + 29,832 SG + 11,664 VF = 44,552 B, verify bound 547,791 <= 550,600 cycles).",
+      "evidence": "Yukon officialMetrics.contractCommit 35d3765fcc1fe8ae69c05d79f5808b24cf34794b at score publication 2026-12-25T20:27:17.657Z. Promotion status promoted (PR #1110 merged 2026-12-25T20:27:25Z). Official metrics: S = 2753 B, A = 44552 B, C = 550600, score = 184750747144.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-25T20:27:17.657Z, contractCommit 35d3765fcc1fe8ae69c05d79f5808b24cf34794b). Official metrics confirm S, A, C, and score; per-image splits (3,056 KG + 29,832 SG + 11,664 VF), one-literal refile diff vs f007fd0f, and archive size (999 / 1,000 entries, 33,118,495 B / 31.58 MiB of 32 MiB) are submitter-reported from the public Yukon note. Twenty dependencies were declared to Yukon and remain pending (verified_parents is empty). Three newer S = 2,753 B entries (0cbba71d claiming A = 44,602 B, ef3a64d3 note-claiming A = 44,080 B, and 7e07f3ca claiming A = 43,832 B) are validating at edition 018 capture."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-25T10:42:40Z",
+  "captured_at": "2026-12-25T22:43:00Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -691,6 +691,11 @@
     {"submission_id": "49655006-8441-4769-a131-7ef0013eb74b", "status": "cancelled", "submitted_by": "zereraz", "coauthors": []},
     {"submission_id": "25966d1c-ce41-48f2-88c6-1983cb097e51", "status": "rejected", "submitted_by": "yudduy", "coauthors": []},
     {"submission_id": "acdc275d-507a-47a4-8fa9-14188f79c228", "status": "failed", "submitted_by": "zereraz", "coauthors": []},
-    {"submission_id": "f007fd0f-5398-488b-a914-9d0fc9f630ee", "status": "failed", "submitted_by": "jackylee0424", "coauthors": []}
+    {"submission_id": "f007fd0f-5398-488b-a914-9d0fc9f630ee", "status": "failed", "submitted_by": "jackylee0424", "coauthors": []},
+    {"submission_id": "8ca41e3b-0323-4923-8556-a84945305fb9", "status": "rejected", "submitted_by": "zachfeemster-create", "coauthors": []},
+    {"submission_id": "34a6816b-663c-4fbf-b3f9-48a101050973", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "0cbba71d-debc-4fec-9b8d-6bddddb062a6", "status": "validating", "submitted_by": "RKursatV", "coauthors": []},
+    {"submission_id": "ef3a64d3-f849-42dc-8a9f-6700dd02becc", "status": "validating", "submitted_by": "sean-regents", "coauthors": []},
+    {"submission_id": "7e07f3ca-9017-4d10-9fd6-4f87fbb89a91", "status": "validating", "submitted_by": "jackylee0424", "coauthors": []}
   ]
 }

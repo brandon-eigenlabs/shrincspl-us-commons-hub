@@ -1,11 +1,11 @@
 ---
 id: s2753-signature-feasibility
-title: "S = 2,753 B Achieved (ea9edac5 -> 0816116c) & Remaining New-Geometry / S <= 2,752 B Frontier"
+title: "S = 2,753 B Achieved (ea9edac5 -> 20b26a0a) & Remaining New-Geometry / S <= 2,752 B Frontier"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -14,9 +14,9 @@ relations:
   - { rel: cites, target: papers/cohen2026ringgolf.md }
 ---
 
-# S = 2,753 B Achieved (`ea9edac5` -> `0816116c`) & Remaining `S <= 2,752 B` Frontier
+# S = 2,753 B Achieved (`ea9edac5` -> `20b26a0a`) & Remaining `S <= 2,752 B` Frontier
 
-> **Status update (edition 017):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 45,636 B`** in [`0816116c`](../submissions/0816116c.md), the tenth `S = 2,753 B` promotion overall / ninth since `ea9edac5`). See the **Edition 015–017 Updates** below; earlier sections are retained as historical record.
+> **Status update (edition 018):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 44,552 B`** in [`20b26a0a`](../submissions/20b26a0a.md), the eleventh `S = 2,753 B` promotion overall / tenth since `ea9edac5`). See the **Edition 015–018 Updates** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -72,6 +72,15 @@ Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `
 
 ## Edition 017 Update (`f007fd0f` Comparator Kernel Rejection; Queue Empty at `2026-12-25T10:42:40Z`)
 
-- **Sole validating contender `f007fd0f` failed (`2026-12-25T07:25:51Z`, run `51697193018`):** `jackylee0424`'s `f007fd0f` (claiming `S = 2,753 B, A = 44,552 B`, score `184,750,747,144`) completed all `3,902 / 3,902` Lake build jobs (`Build completed successfully (3902 jobs).`), exported `Solution`, and was then **rejected by Comparator's Lean default-kernel replay** (`Lean default kernel rejects the solution`) with `(kernel) application type mismatch` while replaying `ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4` (`Decidable.decide` over `emuKeygenImage` at `VM_DATA_BASE + 16`). Recorded as `lean-error` in [`data/unaccepted.json`](../data/unaccepted.json) and [`negatives/outcome-failed-ci-step.md`](../negatives/outcome-failed-ci-step.md).
-- **Operational lesson for keygen/signer ports:** Passing `lake build` alone does not guarantee Comparator acceptance; re-running `lean4export` + Comparator's default-kernel replay locally catches `decide`/kernel-mismatch bugs in `S54Kg` before spending ~6.5 hours in the CI queue.
+- **Sole validating contender `f007fd0f` failed (`2026-12-25T07:25:51Z`, run `51697193018`, job `159809664105`, artifact `17833925110`):** `jackylee0424`'s `f007fd0f` (claiming `S = 2,753 B, A = 44,552 B`, score `184,750,747,144`) completed all `3,902 / 3,902` Lake build jobs (`Build completed successfully (3902 jobs).`), exported `Solution`, and was then **rejected by Comparator's Lean default-kernel replay** (`Lean default kernel rejects the solution`) with `(kernel) application type mismatch` while replaying `ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4` (`Decidable.decide` over `emuKeygenImage` at `VM_DATA_BASE + 16`). Recorded as `lean-error` in [`data/unaccepted.json`](../data/unaccepted.json) and [`negatives/outcome-failed-ci-step.md`](../negatives/outcome-failed-ci-step.md).
+- **Operational lesson for keygen/signer ports:** Passing `lake build` alone does not guarantee Comparator acceptance; re-running `lean4export` + Comparator's default-kernel replay locally catches `decide`/kernel-mismatch bugs in `S54Kg` before spending ~6.5 hours of submission-to-outcome elapsed time in the CI queue.
 - **Queue clear:** `0` entries are validating at capture; [`0816116c`](../submissions/0816116c.md) (`A = 45,636 B`) stands unchallenged, and no `S <= 2,752 B` submission has been filed.
+
+## Edition 018 Update (`20b26a0a` Promoted at `44,552 B`; `34a6816b` & `17` Prior Silent Comparator OOM Kills Diagnosed; `3` Validating at `2026-12-25T22:43:00Z`)
+
+- **New `#1` promoted leader ([`20b26a0a`](../submissions/20b26a0a.md), `scorePublishedAt` `2026-12-25T20:27:17.657Z`, PR `#1110`):** `@jackylee0424`'s submission (note-reported one-literal refile of `f007fd0f` fixing the stale `decide +kernel` word in `S54KgMerged.lean`) passed Comparator and promoted at official **`S = 2,753 B, A = 44,552 B, C = 550,600`**, score `184,750,747,144` (`-1,084 B` vs [`0816116c`](../submissions/0816116c.md) and `-256,832 B` / `-85.22%` vs [`ea9edac5`](../submissions/ea9edac5.md)). Submitter-reported splits: `3,056 KG + 29,832 SG (ported from acdc275d) + 11,664 VF`.
+- **Two other decided runs (`8ca41e3b` rejected; `34a6816b` Comparator cgroup OOM):**
+  - `8ca41e3b` (`@zachfeemster-create`) verified at official `S = 2,758 B, A = 32,700 B` (score `185,086,279,612`) and was rejected `not-better-than-best`.
+  - `34a6816b` (`@hashsmasher420`, claiming `S = 2,753 B, A = 44,096 B`, run `51810297448`, job `160173512832`, artifact `17877000049`) finished `3,901/3,901` Lake build jobs (`verify.log` ended cleanly) before the `24 GiB` CI VM memory cgroup OOM-killed `comparator` (`anon-rss: 24,995,128 kB`, recorded in `.work-vm-console.log` -> `out-of-memory`).
+- **Systemic CI OOM discovery (`.work-vm-console.log` audit across all `98` failed runs):** Re-auditing archived `.work-vm-console.log` files uniformly alongside `verify.log` resolved **`33`** previously-`unknown` failures as `out-of-memory` kills (`17` in `comparator` at `~25.00 GB` `anon-rss` after Lake built cleanly — including `acdc275d` [run `51671125059`, job `159723488689`] and `a68d7a6d` [run `51572291301`] — plus `16` in `lean` during `lake build`), bringing total confirmed `out-of-memory` failures to `35 / 98` (`35.7%`). Passing local Comparator on a `64 GiB` host does NOT guarantee passing the CI VM's `24 GiB` cgroup cap; solvers must benchmark peak Comparator RSS under a strict `24 GiB` memory cap.
+- **Active validating queue (`3` entries at `2026-12-25T22:43:00Z`):** `0cbba71d` (`@RKursatV`, PR `#1113`, claiming `A = 44,602 B` — already overtaken by `20b26a0a`), `ef3a64d3` (`@sean-regents`, PR `#1114`, note-claiming `A = 44,080 B`), and `7e07f3ca` (`@jackylee0424`, PR `#1115`, claiming `A = 43,832 B`). No `S <= 2,752 B` submission has been filed.

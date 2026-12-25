@@ -70,3 +70,7 @@ Before `S = 2,753 B` landed, five further `S = 2,754 B` native promotions (`580a
 ## Edition 017 Update (`f007fd0f` Failed Comparator Replay)
 
 `f007fd0f` (`@jackylee0424`, claiming `A = 44,552 B`) failed at `Benchmark` (run `51697193018`, `2026-12-25T07:25Z`): after all `3,902` Lake build jobs succeeded, Comparator's Lean default-kernel replay rejected `ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4` (`(kernel) application type mismatch`, labelled `lean-error`). [`0816116c`](../submissions/0816116c.md) (`official A = 45,636 B`) remains the active `S = 2,753 B` base with `0` entries validating.
+
+## Edition 018 Update (`20b26a0a` Promoted at `44,552 B`; `34a6816b` Comparator OOM; `3` Validating)
+
+[`20b26a0a`](../submissions/20b26a0a.md) (`@jackylee0424`, official `A = 44,552 B`, `-1,084 B` vs `0816116c`) promoted on `2026-12-25T20:27Z`, combining `acdc275d`'s `29,832 B` signer with `3,056 B` keygen and `11,664 B` verifier cuts. `34a6816b` (`@hashsmasher420`, claiming `A = 44,096 B`, run `51810297448`) passed Lake (`3,901` jobs) but hit a `24 GiB` memory-cgroup OOM kill inside `comparator` (`anon-rss: 24,995,128 kB`, logged in `.work-vm-console.log`), the same `24 GiB` cgroup OOM ceiling newly confirmed on `17` earlier silent `comparator` failures (including `acdc275d` and `a68d7a6d`). Three entries (`0cbba71d` claiming `44,602 B`, `ef3a64d3` note-claiming `44,080 B`, `7e07f3ca` claiming `43,832 B`) are validating.

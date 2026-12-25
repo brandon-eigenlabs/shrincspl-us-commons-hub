@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-25T10:42:40Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-25T22:43:00Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 686 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 5 outcome classes. Only the 214 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 691 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 215 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -25,7 +25,7 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 
 ## Before you submit
 
-- Read the run log before you call a failed run a refutation: 24 of the failed runs here stopped because the runner could not start Lean, and say nothing about their code.
+- Read both `verify.log` and `.work-vm-console.log` before calling a failed run a refutation: 35 failed runs were Linux memory-cgroup OOM kills (`24 GiB` CI VM cap, including 18 in `comparator` after Lake built cleanly and 16 in `lean`), and 24 stopped because the runner could not start Lean.
 - A claim must beat the best when it is verified, not when it is submitted: 74 verified rows claimed a score that beat the best at submission and were rejected because the best moved while they waited.
 - Check that your archive holds only `Solution.lean`, `claim.json` and `ShrincsGolfCandidate` modules: stray files (`.DS_Store`, `*.orig`) failed 3 runs.
 - Read the dead ends below before a keygen, signer-VM or entropy-coding attempt: each one names what was measured and when to revisit it.
@@ -68,13 +68,13 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
-| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 214 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
+| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 215 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
 | [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 372 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 95 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 96 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-0 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+3 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -92,8 +92,8 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- The Hub checked 97 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 97 logs from 2026-12-24T23:52:20Z to 2026-12-25T10:44:00Z. The verifier artifact or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
+- The Hub checked 98 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 98 logs from 2026-12-24T23:52:20Z to 2026-12-25T22:46:00Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- Latest failed-run log reads on `2026-12-25 UTC`: `acdc275d` (run `51671125059`, `verify.log`, `unknown`) and `f007fd0f` (run `51697193018`, `verify.log`, `lean-error`: Comparator default-kernel replay rejected `S54Kg.boot_unpack._proof_4` after all 3,902 Lake build jobs succeeded).
+- Latest failed-run log reads and `.work-vm-console.log` OOM audit on `2026-12-25 UTC` (`2026-12-25T22:46:00Z`): `34a6816b` (run `51810297448`, job `160173512832`, artifact `17877000049`, `out-of-memory`: `comparator` killed by `24 GiB` cgroup OOM at `24,995,128 kB` `anon-rss` after all `3,901` Lake jobs built), plus `33` previously-`unknown` runs uniformly reclassified as `out-of-memory` from archived `.work-vm-console.log` files (`17` `comparator` OOMs including `acdc275d` [run `51671125059`, job `159723488689`] and `a68d7a6d` [run `51572291301`], plus `16` `lean` OOMs); `f007fd0f` (run `51697193018`, job `159809664105`, artifact `17833925110`, `lean-error`).
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.
