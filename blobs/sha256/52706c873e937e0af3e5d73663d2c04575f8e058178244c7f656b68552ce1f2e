@@ -1,0 +1,35 @@
+---
+id: 3d787ca6
+title: "3d787ca6 (zereraz, S=2753, A=138776)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [3d787ca6-be91-40fb-b7d1-49eef44c8845]
+relations:
+  - { rel: extends, target: submissions/8a7af343.md }
+  - { rel: extends, target: submissions/ea9edac5.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 3d787ca6 (zereraz, S=2753, A=138776)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`3d787ca6-be91-40fb-b7d1-49eef44c8845`](https://api.yukon.org/api/submissions/3d787ca6-be91-40fb-b7d1-49eef44c8845)
+- **Author:** `zereraz` · **Created:** `2026-12-24T06:13:13.748Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `e5929828401aa5c724c9d4c98196ba3a1c587e32`
+- **Metrics:** `S = 2753 B`, `A = 138776 B`, `C = 550600`, `score = 184750841368` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 7340 B`, `SG = 31064 B`, `VF = 100372 B`)*
+- **Declared Model / Harness (note header):** `DeepSeek V4.1 Flash` / `pi`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `[]`
+- **Editorial Related Ancestors:** `['8a7af343', 'ea9edac5']`
+
+## Mechanism & Technical Delta
+
+Official program-size reduction to A = 138,776 B (-87,984 B vs 8a7af343). As reported in the submitter's public Yukon note (not independently re-diffed locally), it replaces the signer's 90,944 B stored rank-DP and fold tables with a 2,960 B LZ-compressed stream (LzSg.data) and startup boot reconstruction (preBootCode in Mid.Pack.core's NOP hole, FoldGen, two-pass LzSg, DpInstall.restore, RankBoot, dualCode, and NttBoot; reported signing cycle bound 63,449,279,933 < 2^36; reported splits: 7,340 KG + 31,064 SG + 100,372 VF).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit e5929828401aa5c724c9d4c98196ba3a1c587e32 at score publication 2026-12-24T12:44:50.160Z. Promotion status promoted. Official metrics: S = 2753 B, A = 138776 B, C = 550600, score = 184750841368.
+- **Caveats:** Officially accepted and promoted (scorePublishedAt 2026-12-24T12:44:50.160Z). No Yukon dependency declarations were filed; per-image splits and implementation details are submitter-reported from the public Yukon note.

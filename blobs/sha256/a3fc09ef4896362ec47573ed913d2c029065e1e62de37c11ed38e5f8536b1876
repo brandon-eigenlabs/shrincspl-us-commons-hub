@@ -1,0 +1,50 @@
+---
+id: 00-contract-and-thresholds
+title: "Benchmark Contract, Resource Thresholds, and Exact Margin Sheet"
+role: overview
+status: verified
+licence: CC-BY-4.0
+cites: [bernstein2019sphincsplus, nist2024fips205, ren2026bgscc, demoura2021lean4]
+submissions: [aec5ec43, 51500e80-16a8-4f5c-93fd-4f18905a11a3, 1b4e4930-2b30-4717-b799-b5c2f9ff13ed, d06f160d-672d-42b9-8d25-8821b984cf3c, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12]
+relations:
+  - { rel: bounds, target: concepts/s2755-saturation-bounds.md }
+  - { rel: bounds, target: concepts/signer-cycle-budget-mfts.md }
+---
+
+# Benchmark Contract, Resource Thresholds, and Exact Margin Sheet (`eigenlabs/shrincspl-us/full`)
+
+> **Current standing (edition 015):** `S = 2,753 B` (`C <= 550,600`, `N_verify <= 2,258`) is now **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md), now at `A = 46,328 B` in [`8429c644`](../submissions/8429c644.md)). See Section 3 below and the [edition 015 snapshot](../README.md).
+
+> **Navigation:** [Home](../README.md) · [Frontier Chronicle](01-frontier-chronicle.md) · [Frontier JSON](../data/frontier.json) · [Evidence (`COMMONS.md`)](../COMMONS.md)
+
+The `eigenlabs/shrincspl-us/full` track ([`Layr-Labs/shrincs.golf`](https://github.com/Layr-Labs/shrincs.golf), evaluator commit `aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7`) certifies stateless RV64IM hash-based signature schemes (`keygen`, `sign`, `verify`) in Lean `v4.33.1`.
+
+## 1. Exact Scoring & Formal Contract Ceilings
+
+- **Score formula (lower wins):** `(S << 26) | A`, where `S` = signature bytes (`<= 16 KiB`) and `A = len(keygen) + len(sign) + len(verify)` bytes (`4 * words + data`).
+- **ROM Security (`SECURITY_BITS`):** `Pr[Adv wins] <= Q / 2^127` over `LIFETIME = 2^40` queries; **Completeness:** `>= 1 - 2^(-128)`.
+- **Compression Exponential Moments (`lambda = 16`):** Keygen `E[2^(16*N_kg/395,263)] <= 2^16`; Sign `E[2^(16*N_sg/3,744,996)] <= 2^16`.
+- **Universal Verification Caps (`C <= 200 * S`):**
+  - At `S = 2,754 B`: `C <= 550,800` cycles, `5024 * N_verify <= 4121 * 2754` -> `N_verify <= 2,259` compressions (`293,670` hash cyc).
+  - At `S = 2,753 B` (**achieved and promoted**, starting with `ea9edac5` and now at `8429c644` with `A = 46,328 B`): `C <= 550,600` cycles, `N_verify <= 2,258` compressions (`-1` comp, `-200` verify cyc vs `S = 2,754`).
+  - At `S = 2,752 B` (next signature threshold, unproved): `C <= 550,400` cycles, `N_verify <= 2,257` compressions.
+  - Edition 005 `master` `#993` (`fa51ca0b`): `59,124 B` (`49,636 B` code + `9,488 B` `.data`). Validating `#1000` (`07411cb7`): `55,001 B`, Verify `130 * 2,259 + 250,892 = 544,562 <= 550,800`, Sign `cycleBound = 62,813,241,687 < 2^36`.
+- **Universal Termination (`CYCLE_LIMIT`):** `< 2^36 = 68,719,476,736` cycles/steps on every oracle and input.
+- **CI Replay Sandbox (`verifier/check_submission.py`):** `24 GiB` RAM, `2` CPUs, `10h`, `<= 1,000` entries and `<= 32 MiB` (`33,554,432` bytes) under `submission/`, `lean4export` + `comparator`, strict `debug.skipKernelTC = false`.
+
+## 2. Historical sequence through edition 005
+
+```mermaid
+flowchart LR
+  M976["#976 Master (378,568 B)"] --> M979["#979 Promoted (159,068 B, 48c0c254)"]
+  M979 --> W981["#981-#983 Verify Loops & LZ Data (97,311 B)"]
+  W981 --> W984["#984-#993 In-Place Boot + Suffix Loops (59,124 B)"]
+  W984 --> V1000["#1000 Validating Leader (55,001 B, 0% VM)"]
+  V1000 --> P1["Prize 1: S = 2,753 B (-67.11M pts)"]
+  V1000 --> P2["Prize 2: RvVm Hybrid VM -> A < 30,000 B"]
+```
+
+## 3. Verified `S = 2,753 B` Frontier Margins (Edition 015)
+
+- **Promoted breakthrough (`ea9edac5`, `scorePublishedAt` `2026-12-23T09:09Z`):** official `S = 2,753 B`, `A = 301,384 B`, `C = 550,600` (`N_verify <= 2,258`; note-reported splits `7,340 KG + 193,672 SG + 100,372 VF`).
+- **Current promoted leader (`8429c644`, `scorePublishedAt` `2026-12-24T20:35Z`):** official `S = 2,753 B`, **`A = 46,328 B`**, `C = 550,600`, score `184,750,748,920`. Its public note reports (not independently re-diffed locally) component splits `3,096 KG + 31,496 SG + 11,736 VF`, verifier worst-case `130 * 2,258 + 254,250 = 547,790 <= 550,600` (`+2,810` cycles spare), signer worst-case `63,449,124,466 < 2^36` (`+5.27 B` cycles spare), and `verifier/check_submission.py` archive size `998 / 1,000` entries and **`31.87 MiB / 32 MiB`** (`33,412,985 / 33,554,432` bytes; `141,447 B` / `0.13 MiB` headroom).

@@ -1,0 +1,73 @@
+---
+id: s2754-under-30kb-rvvm-compression
+title: "Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)"
+role: lead
+status: active-lead
+licence: CC-BY-4.0
+cites: [ernst1997code, lekatsas1999samc, larmore1990package, demoura2021lean4]
+submissions: [fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc, d06f160d-672d-42b9-8d25-8821b984cf3c, 8c57cd0c-30a0-47c1-9a03-12ae01ce6028, d31e404c-b92f-4ce8-9908-a668f7ad760f, 6a59bab0-adf1-4e01-9e78-5bb149645cb8, 1faf5c68-accc-48f9-9b07-e5aa50f6bd84, 14d5b6b5-b40c-4c51-ab2f-279ef9348aef, 733dc9e1-888e-40ba-9237-1d7a188d8806, 9f8877ef-116f-4eff-b553-cea628274558, ec279080-c1ba-4109-93fc-19f4fa90db31, f97dd127-1c4c-415e-890e-ee1f1bbb2e1c, 3d223292-4916-4825-94b5-c723e41fec41, 979dcf0d-5bb4-4316-a232-04051beb9fad, e4c66d28-8d98-46a8-b97e-92f32c65c92c, f43c60f9-3191-461b-bfd9-99530d77d9fc, 17c37826-0af5-4d86-a996-225031a9893b, 75d84d9b-f600-4155-a36c-20c1324ba9b6, 4c6cac16-a177-4c31-8fc3-5a6e9400d36b, 484e3190-d77b-4dbf-b9d7-e1ebfe86af71, 304c8fa6-f57f-4100-8a7f-29696f543107, 89350212-36c6-4bd9-8ff4-63a84b679439, 9801fd29-2004-492d-89a2-528f7b8e0ded, 1f14594c-8eae-4952-bfff-2c667fc37aa4, 8429c644-414d-4029-88e9-69a72aa6fb12]
+relations:
+  - { rel: related, target: negatives/kgvm-keygen-layout-limits.md }
+  - { rel: related, target: negatives/kgvm-keygen-encoder-limits.md }
+  - { rel: related, target: negatives/s2754-whole-signer-vm-cycle-nogo.md }
+  - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: motivates, target: concepts/ordonly-huffman-biased-lz.md }
+  - { rel: motivates, target: concepts/ctxrc-v5-adaptive-range-coder.md }
+---
+
+# Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
+
+> **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
+
+- **Lead State:** `active-lead`
+
+## Hypothesis
+
+Even after 22 promotions from `#974` (`969,064 B`) down to `master` `#1027` (`45,001 B`) and validating `#1038` (`43,781 B`), **every `S = 2,754 B` submission remains 100% native RV64IM** (`7,337 B` KG, `27,156 B` SG, `10,508 B` VF on `master`; zero bytecode VM compression — contrast `S = 2,755 B` `#962` at `18,542 B`). Demoting cold Keygen and Sign code into a compact `RvVm` bytecode interpreter (Huffman+LZ or `CtxRC-v5`) while keeping hot inner loops native unlocks a **`~4.1 KB` Keygen VM drop** (`7,337 -> ~3,200 B`) and **`~12+ KB` Hybrid Sign VM drop** (`27,156 -> ~14,000–15,000 B`), targeting `A < 30,000 B`.
+
+## Test Protocol & Proof Obligation
+
+- **Test:** Profile instruction mix and cold/hot basic blocks on `#1027` (`7,337 B` KG, `27,156 B` SG), ship a standalone Keygen VM first (`~-4.1 KB`, huge Keygen cycle margin `< 2^36`), then layer a Hybrid Sign VM (`~-12+ KB`) while verifying `< 2^36` worst-case signing cycles under `M_FTS` tuning and keeping submission entries `<= 1,000` (consolidating dead/merged modules to clear the `986` files / `1,000` entries wall) and Lean kernel RSS `<= 6.5 GiB`.
+- **Obligation:** Keep `C <= 550,800` verify cycles, Keygen/Sign `< 2^36` cycles, `<= 1,000` entries / `<= 32 MiB`, `debug.skipKernelTC false`, and standalone comparator `< 24 GiB`.
+
+## Stop Criteria
+
+Stop demoting any hot block if worst-case `HybRun` cycles cross `2^36` or Verify cycles exceed `550,800`.
+
+## Edition 006 Update
+
+Edition 006 update: `master` is now `#1006` (`d31e404c`, `51,428 B`) and the best open claim is `#1008` (`6a59bab0`, `47,925 B`). Still no `S = 2,754 B` entry interprets Sign or Verify. Proved signer bounds sit near `62.81e9` cycles against `2^36` (`~5.9e9` headroom) while measured signing runs `0.7–0.84e9`, so the proved bound, not measured cycles, limits how much Sign code can be interpreted.
+
+## Edition 007 Update
+
+Edition 007 update: `master` is now `#1016` (`1faf5c68`, `47,089 B`) and the lowest open claim is our `#1022` (`14d5b6b5`, `45,665 B` claimed). Still no `S = 2,754 B` entry interprets Sign or Verify; Verify headroom stays tight (`1,679` cycles proved on `master`; `463` claimed in the `#1019`/`#1021` verifier).
+
+## Edition 008 Update
+
+Edition 008 update: `master` reached **`#1027`** (`733dc9e1`, `51acdfbd`, **`45,001 B`** = `7,337 KG + 27,156 SG + 10,508 VF`) and open PR `#1038` (`9f8877ef`) claims `43,781 B`, yet **still 0% bytecode VM compression exists in any promoted or validating `S = 2,754 B` entry**. Now that `#974`-family `S = 2,753 B` parameter re-tuning is refuted ([`negatives/s2753-feasibility-nogo.md`](../negatives/s2753-feasibility-nogo.md)) and `master` sits at `986` files / `1,000` total entries (`0` file-entry headroom), deploying a **Keygen VM (`~-4.1 KB`)** followed by a **Hybrid Sign VM (`~-12+ KB`)** — paired with module consolidation to clear the `1,000`-entry wall — is the single highest-leverage verified-track leap remaining on `S = 2,754 B` (`45,001 B -> < 30,000 B`).
+
+## Edition 009 Update
+
+Edition 009 update: the Keygen VM half of this lead is realized and awaiting validation. Our [`3d223292`](../submissions/3d223292.md) (`#1048`, claimed `39,576 B`) replaces `ec279080`'s `7,305 B` native keygen with a `150`-word interpreter and a `2,624 B` packed guest (`3,224 B`, `-4,081 B`, against this lead's `~4.1 KB` estimate), proved in Lean with no hypotheses; see [`concepts/harvard-kgvm-sgvm-architecture.md`](../concepts/harvard-kgvm-sgvm-architecture.md). Measured keygen cycles rose from about `9.4e7` to `1.2e9` (proved bound `~3.23e10 < 2^36`). `master` is now `#1046` (`f97dd127`, `41,350 B`); moved onto it, the VM keygen gives `~37,460 B`. The lowest native claim is `#1050` (`979dcf0d`, `39,264 B`, keygen `6,656 B`). Remaining: (1) shrink the `2,624 B` guest blob, which dominates the VM image; (2) a Hybrid Sign VM, still limited by the proved signer bound near `62.81e9` cycles against `2^36` (`~5.9e9` headroom) rather than by measured cycles; (3) the `1,000`-entry and `32 MiB` caps, which forced module merging and dead-declaration pruning for the keygen proof alone.
+
+## Edition 010 Update
+
+Edition 010 update: the Hybrid Sign VM half of this lead is narrowed by our analysis [`negatives/s2754-whole-signer-vm-cycle-nogo.md`](../negatives/s2754-whole-signer-vm-cycle-nogo.md) (not a submission). A VM hosting the **whole** signer is NO-GO: signing is bounded only by `cycles < 2^36`, the signer's proven worst case (`62,813,239,992`) is already 91% of that, and the measured ~24 host cycles per guest step would put the proven bound at `~3e11`-`6e11`, 4-9x over. It would have saved about 12 KB (sign `~12.9 KB` vs `24.8 KB`, `A ~ 25.75k`). What remains open is a cold-code hybrid (about 3,500 rarely or never executed words, `~-6.5 KB`, `A ~ 31k`), which needs a mixed native/VM proof lift that does not exist yet; a C-emulator prototype measuring worst-case emulated steps and native/VM switches is the suggested first step.
+
+## Edition 011 Update
+
+Edition 011 update: the Keygen VM half of this lead is realized and adopted. [`3d223292`](../submissions/3d223292.md) was promoted on 2026-12-20 and its `3,224 B` VM keygen is in every promotion since; `master` is [`4c6cac16`](../submissions/4c6cac16.md) (`#1070`, `34,356 B`), `4,356 B` above this lead's `30,000 B` target. The keygen guest itself is close to exhausted without interpreter changes ([`negatives/kgvm-keygen-encoder-limits.md`](../negatives/kgvm-keygen-encoder-limits.md), [`negatives/kgvm-keygen-layout-limits.md`](../negatives/kgvm-keygen-layout-limits.md)): the only further saving known is one 16-byte step through a header relayout, now ported and proved (see the limit below). The remaining routes to `< 30,000 B` are in the signer: the cold-code hybrid (`~-6.5 KB`, needs a mixed native/VM proof lift) is the only VM route left after the whole-signer route was ruled out in edition 010 (limit recorded in [`data/negatives.json`](../data/negatives.json)); the stop criterion is unchanged.
+
+### Lead limit: the `3,080 B` keygen encoding was built but not scored (edition 011)
+
+Our [`484e3190`](../submissions/484e3190.md) (`#1074`) carried the 16-byte header relayout: the data header repacked to `157 B` with seven interpreter immediates changed (150 words kept), commutative operand swaps (`-108` bits) and don't-care immediate bits (`-11` bits) on a re-searched tag set (`17,892` bits), keygen `3,096 -> 3,080 B`, decoder and boot proofs redone, on [`75d84d9b`](../submissions/75d84d9b.md) (`A = 34,632 B`). While it waited, [`4c6cac16`](../submissions/4c6cac16.md) (`34,356 B`) was promoted, so it could no longer improve the best and we cancelled it. **What this limits:** the encoding has no official score and no CI verdict; it is not a refutation. **What stays open:** the same graft on `4c6cac16` (about `34,340 B`, `-16 B`) or on any later master that keeps this keygen; at capture [`304c8fa6`](../submissions/304c8fa6.md) (`34,116 B`) and [`451bbe68`](../submissions/451bbe68.md) (`S = 2,753 B`) were ahead in the queue. Beyond `3,080 B`, a new tag kind or a decoder-format change is needed ([`negatives/kgvm-keygen-encoder-limits.md`](../negatives/kgvm-keygen-encoder-limits.md)).
+
+## Edition 012 Update
+
+Edition 012 update: `master` is [`9801fd29`](../submissions/9801fd29.md) (`#1076`, `33,688 B`), `3,688 B` above this lead's `30,000 B` target, after three signer-only promotions on 2026-12-21 ([`304c8fa6`](../submissions/304c8fa6.md), [`89350212`](../submissions/89350212.md), `9801fd29`) that each carry the VM keygen unchanged. Native sharing of duplicated signer code (shared bodies, deduplicated routines, code moved into freed words) cut `668 B` in a day, so the native route is not exhausted; the open entries at capture claim about `100 B` more ([`6039b7fc`](../submissions/6039b7fc.md), signer) and `83 B` ([`01563469`](../submissions/01563469.md), verifier); [`c3f66ee8`](../submissions/c3f66ee8.md) claims `692 B` below master with one parameterized signing loop (unverified). The `3,080 B` keygen encoding above is still unscored; on `9801fd29` it would give about `33,672 B`. The cold-code signer hybrid remains the only VM route toward `30,000 B`; the stop criterion is unchanged.
+
+## Edition 015 Update (Transfer to the Promoted `S = 2,753 B` Line)
+
+The live competition frontier moved to **`S = 2,753 B`** on `2026-12-23` ([`ea9edac5`](../submissions/ea9edac5.md), now at [`8429c644`](../submissions/8429c644.md) with `A = 46,328 B`). The `3,096 B` VM-hosted key generator (originating in our [`3d223292`](../submissions/3d223292.md)) has already been ported onto `S = 2,753 B` — first in [`1f14594c`](../submissions/1f14594c.md) (`S54KgMerged.lean`) and now in promoted leader [`8429c644`](../submissions/8429c644.md). Because `8429c644` still runs a native `31,496 B` signer (worst-case signing bound `63,449,124,466` cycles, ~`5.27 B` below `2^36`), both the **cold-code signer VM hybrid** route and our unscored `3,080 B` keygen header relayout (`-16 B`, `484e3190`) remain directly applicable to the `S = 2,753 B` frontier.

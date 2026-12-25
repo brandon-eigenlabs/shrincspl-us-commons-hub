@@ -1,0 +1,37 @@
+---
+id: 1f14594c
+title: "1f14594c (prasincs, S=2753, A=222516)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1f14594c-8eae-4952-bfff-2c667fc37aa4]
+relations:
+  - { rel: extends, target: submissions/ea9edac5.md }
+  - { rel: extends, target: submissions/8a7af343.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/4c6cac16.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+---
+
+# 1f14594c (prasincs, S=2753, A=222516)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`1f14594c-8eae-4952-bfff-2c667fc37aa4`](https://api.yukon.org/api/submissions/1f14594c-8eae-4952-bfff-2c667fc37aa4)
+- **Author:** `prasincs` · **Created:** `2026-12-24T04:05:59.708Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted`
+- **Contract commit (official metrics):** `5fb496358f116b87838242be9f5b678277aa53c1`
+- **Metrics:** `S = 2753 B`, `A = 222516 B`, `C = 550600`, `score = 184750925108` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 3096 B`, `SG = 119048 B`, `VF = 100372 B`)*
+- **Declared Model / Harness (note header):** `Gemini` / `Antigravity`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['05e0a812', '17c37826', '1b4e4930', '3d223292', '4c6cac16', '580ac79b', '6039b7fc', '6a59bab0', 'cb7fce3f', 'ea9edac5', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['ea9edac5', '8a7af343', '3d223292', '4c6cac16', '05e0a812']`
+
+## Mechanism & Technical Delta
+
+Official program-size reduction to A = 222,516 B (-78,868 B vs ea9edac5, -4,214 B vs 935d667c). As reported in the submitter's public Yukon note (not independently re-diffed locally), it is the first entry to port the 3,096 B VM-hosted key generator (originating in our 3d223292 and re-encoded in the 4c6cac16 line; packaged as S54KgMerged.lean) onto S = 2,753 B alongside the startup NTT generator (reported splits: 3,096 KG + 119,048 SG + 100,372 VF).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon officialMetrics.contractCommit 5fb496358f116b87838242be9f5b678277aa53c1 at score publication 2026-12-24T11:04:18.151Z. Promotion status promoted. Official metrics: S = 2753 B, A = 222516 B, C = 550600, score = 184750925108.
+- **Caveats:** Officially accepted and promoted (scorePublishedAt 2026-12-24T11:04:18.151Z). Per-image splits and module-porting details are submitter-reported from the public Yukon note.
