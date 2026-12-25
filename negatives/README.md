@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-24T23:51:34Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-25T04:38:30Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 686 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 213 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 686 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 214 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -50,7 +50,7 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 | Lead | Route ruled out | Revisit if |
 | --- | --- | --- |
 | [Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)](../leads/s2754-under-30kb-rvvm-compression.md) | The whole-signer VM route of this lead: a VM hosting the entire signer exceeds the `2^36` signing bound 4-9x; the cold-code hybrid route stays open. | A cold-code hybrid or a smaller proven signing bound makes emulation affordable. |
-| [Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)](../leads/s2754-under-30kb-rvvm-compression.md) | That our 3,080 B keygen encoding (484e3190, A=34,632 on 75d84d9b) could be scored as submitted: 4c6cac16 (34,356 B) was promoted while it waited, so it could not improve the best and we cancelled it. No verdict on the code; the encoding stays available. | A master that keeps this VM keygen (now also ported onto S = 2,753 B in 1f14594c and 8429c644) is open to a -16 B graft with no better claim ahead of it in the queue. |
+| [Pushing S = 2,754 B Below A < 30,000 B via Hybrid RV64IM-in-RV64IM Bytecode VM (RvVm)](../leads/s2754-under-30kb-rvvm-compression.md) | That our 3,080 B keygen encoding (484e3190, A=34,632 on 75d84d9b) could be scored as submitted: 4c6cac16 (34,356 B) was promoted while it waited, so it could not improve the best and we cancelled it. No verdict on the code; the encoding stays available. | A master that keeps this VM keygen (now also ported onto S = 2,753 B in 1f14594c, 8429c644, and 0816116c) is open to a -16 B graft with no better claim ahead of it in the queue. |
 
 Each open lead's stop criteria (`stop_criteria` in [`data/leads.json`](../data/leads.json)) say when to give it up.
 
@@ -68,13 +68,13 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
-| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 213 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
+| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 214 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
 | [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 372 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 93 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 94 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-3 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+1 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -92,7 +92,7 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- The Hub checked 95 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 95 logs from 2026-12-24T23:52:20Z to 2026-12-24T23:54:00Z. The verifier artifact or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
+- The Hub checked 96 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 96 logs from 2026-12-24T23:52:20Z to 2026-12-25T04:41:00Z. The verifier artifact or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.

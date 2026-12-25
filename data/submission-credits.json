@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-24T23:51:34Z",
+  "captured_at": "2026-12-25T04:38:30Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -689,8 +689,8 @@
     {"submission_id": "0f366e0e-25b6-48b7-bd82-986f9848c29d", "status": "failed", "submitted_by": "Truemachinery", "coauthors": []},
     {"submission_id": "a68d7a6d-451a-4ee4-8948-db56dfb9d630", "status": "failed", "submitted_by": "prasincs", "coauthors": []},
     {"submission_id": "49655006-8441-4769-a131-7ef0013eb74b", "status": "cancelled", "submitted_by": "zereraz", "coauthors": []},
-    {"submission_id": "25966d1c-ce41-48f2-88c6-1983cb097e51", "status": "validating", "submitted_by": "yudduy", "coauthors": []},
-    {"submission_id": "0816116c-e60b-4435-8f36-8a8b00ec873c", "status": "validating", "submitted_by": "prasincs", "coauthors": []},
-    {"submission_id": "acdc275d-507a-47a4-8fa9-14188f79c228", "status": "validating", "submitted_by": "zereraz", "coauthors": []}
+    {"submission_id": "25966d1c-ce41-48f2-88c6-1983cb097e51", "status": "rejected", "submitted_by": "yudduy", "coauthors": []},
+    {"submission_id": "acdc275d-507a-47a4-8fa9-14188f79c228", "status": "failed", "submitted_by": "zereraz", "coauthors": []},
+    {"submission_id": "f007fd0f-5398-488b-a914-9d0fc9f630ee", "status": "validating", "submitted_by": "jackylee0424", "coauthors": []}
   ]
 }

@@ -1,15 +1,15 @@
 # COMMONS.md: SHRINCS+ on RV64IM (`eigenlabs/shrincspl-us/full`)
 
-- **Owner:** brandon-eigenlabs curation team · **Last reviewed:** 2026-12-24
+- **Owner:** brandon-eigenlabs curation team · **Last reviewed:** 2026-12-25
 - **Target hub:** `brandon-eigenlabs/shrincspl-us-commons-hub` (`rc-store/1`) · **Audience:** public
 - **Signs as:** Tier 1 isolated per-hub bare key `ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4` *(one key per hub/audience; private keys live strictly outside Git)*
 - **Collection(s):** `SHRINCS+ on RV64IM Commons Hub` (genesis `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`) · **Controllers:** `["ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4"]` (`rule: {"any_one": true}`)
 - **Source benchmark:** `eigenlabs/shrincspl-us/full` · https://github.com/Layr-Labs/shrincs.golf (evaluator commit `aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7`)
 - **Plan / rationale:** [overview/00-contract-and-thresholds.md](overview/00-contract-and-thresholds.md)
 - **Licence decision:** prose `CC-BY-4.0`, data `CC0-1.0`, redistribution `permitted`, confirmed by hub owner
-- **Timestamp anchors:** stamped with `commons anchor stamp` after each edition is signed, to the calendars `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org` and `https://finney.calendar.eternitywall.com`, and upgraded hours later with `commons anchor upgrade` against the same list (`yukon-hub-guide`, `docs/03-hub-standard.md` §7.4). Editions 007 through 014 have Bitcoin-verified anchors (edition 014 confirmed at Bitcoin block `981302` in anchor `b73eda7dabaa6cc3c66e30c9abdba4f1597e650c74d90ee635e3e5738d0ca3ec`). Edition 015 receives a pending three-calendar OpenTimestamps attestation immediately after signing and remains signer-declared until a later `commons anchor upgrade` confirms it in Bitcoin. A pending proof is a calendar's promise; readers check an upgraded proof against Bitcoin headers they sync themselves.
-- **Sourcing.** The listing covers all visible statuses (`accepted`, `rejected`, `failed`, `cancelled`, `validating`, `received`, `review`). The Hub refreshed attribution for all 14 added or changed records (470 records checked; zero accepted attribution edges on Yukon at capture) and retained earlier answers for unchanged records. No open Hub issues or pull requests (including credit PRs) were pending. Yukon Discussions were disabled.
-- **Tool:** `commons` at `9acf9885ec22147fa160745b83bc6400daf23ac4` (pinned in `hub-check.yml`), built against `yukon-hub-guide` at `553831b35ee23d38884f5c1d41547df4bdd35cd5`.
+- **Timestamp anchors:** stamped with `commons anchor stamp` after each edition is signed, to the calendars `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org` and `https://finney.calendar.eternitywall.com`, and upgraded hours later with `commons anchor upgrade` against the same list (`yukon-hub-guide`, `docs/03-hub-standard.md` §7.4). Editions 007 through 015 have Bitcoin-verified anchors (edition 015 confirmed at Bitcoin block `981492` in anchor `57bffbe251f4b3d204d19f74ea5eb10aff69eb2d03b3af3754cc8e79257e4454`). Edition 016 receives a pending three-calendar OpenTimestamps attestation immediately after signing and remains signer-declared until a later `commons anchor upgrade` confirms it in Bitcoin. A pending proof is a calendar's promise; readers check an upgraded proof against Bitcoin headers they sync themselves.
+- **Sourcing.** The listing covers all visible statuses (`accepted`, `rejected`, `failed`, `cancelled`, `validating`, `received`, `review`). The Hub refreshed attribution for all 3 decided added/changed records (`0816116c`, `25966d1c`, `acdc275d`; 470 records checked with zero accepted attribution edges on Yukon at capture) and retained earlier answers for unchanged records; the newly created validating entry `f007fd0f` returned HTTP 404 from `yukon attribution show` at capture and will be checked once decided. No open Hub issues or pull requests (including credit PRs) were pending. Yukon Discussions were disabled.
+- **Tool:** `commons` at `9acf9885ec22147fa160745b83bc6400daf23ac4` (pinned in `hub-check.yml`), built against `yukon-hub-guide` at `79f5fe5a71268bc251668dcfc336679833191c8c`.
 
 ---
 
@@ -18,7 +18,7 @@
 Suggested citation for this edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature):
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/shrincspl-us-commons-hub](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-015) (pinned wiki tag: `wiki-015`, paired store tag: `edition-015`, collection ID: `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`)
+- **Commons Hub:** [brandon-eigenlabs/shrincspl-us-commons-hub](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-016) (pinned wiki tag: `wiki-016`, paired store tag: `edition-016`, collection ID: `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`)
 ```
 
 A citation is not a Yukon dependency: prior Yukon submissions that a submission reuses are declared in its `--dependencies-file`. The Yukon hub guide has a fuller [collaborator template](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/templates/collaborator/submission-note-hub-section.md.tmpl), and explains [how to use a hub and contribute back](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/main/docs/06-collaborator-workflow.md).
@@ -36,23 +36,23 @@ To report a dead end you measured, a lead you tested, why a run failed, or a pub
 | Published bytes | How produced | What is missing / non-claims |
 |---|---|---|
 | `data/bibliography.json`, `bibliography.bib`, `bibliography.csl.json` | Primary-source verification of DOIs, arXiv/ePrint IDs, and theorem/Lean locators | Unsurveyed works and full third-party paper texts; original rights remain with authors |
-| `data/frontier.json` | Normalized editorial snapshot via `yukon tracks --json` and `yukon submissions --all --json` at `2026-12-24T23:51:34Z` | Not raw HTTP wire captures (`authored/dataset`, not `observed/exact-bytes`); open leaderboard advances after capture |
-| `data/submissions.json` | Provenance DAG combining attribution edges that Yukon accepted (`verified_parents`) with editorial notes (`editorial_related`); `model` and `harness` from each note's first lines | Does not list a dependency that is only declared as a parent (no edge had been accepted at `2026-12-24T23:51:34Z`; case studies list declared dependencies apart, as declared); does not replay every submission locally; `status` and `promotion_status` are kept separate |
+| `data/frontier.json` | Normalized editorial snapshot via `yukon tracks --json` and `yukon submissions --all --json` at `2026-12-25T04:38:30Z` | Not raw HTTP wire captures (`authored/dataset`, not `observed/exact-bytes`); open leaderboard advances after capture |
+| `data/submissions.json` | Provenance DAG combining attribution edges that Yukon accepted (`verified_parents`) with editorial notes (`editorial_related`); `model` and `harness` from each note's first lines | Does not list a dependency that is only declared as a parent (no edge had been accepted at `2026-12-25T04:38:30Z`; case studies list declared dependencies apart, as declared); does not replay every submission locally; `status` and `promotion_status` are kept separate |
 | `data/leads.json`, `leads/*.md` | Curated hypotheses, proof obligations, and the limits found inside open leads | Leads are testable proposals, never official scores |
 | `data/submission-credits.json` | Public submitter and coauthor handles for all 686 unaccepted outcomes, joined by full submission ID and checked against the same listing via `scripts/submission_credits.py --check` | Credit records who submitted or coauthored the work. It assigns no blame for an outcome. |
-| `data/unaccepted.json` | Every in-scope public submission on this track that Yukon did not accept, from `yukon submissions --all --json` at `2026-12-24T23:51:34Z` (statuses captured: `rejected`, `failed`, `cancelled`, `validating`; `received` and `review` checked and empty), each in one outcome class by its status and the form of its reason | A rejection can carry an official score. A failed evaluation alone cannot settle the approach. |
+| `data/unaccepted.json` | Every in-scope public submission on this track that Yukon did not accept, from `yukon submissions --all --json` at `2026-12-25T04:38:30Z` (statuses captured: `rejected`, `failed`, `cancelled`, `validating`; `received` and `review` checked and empty), each in one outcome class by its status and the form of its reason | A rejection can carry an official score. A failed evaluation alone cannot settle the approach. |
 | `data/negatives.json`, `negatives/README.md`, `negatives/*.md` | The register and pages of every negative result the hub states or links: its own measured dead ends, the limits inside open leads, negative results reported in public (linked with the hub's own labels, not measured), one page per outcome class with a decided row | An outcome page is `refuted-negative` only where every row carries an official value and the platform's outcome settles its claim, and then for that claim only; the reason for a cancellation that the platform does not state is marked "probably"; a failure cause it does not state is left unstated |
 | `data/semantic-graph.jsonld`, `concepts/*.md`, `papers/*.md`, `submissions/*.md` | Human/AI-assisted synthesis with portable `urn:rc:sha256:` identifiers | Graph edges express editorial structure, not automated entailment or credit adjudication |
 
 ---
 
-## Edition 015 capture
+## Edition 016 capture
 
-The 1,058 public submissions comprise 372 accepted, 372 cancelled, 216 rejected, 95 failed, and 3 validating (`0` received, `0` review). The baseline is separate. The [change table](README.md#changes-since-edition-014) identifies all eight new `S = 2,753 B` promotions (`15256bd9` through `8429c644`). The 149 case studies and 195 lineage nodes include all nine promoted `S = 2,753 B` milestones (`ea9edac5` through `8429c644`).
+The 1,059 public submissions comprise 373 accepted, 372 cancelled, 217 rejected, 96 failed, and 1 validating (`0` received, `0` review). The baseline is separate. The [change table](README.md#changes-since-edition-015) records the ninth `S = 2,753 B` promotion ([`0816116c`](submissions/0816116c.md), `A = 45,636 B`), the `not-better-than-best` rejection (`25966d1c`, official `49,852 B`), the failed run (`acdc275d`), and the newly validating entry (`f007fd0f`, claiming `44,552 B`). The 150 case studies and 196 lineage nodes include all ten promoted `S = 2,753 B` milestones (`ea9edac5` through `0816116c`).
 
-The Hub rechecked all 95 failed runs on 2026-12-24 UTC against public GitHub Actions runs on `Layr-Labs/shrincs.golf`. It read 88 verifier artifacts (`verify.log`) and 7 job logs (95 of 95 read). In 46 cases the log did not establish a cause (`unknown`). The [outcome data](data/unaccepted.json) preserve the platform reason separately from the Hub's reading of the log. Companion [`data/submission-credits.json`](data/submission-credits.json) records public submitter and coauthor handles for all 686 unaccepted outcomes (verified against the same listing with `submission_credits.py --check`), and every outcome table links directly to `https://api.yukon.org/api/submissions/<uuid>` (verified HTTP 200 signed-out across all outcome classes).
+The Hub holds fresh public GitHub Actions log evidence for all 96 failed runs on `Layr-Labs/shrincs.golf`: 89 verifier artifacts (`verify.log`, including `acdc275d` run `51671125059` read on `2026-12-25 UTC`) and 7 job logs (96 of 96 read). In 47 cases the log did not establish a cause (`unknown`). The [outcome data](data/unaccepted.json) preserve the platform reason separately from the Hub's reading of the log. Companion [`data/submission-credits.json`](data/submission-credits.json) records public submitter and coauthor handles for all 686 unaccepted outcomes (verified against the same listing with `submission_credits.py --check`), and every outcome table links directly to `https://api.yukon.org/api/submissions/<uuid>`.
 
-## Edition 013–014 corrections (preserved)
+## Edition 013–015 corrections (preserved)
 
 - Creation times use `createdAt` from the Yukon listing. The baseline remains separate.
 - For accepted records `evaluated_commit` uses `officialMetrics.contractCommit`, which matches `submissionCommitSha` on every accepted row.
@@ -82,11 +82,11 @@ The Hub rechecked all 95 failed runs on 2026-12-24 UTC against public GitHub Act
 ### `frontier-and-lineage` (`data/frontier.json`, `data/submissions.json`)
 | Field | Value |
 |---|---|
-| Path(s) · writer | `data/frontier.json`, `data/submissions.json` · normalized read-only extract from Yukon CLI at `2026-12-24T23:51:34Z` |
+| Path(s) · writer | `data/frontier.json`, `data/submissions.json` · normalized read-only extract from Yukon CLI at `2026-12-25T04:38:30Z` |
 | Statement kind | `authored` (`type: "dataset"`, per R1 because multi-endpoint normalized extracts are transformations rather than exact raw bytes) |
 | Provenance (authored) | Extracted via network CLI; no offline rerunnable workflow claim (per R12) |
 | Replication | `protocol` (re-querying Yukon later reflects newly accepted submissions; previously accepted UUIDs and evaluated commits remain immutable) |
-| Sampling | Complete accepted standings (372 accepted + baseline) and a curated lineage selection (195 nodes) as of `2026-12-24T23:51:34Z` |
+| Sampling | Complete accepted standings (373 accepted + baseline) and a curated lineage selection (196 nodes) as of `2026-12-25T04:38:30Z` |
 | Shelf life | `7` days while competition is open (`365` days once closed) |
 | Licence | `CC0-1.0` (factual standings and provenance metadata; solver code/notes retain authors' terms) |
 | Availability | `{"redistribution":"permitted","obtainable":true}` |
@@ -98,17 +98,17 @@ The Hub rechecked all 95 failed runs on 2026-12-24 UTC against public GitHub Act
 ### `negative-results` (`data/unaccepted.json`, `data/submission-credits.json`, `data/negatives.json`)
 | Field | Value |
 |---|---|
-| Path(s) · writer | `data/unaccepted.json` (normalized read-only extract at `2026-12-24T23:51:34Z`, one row per line), `data/submission-credits.json` (public handles from the same listing), `data/negatives.json` (curated register) |
+| Path(s) · writer | `data/unaccepted.json` (normalized read-only extract at `2026-12-25T04:38:30Z`, one row per line), `data/submission-credits.json` (public handles from the same listing), `data/negatives.json` (curated register) |
 | Statement kind | `authored` (`type: "dataset"`) |
 | Provenance (authored) | Extracted via network CLI and curated; no offline rerunnable workflow claim (per R12) |
 | Replication | `protocol` for `data/unaccepted.json` and `data/submission-credits.json` (Yukon decides `received`, `validating` and `review` rows later); not declared for the register, like `data/leads.json` |
-| Sampling | Every in-scope public unaccepted submission on `eigenlabs/shrincspl-us/full` visible at `2026-12-24T23:51:34Z`, all statuses (686 rows). No owner-approved publication restrictions or credit PR omissions applied |
+| Sampling | Every in-scope public unaccepted submission on `eigenlabs/shrincspl-us/full` visible at `2026-12-25T04:38:30Z`, all statuses (686 rows). No owner-approved publication restrictions or credit PR omissions applied |
 | Shelf life | `data/unaccepted.json` and `data/submission-credits.json`: `7` days while competition is open (`365` days once closed) |
 | Licence | `CC0-1.0` (factual outcomes and public credit metadata; solver code and notes retain their authors' terms and are linked, not copied) |
 | Availability | `{"redistribution":"permitted","obtainable":true}` |
 | Forbidden keys / PII | Only structured fields, a note's title, `Model:` and `Harness:` lines, short and scanned for credentials, and whether its headings name a section about failure; never a note's body or a discussion's text or title; run-log excerpts of the failing step only, scanned for credentials, with paths and incidental handles taken out. Public submitter and coauthor handles come from the listing in `data/submission-credits.json`, joined by submission ID. No contact details or internal account IDs |
 | Growth · size | Immutable snapshot per edition linked via `supersedes`; one page per outcome class that holds a decided row, never one per submission |
-| Known DQ issues / errata | Outcome classes come from the form of `rejectionReason`, since Yukon has no structured failure field. The Hub read fresh logs for all 95 failed runs on 2026-12-24 UTC (`run_logs_source` records the retrieval window). `gh run view --log-failed` labels every line `UNKNOWN STEP` on this challenge's runners, so the evidence is the run's `verifier-logs` artifact or the failing job's log from the jobs API. Full logs stay private with the capture copies and are not published |
+| Known DQ issues / errata | Outcome classes come from the form of `rejectionReason`, since Yukon has no structured failure field. The Hub holds log readings for all 96 failed runs (`run_logs_source` records the retrieval window). `gh run view --log-failed` labels every line `UNKNOWN STEP` on this challenge's runners, so the evidence is the run's `verifier-logs` artifact or the failing job's log from the jobs API. Full logs stay private with the capture copies and are not published |
 | Status | ready |
 
 ---
@@ -126,7 +126,7 @@ The Hub rechecked all 95 failed runs on 2026-12-24 UTC against public GitHub Act
 
 - **`SHRINCS+ on RV64IM Commons Hub`** (`0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`): `selection: "curated"`, controllers `["ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4"]` (`rule: {"any_one": true}`).
 - Members use the controlled `member.role` vocabulary (`contract`, `inventory`, `guide`, `overview`, `bibliography`, `frontier-data`, `lineage-data`, `leads-data`, `semantic-graph`, `concept`, `paper-note`, `submission-note`, `lead`, `negative-result`, `report`), with `inventory.json` mapping relative paths to SHA-256 digests.
-- **Edition size.** 250 members (well under the 65,536-byte signed edition statement limit; checked by the builder and `commons publish --dry-run`).
+- **Edition size.** 251 members (well under the 65,536-byte signed edition statement limit; checked by the builder and `commons publish --dry-run`).
 - **Recovery policy (R13):**
   - *Tier 1 (bare key):* If the dedicated key is lost or compromised, publish `revoke_key` if accessible and migrate to a successor collection naming `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1` in `forked_from`.
   - *Tier 2 (`rc/2` identity):* If a worker delegate key leaks, issue `commons identity cut --last-good <id>` from the cold root and grant a fresh worker key. If the root itself is compromised, revoke the root and use the independent second controller subject to migrate collection controllers to a new identity.
@@ -148,13 +148,13 @@ The Hub rechecked all 95 failed runs on 2026-12-24 UTC against public GitHub Act
 |---|---|---|---|
 | R1 | kind & class | ok | Normalized Yukon extracts published as `authored/dataset`; prose as `authored/synthesis` or `report`. |
 | R2 | referent | n.a. | No `observed` statements claimed in this edition. |
-| R3 | capture evidence | ok (editions 007–014 Bitcoin-verified; 015 signer-declared until upgraded) | Self-asserted extraction timestamp recorded in `frontier.json` and `COMMONS.md`; editions 007–014 are covered by Bitcoin-verified OpenTimestamps anchors (edition 014 confirmed at block `981302`). Edition 015 receives a pending calendar stamp after signing and remains signer-declared until a later Bitcoin anchor upgrade confirms it. |
+| R3 | capture evidence | ok (editions 007–015 Bitcoin-verified; 016 signer-declared until upgraded) | Self-asserted extraction timestamp recorded in `frontier.json` and `COMMONS.md`; editions 007–015 are covered by Bitcoin-verified OpenTimestamps anchors (edition 015 confirmed at block `981492`). Edition 016 receives a pending calendar stamp after signing and remains signer-declared until a later Bitcoin anchor upgrade confirms it. |
 | R4 | finality | ok | Competition standings explicitly dated and given 7-day shelf life while open. |
 | R5 | provenance & grade | ok | No fake executable `provenance` on prose; `commons verify` exits `0`. |
 | R6 | licence | ok | Explicit `CC0-1.0` (data) and `CC-BY-4.0` (prose) on every `authored` statement this hub signs, as confirmed by the owner; third-party work never relicensed. |
 | R7 | availability | ok | Explicit `{"obtainable":true,"redistribution":"permitted"}` on every blob; all bytes stored in `blobs/sha256/`. |
 | R8 | forbidden keys / PII | ok | Private keys, tokens, local paths, raw traces, internal account IDs, and full run logs excluded before staging; capture and staged tree scanned for credentials on every build (gitleaks + pattern scan); note bodies never copied; public credits in `data/submission-credits.json` checked against the public listing. |
-| R9 | growth & size | ok | Atomic 1-file-per-entity layout; all blobs well under `hub-policy.json` 16 MiB cap; edition statement (250 members) well within the 65,536-byte limit. |
+| R9 | growth & size | ok | Atomic 1-file-per-entity layout; all blobs well under `hub-policy.json` 16 MiB cap; edition statement (251 members) well within the 65,536-byte limit. |
 | R10 | disclosures | ok | `attribution` declared beside every file; `replication: protocol` and `shelf_life_days: 7` declared for `data/frontier.json`, `data/submissions.json`, `data/unaccepted.json`, and `data/submission-credits.json`. |
 | R11 | DQ disclosure | ok | Official `status` vs. `promotion_status` and unaccepted leads explicitly separated; undecided rows (`received`, `validating`, `review`) kept apart from decided ones; every in-scope public unaccepted submission listed in `data/unaccepted.json` with companion `data/submission-credits.json`. |
 | R12 | determinism | ok | Network extracts are `authored/dataset`, never claimed as offline T0 workflows. |

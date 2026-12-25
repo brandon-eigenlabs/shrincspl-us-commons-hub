@@ -1,11 +1,11 @@
 ---
 id: s2753-signature-feasibility
-title: "S = 2,753 B Achieved (ea9edac5 -> 8429c644) & Remaining New-Geometry / S <= 2,752 B Frontier"
+title: "S = 2,753 B Achieved (ea9edac5 -> 0816116c) & Remaining New-Geometry / S <= 2,752 B Frontier"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -14,9 +14,9 @@ relations:
   - { rel: cites, target: papers/cohen2026ringgolf.md }
 ---
 
-# Breaking S = 2,754 -> S = 2,753 B (22,024 Bits, -67,108,864 Score Points)
+# S = 2,753 B Achieved (`ea9edac5` -> `0816116c`) & Remaining `S <= 2,752 B` Frontier
 
-> **Status update (edition 015):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to `A = 46,328 B` in [`8429c644`](../submissions/8429c644.md)). See the **Edition 015 Update** below; earlier sections are retained as historical record.
+> **Status update (edition 016):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 45,636 B`** in [`0816116c`](../submissions/0816116c.md)). See the **Edition 015 & 016 Updates** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -63,3 +63,9 @@ Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `
 1. **Breakthrough (`ea9edac5`, `scorePublishedAt` `2026-12-23T09:09Z`):** [`ea9edac5`](../submissions/ea9edac5.md) (`@matejbester`, PR `#1092`, official `A = 301,384 B`, score `184,751,003,976`) repaired [`451bbe68`](../submissions/451bbe68.md)'s paired-round geometry (six pairs of order-independent middle hash rounds) through submitter-reported proof-engineering changes so the unchanged signature scheme and theorem claims passed the checker inside time and memory limits (note-reported: `23,845 s` local verify, `996` entries, `30.39 MiB` / `31,868,912` bytes of `32 MiB`). This confirms that the [`#974`-family NO-GO](../negatives/s2753-feasibility-nogo.md) applies strictly to parameter re-tuning within `#974` and not to new FTS/round geometries.
 2. **Rapid `A`-Compression Sprint (`301,384 -> 46,328 B`):** Eight consecutive promotions compressed official `A` by **`-255,056 B` (`-84.6%`)** through submitter-reported startup NTT generation ([`8a7af343`](../submissions/8a7af343.md), `226,760 B`), VM-hosted keygen porting ([`1f14594c`](../submissions/1f14594c.md), `222,516 B`), signer LZ compression ([`3d787ca6`](../submissions/3d787ca6.md), `138,776 B`), unified signer+verifier DP table synthesis ([`a3a0e872`](../submissions/a3a0e872.md) `63,412 B`, [`1cf8b23e`](../submissions/1cf8b23e.md) `51,684 B`), and current leader **[`8429c644`](../submissions/8429c644.md)** (`@jackylee0424`, official `A = 46,328 B`, `scorePublishedAt` `2026-12-24T20:35Z`; note-reported splits `3,096 KG + 31,496 SG + 11,736 VF`). Three further `S = 2,753 B` entries (`25966d1c`, `0816116c` claiming `45,636 B`, `acdc275d` note claiming `44,664 B`) are validating at capture.
 3. **What Remains Open (`S <= 2,752 B`):** Pushing below `S = 2,753 B` to `S <= 2,752 B` (`22,016` bits, `N_verify <= 2,257`, `C <= 550,400`, `<= 1,000` entries, `<= 32 MiB`) via an independent FTS family (such as [`cohen2026ringgolf`](../papers/cohen2026ringgolf.md) `Uniform12`) or a further paired-round refinement; no `S <= 2,752 B` submission has been filed yet.
+
+## Edition 016 Update (`0816116c` Promoted at `A = 45,636 B`, `-692 B` vs `8429c644`)
+
+- **New `#1` promoted leader ([`0816116c`](../submissions/0816116c.md), `scorePublishedAt` `2026-12-25T04:29:27Z`):** `@prasincs` lowered official `S = 2,753 B` program size to **`A = 45,636 B`** (`C = 550,600`, score `184,750,748,228`; `-692 B` / `-1.49%` vs [`8429c644`](../submissions/8429c644.md) and `-255,748 B` / `-84.86%` vs [`ea9edac5`](../submissions/ea9edac5.md)). Its public note reports (not independently re-diffed locally) `3,096 B` VM keygen + `30,856 B` signer + `11,684 B` verifier via Tier-1 NOP-hole and unreachable-slot boot-code relocations on `1cf8b23e`.
+- **Other edition 015 queue outcomes & new validating entry:** `25966d1c` (`@yudduy`) verified at official `S = 2,753 B, A = 49,852 B` and was rejected as `not-better-than-best` (`8429c644` promoted while it waited); `acdc275d` (`@zereraz`) failed at CI step `Benchmark` (`unknown`: `verify.log` ended at `Build completed successfully (3902 jobs).` with no error line). One newer `S = 2,753 B` entry, `f007fd0f` (`@jackylee0424`, claiming `A = 44,552 B`), is validating at capture.
+- **`S <= 2,752 B` remains untouched:** No `S <= 2,752 B` submission has been filed.
