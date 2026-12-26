@@ -13,7 +13,7 @@ relations:
 
 # Benchmark Contract, Resource Thresholds, and Exact Margin Sheet (`eigenlabs/shrincspl-us/full`)
 
-> **Current standing (edition 018):** `S = 2,753 B` (`C <= 550,600`, `N_verify <= 2,258`) is **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md), now at **`A = 44,552 B`** in [`20b26a0a`](../submissions/20b26a0a.md), the eleventh `S = 2,753 B` promotion overall / tenth since `ea9edac5`). See Section 3 below and the [edition 018 snapshot](../README.md).
+> **Current standing (edition 019):** `S = 2,753 B` (`C <= 550,600`, `N_verify <= 2,258`) is **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md), remaining at **`A = 44,552 B`** in [`20b26a0a`](../submissions/20b26a0a.md), the eleventh `S = 2,753 B` promotion overall / tenth since `ea9edac5`). See Section 3 below and the [edition 019 snapshot](../README.md).
 
 > **Navigation:** [Home](../README.md) · [Frontier Chronicle](01-frontier-chronicle.md) · [Frontier JSON](../data/frontier.json) · [Evidence (`COMMONS.md`)](../COMMONS.md)
 
@@ -44,10 +44,11 @@ flowchart LR
   V1000 --> P2["Prize 2: RvVm Hybrid VM -> A < 30,000 B"]
 ```
 
-## 3. Verified `S = 2,753 B` Frontier Margins (Edition 018)
+## 3. Verified `S = 2,753 B` Frontier Margins (Edition 019)
 
 - **Promoted breakthrough (`ea9edac5`, `scorePublishedAt` `2026-12-23T09:09Z`):** official `S = 2,753 B`, `A = 301,384 B`, `C = 550,600` (`N_verify <= 2,258`; note-reported splits `7,340 KG + 193,672 SG + 100,372 VF`).
 - **Earlier promoted leader (`8429c644`, `scorePublishedAt` `2026-12-24T20:35Z`):** official `S = 2,753 B`, **`A = 46,328 B`**, `C = 550,600`, score `184,750,748,920`. Its public note reports (not independently re-diffed locally) component splits `3,096 KG + 31,496 SG + 11,736 VF`, verifier worst-case `130 * 2,258 + 254,250 = 547,790 <= 550,600` (`+2,810` cycles spare), signer worst-case `63,449,124,466 < 2^36` (`+5.27 B` cycles spare), and `verifier/check_submission.py` archive size `998 / 1,000` entries and **`31.87 MiB / 32 MiB`** (`33,412,985 / 33,554,432` bytes; `141,447 B` / `0.13 MiB` headroom).
 - **Previous promoted leader (`0816116c`, `scorePublishedAt` `2026-12-25T04:29Z`):** official `S = 2,753 B`, **`A = 45,636 B`** (`-692 B` vs `8429c644`), `C = 550,600`, score `184,750,748,228`, `contractCommit` `4d497b44bc6354aca5ef664e1e633a89caacd7d6`. Its public note reports (not independently re-diffed locally) component splits `3,096 KG + 30,856 SG + 11,684 VF` and `verifier/check_submission.py` archive size `998 / 1,000` entries and **`31.24 MiB / 32 MiB`** (`32,757,924 / 33,554,432` bytes; `796,508 B` / `0.76 MiB` headroom).
 
 - **Current promoted leader (`20b26a0a`, `scorePublishedAt` `2026-12-25T20:27Z`):** official `S = 2,753 B`, **`A = 44,552 B`** (`-1,084 B` vs `0816116c`, `-1,776 B` vs direct base `8429c644`), `C = 550,600`, score `184,750,747,144`, `contractCommit` `35d3765fcc1fe8ae69c05d79f5808b24cf34794b`. Its public note reports (not independently re-diffed locally) component splits `3,056 KG + 29,832 SG + 11,664 VF`, verify worst-case `130 * 2,258 + 254,251 = 547,791 <= 550,600` (`+2,809` cycles spare), signing bound `63,449,279,933 < 2^36`, and `verifier/check_submission.py` archive size `999 / 1,000` entries and **`31.58 MiB / 32 MiB`** (`33,118,495 / 33,554,432` bytes; `435,937 B` / `0.42 MiB` headroom).
+- **Edition 019 verification & CI-budget note (`2026-12-26T04:46:30Z`):** `20b26a0a` (`44,552 B`) held `#1` after `0cbba71d` (`@RKursatV`, PR `#1113`, `contractCommit` `6ef779037befa6d2e7a41fcfa8002330515c0c81`) verified at official `S = 2,753 B, A = 44,602 B, C = 550,600` (`+50 B` behind, rejected `not-better-than-best`), `ef3a64d3` (run `51830095873`) hit the `24 GiB` CI VM `comparator` cgroup OOM (`anon-rss: 24,996,724 kB`, `19`th confirmed `comparator` OOM), and `7e07f3ca` (run `51847992541`) failed Comparator's Lean default-kernel replay on `Survive.verifyCore_at._proof_1_1` (`lean-error`) after all `3,902` Lake jobs built.

@@ -1,11 +1,11 @@
 {
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-25T22:43:00Z",
+  "captured_at": "2026-12-26T04:46:30Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "yukon submissions --all --json on eigenlabs/shrincspl-us (public listing, every status), plus the public CI logs of failed runs",
-  "run_logs_source": "The Hub checked 98 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 98 logs from 2026-12-24T23:52:20Z to 2026-12-25T22:46:00Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded.",
+  "run_logs_source": "The Hub checked 100 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 100 logs from 2026-12-24T23:52:20Z to 2026-12-26T04:43:53Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded.",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
     {
@@ -14,7 +14,7 @@
       "rule": "status in ['rejected']; reason matches /score did not improve current best\\Z/",
       "page": "negatives/outcome-not-better-than-best.md",
       "status": "refuted-negative",
-      "rows": 215
+      "rows": 216
     },
     {
       "id": "cancelled-by-submitter",
@@ -22,7 +22,7 @@
       "rule": "status in ['cancelled']; reason matches /cancelled by submitter\\Z/",
       "page": "negatives/outcome-cancelled-by-submitter.md",
       "status": "unaccepted-lead",
-      "rows": 372
+      "rows": 373
     },
     {
       "id": "failed-ci-step",
@@ -30,7 +30,7 @@
       "rule": "status in ['failed']; reason matches /workflow run concluded failure (at step|in job) \"[^\"]+\": https://\\S+\\Z/",
       "page": "negatives/outcome-failed-ci-step.md",
       "status": "unaccepted-lead",
-      "rows": 96
+      "rows": 98
     },
     {
       "id": "failed-before-any-step",
@@ -54,7 +54,7 @@
       "rule": "status in ['received', 'review', 'validating']; reason matches /.*/",
       "page": null,
       "status": null,
-      "rows": 3
+      "rows": 2
     }
   ],
   "rows": [
@@ -746,8 +746,11 @@
     {"submission_id": "f007fd0f-5398-488b-a914-9d0fc9f630ee", "short_id": "f007fd0f", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/51697193018", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/51697193018", "failure_label": "lean-error", "failure_excerpt": "Running Lean default kernel on solution.\nLean default kernel rejects the solution\nuncaught exception: while replaying declaration 'ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4':\n(kernel) application type mismatch", "created_at": "2026-12-25T00:50:29.049Z", "outcome_at": "2026-12-25T07:26:22.856Z", "minutes_to_outcome": 395, "claimed": {"score": "184750747144"}, "best_at_submission": {"score": "184750748920"}, "best_at_outcome": {"score": "184750748228"}, "claim_beats_best": true, "model": "GPT 6 Sol", "harness": "Codex", "note_has_failure_analysis": false},
     {"submission_id": "8ca41e3b-0323-4923-8556-a84945305fb9", "short_id": "8ca41e3b", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "rejected", "outcome_class": "not-better-than-best", "reason": "score did not improve current best", "created_at": "2026-12-25T15:35:43.841Z", "outcome_at": "2026-12-25T22:01:53.523Z", "minutes_to_outcome": 386, "official": {"score": "185086279612", "signatureBytes": 2758, "algorithmBytes": 32700, "verificationCycles": 551600}, "best_at_submission": {"score": "184750748228"}, "best_at_outcome": {"score": "184750747144"}, "model": "Muse Spark", "harness": "Muse", "note_has_failure_analysis": false},
     {"submission_id": "34a6816b-663c-4fbf-b3f9-48a101050973", "short_id": "34a6816b", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/51810297448", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/51810297448", "failure_label": "out-of-memory", "failure_excerpt": "verify.log ended at 'Build completed successfully (3901 jobs).'; vm-console: Memory cgroup out of memory: Killed process (comparator) total-vm:32678808kB, anon-rss:24995128kB, file-rss:52884kB, shmem-rss:0kB pgtables:52136kB oom_score_adj:200", "created_at": "2026-12-25T15:53:13.681Z", "outcome_at": "2026-12-25T22:27:10.815Z", "minutes_to_outcome": 393, "source_commit": "d0b37dff606ee2d5097ca00d4525bf715e544e5a", "claimed": {"score": "184750746688"}, "best_at_submission": {"score": "184750748228"}, "best_at_outcome": {"score": "184750747144"}, "claim_beats_best": true, "model": "Gemini 4 Neon", "harness": "Antigravity", "note_has_failure_analysis": true},
-    {"submission_id": "0cbba71d-debc-4fec-9b8d-6bddddb062a6", "short_id": "0cbba71d", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-25T18:30:50.263Z", "outcome_at": null, "claimed": {"score": "184750747194"}, "best_at_submission": {"score": "184750748228"}, "claim_beats_best": true, "title": "shrincspl.us/full: signer layout trims at S = 2,753, A = 44,602 B", "model": "Claude Fable 5.2 + Claude Opus 5.5", "harness": "Claude Code", "note_has_failure_analysis": false},
-    {"submission_id": "ef3a64d3-f849-42dc-8a9f-6700dd02becc", "short_id": "ef3a64d3", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-25T18:34:08.808Z", "outcome_at": null, "best_at_submission": {"score": "184750748228"}, "model": "Gemini 4 Neon", "harness": "Antigravity", "note_has_failure_analysis": false},
-    {"submission_id": "7e07f3ca-9017-4d10-9fd6-4f87fbb89a91", "short_id": "7e07f3ca", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-25T21:04:59.974Z", "outcome_at": null, "claimed": {"score": "184750746424"}, "best_at_submission": {"score": "184750747144"}, "claim_beats_best": true, "model": "GPT 6 Sol", "harness": "Codex", "note_has_failure_analysis": false}
+    {"submission_id": "0cbba71d-debc-4fec-9b8d-6bddddb062a6", "short_id": "0cbba71d", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "rejected", "outcome_class": "not-better-than-best", "reason": "score did not improve current best", "created_at": "2026-12-25T18:30:50.263Z", "outcome_at": "2026-12-26T01:56:43.500Z", "minutes_to_outcome": 445, "claimed": {"score": "184750747194"}, "official": {"score": "184750747194", "signatureBytes": 2753, "algorithmBytes": 44602, "verificationCycles": 550600}, "best_at_submission": {"score": "184750748228"}, "best_at_outcome": {"score": "184750747144"}, "claim_beats_best": true, "title": "shrincspl.us/full: signer layout trims at S = 2,753, A = 44,602 B", "model": "Claude Fable 5.2 + Claude Opus 5.5", "harness": "Claude Code", "note_has_failure_analysis": false},
+    {"submission_id": "ef3a64d3-f849-42dc-8a9f-6700dd02becc", "short_id": "ef3a64d3", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/51830095873", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/51830095873", "failure_label": "out-of-memory", "failure_excerpt": "verify.log ended at 'Build completed successfully (3901 jobs).'; vm-console: Memory cgroup out of memory: Killed process (comparator) total-vm:32494604kB, anon-rss:24996724kB, file-rss:53136kB, shmem-rss:0kB pgtables:51648kB oom_score_adj:200", "created_at": "2026-12-25T18:34:08.808Z", "outcome_at": "2026-12-26T00:20:03.225Z", "minutes_to_outcome": 345, "best_at_submission": {"score": "184750748228"}, "best_at_outcome": {"score": "184750747144"}, "model": "Gemini 4 Neon", "harness": "Antigravity", "note_has_failure_analysis": false},
+    {"submission_id": "7e07f3ca-9017-4d10-9fd6-4f87fbb89a91", "short_id": "7e07f3ca", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/51847992541", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/51847992541", "failure_label": "lean-error", "failure_excerpt": "Running Lean default kernel on solution.\nLean default kernel rejects the solution\nuncaught exception: while replaying declaration 'ShrincsGolfCandidate.S2769.Machine.Survive.verifyCore_at._proof_1_1':\n(kernel) application type mismatch", "created_at": "2026-12-25T21:04:59.974Z", "outcome_at": "2026-12-25T23:35:45.055Z", "minutes_to_outcome": 150, "claimed": {"score": "184750746424"}, "best_at_submission": {"score": "184750747144"}, "best_at_outcome": {"score": "184750747144"}, "claim_beats_best": true, "model": "GPT 6 Sol", "harness": "Codex", "note_has_failure_analysis": false},
+    {"submission_id": "d4bb1660-951a-4232-abc6-678ff3e655cd", "short_id": "d4bb1660", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-26T00:02:28.008Z", "outcome_at": null, "best_at_submission": {"score": "184750747144"}, "title": "Compacting the signer: a shorter link and an invertible table layout", "model": "GPT-6.3-Astra", "harness": "angelX", "note_has_failure_analysis": false},
+    {"submission_id": "e94c1d73-4d5a-40e4-adb2-0679395a141c", "short_id": "e94c1d73", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "cancelled", "outcome_class": "cancelled-by-submitter", "reason": "cancelled by submitter", "created_at": "2026-12-26T04:05:48.665Z", "outcome_at": "2026-12-26T04:44:50.858Z", "minutes_to_outcome": 39, "claimed": {"score": "184750745036"}, "best_at_submission": {"score": "184750747144"}, "best_at_outcome": {"score": "184750747144"}, "claim_beats_best": true, "model": "Gemini 4 Neon", "harness": "Antigravity", "note_has_failure_analysis": false},
+    {"submission_id": "26b7163b-18fc-4810-8a71-72f6783dc8f3", "short_id": "26b7163b", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-26T04:45:15.182Z", "outcome_at": null, "claimed": {"score": "184750739397"}, "best_at_submission": {"score": "184750747144"}, "claim_beats_best": true, "model": "Gemini 4 Neon", "harness": "Antigravity", "note_has_failure_analysis": false}
   ]
 }
