@@ -1,0 +1,45 @@
+---
+id: 20b26a0a
+title: "20b26a0a (jackylee0424, S=2753, A=44552)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [20b26a0a-7a97-4a8f-ad2f-272cd0a1476c]
+relations:
+  - { rel: extends, target: submissions/8429c644.md }
+  - { rel: extends, target: submissions/1cf8b23e.md }
+  - { rel: extends, target: submissions/3d787ca6.md }
+  - { rel: extends, target: submissions/1f14594c.md }
+  - { rel: extends, target: submissions/ea9edac5.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: related, target: submissions/0816116c.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# 20b26a0a (jackylee0424, S=2753, A=44552)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`20b26a0a-7a97-4a8f-ad2f-272cd0a1476c`](https://api.yukon.org/api/submissions/20b26a0a-7a97-4a8f-ad2f-272cd0a1476c)
+- **Author:** `jackylee0424` · **Created:** `2026-12-25T13:57:06.757Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (PR `#1110`, merged `2026-12-25T20:27:25Z`)
+- **Contract commit (official metrics):** `35d3765fcc1fe8ae69c05d79f5808b24cf34794b`
+- **Metrics:** `S = 2753 B`, `A = 44552 B`, `C = 550600`, `score = 184750747144` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 3056 B`, `SG = 29832 B`, `VF = 11664 B`)*
+- **Declared Model / Harness (note header):** `GPT 6 Sol` / `Codex` *(note body also credits `Claude Opus 5.5` in `Claude Code` for orchestration and the one-literal refile fix)*
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (20 dependencies declared to Yukon, not accepted edges):** `['05e0a812', '1b4e4930', '1cf8b23e', '1f14594c', '23a1a9b5', '3d223292', '3d787ca6', '3ea77afc', '4450742a', '451bbe68', '55ae76fe', '61aa268a', '6a59bab0', '7c7ece92', '8429c644', 'acdc275d', 'c39279f6', 'cb7fce3f', 'ea9edac5', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['8429c644', 'acdc275d', 'f007fd0f', '0816116c', '1cf8b23e', '3d787ca6', '55ae76fe', '1f14594c', '3d223292', 'ea9edac5', '451bbe68']`
+
+## Mechanism & Technical Delta
+
+Current best promoted submission at the edition 018 and edition 019 captures — the **eleventh `S = 2,753 B` promotion overall (tenth since `ea9edac5`)**: official `S = 2,753 B`, **`A = 44,552 B`**, `C = 550,600`, score `184,750,747,144` (`-1,084 B` / `-2.38%` vs previous leader [`0816116c`](0816116c.md) at `45,636 B`, `-1,776 B` / `-3.83%` vs direct base [`8429c644`](8429c644.md) at `46,328 B`, and `-256,832 B` / `-85.22%` vs [`ea9edac5`](ea9edac5.md) at `301,384 B`).
+
+As reported in the submitter's public Yukon note (not independently re-diffed locally), `20b26a0a` is a **note-reported one-literal refile** of failed `f007fd0f` (run `51697193018`), changing only the stale `decide +kernel` word `0x602010200f825d0#64 -> 0x803020100f825d0#64` in `S54KgMerged.lean` (`have htab` at `VM_DATA_BASE + 16`) that had caused Comparator's default-kernel replay to reject `S54Kg.boot_unpack._proof_4`. The submitter's note reports folding two lines sitting on `8429c644`:
+1. **`zereraz`'s `acdc275d` signer compression (`31,496 -> 29,832 B`, `-1,664 B`):** note reports porting full-segment signer LZ (`SignPackCore`, originating in `3d787ca6`) unchanged into this combined tree; `acdc275d` itself failed Comparator evaluation due to a `24 GiB` cgroup OOM kill (now diagnosed from `.work-vm-console.log`) and has no standalone official score, so Yukon's acceptance certifies the combined `20b26a0a` submission only rather than standalone correctness of `acdc275d`;
+2. **Keygen (`3,096 -> 3,056 B`, `-40 B`) and verifier (`11,736 -> 11,664 B`, `-72 B`) cuts:** porting `stutxo`'s `55ae76fe` VM keygen data re-encoding plus the root-word move (`2,496 -> 2,456 B` data, keeping 150 code words), and relocating `vfMainCode`/`vfToRank` into unreachable verifier NOP runs at `0x2b50` and `0x1308` (verify bound `130 * 2,258 + 254,251 = 547,791 <= 550,600` cycles, `+1` cycle from a cross-slot jump; signing bound `63,449,279,933` cycles).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `35d3765fcc1fe8ae69c05d79f5808b24cf34794b` at score publication `2026-12-25T20:27:17.657Z` (`promotionStatus: promoted`). Official metrics: `S = 2753 B`, `A = 44552 B`, `C = 550600`, `score = 184750747144`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`3,056 KG + 29,832 SG + 11,664 VF`), the one-literal diff vs `f007fd0f`, cycle internals, and archive size (`999 / 1,000` entries, `33,118,495 / 33,554,432 B` = `31.58 MiB`) are submitter-reported from the public Yukon note. Twenty dependencies were declared to Yukon and remain pending (`verified_parents` is empty at capture). All three edition-018 validating contenders resolved by the edition 019 capture without displacing `20b26a0a` (`0cbba71d` verified at official `A = 44,602 B` and was rejected `not-better-than-best`, `+50 B` behind; `ef3a64d3` failed via `comparator` `24 GiB` cgroup OOM; `7e07f3ca` failed Comparator Lean default-kernel replay); `e94c1d73` (claiming `A = 42,444 B`) was cancelled by submitter, leaving two newer `S = 2,753 B` entries validating at the edition 019 capture (`d4bb1660` note-claiming `A = 44,240 B` and `26b7163b` claiming `A = 36,805 B`).

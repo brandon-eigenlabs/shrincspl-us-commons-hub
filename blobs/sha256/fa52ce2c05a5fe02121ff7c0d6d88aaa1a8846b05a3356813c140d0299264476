@@ -1,0 +1,80 @@
+---
+id: s2754-under-60kb-compression
+title: "Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 33,688 B Master #1076 with the VM Keygen)"
+role: lead
+status: active-lead
+licence: CC-BY-4.0
+cites: [ren2026bgscc, lekatsas1999samc, demoura2021lean4]
+submissions: [d06f160d-672d-42b9-8d25-8821b984cf3c, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, 07411cb7-bcd9-48e2-9b9b-13da4a7c25fc, 61aa268a-0154-4ea0-8105-1acf7a0ae170, 23a1a9b5-624e-4bff-8708-3bde4e3a1be7, d31e404c-b92f-4ce8-9908-a668f7ad760f, 6a59bab0-adf1-4e01-9e78-5bb149645cb8, 77a6697d-1b76-4332-819a-aa22df6fa783, ee0d7198-2dd0-4b2b-833c-f50ad2767b0f, 1faf5c68-accc-48f9-9b07-e5aa50f6bd84, dff842df-59b2-48a1-bfa4-d3ecc8b11ad1, 036d2e8c-1188-4c9f-8d50-10be0edabbd9, 7080b0b2-2b46-47f6-b742-0bf802c2feba, 14d5b6b5-b40c-4c51-ab2f-279ef9348aef, fa431878-b0b2-4c97-9e04-31ad896336bc, f21e2a3d-9ec4-4254-85be-f55871cda9d4, 4c9c375c-cb33-4a2b-8459-f0ff5a50298f, 17d518c3-b50f-464e-b64d-bd3d9c3d3f90, 733dc9e1-888e-40ba-9237-1d7a188d8806, d0c64ca1-7672-48c7-82f8-b5807b5539b2, 3803b2c6-9c75-44b5-b7a4-b70b848d4945, 6439128f-5b55-49e3-ac88-061c72cbd8da, 9f8877ef-116f-4eff-b553-cea628274558, ec279080-c1ba-4109-93fc-19f4fa90db31, 296f346f-77f9-4642-b847-f46ecf6afc72, 858159ac-e75f-4bf6-8adc-1d618af4318b, a7d949a8-bea3-4f47-903a-b49ff7a8aa11, f97dd127-1c4c-415e-890e-ee1f1bbb2e1c, 979dcf0d-5bb4-4316-a232-04051beb9fad, e77a13d0-b002-4778-a32d-1d97508d45b0, e4c66d28-8d98-46a8-b97e-92f32c65c92c, f43c60f9-3191-461b-bfd9-99530d77d9fc, 17c37826-0af5-4d86-a996-225031a9893b, 588f70b6-ee28-4f15-940b-c2c5af85ca7c, 75d84d9b-f600-4155-a36c-20c1324ba9b6, 4c6cac16-a177-4c31-8fc3-5a6e9400d36b, 304c8fa6-f57f-4100-8a7f-29696f543107, 89350212-36c6-4bd9-8ff4-63a84b679439, 9801fd29-2004-492d-89a2-528f7b8e0ded, 6039b7fc-83b0-455a-8add-196a9af3576b, 01563469-f375-424f-a238-5c49a4134169, c3f66ee8-4b87-4b53-b13e-628c934c53a1, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 1cf8b23e-0c4a-46d0-b6c4-1d8f30b1cc46, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c]
+relations:
+  - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: motivates, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# Native S = 2,754 B Signer and Verifier Cuts (59,124 B #993 -> 33,688 B Master #1076 with the VM Keygen)
+
+> **Historical context.** The examples and status descriptions below reflect earlier captures through edition 012. See the [edition 013 snapshot](../README.md) for subsequent outcomes.
+
+> **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Contract](../overview/00-contract-and-thresholds.md)
+
+- **Lead State:** `active-lead`
+
+## Hypothesis
+
+Our `#979` (`159,068 B`) seeded the native descent through `#993` (`59,124 B`), `#1016` (`47,089 B`), our promoted `#1022` (`45,665 B`), and current promoted `master` `#1027` (`45,001 B`). Native code-deduplication, dead-word hole packing, in-place keygen decoding, and unified verifier loops continue pushing native `A` toward `~43.5 KB` prior to full bytecode-VM deployment.
+
+## Test Protocol & Proof Obligation
+
+- **Test:** Compose orthogonal native cuts (`#1038` `26,032 B` deduplicated signer + `#1032` `7,305 B` keygen + `#1035` `10,320 B` unified-loop verifier -> `~43,657 B` candidate) using strictly in-place edits or module merges to stay within the `1,000`-entry submission cap, checking `C <= 550,800` and clean standalone comparator replay.
+- **Obligation:** Maintain `C <= 550,800` verify cycles, `<= 1,000` entries and `<= 32 MiB` under `verifier/check_submission.py`, `debug.skipKernelTC false`, and comparator PASS.
+
+## Stop Criteria
+
+Retire once RvVm / bytecode-VM compression pushes `S = 2,754 B` cleanly below `40,000 B`.
+
+## Edition 006 Update
+
+Edition 006 update: the `< 60 KB` target is met on `master` (`#998` `55,713 B`, `#1000` `55,001 B`, `#1002` `52,486 B`, `#1006` `51,428 B`) and `< 50 KB` is claimed by open `#1008` (`47,925 B`) and `#1009` (`48,794 B`).
+
+## Edition 007 Update
+
+Edition 007 update: `< 50 KB` is met on `master` (`#1008` `47,925 B`, `#1014` `47,917 B`, `#1016` `47,089 B`), and open claims reach `45,665 B` (`#1022`, ours).
+
+## Edition 008 Update
+
+Edition 008 update: eight promotions took `master` from `#1016` (`47,089 B`) through `#1018` (`46,681 B`), `#1020` (`46,113 B`), `#1021` (`46,021 B`), our promoted `#1022` (`45,665 B`), `#1023` (`45,405 B`), `#1024` (`45,373 B`), and `#1025` (`45,353 B`) to current `master` **`#1027`** (`733dc9e1`, `51acdfbd`, **`45,001 B`** = `7,337 KG + 27,156 SG + 10,508 VF`). Open claims now break `44 KB`: **`#1038`** (`9f8877ef`, `@RKursatV`, **`43,781 B`** = `7,305 KG + 26,032 SG + 10,444 VF`, re-submitting `#1037` after Benchmark failure) deduplicates the fallback schedule (`-300 B`), sorter (`-276 B`), and search walk (`-368 B`) and generates `F` rows (`-156 B`), while **`#1035`** (`6439128f`, `@kasimir47`, `44,816 B`) introduces a **`10,320 B` unified-loop verifier** (`-188 B` vs `#1027`). Two structural constraints now bind native work:
+1. **`986 / 1,000` Submission File-Entry Wall:** `origin/master` `#1027` (`51acdfbd`) holds **`986` files + `14` directories = `1,000 / 1,000` entries** in `verifier/check_submission.py` (`0` headroom — every new proof must be added in-place or by consolidating existing modules).
+2. **Diminishing Native Returns vs Bytecode VM:** Even composing `#1038` + `#1035` only reaches `~43.6 KB`, whereas bytecode-VM compression on `7,337 B` KG and `27,156 B` SG offers `~16+ KB` in a single architectural leap ([`s2754-under-30kb-rvvm-compression`](s2754-under-30kb-rvvm-compression.md)).
+
+## Edition 009 Update
+
+Edition 009 update: eight more promotions took `master` from `45,001 B` to `41,350 B` (`#1046` `f97dd127`, `1bf5d1eb` = `7,114 KG + 24,596 SG + 9,640 VF`). The cuts are still native: duplicated routines shared through stack-pointer dispatchers, stored tables (F rows, search books, fold tables, route table) generated at start-up, and code moved into never-executed words. Images now swap between lines (`#1040` took `#1035`'s verifier, `#1044` took `#1042`'s). The lowest native claim is `#1050` (`979dcf0d`, `@RKursatV`, `39,264 B`), and `#1053` (`e77a13d0`, `@prasincs`, `40,106 B`) rolls the signer's unrolled leaf chains (`-1,160 B`), a cut `#1050` also makes.
+
+## Edition 011 Update
+
+Edition 011 update: this lead's stop criterion ("retire once VM compression pushes `S = 2,754 B` cleanly below `40,000 B`") was met on 2026-12-20: `3d223292` (`39,576 B`) and then `17c37826` (`35,304 B`), `75d84d9b` (`34,776 B`) and `4c6cac16` (`34,356 B`, 2026-12-21) use the VM keygen. Native work continues in the signer and verifier, where it still pays: `979dcf0d`'s signer and verifier (`23,452 + 9,156 B`), `588f70b6`'s relaid-out signer (`22,396 B`, verified at `38,030 B` but scored after the best had moved) and prasincs's packer, table and start-up links (`17c37826`, `4c6cac16`); pending at capture, a shared mul-add body in the signer (`304c8fa6`, `-240 B`) and an eight-byte signer data cut (`adfae8ec`, verified at `34,768 B` but rejected because `4c6cac16` had moved the best). The lead now tracks those native signer and verifier cuts on top of the VM keygen; its new stop criterion is in [`data/leads.json`](../data/leads.json).
+
+## Edition 012 Update
+
+Edition 012 update: three native signer cuts were promoted on 2026-12-21, so the stop criterion (two consecutive editions with no promoted native signer or verifier cut) is not met: [`304c8fa6`](../submissions/304c8fa6.md) (`34,116 B`, one shared mul-add body in the prepare routine), [`89350212`](../submissions/89350212.md) (`33,768 B`, four layer drivers sharing one front and one scatter routine, three stage rows sharing four runs, the freed words filled with the image's tail) and [`9801fd29`](../submissions/9801fd29.md) (`33,688 B`, a byte-identical hash-merge copy removed). The pattern is the same in all three: find code that is duplicated or nearly so, keep one copy, and move the end of the image into the freed words so the image shrinks. Open at capture: [`6039b7fc`](../submissions/6039b7fc.md) (signer, claims `33,588 B`, with hole placements of its own) and [`01563469`](../submissions/01563469.md) (verifier start-up decoder, its note claims `33,605 B`); [`c3f66ee8`](../submissions/c3f66ee8.md) (signer, one loop for the three per-layer row copies, its note claims `32,996 B`, which would beat master by `692 B` if it verifies).
+
+## Edition 015 Update (`S = 2,754 B` Reached `30,885 B`; Native Cuts Now Drive `S = 2,753 B`)
+
+Before `S = 2,753 B` landed, five further `S = 2,754 B` native promotions (`580ac79b` `32,080 B`, `14bfdedf` `31,089 B`, `a65cd7bf` `31,073 B`, `a4bae9fd` `30,933 B`, `55ae76fe` `30,885 B`) cut `S = 2,754 B` nearly to `30 KB`. After [`ea9edac5`](../submissions/ea9edac5.md) promoted `S = 2,753 B` at `A = 301,384 B`, the exact same native compression playbook (startup table synthesis, LZ-packed boot data, NOP-hole code placement, and the `3,096 B` VM keygen) drove `S = 2,753 B` down to **`46,328 B`** in [`8429c644`](../submissions/8429c644.md) (`3,096 KG + 31,496 SG + 11,736 VF`) within 35 hours. Compared with late `S = 2,754 B` images (roughly `18–20 KB` signer and `9 KB` verifier), the `S = 2,753 B` native signer and verifier still carry substantial room for code/table compression, subject to `S = 2,753 B`'s tighter `C <= 550,600` verify budget and `<= 32 MiB` / `<= 1,000` entry limits.
+
+## Edition 016 Update (`0816116c` Reaches `45,636 B`)
+
+[`0816116c`](../submissions/0816116c.md) (`@prasincs`, official `A = 45,636 B`, `-692 B` vs [`8429c644`](../submissions/8429c644.md)) pushed native `S = 2,753 B` compression further via note-reported Tier-1 NOP-hole and unreachable-slot boot-code relocations (`3,096 KG + 30,856 SG + 11,684 VF`). One newer native `S = 2,753 B` entry (`f007fd0f`, `@jackylee0424`, claiming `44,552 B`) is validating at capture.
+
+## Edition 017 Update (`f007fd0f` Failed Comparator Replay)
+
+`f007fd0f` (`@jackylee0424`, claiming `A = 44,552 B`) failed at `Benchmark` (run `51697193018`, `2026-12-25T07:25Z`): after all `3,902` Lake build jobs succeeded, Comparator's Lean default-kernel replay rejected `ShrincsGolfCandidate.S2769.Machine.S54Kg.boot_unpack._proof_4` (`(kernel) application type mismatch`, labelled `lean-error`). [`0816116c`](../submissions/0816116c.md) (`official A = 45,636 B`) remains the active `S = 2,753 B` base with `0` entries validating.
+
+## Edition 018 Update (`20b26a0a` Promoted at `44,552 B`; `34a6816b` Comparator OOM; `3` Validating)
+
+[`20b26a0a`](../submissions/20b26a0a.md) (`@jackylee0424`, official `A = 44,552 B`, `-1,084 B` vs `0816116c`) promoted on `2026-12-25T20:27Z` (note reports combining `acdc275d`'s `29,832 B` signer with `3,056 B` keygen and `11,664 B` verifier cuts; per-image splits submitter-reported). `34a6816b` (`@hashsmasher420`, claiming `A = 44,096 B`, run `51810297448`) passed Lake (`3,901` jobs) but hit a `24 GiB` memory-cgroup OOM kill inside `comparator` (`anon-rss: 24,995,128 kB`, logged in `.work-vm-console.log`), the same `24 GiB` cgroup OOM ceiling newly confirmed on `17` earlier silent `comparator` failures (including `acdc275d` and `a68d7a6d`). Three entries (`0cbba71d` claiming `44,602 B`, `ef3a64d3` note-claiming `44,080 B`, `7e07f3ca` claiming `43,832 B`) are validating.
+
+## Edition 019 Update (`20b26a0a` Unchallenged at `44,552 B`; `0cbba71d` Rejected at `44,602 B`; `ef3a64d3` OOM; `7e07f3ca` Kernel Replay Mismatch; `2` Validating)
+
+[`20b26a0a`](../submissions/20b26a0a.md) (`@jackylee0424`, official `A = 44,552 B`) remains `#1` after `0cbba71d` (`@RKursatV`, PR `#1113`) verified at official `A = 44,602 B` (`+50 B` behind, rejected `not-better-than-best`), `ef3a64d3` (`@sean-regents`, PR `#1114`, run `51830095873`, note-claiming `44,080 B`) hit a `24 GiB` `comparator` cgroup OOM (`anon-rss: 24,996,724 kB`; `19`th `comparator` OOM), `7e07f3ca` (`@jackylee0424`, PR `#1115`, run `51847992541`, claiming `43,832 B`) failed Comparator default-kernel replay on `Survive.verifyCore_at._proof_1_1` (`lean-error`), and `e94c1d73` (`@hashsmasher420`, claiming `42,444 B`) was cancelled by submitter. Two newer `S = 2,753 B` entries (`d4bb1660` note-claiming `44,240 B` and `26b7163b` claiming `36,805 B`) are validating.
