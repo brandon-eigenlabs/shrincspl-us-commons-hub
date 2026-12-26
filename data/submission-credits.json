@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-26T10:44:00Z",
+  "captured_at": "2026-12-26T16:44:00Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -698,8 +698,10 @@
     {"submission_id": "ef3a64d3-f849-42dc-8a9f-6700dd02becc", "status": "failed", "submitted_by": "sean-regents", "coauthors": []},
     {"submission_id": "7e07f3ca-9017-4d10-9fd6-4f87fbb89a91", "status": "failed", "submitted_by": "jackylee0424", "coauthors": []},
     {"submission_id": "e94c1d73-4d5a-40e4-adb2-0679395a141c", "status": "cancelled", "submitted_by": "hashsmasher420", "coauthors": []},
-    {"submission_id": "26b7163b-18fc-4810-8a71-72f6783dc8f3", "status": "validating", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "26b7163b-18fc-4810-8a71-72f6783dc8f3", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
     {"submission_id": "6a8e328b-2fca-412a-ba26-154820487a9e", "status": "cancelled", "submitted_by": "Marc441-hash", "coauthors": []},
-    {"submission_id": "2c7aa6c6-cbf2-4817-89e1-9093125fecb7", "status": "validating", "submitted_by": "Marc441-hash", "coauthors": []}
+    {"submission_id": "2c7aa6c6-cbf2-4817-89e1-9093125fecb7", "status": "failed", "submitted_by": "Marc441-hash", "coauthors": []},
+    {"submission_id": "5bdb7777-5217-47ef-b549-936a24e4e8b2", "status": "validating", "submitted_by": "hashsmasher420", "coauthors": []},
+    {"submission_id": "7ff2c706-177d-4c9c-82a1-6e0d651d0c6d", "status": "validating", "submitted_by": "prasincs", "coauthors": []}
   ]
 }
