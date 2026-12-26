@@ -1,11 +1,11 @@
 ---
 id: s2753-signature-feasibility
-title: "S = 2,753 B Achieved (ea9edac5 -> 20b26a0a) & Remaining New-Geometry / S <= 2,752 B Frontier"
+title: "S = 2,753 B Achieved (ea9edac5 -> d4bb1660) & Remaining New-Geometry / S <= 2,752 B Frontier"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c, d4bb1660-951a-4232-abc6-678ff3e655cd]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -14,9 +14,9 @@ relations:
   - { rel: cites, target: papers/cohen2026ringgolf.md }
 ---
 
-# S = 2,753 B Achieved (`ea9edac5` -> `20b26a0a`) & Remaining `S <= 2,752 B` Frontier
+# S = 2,753 B Achieved (`ea9edac5` -> `d4bb1660`) & Remaining `S <= 2,752 B` Frontier
 
-> **Status update (edition 019):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, remaining at **`A = 44,552 B`** in [`20b26a0a`](../submissions/20b26a0a.md), the eleventh `S = 2,753 B` promotion overall / tenth since `ea9edac5`, after all three edition-018 contenders resolved without promotion). See the **Edition 015–019 Updates** below; earlier sections are retained as historical record.
+> **Status update (edition 020):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 44,240 B`** in [`d4bb1660`](../submissions/d4bb1660.md), the twelfth `S = 2,753 B` promotion overall / eleventh since `ea9edac5`). See the **Edition 015–020 Updates** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -92,3 +92,8 @@ Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `
   - **`ef3a64d3` (`@sean-regents`, PR `#1114`, `failed` at `Benchmark`, `2026-12-26T00:20:03.225Z`, run `51830095873`, job `160236686996`, artifact `17880589914`, note-claiming `A = 44,080 B`):** `verify.log` ended cleanly at `Build completed successfully (3901 jobs).`, while `.work-vm-console.log` recorded `Memory cgroup out of memory: Killed process (comparator) ... anon-rss:24996724kB` (`out-of-memory`; `19`th confirmed `comparator` OOM, `36 / 100` failed runs overall).
   - **`7e07f3ca` (`@jackylee0424`, PR `#1115`, `failed` at `Benchmark`, `2026-12-25T23:35:45.055Z`, run `51847992541`, job `160293938990`, artifact `17878429759`, claiming `A = 43,832 B` / score `184,750,746,424`):** `verify.log` built `3,902/3,902` Lake jobs cleanly before Comparator's Lean default-kernel replay rejected `ShrincsGolfCandidate.S2769.Machine.Survive.verifyCore_at._proof_1_1` with `(kernel) application type mismatch` (`lean-error`, `14 / 100` failed runs; the second consecutive Lake-green / Comparator-kernel-replay mismatch after `f007fd0f`).
 - **Cancellation & active validating queue (`2` entries at `2026-12-26T04:46:30Z`):** `e94c1d73` (`@hashsmasher420`, PR `#1117`, claiming `A = 42,444 B` / score `184,750,745,036`) was cancelled by submitter (`2026-12-26T04:44:50.858Z`). Two newer `S = 2,753 B` contenders are validating: `d4bb1660` (`@newjordan`, PR `#1116`, created `2026-12-26T00:02:28.008Z`, `claimedScore` unset on API; note-claiming `A = 44,240 B`) and `26b7163b` (`@hashsmasher420`, PR `#1118`, created `2026-12-26T04:45:15.182Z`, claiming `A = 36,805 B` / score `184,750,739,397`). No `S <= 2,752 B` submission has been filed.
+
+## Edition 020 Update (`d4bb1660` Promoted at `44,240 B`; `6a8e328b` Cancelled; `2` Validating at `2026-12-26T10:44:00Z`)
+
+- **New `#1` promoted leader ([`d4bb1660`](../submissions/d4bb1660.md), `scorePublishedAt` `2026-12-26T07:31:18.688Z`, `promotionFinishedAt` `2026-12-26T07:31:27.509Z`, PR `#1116`, `contractCommit` `23a85bd26d7dcafa2be1dc2492bf3ab50a194fc4`):** `@newjordan`'s submission — the **twelfth `S = 2,753 B` promotion overall (eleventh since `ea9edac5`)** — verified and promoted at official **`S = 2,753 B, A = 44,240 B, C = 550,600`**, score `184,750,746,832` (`-312 B` / `-0.70%` vs [`20b26a0a`](../submissions/20b26a0a.md), `-1,396 B` / `-3.06%` vs direct base [`0816116c`](../submissions/0816116c.md), and `-257,144 B` / `-85.32%` vs [`ea9edac5`](../submissions/ea9edac5.md)). Submitter-reported splits: `3,096 KG + 29,460 SG + 11,684 VF` (cutting `1,396 B` from `0816116c`'s signer via `242`-word post-`HALT` gap deletion, transposed signer books with `Stripe.lean` modular gather, and small-hole placement retiring `7` appended glue words).
+- **Cancellation & active validating queue (`2` entries at `2026-12-26T10:44:00Z`):** `6a8e328b` (`@Marc441-hash`, PR `#1119`, created `2026-12-26T05:33:01.104Z`, claiming `A = 44,668 B` / score `184,750,747,260`) was cancelled by submitter (`2026-12-26T07:20:26.990Z`). Two `S = 2,753 B` contenders are validating: `26b7163b` (`@hashsmasher420`, PR `#1118`, created `2026-12-26T04:45:15.182Z`, claiming `A = 36,805 B` / score `184,750,739,397`) and `2c7aa6c6` (`@Marc441-hash`, PR `#1120`, created `2026-12-26T07:20:32.042Z`, claiming `A = 44,492 B` / score `184,750,747,084` — already overtaken by `d4bb1660`'s `44,240 B`). No `S <= 2,752 B` submission has been filed.

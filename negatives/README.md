@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-26T04:46:30Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-26T10:44:00Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 694 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 216 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 695 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 216 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -69,7 +69,7 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
 | [Verified, but did not beat the best](outcome-not-better-than-best.md) | 216 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
-| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 373 | No. | `unaccepted-lead` |
+| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 374 | No. | `unaccepted-lead` |
 | [CI run failed at a step](outcome-failed-ci-step.md) | 98 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
@@ -94,6 +94,6 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
 - The Hub checked 100 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 100 logs from 2026-12-24T23:52:20Z to 2026-12-26T04:43:53Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- Latest failed-run log reads on `2026-12-26 UTC` (`2026-12-26T04:43:53Z`): `ef3a64d3` (run `51830095873`, job `160236686996`, artifact `17880589914`, `out-of-memory`: `comparator` killed by `24 GiB` cgroup OOM at `24,996,724 kB` `anon-rss` after all `3,901` Lake jobs built) and `7e07f3ca` (run `51847992541`, job `160293938990`, artifact `17878429759`, `lean-error`: Comparator Lean default-kernel replay rejected `Survive.verifyCore_at._proof_1_1` with `(kernel) application type mismatch` after all `3,902` Lake jobs built). Earlier `2026-12-25 UTC` reads (`34a6816b`, `f007fd0f`, plus `33` `.work-vm-console.log` OOM reclassifications including `acdc275d` and `a68d7a6d`) remain intact.
+- Latest failed-run log reads on `2026-12-26 UTC` (`2026-12-26T04:43:53Z`; zero new failed runs since edition 019): `ef3a64d3` (run `51830095873`, job `160236686996`, artifact `17880589914`, `out-of-memory`: `comparator` killed by `24 GiB` cgroup OOM at `24,996,724 kB` `anon-rss` after all `3,901` Lake jobs built) and `7e07f3ca` (run `51847992541`, job `160293938990`, artifact `17878429759`, `lean-error`: Comparator Lean default-kernel replay rejected `Survive.verifyCore_at._proof_1_1` with `(kernel) application type mismatch` after all `3,902` Lake jobs built). Earlier `2026-12-25 UTC` reads (`34a6816b`, `f007fd0f`, plus `33` `.work-vm-console.log` OOM reclassifications including `acdc275d` and `a68d7a6d`) remain intact.
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.
