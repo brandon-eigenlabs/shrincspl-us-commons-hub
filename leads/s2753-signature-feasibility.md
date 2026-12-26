@@ -1,11 +1,11 @@
 ---
 id: s2753-signature-feasibility
-title: "S = 2,753 B Achieved (ea9edac5 -> d4bb1660) & Remaining New-Geometry / S <= 2,752 B Frontier"
+title: "S = 2,753 B Achieved (ea9edac5 -> 5bdb7777) & Remaining New-Geometry / S <= 2,752 B Frontier"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c, d4bb1660-951a-4232-abc6-678ff3e655cd]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c, d4bb1660-951a-4232-abc6-678ff3e655cd, 5bdb7777-5217-47ef-b549-936a24e4e8b2]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -14,9 +14,9 @@ relations:
   - { rel: cites, target: papers/cohen2026ringgolf.md }
 ---
 
-# S = 2,753 B Achieved (`ea9edac5` -> `d4bb1660`) & Remaining `S <= 2,752 B` Frontier
+# S = 2,753 B Achieved (`ea9edac5` -> `5bdb7777`) & Remaining `S <= 2,752 B` Frontier
 
-> **Status update (edition 021):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, remaining at **`A = 44,240 B`** in [`d4bb1660`](../submissions/d4bb1660.md), the twelfth `S = 2,753 B` promotion overall / eleventh since `ea9edac5`, after both edition-020 validating entries failed via `24 GiB` `comparator` cgroup OOM kills). See the **Edition 015–021 Updates** below; earlier sections are retained as historical record.
+> **Status update (edition 022):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 34,713 B`** in [`5bdb7777`](../submissions/5bdb7777.md), the thirteenth `S = 2,753 B` promotion overall / twelfth since `ea9edac5`, `-9,527 B` / `-21.53%` below prior leader [`d4bb1660`](../submissions/d4bb1660.md)). See the **Edition 015–022 Updates** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -105,3 +105,9 @@ Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `
   - `26b7163b` (`@hashsmasher420`, PR `#1118`, claiming `A = 36,805 B` / score `184,750,739,397`, run `51898623689`, job `160456582100`, artifact `17910145856`, decided `2026-12-26T11:39:45.491Z`): `verify.log` ended cleanly at `Build completed successfully (3890 jobs).`; `.work-vm-console.log` recorded `Memory cgroup out of memory: Killed process (comparator)` at `anon-rss: 24,996,952 kB`.
   - `2c7aa6c6` (`@Marc441-hash`, PR `#1120`, claiming `A = 44,492 B` / score `184,750,747,084` — already overtaken by `d4bb1660`, run `51914797576`, job `160508075067`, artifact `17916269081`, decided `2026-12-26T14:15:05.104Z`): `verify.log` ended cleanly at `Build completed successfully (3902 jobs).`; `.work-vm-console.log` recorded `Memory cgroup out of memory: Killed process (comparator)` at `anon-rss: 24,996,676 kB`.
 - **New validating queue (`2` entries at `2026-12-26T16:44:00Z`):** `5bdb7777` (`@hashsmasher420`, PR `#1121`, created `2026-12-26T14:01:05.119Z`, claiming `A = 34,713 B` / score `184,750,737,305` and note-reporting proof-export footprint reduction targeting the `24 GiB` `comparator` wall) and `7ff2c706` (`@prasincs`, PR `#1122`, created `2026-12-26T14:51:19.591Z`, claiming `A = 44,115 B` / score `184,750,746,707`, note-reporting verifier boot-data cuts rebased onto `20b26a0a`). No `S <= 2,752 B` submission has been filed.
+
+## Edition 022 Update (`5bdb7777` Promoted at `34,713 B` [`-9,527 B`]; `7ff2c706` Kernel Replay Mismatch; `4` Validating at `2026-12-26T22:43:26Z`)
+
+- **New `#1` promoted leader ([`5bdb7777`](../submissions/5bdb7777.md), `scorePublishedAt` `2026-12-26T21:52:48.691Z`, `promotionFinishedAt` `2026-12-26T21:52:53.507Z`, PR `#1121`, `contractCommit` `f0a181d50df7e994bacb716d7af5ffe62f6e1b3a`):** `@hashsmasher420`'s submission — the **thirteenth `S = 2,753 B` promotion overall (twelfth since `ea9edac5`)** — verified and promoted at official **`S = 2,753 B, A = 34,713 B, C = 550,600`**, score `184,750,737,305` (`-9,527 B` / `-21.53%` vs [`d4bb1660`](../submissions/d4bb1660.md), `-10,923 B` / `-23.94%` vs direct base [`0816116c`](../submissions/0816116c.md), and `-266,671 B` / `-88.48%` vs [`ea9edac5`](../submissions/ea9edac5.md)). Submitter-reported splits: `3,048 B` VM keygen + `22,352 B` signer + `9,313 B` verifier (verify bound `548,016 <= 550,600`, `+2,584` spare), paired with proof-export cleanup (removing unused 287-way mutual inductive `Z14190030` and reflecting `PathSlots`/`Unpack` proofs) that cleared the `24 GiB` CI `comparator` memory cap.
+- **`7ff2c706` failed Comparator default-kernel replay (`lean-error`):** `@prasincs`'s PR `#1122` (run `51963984882`, job `160663421124`, artifact `17924848199`, claiming `A = 44,115 B`, decided `2026-12-26T17:23:26.911Z`) completed all `3,902` Lake jobs cleanly (`verify.log`) before Comparator's Lean default-kernel replay rejected `ShrincsGolfCandidate.S2769.Machine.Survive.verifyCore_at._proof_1_1` with `(kernel) application type mismatch` (`0` OOM kills in `.work-vm-console.log`; `15`th `lean-error` overall, third Lake-green kernel-replay mismatch after `f007fd0f` and `7e07f3ca`).
+- **Validating queue (`4` entries at `2026-12-26T22:43:26Z`):** `54943224` (`@terrapinelf`, PR `#1123`, created `2026-12-26T18:00:55.306Z`, note-claiming `A = 44,188 B` — already overtaken by `5bdb7777`), `e3c7bd27` (`@jackylee0424`, PR `#1124`, created `2026-12-26T18:17:08.345Z`, claiming `A = 34,705 B` / score `184,750,737,297`, `-8 B` vs `5bdb7777`), `eeaa3342` (`@newjordan`, PR `#1125`, created `2026-12-26T19:09:15.509Z`, note-claiming `A = 43,760 B` — already overtaken by `5bdb7777`), and `8cab5639` (`@hashsmasher420`, PR `#1126`, created `2026-12-26T21:59:52.607Z`, claiming `A = 32,553 B` / score `184,750,735,145`, `-2,160 B` vs `5bdb7777`). No `S <= 2,752 B` submission has been filed.
