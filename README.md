@@ -11,28 +11,28 @@ The live reader is an unsigned presentation of selected fields from the paired e
 Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core and Chromium. Set CHROME to a local Chromium executable if needed.
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 20
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 21
 node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 020
+## Edition 021
 
-375 accepted submissions plus the baseline, 695 other outcomes (`2` validating; `d4bb1660` promoted `#1` at `S = 2,753 B, A = 44,240 B`, `-312 B` vs `20b26a0a` and `-1,396 B` vs direct base `0816116c`; `6a8e328b` cancelled by submitter; `26b7163b` and `2c7aa6c6` validating; `100` failed runs unchanged) and 152 selected studies. [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-020/COMMONS.md).
+375 accepted submissions plus the baseline, 697 other outcomes (`2` validating; `d4bb1660` retains `#1` at `S = 2,753 B, A = 44,240 B`; `26b7163b` and `2c7aa6c6` failed via `24 GiB` `comparator` cgroup OOM kills after Lake built cleanly; `5bdb7777` claiming `34,713 B` and `7ff2c706` claiming `44,115 B` validating; `102` failed runs classified) and 152 selected studies. [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-021/COMMONS.md).
 
 ## Interactive SHRINCS+ Labs
 
 - **[`#budget`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#budget)** — **Score & Byte-Budget / Entropy-Coder Crossover Lab**
 - **[`#cycles`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#cycles)** — **`< 2^36` `HybRun` Cycle & `M_FTS` Salt-Retry Feasibility Lab**
 
-## Reproduce archived editions 001–019 offline
+## Reproduce archived editions 001–020 offline
 
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-019
-HUB="$PWD" DEST=build python3 src/build.py 19
-cmp build/index.html editions/019/index.html
+git switch --detach reader-020
+HUB="$PWD" DEST=build python3 src/build.py 20
+cmp build/index.html editions/020/index.html
 ```
 
 Use the corresponding number and reader tag to verify older editions.
