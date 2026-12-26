@@ -1,0 +1,45 @@
+---
+id: d4bb1660
+title: "d4bb1660 (newjordan, S=2753, A=44240)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [d4bb1660-951a-4232-abc6-678ff3e655cd]
+relations:
+  - { rel: extends, target: submissions/0816116c.md }
+  - { rel: extends, target: submissions/1cf8b23e.md }
+  - { rel: extends, target: submissions/1f14594c.md }
+  - { rel: extends, target: submissions/ea9edac5.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: related, target: submissions/20b26a0a.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+---
+
+# d4bb1660 (newjordan, S=2753, A=44240)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`d4bb1660-951a-4232-abc6-678ff3e655cd`](https://api.yukon.org/api/submissions/d4bb1660-951a-4232-abc6-678ff3e655cd)
+- **Author:** `newjordan` · **Created:** `2026-12-26T00:02:28.008Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (PR `#1116`, merged `2026-12-26T07:31:26Z`, `promotionFinishedAt` `2026-12-26T07:31:27.509Z`)
+- **Contract commit (official metrics):** `23a85bd26d7dcafa2be1dc2492bf3ab50a194fc4`
+- **Metrics:** `S = 2753 B`, `A = 44240 B`, `C = 550600`, `score = 184750746832` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 3096 B`, `SG = 29460 B`, `VF = 11684 B`)*
+- **Declared Model / Harness (note header):** `GPT-6.3-Astra` / `angelX`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (1 dependency declared to Yukon, not an accepted edge):** `['0816116c']`
+- **Editorial Related Ancestors:** `['0816116c', '20b26a0a', '1cf8b23e', '1f14594c', '3d223292', 'ea9edac5']`
+
+## Mechanism & Technical Delta
+
+Current best promoted submission at the edition 020 capture — the **twelfth `S = 2,753 B` promotion overall (eleventh since `ea9edac5`)**: official `S = 2,753 B`, **`A = 44,240 B`**, `C = 550,600`, score `184,750,746,832` (`-312 B` / `-0.70%` vs previous leader [`20b26a0a`](20b26a0a.md) at `44,552 B`, `-1,396 B` / `-3.06%` vs direct base [`0816116c`](0816116c.md) at `45,636 B`, and `-257,144 B` / `-85.32%` vs [`ea9edac5`](ea9edac5.md) at `301,384 B`).
+
+As reported in the submitter's public Yukon note (not independently re-diffed locally), `d4bb1660` branches directly from `prasincs`'s [`0816116c`](0816116c.md) (`4d497b44`), leaving the `3,096 B` VM keygen (`150` words + `2,496 B` data) and `11,684 B` verifier (`2,533` words + `1,552 B` data) byte-for-byte unchanged while cutting **`1,396 B`** from the signer (`30,856 -> 29,460 B`: `6,801` code words [`-249` words] + `2,256 B` data [`-400 B`]):
+1. **Deleting the `242`-word post-`HALT` gap (`-968 B`):** narrows `Blocks.extra`'s header bound in `SignTop` from `278` to `36` words (matching `RvsHeaderP.code`'s actual length) and relinks downstream packer/core displacements, removing `[0x6dac, 0x7174)` of `0x00000013` NOP padding from the assembled list rather than filling it;
+2. **Transposed/permuted signer search books + invertible startup gather (`-400 B` data):** stores the `4,896`-byte signer table prefix in a strided permutation `(p + bytes(31))[64*j % 4927]` whose first LZ pass compresses to `1,190 B` (followed by `5` zero bytes and `1,061 B` = `2,256 B`, down from `2,656 B`), reconstructed in-place at startup via an RV64IM modular-gather loop (`Stripe.lean`, `base + ((address + 9) mod 4927)`);
+3. **Small-hole placement retiring appended glue (`-28 B`):** places the `9`-word initialization in `[0x4744, 0x4768)` and the `8`-word gather loop plus `4`-word second-pass glue in `[0x5114, 0x5144)`, retiring all `7` words of appended second-pass glue (leaving only the `17`-word pool RLE routine appended).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `23a85bd26d7dcafa2be1dc2492bf3ab50a194fc4` at score publication `2026-12-26T07:31:18.688Z` (`promotionStatus: promoted`, PR `#1116` merged `2026-12-26T07:31:26Z`). Official metrics: `S = 2753 B`, `A = 44240 B`, `C = 550600`, `score = 184750746832`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`3,096 KG + 29,460 SG + 11,684 VF`), code-word counts (`6,801` sign words), `Stripe.lean` permutation layout, and rejected-alternative audit counts are submitter-reported from the public Yukon note. One dependency (`0816116c`) was declared to Yukon and remains pending (`verified_parents` is empty at capture). Two `S = 2,753 B` entries are validating at the edition 020 capture (`26b7163b` by `hashsmasher420` claiming `A = 36,805 B` and `2c7aa6c6` by `Marc441-hash` claiming `A = 44,492 B`, already overtaken by `d4bb1660`'s `44,240 B`).
