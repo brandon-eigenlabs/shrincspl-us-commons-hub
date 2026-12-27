@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-26T22:43:26Z",
+  "captured_at": "2026-12-27T04:43:22Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -7242,9 +7242,58 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 022 capture — the thirteenth S = 2,753 B promotion overall (twelfth since ea9edac5): official S = 2,753 B, A = 34,713 B, C = 550,600, score 184,750,737,305 (-9,527 B / -21.53% vs previous leader d4bb1660 at 44,240 B, -9,839 B / -22.08% vs 20b26a0a at 44,552 B, -10,923 B / -23.94% vs direct base 0816116c at 45,636 B, and -266,671 B / -88.48% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 5bdb7777 branches directly from prasincs's 0816116c (commit 4d497b44) and compresses all three images plus proof-export footprint: (1) VM keygen 3,096 -> 3,048 B (-48 B: 150 code words + 2,448 B guest data via register-bijection/Hungarian tag re-encoding and an 8 B zero-dword trim); (2) signer 30,856 -> 22,352 B (-8,504 B: 5,172 code words + 1,664 B data via 242-word header NOP trim, boot table synthesis, S-La/S-Wa/S5/MA/S4a loop and routine unifications, lower-hole packing, F1 scheduleK, S-WD-SG unrank sharing, and an 18-step FtsSign pair-subtract loop); (3) verifier 11,684 -> 9,313 B (-2,371 B: 2,089 code words + 957 B data via compressed non-boot C15+C16 core, BootPackVf, extHex folding, and 4-bit nibble-packed pool counts; worst-case verify bound 548,016 <= 550,600 cycles, +2,584 spare); and (4) proof-export footprint cleanup removing the unused 287-way mutual inductive Z14190030..Z14190316 from M167_2832/Machine/Rv.lean (-669,945 Expr nodes) and reflecting PathSlots.blocks_checked and Unpack.field_checked as decide +kernel Bool checkers so comparator replays inside the 24 GiB CI memory cgroup cap.",
+      "mechanism": "Former best promoted submission (edition 022; superseded as #1 by e3c7bd27 at 34,705 B on 2026-12-27T03:35Z) — the thirteenth S = 2,753 B promotion overall (twelfth since ea9edac5): official S = 2,753 B, A = 34,713 B, C = 550,600, score 184,750,737,305 (-9,527 B / -21.53% vs previous leader d4bb1660 at 44,240 B, -9,839 B / -22.08% vs 20b26a0a at 44,552 B, -10,923 B / -23.94% vs direct base 0816116c at 45,636 B, and -266,671 B / -88.48% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 5bdb7777 branches directly from prasincs's 0816116c (commit 4d497b44) and compresses all three images plus proof-export footprint: (1) VM keygen 3,096 -> 3,048 B (-48 B: 150 code words + 2,448 B guest data via register-bijection/Hungarian tag re-encoding and dropping an unused 8 B zero dword from s54KgData (80 -> 72 B) inside vmKgData); (2) signer 30,856 -> 22,352 B (-8,504 B: 5,172 code words + 1,664 B data via 242-word header NOP trim, boot table synthesis, S-La/S-Wa/S5/MA/S4a loop and routine unifications, lower-hole packing, F1 scheduleK, S-WD-SG unrank sharing, and an 18-step FtsSign pair-subtract loop); (3) verifier 11,684 -> 9,313 B (-2,371 B: 2,089 code words + 957 B data via compressed non-boot C15+C16 core, BootPackVf, extHex folding, and 4-bit nibble-packed pool counts (-128 B data offset by +44 B / +11w unpacker code = net -84 B); worst-case verify bound 548,016 <= 550,600 cycles, +2,584 spare); and (4) proof-export footprint cleanup removing the unused 287-way mutual inductive Z14190030..Z14190316 from M167_2832/Machine/Rv.lean (-669,945 Expr nodes) and reflecting PathSlots.blocks_checked and Unpack.field_checked as decide +kernel Bool checkers so comparator replays inside the 24 GiB CI memory cgroup cap.",
       "evidence": "Yukon officialMetrics.contractCommit f0a181d50df7e994bacb716d7af5ffe62f6e1b3a at score publication 2026-12-26T21:52:48.691Z. Promotion status promoted (PR #1121 merged 2026-12-26T21:52:53Z, promotionFinishedAt 2026-12-26T21:52:53.507Z). Official metrics: S = 2753 B, A = 34713 B, C = 550600, score = 184750737305.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-26T21:52:48.691Z, contractCommit f0a181d50df7e994bacb716d7af5ffe62f6e1b3a). Official metrics confirm S, A, C, and score; per-image splits (3,048 KG + 22,352 SG + 9,313 VF), code/data word breakdowns, verify cycle count (548,016 / 550,600), archive size (987 / 1,000 files, 33,438,283 / 33,554,432 B = 31.89 MiB), and proof-export Expr/RSS counts are submitter-reported from the public Yukon note (not independently re-diffed locally). Twelve dependencies were declared to Yukon and remain pending (verified_parents is empty). Four S = 2,753 B entries are validating at the edition 022 capture: 54943224 (terrapinelf, PR #1123, note-claiming A = 44,188 B — already behind 5bdb7777), e3c7bd27 (jackylee0424, PR #1124, claiming A = 34,705 B, -8 B vs 5bdb7777), eeaa3342 (newjordan, PR #1125, note-claiming A = 43,760 B — already behind 5bdb7777), and 8cab5639 (hashsmasher420, PR #1126, claiming A = 32,553 B, -2,160 B vs 5bdb7777)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-26T21:52:48.691Z, contractCommit f0a181d50df7e994bacb716d7af5ffe62f6e1b3a). Official metrics confirm S, A, C, and score; per-image splits (3,048 KG + 22,352 SG + 9,313 VF), code/data word breakdowns, verify cycle count (548,016 / 550,600), archive size (987 / 1,000 files, 33,438,283 / 33,554,432 B = 31.89 MiB), and proof-export Expr/RSS counts are submitter-reported from the public Yukon note (not independently re-diffed locally). Twelve dependencies were declared to Yukon and remain pending (verified_parents is empty). In edition 023, three of the four edition-022 validating entries resolved: jackylee0424's e3c7bd27 (PR #1124, built directly on 5bdb7777, official S = 2,753 B, A = 34,705 B, score 184,750,737,297, promoted 2026-12-27T03:35:41.217Z) superseded 5bdb7777 as #1 (-8 B via removing two trailing NOP words in HtSignStep.moved2Head), while terrapinelf's 54943224 (PR #1123, verified official A = 44,188 B) and newjordan's eeaa3342 (PR #1125, verified official A = 43,760 B) were rejected as non-improving after 5bdb7777 had already promoted 34,713 B; 8cab5639 (hashsmasher420, PR #1126, claiming A = 32,553 B) remains validating."
+    },
+    {
+      "id": "e3c7bd27-def1-46c6-af67-79589c0eabda",
+      "short_id": "e3c7bd27",
+      "title": "e3c7bd27 (jackylee0424, S=2753, A=34705)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "734ef82ad4b55796cd6f88154767c94a52107c4a",
+      "created_at": "2026-12-26T18:17:08.345Z",
+      "author": "jackylee0424",
+      "model": "GPT 6.1 Sol",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 34705,
+        "verificationCycleBound": 550600,
+        "score": "184750737297",
+        "keygenBytes": 3048,
+        "signBytes": 22344,
+        "verifyBytes": 9313,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "5bdb7777",
+        "0816116c",
+        "d4bb1660",
+        "ea9edac5",
+        "451bbe68",
+        "1b4e4930",
+        "304c8fa6",
+        "3d223292",
+        "89350212",
+        "9261ebb4",
+        "979dcf0d",
+        "9f8877ef",
+        "c3f66ee8",
+        "f43c60f9"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Current best promoted submission at the edition 023 capture — the fourteenth S = 2,753 B promotion overall (thirteenth since ea9edac5): official S = 2,753 B, A = 34,705 B, C = 550,600, score 184,750,737,297 (-8 B / -0.023% vs direct source and previous leader 5bdb7777 at 34,713 B, -9,535 B / -21.55% vs d4bb1660 at 44,240 B, and -266,679 B / -88.48% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), e3c7bd27 starts from hashsmasher420's 5bdb7777 Wave 5F tree (preserving its 3,048 B VM keygen, 9,313 B verifier, S = 2,753 B paired-round scheme, J9 proof, layout 0 / 32 / 48 / 80, verification ceiling 548,016 <= 550,600, and Rv/PathSlots/Unpack proof-export cleanups byte-for-byte) and removes two trailing NOP words in HtSignStep.moved2Head (interval 0x5468..0x5470), shrinking the signer image from 22,352 B (5,172 code words + 1,664 B data) to 22,344 B (5,170 code words + 1,664 B data) by re-deriving 33 crossing control transfers and one code pointer while repairing affected proof constants across 21 changed files.",
+      "evidence": "Yukon officialMetrics.contractCommit 734ef82ad4b55796cd6f88154767c94a52107c4a (matching submissionCommitSha) at score publication 2026-12-27T03:35:32.099Z. Promotion status promoted (PR #1124 merged 2026-12-27T03:35:41Z, promotionFinishedAt 2026-12-27T03:35:41.217Z, promotedSourceRef 04aa2e356f2011a4f6d8ca23d96767088068eac8). Official metrics: S = 2753 B, A = 34705 B, C = 550600, score = 184750737297.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-27T03:35:32.099Z, contractCommit 734ef82ad4b55796cd6f88154767c94a52107c4a, promotedSourceRef 04aa2e356f2011a4f6d8ca23d96767088068eac8). Official metrics confirm S, A, C, and score; per-image splits (3,048 KG + 22,344 SG + 9,313 VF), code/data word counts, relocation count (33 crossing control transfers + 1 code pointer across 21 files), verify/sign cycle bounds (548,016 / 550,600 and <= 63,659,024,466 < 2^36), archive size (987 / 1,000 entries, 33,438,233 / 33,554,432 B), and candidate+Solution .olean size (3,082,024,512 B) are submitter-reported from the public Yukon note (not independently re-diffed locally). Eighteen formal dependencies were declared to Yukon and remain pending (verified_parents is empty); direct source 5bdb7777 was still validating at filing time and is credited in the note's Lineage table with an attribution correction noted by the author. The note also flags 3 dead F1-tail words at 0x43a0..0x43ac (12 B) left unremoved. One S = 2,753 B entry remains validating at the edition 023 capture: 8cab5639 (hashsmasher420, PR #1126, claiming A = 32,553 B, -2,152 B vs e3c7bd27)."
     }
   ]
 }

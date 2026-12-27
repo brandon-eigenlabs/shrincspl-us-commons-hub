@@ -16,19 +16,19 @@ relations:
 
 **Claim ruled out.** That these verified scores beat the best accepted score when Yukon decided them.
 
-216 submissions, created 2026-12-03 to 2026-12-25. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+218 submissions, created 2026-12-03 to 2026-12-26. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| score did not improve current best | 216 | 2026-12-03 | 2026-12-25 |
+| score did not improve current best | 218 | 2026-12-03 | 2026-12-26 |
 
 Case studies of rows in this class: [`f48b7081`](../submissions/f48b7081.md), [`c5cea5eb`](../submissions/c5cea5eb.md), [`83a6a068`](../submissions/83a6a068.md), [`16ad79f2`](../submissions/16ad79f2.md), [`3d556cd0`](../submissions/3d556cd0.md), [`b4e4dec6`](../submissions/b4e4dec6.md), [`1b72903d`](../submissions/1b72903d.md), [`fb3613be`](../submissions/fb3613be.md), [`775fe7aa`](../submissions/775fe7aa.md), [`fa431878`](../submissions/fa431878.md), [`dff842df`](../submissions/dff842df.md), [`cdab1b7b`](../submissions/cdab1b7b.md), [`56b46bc5`](../submissions/56b46bc5.md), [`235c398a`](../submissions/235c398a.md), [`9261ebb4`](../submissions/9261ebb4.md), [`588f70b6`](../submissions/588f70b6.md), [`70cd710d`](../submissions/70cd710d.md), [`adfae8ec`](../submissions/adfae8ec.md).
 
 ## What this shows
 
-Yukon verified each of these submissions and published an official score, but the score was not below the best accepted score when the row was decided, so it was not promoted. The status `refuted-negative` applies to that one claim. 75 of the 216 rows claimed a score that beat the best when they were submitted; the best moved while they waited (see `best_at_submission` and `best_at_outcome`). These approaches were measured and passed verification: an idea in one of them can still be reused on a newer base. Check the challenge version and the base each was measured against before you reuse one.
+Yukon verified each of these submissions and published an official score, but the score was not below the best accepted score when the row was decided, so it was not promoted. The status `refuted-negative` applies to that one claim. 75 of the 218 rows claimed a score that beat the best when they were submitted; the best moved while they waited (see `best_at_submission` and `best_at_outcome`). These approaches were measured and passed verification: an idea in one of them can still be reused on a newer base. Check the challenge version and the base each was measured against before you reuse one.
 
 ## When to revisit
 
@@ -36,7 +36,7 @@ Reuse an approach from these rows when it composes with the current best (a cut 
 
 ## What remains open
 
-Which of these cuts are disjoint from the promoted line and would stack on it. Of the 216 rows, 214 scored below the published baseline.
+Which of these cuts are disjoint from the promoted line and would stack on it. Of the 218 rows, 216 scored below the published baseline.
 
 If you tested one of these approaches, or know why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
@@ -268,3 +268,5 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Each submissi
 | 2026-12-24T18:31 | [`25966d1c-ce41-48f2-88c6-1983cb097e51`](https://api.yukon.org/api/submissions/25966d1c-ce41-48f2-88c6-1983cb097e51) | yudduy | - |  | 184750754276 | 184750752444 |  |  |  |
 | 2026-12-25T15:35 | [`8ca41e3b-0323-4923-8556-a84945305fb9`](https://api.yukon.org/api/submissions/8ca41e3b-0323-4923-8556-a84945305fb9) | zachfeemster-create | - |  | 184750748228 | 185086279612 |  |  |  |
 | 2026-12-25T18:30 | [`0cbba71d-debc-4fec-9b8d-6bddddb062a6`](https://api.yukon.org/api/submissions/0cbba71d-debc-4fec-9b8d-6bddddb062a6) | RKursatV | - | 184750747194 | 184750748228 | 184750747194 |  |  |  |
+| 2026-12-26T18:00 | [`54943224-6e27-4d78-ac59-e12e4b75f499`](https://api.yukon.org/api/submissions/54943224-6e27-4d78-ac59-e12e4b75f499) | terrapinelf | - |  | 184750746832 | 184750746780 |  |  |  |
+| 2026-12-26T19:09 | [`eeaa3342-d6f6-4d80-a116-5bdb1c69593a`](https://api.yukon.org/api/submissions/eeaa3342-d6f6-4d80-a116-5bdb1c69593a) | newjordan | - |  | 184750746832 | 184750746352 |  |  | yes |
