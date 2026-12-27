@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-27T04:43:22Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-27T10:43:47Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 699 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 218 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 702 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 218 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -70,11 +70,11 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 | --- | ---: | --- | --- |
 | [Verified, but did not beat the best](outcome-not-better-than-best.md) | 218 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
 | [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 374 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 101 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 102 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-1 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+3 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -92,8 +92,8 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- The Hub checked 103 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 103 logs from 2026-12-24T23:52:20Z to 2026-12-26T22:45:00Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
+- The Hub checked 104 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 104 logs from 2026-12-24T23:52:20Z to 2026-12-27T10:45:00Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- Latest failed-run log read on `2026-12-26 UTC` (`2026-12-26T22:45:00Z`; `0` new failed runs in edition 023): `7ff2c706` (run `51963984882`, job `160663421124`, artifact `17924848199`, `lean-error`: Lake completed all `3,902` jobs cleanly before Comparator's Lean default-kernel replay rejected `ShrincsGolfCandidate.S2769.Machine.Survive.verifyCore_at._proof_1_1` with `(kernel) application type mismatch`; `.work-vm-console.log` confirmed `0` OOM kills). Earlier `2026-12-26 UTC` (`26b7163b`, `2c7aa6c6`, `ef3a64d3` `comparator` OOM kills; `7e07f3ca` `lean-error`) and `2026-12-25 UTC` reads (`34a6816b`, `f007fd0f`, plus `33` `.work-vm-console.log` OOM reclassifications including `acdc275d` and `a68d7a6d`) remain intact.
+- Latest failed-run log read on `2026-12-27 UTC` (`2026-12-27T10:45:00Z`; `+1` new failed run in edition 024): `e2e8cce5` (run `52081822433`, job `161040183327`, artifact `17965303207`, `lean-error`: `lake build` failed on `ShrincsGolfCandidate.Match.Machine.Img` with `Img.lean:1490:43` `verifyCode_length` type mismatch `2088` vs `2089` and `Img.lean:1768:53` `omega` failure; `.work-vm-console.log` confirmed `0` OOM kills). Earlier `2026-12-26 UTC` (`7ff2c706` and `7e07f3ca` `lean-error`; `26b7163b`, `2c7aa6c6`, `ef3a64d3` `comparator` OOM kills) and `2026-12-25 UTC` reads (`34a6816b`, `f007fd0f`, plus `33` `.work-vm-console.log` OOM reclassifications including `acdc275d` and `a68d7a6d`) remain intact.
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.

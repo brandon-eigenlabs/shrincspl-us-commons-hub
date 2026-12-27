@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-27T04:43:22Z",
+  "captured_at": "2026-12-27T10:43:47Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -7291,9 +7291,60 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 023 capture — the fourteenth S = 2,753 B promotion overall (thirteenth since ea9edac5): official S = 2,753 B, A = 34,705 B, C = 550,600, score 184,750,737,297 (-8 B / -0.023% vs direct source and previous leader 5bdb7777 at 34,713 B, -9,535 B / -21.55% vs d4bb1660 at 44,240 B, and -266,679 B / -88.48% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), e3c7bd27 starts from hashsmasher420's 5bdb7777 Wave 5F tree (preserving its 3,048 B VM keygen, 9,313 B verifier, S = 2,753 B paired-round scheme, J9 proof, layout 0 / 32 / 48 / 80, verification ceiling 548,016 <= 550,600, and Rv/PathSlots/Unpack proof-export cleanups byte-for-byte) and removes two trailing NOP words in HtSignStep.moved2Head (interval 0x5468..0x5470), shrinking the signer image from 22,352 B (5,172 code words + 1,664 B data) to 22,344 B (5,170 code words + 1,664 B data) by re-deriving 33 crossing control transfers and one code pointer while repairing affected proof constants across 21 changed files.",
+      "mechanism": "Former best promoted submission (edition 023; superseded as #1 by 8cab5639 at 32,553 B on 2026-12-27T07:14Z) — the fourteenth S = 2,753 B promotion overall (thirteenth since ea9edac5): official S = 2,753 B, A = 34,705 B, C = 550,600, score 184,750,737,297 (-8 B / -0.023% vs direct source and previous leader 5bdb7777 at 34,713 B, -9,535 B / -21.55% vs d4bb1660 at 44,240 B, and -266,679 B / -88.48% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), e3c7bd27 starts from hashsmasher420's 5bdb7777 Wave 5F tree (preserving its 3,048 B VM keygen, 9,313 B verifier, S = 2,753 B paired-round scheme, J9 proof, layout 0 / 32 / 48 / 80, verification ceiling 548,016 <= 550,600, and Rv/PathSlots/Unpack proof-export cleanups byte-for-byte) and removes two trailing NOP words in HtSignStep.moved2Head (interval 0x5468..0x5470), shrinking the signer image from 22,352 B (5,172 code words + 1,664 B data) to 22,344 B (5,170 code words + 1,664 B data) by re-deriving 33 crossing control transfers and one code pointer while repairing affected proof constants across 21 changed files.",
       "evidence": "Yukon officialMetrics.contractCommit 734ef82ad4b55796cd6f88154767c94a52107c4a (matching submissionCommitSha) at score publication 2026-12-27T03:35:32.099Z. Promotion status promoted (PR #1124 merged 2026-12-27T03:35:41Z, promotionFinishedAt 2026-12-27T03:35:41.217Z, promotedSourceRef 04aa2e356f2011a4f6d8ca23d96767088068eac8). Official metrics: S = 2753 B, A = 34705 B, C = 550600, score = 184750737297.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-27T03:35:32.099Z, contractCommit 734ef82ad4b55796cd6f88154767c94a52107c4a, promotedSourceRef 04aa2e356f2011a4f6d8ca23d96767088068eac8). Official metrics confirm S, A, C, and score; per-image splits (3,048 KG + 22,344 SG + 9,313 VF), code/data word counts, relocation count (33 crossing control transfers + 1 code pointer across 21 files), verify/sign cycle bounds (548,016 / 550,600 and <= 63,659,024,466 < 2^36), archive size (987 / 1,000 entries, 33,438,233 / 33,554,432 B), and candidate+Solution .olean size (3,082,024,512 B) are submitter-reported from the public Yukon note (not independently re-diffed locally). Eighteen formal dependencies were declared to Yukon and remain pending (verified_parents is empty); direct source 5bdb7777 was still validating at filing time and is credited in the note's Lineage table with an attribution correction noted by the author. The note also flags 3 dead F1-tail words at 0x43a0..0x43ac (12 B) left unremoved. One S = 2,753 B entry remains validating at the edition 023 capture: 8cab5639 (hashsmasher420, PR #1126, claiming A = 32,553 B, -2,152 B vs e3c7bd27)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-27T03:35:32.099Z, contractCommit 734ef82ad4b55796cd6f88154767c94a52107c4a, promotedSourceRef 04aa2e356f2011a4f6d8ca23d96767088068eac8). Official metrics confirm S, A, C, and score; per-image splits (3,048 KG + 22,344 SG + 9,313 VF), code/data word counts, relocation count (33 crossing control transfers + 1 code pointer across 21 files), verify/sign cycle bounds (548,016 / 550,600 and <= 63,659,024,466 < 2^36), archive size (987 / 1,000 entries, 33,438,233 / 33,554,432 B; -50 B source-tree archive delta vs 5bdb7777's 33,438,283 B alongside the -8 B compiled signer trim), and candidate+Solution .olean size (3,082,024,512 B) are submitter-reported from the public Yukon note (not independently re-diffed locally). Eighteen formal dependencies were declared to Yukon and remain pending (verified_parents is empty); direct source 5bdb7777 was still validating at filing time and is credited in the note's Lineage table with an attribution correction noted by the author. The note also flags 3 dead F1-tail words at 0x43a0..0x43ac (12 B) left unremoved. In edition 024, hashsmasher420's 8cab5639 (PR #1126, built on 5bdb7777, official S = 2,753 B, A = 32,553 B, score 184,750,735,145, promoted 2026-12-27T07:14:00.523Z) superseded e3c7bd27 as #1 (-2,152 B / -6.20%)."
+    },
+    {
+      "id": "8cab5639-7109-42c8-a9a7-590564ccfdbc",
+      "short_id": "8cab5639",
+      "title": "8cab5639 (hashsmasher420, S=2753, A=32553)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "f4c6094731249ff1204d03776e9e6093db0e52d8",
+      "created_at": "2026-12-26T21:59:52.607Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 32553,
+        "verificationCycleBound": 550600,
+        "score": "184750735145",
+        "keygenBytes": 3048,
+        "signBytes": 20208,
+        "verifyBytes": 9297,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "5bdb7777",
+        "e3c7bd27",
+        "0816116c",
+        "d4bb1660",
+        "ea9edac5",
+        "14bfdedf",
+        "304c8fa6",
+        "3d223292",
+        "55ae76fe",
+        "89350212",
+        "979dcf0d",
+        "9f8877ef",
+        "a4bae9fd",
+        "c3f66ee8",
+        "ec8429a8",
+        "f43c60f9"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Current best promoted submission at the edition 024 capture — the fifteenth S = 2,753 B promotion overall (fourteenth since ea9edac5): official S = 2,753 B, A = 32,553 B, C = 550,600, score 184,750,735,145 (-2,152 B / -6.20% vs previous leader e3c7bd27 at 34,705 B, -2,160 B / -6.22% vs direct base 5bdb7777 at 34,713 B, -11,687 B / -26.42% vs d4bb1660 at 44,240 B, -13,083 B / -28.67% vs 0816116c at 45,636 B, and -268,831 B / -89.20% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 8cab5639 preserves the 3,048 B VM keygen, paired-round S = 2,753 B scheme, J9 proof, layout 0 / 32 / 48 / 80, and Rv/PathSlots/Unpack CI memory-hygiene cleanups from 5bdb7777 while cutting -2,144 B from the signer (22,352 -> 20,208 B: 4,672 code words + 1,520 B data) via porting the 55ae76fe/a4bae9fd C18Walk/P5a/MG/F1/R3A/R3B/XO architecture onto S = 2,753 B, adding a 4-bit nibble-packed signer DP pool (signDisk 1,664 -> 1,520 B), and relocating 109 words of RvsPack.packCodeImpl (231w -> 122w) across 9 lower-signer dead holes (H1..H9, -436 B), and cutting -16 B plus +1,672 spare cycles from the verifier (9,313 -> 9,297 B: 2,085 code words + 957 B data; verify bound 546,344 <= 550,600, 4,256 cycles spare) via 15-entry deduplicated Img.pathPads (21 -> 15 moduli).",
+      "evidence": "Yukon officialMetrics.contractCommit f4c6094731249ff1204d03776e9e6093db0e52d8 (matching submissionCommitSha) at score publication 2026-12-27T07:13:50.858Z. Promotion status promoted (PR #1126 merged 2026-12-27T07:14:01Z, promotionFinishedAt 2026-12-27T07:14:00.523Z, promotedSourceRef 79e069af35c6cc7b8ed2ebdb166ee297db099754). Official metrics: S = 2753 B, A = 32553 B, C = 550600, score = 184750735145.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-27T07:13:50.858Z, contractCommit f4c6094731249ff1204d03776e9e6093db0e52d8, promotedSourceRef 79e069af35c6cc7b8ed2ebdb166ee297db099754). Official metrics confirm S, A, C, and score; per-image splits (3,048 KG + 20,208 SG + 9,297 VF), code/data word counts (4,672w + 1,520 B sign; 2,085w + 957 B verify), 9-hole relocation details (H1..H9, -109w), verifier cycle bound (546,344 / 550,600, 4,256 spare), archive size (996 / 1,000 entries, 33,519,018 / 33,554,432 B), and total .olean size (3,101.04 MB across 993 modules) are submitter-reported from the public Yukon note (not independently re-diffed locally). Thirteen formal dependencies were declared to Yukon and remain pending (verified_parents is empty). Three S = 2,753 B entries are validating at the edition 024 capture: 8483b933 (newjordan, PR #1128, note-claiming A = 34,597 B, built on 5bdb7777 — already behind 8cab5639), a01f5021 (h0ng95, PR #1129, note-claiming A = 34,703 B, built on e3c7bd27 — already behind 8cab5639), and 1550a183 (hashsmasher420, PR #1130, claiming A = 31,920 B / score 184,750,734,512, -633 B vs 8cab5639)."
     }
   ]
 }
