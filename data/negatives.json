@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-27T10:43:47Z",
+  "as_of": "2026-12-27T16:43:07Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "negatives": [
@@ -234,7 +234,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "not-better-than-best",
-      "rows": 218
+      "rows": 220
     },
     {
       "id": "outcome-cancelled-by-submitter",
