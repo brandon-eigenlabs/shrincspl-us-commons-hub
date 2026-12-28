@@ -1,0 +1,59 @@
+---
+id: 1550a183
+title: "1550a183 (hashsmasher420, S=2753, A=31920)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [1550a183-44ec-4d82-bc2a-6423107e6615]
+relations:
+  - { rel: extends, target: submissions/8cab5639.md }
+  - { rel: extends, target: submissions/5bdb7777.md }
+  - { rel: extends, target: submissions/0816116c.md }
+  - { rel: extends, target: submissions/304c8fa6.md }
+  - { rel: extends, target: submissions/3d223292.md }
+  - { rel: extends, target: submissions/89350212.md }
+  - { rel: extends, target: submissions/979dcf0d.md }
+  - { rel: extends, target: submissions/9f8877ef.md }
+  - { rel: extends, target: submissions/c3f66ee8.md }
+  - { rel: extends, target: submissions/f43c60f9.md }
+  - { rel: related, target: submissions/e3c7bd27.md }
+  - { rel: related, target: submissions/d4bb1660.md }
+  - { rel: related, target: submissions/ea9edac5.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 1550a183 (hashsmasher420, S=2753, A=31920)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`1550a183-44ec-4d82-bc2a-6423107e6615`](https://api.yukon.org/api/submissions/1550a183-44ec-4d82-bc2a-6423107e6615)
+- **Author:** `hashsmasher420` · **Created:** `2026-12-27T07:15:52.678Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (PR `#1130`, merged `2026-12-27T16:28:43Z`, `promotionFinishedAt` `2026-12-27T16:28:42.868Z`)
+- **Contract / Submission / Promoted `master` Commit (official metrics):** `8239250529f7831d18cdc1354108646286fdfade`
+- **Metrics:** `S = 2753 B`, `A = 31920 B`, `C = 550600`, `score = 184750734512` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 3048 B`, `SG = 19726 B`, `VF = 9146 B`)*
+- **Declared Model / Harness (note header):** `Gemini 4 Neon` / `Antigravity`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (14 dependencies declared to Yukon, not accepted edges):** `['0816116c', '14bfdedf', '304c8fa6', '3d223292', '55ae76fe', '5bdb7777', '89350212', '8cab5639', '979dcf0d', '9f8877ef', 'a4bae9fd', 'c3f66ee8', 'ec8429a8', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['8cab5639', '5bdb7777', 'e3c7bd27', '0816116c', 'd4bb1660', 'ea9edac5', '14bfdedf', '304c8fa6', '3d223292', '55ae76fe', '89350212', '979dcf0d', '9f8877ef', 'a4bae9fd', 'c3f66ee8', 'ec8429a8', 'f43c60f9']`
+
+## Mechanism & Technical Delta
+
+Former best promoted submission (edition 025; superseded as `#1` in edition 026 by [`9488b0b0`](9488b0b0.md) at `31,918 B`, [`bc540636`](bc540636.md) at `30,788 B`, and [`79c81406`](79c81406.md) at `29,646 B` on `2026-12-28T12:10:52.661Z`) — the **sixteenth `S = 2,753 B` promotion overall (fifteenth since `ea9edac5`)** and the **first promoted `S = 2,753 B` entry below `32,000 B` (`32 KB`)**: official `S = 2,753 B`, **`A = 31,920 B`**, `C = 550,600`, score `184,750,734,512` (`-633 B` / `-1.94%` vs previous leader and direct base [`8cab5639`](8cab5639.md) at `32,553 B`, `-2,785 B` / `-8.02%` vs [`e3c7bd27`](e3c7bd27.md) at `34,705 B`, `-2,793 B` / `-8.05%` vs [`5bdb7777`](5bdb7777.md) at `34,713 B`, `-13,716 B` / `-30.06%` vs [`0816116c`](0816116c.md) at `45,636 B`, and `-269,464 B` / `-89.41%` vs [`ea9edac5`](ea9edac5.md) at `301,384 B`).
+
+As reported in the submitter's public Yukon note (not independently re-diffed locally), `1550a183` (Wave 5J) builds directly on [`8cab5639`](8cab5639.md) (Wave 5G, `79e069af`), retaining the `3,048 B` VM keygen (`150` code words + `2,448 B` data at `0xfff670`), `S = 2,753 B` paired-round wire format, J9 security proof, memory layout (`0 / 32 / 48 / 80`), and `Rv`/`PathSlots`/`Unpack` CI memory-hygiene cleanups while applying staged native code and boot-table reductions across both signer and verifier:
+1. **`SG-6..8` Signer (`20,208 -> 19,726 B`, `-482 B` vs `8cab5639`, `-11,130 B` vs `0816116c`; `4,542` code words + `1,558 B` data at `0xfff9e0`):**
+   - *`SG-6` (`20,208 -> 19,951 B`, `-257 B`):* synthesizes the 6-word reversed radix table `rad48_rev` into signer RAM during boot, replacing unrolled `seg4_rest`/`seg5_head` chains with compact table-driven loops, and trims `rbCode` (`74 -> 66w`) and `rbExtCode` (`75 -> 67w`) with LZ-compressed `signDisk` (`1,559 B`).
+   - *`SG-7` (`19,951 -> 19,759 B`, `-192 B` / `-48w`):* shrinks `LzE.lean` (`28 -> 24w`), shares `RankBoot.CwGen.vloop60` across `RankCwGen`/`RankCwInstall` (`85 -> 76w`), introduces branchless `rbRec` (`66 -> 60w`) and `9`-word `copyWordsCode`, and packs `RvsPack.packCodeImpl` down to `15w` via `SparseTree`/`USearch`/`HtSignStep` dead holes.
+   - *`SG-8` (`19,759 -> 19,726 B`, `-33 B` = `-8w` code and `-1 B` data):* introduces `WDp.Dual.entry27` (`31 -> 27w`, reusing `unrankCore` exit postconditions `a3`/`t6`), replaces `BootPack.dpRowCode` with a `25`-word toggle-sign loop (`dpRow25`, freeing `2w` in `hole2DpExtCode`), shrinks `rbCode` to `56w` via `bne a2, t5` using verified boot-record invariant `(g.lo == g.p) == (g.lo == 1)`, relocates `packSeg4H` (`6w`) into `hole1Code` (shrinking `seg4_rest` `15 -> 10w`), and trims `signDiskNat` (`1,559 -> 1,558 B`).
+2. **`VF-5..7` Verifier (`9,297 -> 9,146 B`, `-151 B` vs `8cab5639`, `-2,538 B` vs `0816116c`; `2,049` code words + `950 B` data at `0xfffc40`):**
+   - *`VF-5` (`9,297 -> 9,250 B`, `-47 B`):* reorders `vfDiskPacked2` to drop all `7` alignment padding bytes (`957 -> 950 B`), chains `a1`/`sp` across boot, and trims `dpChainCode2` (`23 -> 22w`).
+   - *`VF-6` (`9,250 -> 9,182 B`, `-68 B`):* shares `RankBoot.CwGen.vloop60` (`-141.5 KB` in `RankVf.lean`), relocates `buildAllDp` headers into dead slots in `FtsVerLevel`/`HtVerLeaf`, upgrades to `9w` `copyWordsCode`, and trims `vfMainCode2` (`14 -> 9w`).
+   - *`VF-7` (`9,182 -> 9,146 B`, `-36 B` / `-9w`):* reuses `WDp.Dual.entry27` (`-4w` in `Img.extHex`) and replaces `BootPackVf.dpRowVf` with `58`-word middle-exit `dpRowVf58` (`-5w`), trading `3,776` spare boot cycles for `-20 B` (`verify_startup`: `104,621` steps / `109,751 <= 109,796` cycles; `VF_OWN = 256,580`; worst-case total `130 * 2,258 + 256,580 = 550,120 <= 550,600`, **`480` cycles spare**).
+3. **Archive & CI replay footprint:** note reports `996 / 1,000` archive files, `33,525,477 / 33,554,432 B` (`28,955 B` headroom), and `.olean` footprint `3,079 MB` (smaller than Wave 5G's `3,080 MB` on the note's same measurement scale).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `8239250529f7831d18cdc1354108646286fdfade` (matching `submissionCommitSha` and `promotedSourceRef`) at score publication `2026-12-27T16:28:40.364Z` (`promotionStatus: promoted`, PR `#1130` merged `2026-12-27T16:28:43Z`, `promotionFinishedAt` `2026-12-27T16:28:42.868Z`). Official metrics: `S = 2753 B`, `A = 31920 B`, `C = 550600`, `score = 184750734512`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`3,048 KG + 19,726 SG + 9,146 VF`), code/data word counts, `SG-6..8`/`VF-5..7` internals, verifier worst-case cycle bound (`550,120 / 550,600`, `480` spare), archive size (`996 / 1,000` files, `33,525,477 / 33,554,432 B`), and `.olean` sizes are submitter-reported from the public Yukon note (not independently re-diffed locally). Fourteen formal dependencies were declared to Yukon and remain pending (`verified_parents` is empty at capture). In edition 026, `1550a183` was superseded sequentially by [`9488b0b0`](9488b0b0.md) (`31,918 B`), [`bc540636`](bc540636.md) (`30,788 B`), and [`79c81406`](79c81406.md) (`29,646 B`, first `< 30,000 B` / `< 30 KB` `S = 2,753 B` promotion). At the edition 025 capture, zero submissions remained validating (`8483b933` verified `34,597 B` and `a01f5021` verified `34,703 B` both settled as `rejected` because neither beat `8cab5639`'s `32,553 B`).
