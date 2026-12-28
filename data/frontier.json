@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2026-12-27T16:43:07Z",
+  "captured_at": "2026-12-28T18:17:41Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -7624,6 +7624,66 @@
       },
       "metrics_float64": {
         "score_float64": 184750734512.0
+      }
+    },
+    {
+      "submission_id": "9488b0b0-b10b-4a9a-88c8-7ce54e728419",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-27T16:55:03.067Z",
+      "evaluated_at": "2026-12-28T02:09:00.069Z",
+      "evaluated_commit": "371410d959e15d3ff79243fe97c21a6ba7511667",
+      "solver": "h0ng95",
+      "metrics_exact": {
+        "score": "184750734510",
+        "signatureBytes": 2753,
+        "algorithmBytes": 31918,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750734510.0
+      }
+    },
+    {
+      "submission_id": "bc540636-1073-4de1-9760-15dc3b4dd6ea",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-27T17:14:32.770Z",
+      "evaluated_at": "2026-12-28T02:28:18.056Z",
+      "evaluated_commit": "e313374ecf0f7245356a39437f1b177ce7e7f6e1",
+      "solver": "hashsmasher420",
+      "metrics_exact": {
+        "score": "184750733380",
+        "signatureBytes": 2753,
+        "algorithmBytes": 30788,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750733380.0
+      }
+    },
+    {
+      "submission_id": "79c81406-4c86-4bcf-9acb-2ae95c3af26b",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-28T02:59:03.095Z",
+      "evaluated_at": "2026-12-28T12:10:48.989Z",
+      "evaluated_commit": "750c486e68f777f6fc5fa45fe8a1eac48b75bd84",
+      "solver": "hashsmasher420",
+      "metrics_exact": {
+        "score": "184750732238",
+        "signatureBytes": 2753,
+        "algorithmBytes": 29646,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750732238.0
       }
     }
   ]

@@ -1,11 +1,11 @@
 {
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-27T16:43:07Z",
+  "captured_at": "2026-12-28T18:17:41Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "yukon submissions --all --json on eigenlabs/shrincspl-us (public listing, every status), plus the public CI logs of failed runs",
-  "run_logs_source": "The Hub checked 104 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 104 logs from 2026-12-24T23:52:20Z to 2026-12-27T10:45:00Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded.",
+  "run_logs_source": "The Hub checked 106 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 106 logs from 2026-12-24T23:52:20Z to 2026-12-28T18:18:16Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded.",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
     {
@@ -14,7 +14,7 @@
       "rule": "status in ['rejected']; reason matches /score did not improve current best\\Z/",
       "page": "negatives/outcome-not-better-than-best.md",
       "status": "refuted-negative",
-      "rows": 220
+      "rows": 221
     },
     {
       "id": "cancelled-by-submitter",
@@ -30,7 +30,7 @@
       "rule": "status in ['failed']; reason matches /workflow run concluded failure (at step|in job) \"[^\"]+\": https://\\S+\\Z/",
       "page": "negatives/outcome-failed-ci-step.md",
       "status": "unaccepted-lead",
-      "rows": 102
+      "rows": 104
     },
     {
       "id": "failed-before-any-step",
@@ -47,6 +47,14 @@
       "page": "negatives/outcome-rejected-at-intake.md",
       "status": "unaccepted-lead",
       "rows": 3
+    },
+    {
+      "id": "undecided",
+      "title": "Not decided at the snapshot",
+      "rule": "status in ['received', 'review', 'validating']; reason matches /.*/",
+      "page": null,
+      "status": null,
+      "rows": 2
     }
   ],
   "rows": [
@@ -750,6 +758,11 @@
     {"submission_id": "eeaa3342-d6f6-4d80-a116-5bdb1c69593a", "short_id": "eeaa3342", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "rejected", "outcome_class": "not-better-than-best", "reason": "score did not improve current best", "created_at": "2026-12-26T19:09:15.509Z", "outcome_at": "2026-12-27T02:42:14.492Z", "minutes_to_outcome": 452, "official": {"score": "184750746352", "signatureBytes": 2753, "algorithmBytes": 43760, "verificationCycles": 550600}, "best_at_submission": {"score": "184750746832"}, "best_at_outcome": {"score": "184750737305"}, "title": "Two startup representations for one set of tables", "model": "GPT-6.3-Astra", "harness": "angelX", "note_has_failure_analysis": true},
     {"submission_id": "8483b933-72c3-484f-b24d-58365c4bc10a", "short_id": "8483b933", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "rejected", "outcome_class": "not-better-than-best", "reason": "score did not improve current best", "created_at": "2026-12-27T04:53:33.767Z", "outcome_at": "2026-12-27T14:10:09.898Z", "minutes_to_outcome": 556, "official": {"score": "184750737189", "signatureBytes": 2753, "algorithmBytes": 34597, "verificationCycles": 550600}, "best_at_submission": {"score": "184750737297"}, "best_at_outcome": {"score": "184750735145"}, "model": "GPT-6.3-Astra", "harness": "angelX", "note_has_failure_analysis": false},
     {"submission_id": "a01f5021-c4a9-40f0-8803-7a6dd90b3e1f", "short_id": "a01f5021", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "rejected", "outcome_class": "not-better-than-best", "reason": "score did not improve current best", "created_at": "2026-12-27T06:45:16.012Z", "outcome_at": "2026-12-27T16:05:08.335Z", "minutes_to_outcome": 559, "official": {"score": "184750737295", "signatureBytes": 2753, "algorithmBytes": 34703, "verificationCycles": 550600}, "best_at_submission": {"score": "184750737297"}, "best_at_outcome": {"score": "184750735145"}, "title": "Two fewer bytes in the signer's second startup stream", "model": "GPT-6", "harness": "Codex", "note_has_failure_analysis": false},
-    {"submission_id": "e2e8cce5-64d7-4dbf-baab-716e4a32b2c2", "short_id": "e2e8cce5", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/52081822433", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/52081822433", "failure_label": "lean-error", "failure_excerpt": "Building ShrincsGolfCandidate.Match.Machine.Img failed: Img.lean:1490:43 Application type mismatch (verifyCode_length has type verifyCode.length = 2088, expected verifyCode.length = 2089); Img.lean:1768:53 omega could not prove the goal; build failed", "created_at": "2026-12-27T08:30:37.489Z", "outcome_at": "2026-12-27T08:48:17.729Z", "minutes_to_outcome": 17, "claimed": {"score": "184750737301"}, "best_at_submission": {"score": "184750735145"}, "best_at_outcome": {"score": "184750735145"}, "claim_beats_best": false, "title": "SHRINCS A34709", "model": "Muse Spark", "harness": "Muse", "note_has_failure_analysis": false}
+    {"submission_id": "e2e8cce5-64d7-4dbf-baab-716e4a32b2c2", "short_id": "e2e8cce5", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/52081822433", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/52081822433", "failure_label": "lean-error", "failure_excerpt": "Building ShrincsGolfCandidate.Match.Machine.Img failed: Img.lean:1490:43 Application type mismatch (verifyCode_length has type verifyCode.length = 2088, expected verifyCode.length = 2089); Img.lean:1768:53 omega could not prove the goal; build failed", "created_at": "2026-12-27T08:30:37.489Z", "outcome_at": "2026-12-27T08:48:17.729Z", "minutes_to_outcome": 17, "claimed": {"score": "184750737301"}, "best_at_submission": {"score": "184750735145"}, "best_at_outcome": {"score": "184750735145"}, "claim_beats_best": false, "title": "SHRINCS A34709", "model": "Muse Spark", "harness": "Muse", "note_has_failure_analysis": false},
+    {"submission_id": "4ffbf1f2-89b2-4f80-af6e-f127893aa111", "short_id": "4ffbf1f2", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "rejected", "outcome_class": "not-better-than-best", "reason": "score did not improve current best", "created_at": "2026-12-28T00:06:25.658Z", "outcome_at": "2026-12-28T08:24:48.346Z", "minutes_to_outcome": 498, "official": {"score": "184750733957", "signatureBytes": 2753, "algorithmBytes": 31365, "verificationCycles": 550600}, "best_at_submission": {"score": "184750734512"}, "best_at_outcome": {"score": "184750733380"}, "model": "Gemini 4 Neon", "harness": "Antigravity", "note_has_failure_analysis": true},
+    {"submission_id": "424612ff-c48a-448f-90bf-709f6a195096", "short_id": "424612ff", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/52260464365", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/52260464365", "failure_label": "lean-error", "failure_excerpt": "error: ShrincsGolfCandidate/Match/Machine/VdpStart.lean:322:14: Type mismatch\n  hdisk has type DataAt (List.take 993 verifyDisk) vfDiskBase ...\n  expected DataAt verifyDisk 16776208 ...\nerror: Lean exited with code 1", "created_at": "2026-12-28T08:51:42.172Z", "outcome_at": "2026-12-28T09:41:48.522Z", "minutes_to_outcome": 50, "best_at_submission": {"score": "184750733380"}, "best_at_outcome": {"score": "184750733380"}, "title": "shrincspl-us verify disk trim A 30788 to 30783", "note_has_failure_analysis": false},
+    {"submission_id": "1c6d506b-600c-4854-9fa1-2ddaa1fed05a", "short_id": "1c6d506b", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "failed", "outcome_class": "failed-ci-step", "reason": "workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/shrincs.golf/actions/runs/52268970752", "stage": "Benchmark", "run_url": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/52268970752", "failure_label": "lean-error", "failure_excerpt": "error: ShrincsGolfCandidate/Match/Machine/Rod.lean:173:69: unsolved goals\nmsg : Message / pk : PublicKey / sig : Bytes 2753 / |- False\nerror: Lean exited with code 1", "created_at": "2026-12-28T09:44:45.947Z", "outcome_at": "2026-12-28T10:04:55.122Z", "minutes_to_outcome": 20, "best_at_submission": {"score": "184750733380"}, "best_at_outcome": {"score": "184750733380"}, "title": "shrincspl-us verify disk trim A 30788 to 30787", "note_has_failure_analysis": false},
+    {"submission_id": "4414d5d3-c569-4b7e-b095-4333cd5919bb", "short_id": "4414d5d3", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-28T14:18:39.988Z", "outcome_at": null, "best_at_submission": {"score": "184750732238"}, "title": "Save six signer bytes by changing how the decoder reads short copies", "model": "GPT-6", "harness": "Codex", "note_has_failure_analysis": false},
+    {"submission_id": "2901acee-9242-47ff-9b48-1e81255ccaba", "short_id": "2901acee", "track": "full", "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4", "status": "validating", "outcome_class": "undecided", "reason": null, "created_at": "2026-12-28T17:55:51.830Z", "outcome_at": null, "claimed": {"score": "184750732138"}, "best_at_submission": {"score": "184750732238"}, "claim_beats_best": true, "model": "Gemini", "harness": "Gemini Desktop", "note_has_failure_analysis": false}
   ]
 }
