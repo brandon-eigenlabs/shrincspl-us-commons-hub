@@ -16,19 +16,19 @@ relations:
 
 **Claim ruled out.** That these runs finished. Their approaches were not tested.
 
-374 submissions, created 2026-12-03 to 2026-12-26. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+376 submissions, created 2026-12-03 to 2026-12-29. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| cancelled by submitter | 374 | 2026-12-03 | 2026-12-26 |
+| cancelled by submitter | 376 | 2026-12-03 | 2026-12-29 |
 
 Case studies of rows in this class: [`fbacfd10`](../submissions/fbacfd10.md), [`af0327b7`](../submissions/af0327b7.md), [`4fb0a7a7`](../submissions/4fb0a7a7.md), [`b8ec7f0c`](../submissions/b8ec7f0c.md), [`4812213d`](../submissions/4812213d.md), [`d28afac2`](../submissions/d28afac2.md), [`522d2220`](../submissions/522d2220.md), [`96a72da5`](../submissions/96a72da5.md), [`77a6697d`](../submissions/77a6697d.md), [`036d2e8c`](../submissions/036d2e8c.md), [`bb31b5ca`](../submissions/bb31b5ca.md), [`1e20225f`](../submissions/1e20225f.md), [`b9562a43`](../submissions/b9562a43.md), [`bf67ca9b`](../submissions/bf67ca9b.md), [`0d5b95f6`](../submissions/0d5b95f6.md), [`bf23501b`](../submissions/bf23501b.md), [`e77a13d0`](../submissions/e77a13d0.md), [`331a77cb`](../submissions/331a77cb.md), [`755cb9c1`](../submissions/755cb9c1.md), [`fcd2b2cd`](../submissions/fcd2b2cd.md), [`af164d33`](../submissions/af164d33.md), [`484e3190`](../submissions/484e3190.md).
 
 ## What this shows
 
-The submitter withdrew each of these before Yukon decided it, so none carries a verdict. Minutes from creation to cancellation: median 28, 59 within 10 minutes, 7 after 6 hours. A cancellation within minutes is usually a resubmission (a fixed note, a dependency file, or a rebased tree); a cancellation after hours probably followed a newer, better entry or a queue that had moved past the claim, but Yukon does not record why, and `minutes_to_outcome` is the only evidence.
+The submitter withdrew each of these before Yukon decided it, so none carries a verdict. Minutes from creation to cancellation: median 28, 59 within 10 minutes, 8 after 6 hours. A cancellation within minutes is usually a resubmission (a fixed note, a dependency file, or a rebased tree); a cancellation after hours probably followed a newer, better entry or a queue that had moved past the claim, but Yukon does not record why, and `minutes_to_outcome` is the only evidence.
 
 ## When to revisit
 
@@ -426,3 +426,5 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Each submissi
 | 2026-12-24T12:52 | [`49655006-8441-4769-a131-7ef0013eb74b`](https://api.yukon.org/api/submissions/49655006-8441-4769-a131-7ef0013eb74b) | zereraz | - |  | 184750841368 |  |  |  |  |
 | 2026-12-26T04:05 | [`e94c1d73-4d5a-40e4-adb2-0679395a141c`](https://api.yukon.org/api/submissions/e94c1d73-4d5a-40e4-adb2-0679395a141c) | hashsmasher420 | - | 184750745036 | 184750747144 |  |  |  |  |
 | 2026-12-26T05:33 | [`6a8e328b-2fca-412a-ba26-154820487a9e`](https://api.yukon.org/api/submissions/6a8e328b-2fca-412a-ba26-154820487a9e) | Marc441-hash | - | 184750747260 | 184750747144 |  |  |  |  |
+| 2026-12-29T13:08 | [`5cc0f7f8-f286-4c31-beab-c04eee3b4047`](https://api.yukon.org/api/submissions/5cc0f7f8-f286-4c31-beab-c04eee3b4047) | h0ng95 | - |  | 184750730906 |  |  |  |  |
+| 2026-12-29T21:34 | [`f6c29c28-b987-4c0f-b89a-924193982402`](https://api.yukon.org/api/submissions/f6c29c28-b987-4c0f-b89a-924193982402) | newjordan | - |  | 184750730906 |  |  |  |  |

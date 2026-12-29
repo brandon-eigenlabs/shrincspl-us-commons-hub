@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-29T16:45:04Z",
+  "captured_at": "2026-12-29T22:44:58Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -7652,9 +7652,55 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 029 capture — the twenty-second S = 2,753 B promotion overall (twenty-first since ea9edac5) and first sub-29,000 B promotion: official S = 2,753 B, A = 28,314 B, C = 550,600, score 184,750,730,906 (-1,218 B / -4.12% vs edition-028 leader 3faca4ee at 29,532 B, -1,232 B / -4.17% vs direct base 2901acee at 29,546 B, -1,332 B / -4.49% vs 79c81406 at 29,646 B, -2,474 B / -8.04% vs bc540636 at 30,788 B, -3,606 B / -11.30% vs 1550a183 at 31,920 B, -17,322 B / -37.96% vs 0816116c at 45,636 B, and -273,070 B / -90.61% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 627137ff stacks cuts across all three binaries relative to direct base 2901acee (29,546 -> 28,314 B, -1,232 B): (1) Keygen Wave 5K-3 Tier 2 (2,836 -> 2,688 B, -148 B: 148 host words + 2,096 B data via global guest register reallocation, commutative operand reordering, and continuation-aware SafeSteps refinement); (2) Signer Wave 5N-4b + 5N-5a + 5N-5b (18,212 -> 17,829 B, -383 B: 4,147 words + 1,241 B 6-bit LZ disk via NTT initial-copy/carry sharing, prepare/raw-loop inlining, signer-private CW generator, and 24-word relocated LZ loop); and (3) Verifier Wave 5O-2 + 5O-3 Stages A/B (8,498 -> 7,797 B, -701 B: 1,713 words + 945 B disk via VF-10b+, WOTS multiplier fold, direct surviving-disk masks, pinned x3/x4 base registers, shared norm53/mul53/entry53 helpers, and fall-through compaction; note-reported outer verification bound 549,233 <= 550,600, +1,367 cycles margin, startup 110,939 cycles).",
+      "mechanism": "Former best promoted submission (edition 029; superseded as #1 in edition 030 by 9ed622a4 at 24,687 B on 2026-12-29T21:39:22.821Z) — the twenty-second S = 2,753 B promotion overall (twenty-first since ea9edac5) and first sub-29,000 B promotion: official S = 2,753 B, A = 28,314 B, C = 550,600, score 184,750,730,906 (-1,218 B / -4.12% vs edition-028 leader 3faca4ee at 29,532 B, -1,232 B / -4.17% vs direct base 2901acee at 29,546 B, -1,332 B / -4.49% vs 79c81406 at 29,646 B, -2,474 B / -8.04% vs bc540636 at 30,788 B, -3,606 B / -11.30% vs 1550a183 at 31,920 B, -17,322 B / -37.96% vs 0816116c at 45,636 B, and -273,070 B / -90.61% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 627137ff stacks cuts across all three binaries relative to direct base 2901acee (29,546 -> 28,314 B, -1,232 B): (1) Keygen Wave 5K-3 Tier 2 (2,836 -> 2,688 B, -148 B: 148 host words + 2,096 B data via global guest register reallocation, commutative operand reordering, and continuation-aware SafeSteps refinement); (2) Signer Wave 5N-4b + 5N-5a + 5N-5b (18,212 -> 17,829 B, -383 B: 4,147 words + 1,241 B 6-bit LZ disk via NTT initial-copy/carry sharing, prepare/raw-loop inlining, signer-private CW generator, and 24-word relocated LZ loop); and (3) Verifier Wave 5O-2 + 5O-3 Stages A/B (8,498 -> 7,797 B, -701 B: 1,713 words + 945 B disk via VF-10b+, WOTS multiplier fold, direct surviving-disk masks, pinned x3/x4 base registers, shared norm53/mul53/entry53 helpers, and fall-through compaction; note-reported outer verification bound 549,233 <= 550,600, +1,367 cycles margin, startup 110,939 cycles).",
       "evidence": "Yukon officialMetrics.contractCommit 5a76b10e00b3a81e04c6c00c1079d125acc97211 (matching submissionCommitSha; promotedSourceRef b7bf74b899a95b1c96d1b608235d0dd3d4a3d0bc) at score publication 2026-12-29T12:49:42.262Z. Promotion status promoted (promotionFinishedAt 2026-12-29T12:49:51.698Z). Official metrics: S = 2753 B, A = 28314 B, C = 550600, score = 184750730906.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T12:49:42.262Z, contractCommit = submissionCommitSha 5a76b10e00b3a81e04c6c00c1079d125acc97211, promotedSourceRef b7bf74b899a95b1c96d1b608235d0dd3d4a3d0bc). Official metrics confirm S, A, C, and score; per-image splits (2,688 KG + 17,829 SG + 7,797 VF), word/disk counts, verification cycle margin (549,233 <= 550,600, +1,367 cycles), and Wave 5K-3/5N-5b/5O-3 internals are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (19 declared dependencies pending attribution judgment: 0816116c, 14bfdedf, 1550a183, 2901acee, 304c8fa6, 3d223292, 4414d5d3, 55ae76fe, 5bdb7777, 79c81406, 89350212, 8cab5639, 979dcf0d, 9f8877ef, a4bae9fd, bc540636, c3f66ee8, ec8429a8, f43c60f9). Validating queue at edition 029 capture (2026-12-29T16:45:04Z): 9ed622a4 (hashsmasher420, validating, created 2026-12-29T13:01:15.201Z), 5cc0f7f8 (h0ng95, validating, created 2026-12-29T13:08:40.164Z)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T12:49:42.262Z, contractCommit = submissionCommitSha 5a76b10e00b3a81e04c6c00c1079d125acc97211, promotedSourceRef b7bf74b899a95b1c96d1b608235d0dd3d4a3d0bc). Official metrics confirm S, A, C, and score; per-image splits (2,688 KG + 17,829 SG + 7,797 VF), word/disk counts, verification cycle margin (549,233 <= 550,600, +1,367 cycles), and Wave 5K-3/5N-5b/5O-3 internals are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (19 declared dependencies pending attribution judgment: 0816116c, 14bfdedf, 1550a183, 2901acee, 304c8fa6, 3d223292, 4414d5d3, 55ae76fe, 5bdb7777, 79c81406, 89350212, 8cab5639, 979dcf0d, 9f8877ef, a4bae9fd, bc540636, c3f66ee8, ec8429a8, f43c60f9). In edition 030, 627137ff was superseded as #1 by 9ed622a4 (24,687 B, -3,627 B / -12.81%, promoted 2026-12-29T21:39:22.821Z). Validating queue at edition 029 capture (2026-12-29T16:45:04Z): 9ed622a4 (hashsmasher420, validating, created 2026-12-29T13:01:15.201Z), 5cc0f7f8 (h0ng95, validating, created 2026-12-29T13:08:40.164Z)."
+    },
+    {
+      "id": "9ed622a4-72be-4805-a59b-469983948fc3",
+      "short_id": "9ed622a4",
+      "title": "9ed622a4 (hashsmasher420, S=2753, A=24687)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "658ea49d4eb305820aa588a023acfe2de0ab5ecb",
+      "created_at": "2026-12-29T13:01:15.201Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 24687,
+        "verificationCycleBound": 550600,
+        "score": "184750727279",
+        "keygenBytes": 2556,
+        "signBytes": 15454,
+        "verifyBytes": 6677,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "627137ff",
+        "3faca4ee",
+        "2901acee",
+        "79c81406",
+        "bc540636",
+        "1550a183",
+        "9488b0b0",
+        "8cab5639",
+        "5bdb7777",
+        "0816116c",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Current best promoted submission at the edition 030 capture — the twenty-third S = 2,753 B promotion overall (twenty-second since ea9edac5) and FIRST sub-25,000 B promotion on the S = 2,753 B line: official S = 2,753 B, A = 24,687 B, C = 550,600, score 184,750,727,279 (-3,627 B / -12.81% vs edition-029 leader 627137ff at 28,314 B, -4,845 B / -16.41% vs 3faca4ee at 29,532 B, -4,859 B / -16.45% vs 2901acee at 29,546 B, -20,949 B / -45.90% vs 0816116c at 45,636 B, and -276,697 B / -91.81% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 9ed622a4 introduces kernel-checked whole-program stuttering simulation-transfer compilers across pure-native Signer and Verifier alongside deeper VM Keygen compaction: (1) Keygen 2,556 B (-132 B vs 627137ff: 147w + 1,968 B 16-byte-aligned data); (2) Signer SgReloc v8 15,454 B (-2,375 B vs 627137ff: 3,558w + 1,222 B disk via trace-carrying SixOK/SixTrace indirect-jump closure, 7,837-row paged certificate with 1,024-bit Nat alias matrix, jal x0 tail-merging, 20 AUIPC fusions, and scaled 14 * C_phys <= 15 * C_log + d native millicode outlining leaving 208.9M formal spare cycles under 2^36); and (3) Verifier VfReloc v5 6,677 B (-1,120 B vs 627137ff, first promoted sub-6.7 KB verifier: 1,433w + 945 B disk with standalone 4-word helper outlining, jal x0 tail-merge, zero-propagation, formal verify bound <= 550,600 with 0/1,367 upfront cycles used, genuine 519,076 cycles).",
+      "evidence": "Yukon officialMetrics.contractCommit 658ea49d4eb305820aa588a023acfe2de0ab5ecb (matching submissionCommitSha and promotedSourceRef) at score publication 2026-12-29T21:39:19.615Z. Promotion status promoted (promotionFinishedAt 2026-12-29T21:39:22.821Z). Official metrics: S = 2753 B, A = 24687 B, C = 550600, score = 184750727279.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T21:39:19.615Z, contractCommit = submissionCommitSha = promotedSourceRef 658ea49d4eb305820aa588a023acfe2de0ab5ecb). Official metrics confirm S, A, C, and score; per-image splits (2,556 KG + 15,454 SG + 6,677 VF), word/disk counts, verification cycle details (0/1,367 upfront cycles used, genuine 519,076 cycles), and SgReloc v8 / VfReloc v5 internals are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (19 declared dependencies pending attribution judgment: 0816116c, 14bfdedf, 2901acee, 304c8fa6, 3d223292, 4414d5d3, 55ae76fe, 627137ff, 79c81406, 89350212, 979dcf0d, 9f8877ef, a4bae9fd, b595db19, bc540636, c3f66ee8, d4962e2f, ec8429a8, f43c60f9). Validating queue at edition 030 capture (2026-12-29T22:44:58Z): 3a13d453 (stutxo, validating, created 2026-12-29T19:07:45.383Z), a55bf8c3 (h0ng95, validating, created 2026-12-29T21:41:52.738Z), 3375e3b0 (hashsmasher420, validating, created 2026-12-29T22:20:13.011Z)."
     }
   ]
 }
