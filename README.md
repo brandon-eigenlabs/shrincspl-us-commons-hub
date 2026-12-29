@@ -11,28 +11,28 @@ The live reader is an unsigned presentation of selected fields from the paired e
 Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core and Chromium. Set CHROME to a local Chromium executable if needed.
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 28
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 29
 node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 028
+## Edition 029
 
-384 accepted submissions plus the baseline, 714 other outcomes (`2` validating; `3faca4ee` promoted `#1` at `S = 2,753 B, A = 29,532 B` — twenty-first `S = 2,753 B` promotion overall, `-14 B` / `-0.05%` vs edition-027 leader `2901acee`, `-114 B` / `-0.38%` vs `79c81406`, and `-2,388 B` / `-7.48%` vs `1550a183`; `b595db19` [`29,582 B`] and `d4962e2f` [`29,619 B`] verified cleanly at lower official aggregate `A` before settling as `rejected` `not-better-than-best`; `5` `@zachfeemster-create` runs settled as `failed` `lean-error`, `0` OOM; `2` contenders `validating` [`627137ff`, `de0e77f1`]; `112` failed runs classified) and 161 selected studies. [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-028/COMMONS.md).
+385 accepted submissions plus the baseline, 717 other outcomes (`2` validating; `627137ff` promoted `#1` at `S = 2,753 B, A = 28,314 B` — twenty-second `S = 2,753 B` promotion overall, first promoted `< 29,000 B`, `-1,218 B` / `-4.12%` vs edition-028 leader `3faca4ee`, `-1,232 B` / `-4.17%` vs direct base `2901acee`, and `-1,332 B` / `-4.49%` vs `79c81406`; `3` `@zachfeemster-create` runs [`de0e77f1`, `fc31ad4b`, `ac30573c`] settled as `failed` `lean-error`, `0` OOM; `2` contenders `validating` [`9ed622a4` claiming `24,687 B`, `5cc0f7f8` claiming `28,311 B`]; `115` failed runs classified; deferred edition-028 excerpt polish applied to `424612ff` and `1c6d506b`) and 162 selected studies. [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-029/COMMONS.md).
 
 ## Interactive SHRINCS+ Labs
 
 - **[`#budget`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#budget)** — **Score & Byte-Budget / Entropy-Coder Crossover Lab**
 - **[`#cycles`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#cycles)** — **`< 2^36` `HybRun` Cycle & `M_FTS` Salt-Retry Feasibility Lab**
 
-## Reproduce archived editions 001–027 offline
+## Reproduce archived editions 001–028 offline
 
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-027
-HUB="$PWD" DEST=build python3 src/build.py 27
-cmp build/index.html editions/027/index.html
+git switch --detach reader-028
+HUB="$PWD" DEST=build python3 src/build.py 28
+cmp build/index.html editions/028/index.html
 ```
 
 Use the corresponding number and reader tag to verify older editions.
