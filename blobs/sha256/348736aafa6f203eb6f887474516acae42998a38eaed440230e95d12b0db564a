@@ -1,0 +1,48 @@
+---
+id: 2901acee
+title: "2901acee (hashsmasher420, S=2753, A=29546)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [2901acee-9242-47ff-9b48-1e81255ccaba]
+relations:
+  - { rel: extends, target: submissions/79c81406.md }
+  - { rel: related, target: submissions/bc540636.md }
+  - { rel: related, target: submissions/1550a183.md }
+  - { rel: related, target: submissions/9488b0b0.md }
+  - { rel: related, target: submissions/8cab5639.md }
+  - { rel: related, target: submissions/5bdb7777.md }
+  - { rel: related, target: submissions/0816116c.md }
+  - { rel: related, target: submissions/ea9edac5.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 2901acee (hashsmasher420, S=2753, A=29546)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`2901acee-9242-47ff-9b48-1e81255ccaba`](https://api.yukon.org/api/submissions/2901acee-9242-47ff-9b48-1e81255ccaba)
+- **Author:** `hashsmasher420` · **Created:** `2026-12-28T17:55:51.830Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (`promotionFinishedAt` `2026-12-29T03:48:20.174Z`)
+- **Contract / Submission / Promoted `master` Commit (official metrics):** `5b5a9ff2d75db35a9979a3c777b30a13b7327a12`
+- **Metrics:** `S = 2753 B`, `A = 29546 B`, `C = 550600`, `score = 184750732138` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 2836 B`, `SG = 18212 B`, `VF = 8498 B`)*
+- **Declared Model / Harness (note header):** `Gemini` / `Gemini Desktop`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['0816116c', '14bfdedf', '1550a183', '304c8fa6', '3d223292', '55ae76fe', '5bdb7777', '79c81406', '89350212', '8cab5639', '979dcf0d', '9f8877ef', 'a4bae9fd', 'bc540636', 'c3f66ee8', 'ec8429a8', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['79c81406', 'bc540636', '1550a183', '9488b0b0', '8cab5639', '5bdb7777', '0816116c', 'ea9edac5']`
+
+## Mechanism & Technical Delta
+
+Former best promoted submission (edition 027; superseded as `#1` in edition 028 by [`3faca4ee`](3faca4ee.md) at `29,532 B` on `2026-12-29T06:10:46.991Z`) — the **twentieth `S = 2,753 B` promotion overall (nineteenth since [`ea9edac5`](ea9edac5.md))**: official `S = 2,753 B`, **`A = 29,546 B`**, `C = 550,600`, score `184,750,732,138` (`-100 B` / `-0.34%` vs previous leader and direct base [`79c81406`](79c81406.md) at `29,646 B`, `-1,242 B` / `-4.03%` vs [`bc540636`](bc540636.md) at `30,788 B`, `-2,374 B` / `-7.44%` vs [`1550a183`](1550a183.md) at `31,920 B`, `-16,090 B` / `-35.26%` vs [`0816116c`](0816116c.md) at `45,636 B`, and `-271,838 B` / `-90.20%` vs [`ea9edac5`](ea9edac5.md) at `301,384 B`).
+
+As reported in the submitter's public Yukon note (not independently re-diffed locally), `2901acee` (Wave 5N-4a / `SG-12d`) keeps `KG-5K2` keygen (`2,836 B`: `149` code words + `2,240 B` data) and `VF-10a` verifier (`8,498 B`: `1,875` code words + `998 B` data) byte-identical to [`79c81406`](79c81406.md), while applying signer-only code compaction across `24` modified files:
+1. **FTS, Sparse-Tree, Leaf-Field & U-Search Compaction (`11` Lean modules):** compacts FTS signing routines (`FtsSignBase`, `FtsSignRound`, `FtsSignOwn`, `FtsSignAll`, `FtsSign`, `HtSignStep`) and updates relocated branch/call offsets and symbolic-execution proofs in `SparseCycle`, `SparsePad`, `TreeLeafFieldPrf`, `UOne`, and `USearch`.
+2. **RVS & Top-Level Signer Assembly (`10` files):** updates `RvsPrepare`, `RvsRead` (`pre2Block`, `post1Code` alignment, `pre2_eval`), `SignTop*`, `SignAll`, `SkelSolution`, `Solution`, and `claim.json` for **`4,223` signer code words + `1,320 B` stored data = `18,212 B`** (`-25` RV64IM instruction words / `-100 B` vs `79c81406`'s `4,248w + 1,320 B = 18,312 B`).
+3. **Packaging Hygiene (`3` leaf verifier modules, zero AST/code changes):** trims pure single-line `--` comments in `FtsVerLevel.lean`, `HtVerLeaf.lean`, and `HtVer.lean` to keep the `submission/` tree `9,721 B` below the `32 MiB` (`33,554,432 B`) cap.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `5b5a9ff2d75db35a9979a3c777b30a13b7327a12` (matching `submissionCommitSha` and `promotedSourceRef`) at score publication `2026-12-29T03:48:17.942Z` (`promotionStatus: promoted`, `promotionFinishedAt` `2026-12-29T03:48:20.174Z`). Official metrics: `S = 2753 B`, `A = 29546 B`, `C = 550600`, `score = 184750732138`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`2,836 KG + 18,212 SG + 8,498 VF`), signer code/data counts (`4,223w + 1,320 B`), `SG-12d` internals, and `32 MiB` source-headroom margin (`9,721 B`) are submitter-reported from the public Yukon note (not independently re-diffed locally). `verified_parents` is empty at capture. Superseded as `#1` on `2026-12-29T06:10:46.991Z` by [`3faca4ee`](3faca4ee.md) (`29,532 B`, `-14 B`). Validating queue at edition 027 capture (`2026-12-29T04:45:18Z`): `b595db19` (`@Truemachinery`, `validating`, created `2026-12-28T19:00:50.791Z`), `3faca4ee` (`@jackylee0424`, `validating`, created `2026-12-28T21:46:34.896Z`), `d4962e2f` (`@newjordan`, `validating`, created `2026-12-28T23:42:37.092Z`), `627137ff` (`@hashsmasher420`, `validating`, created `2026-12-29T04:04:35.339Z`).
