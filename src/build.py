@@ -163,7 +163,7 @@ short_ids = {("aec5ec43" if uid.startswith("baseline-") else uid[:8]): uid for u
 assert len(short_ids) == len(all_ids), "Ambiguous or duplicate submission"
 assert len({n["id"] for n in subs["nodes"]}) == len(subs["nodes"]), "Duplicate study"
 assert all(short_ids[n["short_id"]] == n["id"] for n in subs["nodes"]), "Unknown lineage ID"
-assert all(f"papers/{pid}.md" in notes_by_path for pid in paper_ids), "Missing paper Markdown note"
+assert all(p[7:-3] in paper_ids for p in notes_by_path if p.startswith("papers/")), "Orphan paper Markdown note not in bibliography.json"
 assert all(f"leads/{lid}.md" in notes_by_path for lid in lead_ids), "Missing lead Markdown note"
 
 concepts = []
@@ -222,9 +222,14 @@ for node in graph["@graph"]:
         cid = p[9:-3]
         if cid in concept_refs:
             for item in node.get("yukon:cites", []):
-                tp = slug_by_digest.get(item.get("@id", ""), "")
+                iid = item.get("@id", "")
+                tp = slug_by_digest.get(iid, "")
                 if tp.startswith("papers/"):
                     concept_refs[cid]["cites"].append(tp[7:-3])
+                elif ":paper:" in iid:
+                    pid = iid.rsplit(":paper:", 1)[1]
+                    if pid in paper_ids:
+                        concept_refs[cid]["cites"].append(pid)
             for item in node.get("prov:wasDerivedFrom", []):
                 tp = slug_by_digest.get(item.get("@id", ""), "")
                 if tp.startswith("submissions/"):
@@ -237,9 +242,14 @@ for node in graph["@graph"]:
         nid = p[10:-3]
         if nid in negative_refs:
             for item in node.get("yukon:cites", []):
-                tp = slug_by_digest.get(item.get("@id", ""), "")
+                iid = item.get("@id", "")
+                tp = slug_by_digest.get(iid, "")
                 if tp.startswith("papers/"):
                     negative_refs[nid]["cites"].append(tp[7:-3])
+                elif ":paper:" in iid:
+                    pid = iid.rsplit(":paper:", 1)[1]
+                    if pid in paper_ids:
+                        negative_refs[nid]["cites"].append(pid)
             for item in node.get("prov:wasDerivedFrom", []):
                 tp = slug_by_digest.get(item.get("@id", ""), "")
                 if tp.startswith("submissions/"):
@@ -256,8 +266,14 @@ for n in negatives:
 
 papers_out = []
 for p in bib["entries"]:
-    p_copy = dict(p, path=f"papers/{p['id']}.md")
-    p_copy["prose"] = notes_by_path[f"papers/{p['id']}.md"]["prose"]
+    ppath = f"papers/{p['id']}.md"
+    p_copy = dict(p)
+    if ppath in notes_by_path:
+        p_copy["path"] = ppath
+        p_copy["prose"] = notes_by_path[ppath]["prose"]
+    else:
+        p_copy["path"] = ""
+        p_copy["prose"] = ""
     papers_out.append(p_copy)
 
 leads_out = []

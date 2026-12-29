@@ -650,7 +650,7 @@ function paper(r) {
  return '<p class="lede">' + esc(r.authors.join(', ')) + '</p><p class="muted">' + esc(r.venue) + ' · ' + esc(r.year) + '</p>' +
  '<div class="pills"><span class="pill tag ' + badgeCls + '">' + esc(r.transfer_status) + '</span>' +
  (r.concepts || []).map(id => '<a class="pill" href="#c/' + esc(id) + '">' + esc(ctitle(id)) + '</a>').join('') + '</div>' +
- actions([extUrl ? link(extUrl, 'Read primary source ↗') : '', r.identifiers?.doi ? link('https://doi.org/' + r.identifiers.doi, 'DOI ' + r.identifiers.doi + ' ↗') : '', link(wiki + 'papers/' + r.id + '.md', 'Wiki entry ↗')]) +
+ actions([extUrl ? link(extUrl, 'Read primary source ↗') : '', r.identifiers?.doi ? link('https://doi.org/' + r.identifiers.doi, 'DOI ' + r.identifiers.doi + ' ↗') : '', r.path ? link(wiki + r.path, 'Wiki entry ↗') : link(wiki + 'data/bibliography.json', 'Bibliography JSON ↗')]) +
  (r.locators?.length ? para('Pinned Theorem / Section Locator', r.locators.map(l => l.location + ' — ' + l.claim).join('; ')) : '') +
  para('Applicability to shrincspl-us', r.relevance) +
  para('Limitations & contract boundaries', r.limitations) +
