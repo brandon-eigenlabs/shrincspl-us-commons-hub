@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-29T10:44:05Z",
+  "captured_at": "2026-12-29T16:45:04Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -7607,9 +7607,54 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 028 capture — the twenty-first S = 2,753 B promotion overall (twentieth since ea9edac5): official S = 2,753 B, A = 29,532 B, C = 550,600, score 184,750,732,124 (-14 B / -0.05% vs previous leader and direct base 2901acee at 29,546 B, -114 B / -0.38% vs 79c81406 at 29,646 B, -1,256 B / -4.08% vs bc540636 at 30,788 B, -2,388 B / -7.48% vs 1550a183 at 31,920 B, -16,104 B / -35.29% vs 0816116c at 45,636 B, and -271,852 B / -90.20% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 3faca4ee keeps KG-5K2 keygen (2,836 B: 149w + 2,240 B) and VF-10a verifier (8,498 B: 1,875w + 998 B, retaining 79c81406's note-reported +1,184-cycle margin 549,416 <= 550,600) byte-identical to 2901acee while applying two signer-only cuts (-14 B: 18,212 -> 18,198 B): (1) re-implementing h0ng95's 4414d5d3 six-bit short-copy LZ tag map from its public note (stored signer data 1,320 -> 1,314 B, -6 B, 501 + 813 B across two passes); and (2) deleting the two fall-through NOP words in Lz.SgC.lzLoopCode (signer code 4,223 -> 4,221 words, -8 B) and re-encoding the 12 crossing PC-relative transfers on 2901acee's image.",
+      "mechanism": "Former best promoted submission (edition 028; superseded as #1 in edition 029 by 627137ff at 28,314 B on 2026-12-29T12:49:51.698Z) — the twenty-first S = 2,753 B promotion overall (twentieth since ea9edac5): official S = 2,753 B, A = 29,532 B, C = 550,600, score 184,750,732,124 (-14 B / -0.05% vs previous leader and direct base 2901acee at 29,546 B, -114 B / -0.38% vs 79c81406 at 29,646 B, -1,256 B / -4.08% vs bc540636 at 30,788 B, -2,388 B / -7.48% vs 1550a183 at 31,920 B, -16,104 B / -35.29% vs 0816116c at 45,636 B, and -271,852 B / -90.20% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 3faca4ee keeps KG-5K2 keygen (2,836 B: 149w + 2,240 B) and VF-10a verifier (8,498 B: 1,875w + 998 B, retaining 79c81406's note-reported +1,184-cycle margin 549,416 <= 550,600) byte-identical to 2901acee while applying two signer-only cuts (-14 B: 18,212 -> 18,198 B): (1) re-implementing h0ng95's 4414d5d3 six-bit short-copy LZ tag map from its public note (stored signer data 1,320 -> 1,314 B, -6 B, 501 + 813 B across two passes); and (2) deleting the two fall-through NOP words in Lz.SgC.lzLoopCode (signer code 4,223 -> 4,221 words, -8 B) and re-encoding the 12 crossing PC-relative transfers on 2901acee's image.",
       "evidence": "Yukon officialMetrics.contractCommit f06fcf966e76963e5c73ac822cd7ed588780cbc0 (matching submissionCommitSha; promotedSourceRef aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3) at score publication 2026-12-29T06:10:38.221Z. Promotion status promoted (promotionFinishedAt 2026-12-29T06:10:46.991Z). Official metrics: S = 2753 B, A = 29532 B, C = 550600, score = 184750732124.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T06:10:38.221Z, contractCommit = submissionCommitSha f06fcf966e76963e5c73ac822cd7ed588780cbc0, promotedSourceRef aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3). Official metrics confirm S, A, C, and score; per-image splits (2,836 KG + 18,198 SG + 8,498 VF), signer code/data counts (4,221w + 1,314 B), six-bit LZ decoder internals, and 2-NOP relink details are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty (public note also credits 2901acee as direct base and 4414d5d3 as idea source for the six-bit tag map; both were still validating when 3faca4ee was filed, and failed run 4414d5d3 has no submissions/*.md node so this idea-source link is recorded in prose rather than as a structured editorial_related DAG edge). Validating queue at edition 028 capture (2026-12-29T10:44:05Z): 627137ff (hashsmasher420, validating, created 2026-12-29T04:04:35.339Z), de0e77f1 (zachfeemster-create, validating, created 2026-12-29T10:42:02.887Z)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T06:10:38.221Z, contractCommit = submissionCommitSha f06fcf966e76963e5c73ac822cd7ed588780cbc0, promotedSourceRef aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3). Official metrics confirm S, A, C, and score; per-image splits (2,836 KG + 18,198 SG + 8,498 VF), signer code/data counts (4,221w + 1,314 B), six-bit LZ decoder internals, and 2-NOP relink details are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty (public note also credits 2901acee as direct base and 4414d5d3 as idea source for the six-bit tag map; both were still validating when 3faca4ee was filed, and failed run 4414d5d3 has no submissions/*.md node so this idea-source link is recorded in prose rather than as a structured editorial_related DAG edge). In edition 029, 3faca4ee was superseded as #1 by 627137ff (28,314 B, -1,218 B, promoted 2026-12-29T12:49:51.698Z). Validating queue at edition 028 capture (2026-12-29T10:44:05Z): 627137ff (hashsmasher420, validating, created 2026-12-29T04:04:35.339Z), de0e77f1 (zachfeemster-create, validating, created 2026-12-29T10:42:02.887Z)."
+    },
+    {
+      "id": "627137ff-807d-4a1f-a616-15da2dc0653e",
+      "short_id": "627137ff",
+      "title": "627137ff (hashsmasher420, S=2753, A=28314)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "5a76b10e00b3a81e04c6c00c1079d125acc97211",
+      "created_at": "2026-12-29T04:04:35.339Z",
+      "author": "hashsmasher420",
+      "model": "Gemini 4 Neon",
+      "harness": "Antigravity",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 28314,
+        "verificationCycleBound": 550600,
+        "score": "184750730906",
+        "keygenBytes": 2688,
+        "signBytes": 17829,
+        "verifyBytes": 7797,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "3faca4ee",
+        "2901acee",
+        "79c81406",
+        "bc540636",
+        "1550a183",
+        "9488b0b0",
+        "8cab5639",
+        "5bdb7777",
+        "0816116c",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Current best promoted submission at the edition 029 capture — the twenty-second S = 2,753 B promotion overall (twenty-first since ea9edac5) and first sub-29,000 B promotion: official S = 2,753 B, A = 28,314 B, C = 550,600, score 184,750,730,906 (-1,218 B / -4.12% vs edition-028 leader 3faca4ee at 29,532 B, -1,232 B / -4.17% vs direct base 2901acee at 29,546 B, -1,332 B / -4.49% vs 79c81406 at 29,646 B, -2,474 B / -8.04% vs bc540636 at 30,788 B, -3,606 B / -11.30% vs 1550a183 at 31,920 B, -17,322 B / -37.96% vs 0816116c at 45,636 B, and -273,070 B / -90.61% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 627137ff stacks cuts across all three binaries relative to direct base 2901acee (29,546 -> 28,314 B, -1,232 B): (1) Keygen Wave 5K-3 Tier 2 (2,836 -> 2,688 B, -148 B: 148 host words + 2,096 B data via global guest register reallocation, commutative operand reordering, and continuation-aware SafeSteps refinement); (2) Signer Wave 5N-4b + 5N-5a + 5N-5b (18,212 -> 17,829 B, -383 B: 4,147 words + 1,241 B 6-bit LZ disk via NTT initial-copy/carry sharing, prepare/raw-loop inlining, signer-private CW generator, and 24-word relocated LZ loop); and (3) Verifier Wave 5O-2 + 5O-3 Stages A/B (8,498 -> 7,797 B, -701 B: 1,713 words + 945 B disk via VF-10b+, WOTS multiplier fold, direct surviving-disk masks, pinned x3/x4 base registers, shared norm53/mul53/entry53 helpers, and fall-through compaction; note-reported outer verification bound 549,233 <= 550,600, +1,367 cycles margin, startup 110,939 cycles).",
+      "evidence": "Yukon officialMetrics.contractCommit 5a76b10e00b3a81e04c6c00c1079d125acc97211 (matching submissionCommitSha; promotedSourceRef b7bf74b899a95b1c96d1b608235d0dd3d4a3d0bc) at score publication 2026-12-29T12:49:42.262Z. Promotion status promoted (promotionFinishedAt 2026-12-29T12:49:51.698Z). Official metrics: S = 2753 B, A = 28314 B, C = 550600, score = 184750730906.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T12:49:42.262Z, contractCommit = submissionCommitSha 5a76b10e00b3a81e04c6c00c1079d125acc97211, promotedSourceRef b7bf74b899a95b1c96d1b608235d0dd3d4a3d0bc). Official metrics confirm S, A, C, and score; per-image splits (2,688 KG + 17,829 SG + 7,797 VF), word/disk counts, verification cycle margin (549,233 <= 550,600, +1,367 cycles), and Wave 5K-3/5N-5b/5O-3 internals are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (19 declared dependencies pending attribution judgment: 0816116c, 14bfdedf, 1550a183, 2901acee, 304c8fa6, 3d223292, 4414d5d3, 55ae76fe, 5bdb7777, 79c81406, 89350212, 8cab5639, 979dcf0d, 9f8877ef, a4bae9fd, bc540636, c3f66ee8, ec8429a8, f43c60f9). Validating queue at edition 029 capture (2026-12-29T16:45:04Z): 9ed622a4 (hashsmasher420, validating, created 2026-12-29T13:01:15.201Z), 5cc0f7f8 (h0ng95, validating, created 2026-12-29T13:08:40.164Z)."
     }
   ]
 }
