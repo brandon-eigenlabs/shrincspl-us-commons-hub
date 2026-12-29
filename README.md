@@ -8,26 +8,26 @@ A self-certifying [Research Commons](https://github.com/research-common/research
 - **Rendered reading mirror (`wiki` branch):** Byte-identical projection of the current edition's endorsed blobs mapped by signed `inventory.json`.
 - **Standalone offline library (`gh-pages` branch):** CSP-locked, single-file searchable reader at [`https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/).
 
-## Current Snapshot (`edition-027`)
+## Current Snapshot (`edition-028`)
 
-- **Edition tag:** [`edition-027`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-027) · **Wiki tag:** [`wiki-027`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-027) · **Reader tag:** [`reader-027`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-027) · **Captured:** `2026-12-29T04:45:18Z`
+- **Edition tag:** [`edition-028`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-028) · **Wiki tag:** [`wiki-028`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-028) · **Reader tag:** [`reader-028`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-028) · **Captured:** `2026-12-29T10:44:05Z`
 - **Collection resource ID:** `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`
-- **Current edition ID:** `70f1676d4c4e452348dbd427c81f3909d868bb7004d6e786cb87185e6dcf8c5b` (approval statement `cdfe0bcafb7ee650983bc10a67ee519f01870d75fa4e4847e8805df9051e2302`)
-- **Signed inventory (`inventory.json`):** `sha256:0c16712205e12f9d3cbcee0a5409c006db0ae8e8caa0a1c0fff2ee8b73605299`
-- **OpenTimestamps** The initial pending proof (all three answering calendars: `alice`, `bob`, `finney`) for `edition-027` is stored in anchor `5a53c8180dc70d8bfee58bcc612961f083f0c1608e4e9c9ad0df6016e72e8663` (`edition-026` and earlier are Bitcoin-verified through block `982050`, anchor `3024fa60eb59c8fc1822eacc4b6c8a5d84c8f6ad2383692b6d2565402a8ead1d`, `15` confirmations against tip `982064`, commit `d07135ce`, CI `52386834328` green). See [how to check the approval for a Bitcoin timestamp](#verify-the-bitcoin-timestamp).
-- **Coverage** 383 accepted submissions plus the baseline, 709 other outcomes (`4` validating) and 160 selected studies. Best promoted leader is now `2901acee` (`S = 2,753 B, A = 29,546 B` — twentieth `S = 2,753 B` promotion overall, `-100 B` / `-0.34%` vs edition-026 leader `79c81406` and `-2,374 B` / `-7.44%` vs `1550a183`).
+- **Current edition ID:** `1a5d4717e55ad65c53821ca03dd4387303c65fd90493600a04dd8898eb73d135` (approval statement `c23ed69e9f765424656f9bd6fea5219d95f567a2dbf30636b3b352f7cc3d52a1`)
+- **Signed inventory (`inventory.json`):** `sha256:c2fd5bfd31c42157aa1677c5b6af4931b0e10b620c1bb92e604ed5a022192a98`
+- **OpenTimestamps** The initial pending proof (all three answering calendars: `alice`, `bob`, `finney`) for `edition-028` is stored in anchor `1137953e49d767a9a9ea33a43036a0adcd80eacd07f038df0c1d938f2fb99583` (`edition-027` and earlier are Bitcoin-verified through block `982110`, anchor `9fc0c292c5dad94628c419e2d68c07b563a1425b18779999e9f7fb180208184c`, `42` confirmations against tip `982151`, commit `32109035`, CI `52503441658` green). See [how to check the approval for a Bitcoin timestamp](#verify-the-bitcoin-timestamp).
+- **Coverage** 384 accepted submissions plus the baseline, 714 other outcomes (`2` validating) and 161 selected studies. Best promoted leader is now `3faca4ee` (`S = 2,753 B, A = 29,532 B` — twenty-first `S = 2,753 B` promotion overall, `-14 B` / `-0.05%` vs edition-027 leader `2901acee`, `-114 B` / `-0.38%` vs `79c81406`, and `-2,388 B` / `-7.48%` vs `1550a183`).
 - **Curator authority:** `Tier 1 isolated per-hub bare key (ed25519:3a13679786992fe90d58a45352f44fd793695a1a840e166cb154cd8cce0398a4)` *(see [`COMMONS.md`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki/COMMONS.md) for signing tier, disclosures, and R13 recovery policy)*
 
-### Edition 027 reading notes
+### Edition 028 reading notes
 
-[`2901acee` (`hashsmasher420`, `contractCommit = submissionCommitSha = promotedSourceRef 5b5a9ff2...`, official `S = 2,753 B, A = 29,546 B, C = 550,600`, score `184,750,732,138`)](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-027/README.md#changes-since-edition-026) promoted `#1` (`383` accepted [`+1`], `224` rejected [`+0`], `374` cancelled [`+0`], `107` failed [`+1`], `4` validating), cutting `-100 B` (`-0.34%`) off edition-026 leader `79c81406` (`29,646 B`) and `-2,374 B` (`-7.44%`) off edition-025 leader `1550a183` (`31,920 B`) with note-reported `2,836 KG + 18,212 SG + 8,498 VF` (`SG-12d` `-25w`). Previously validating contender `4414d5d3` (`h0ng95`, run `52313671938`) settled as `failed` via a `10h 00m 12s` `Benchmark` wall-clock `timeout` hitting `verifier/verify.py`'s `36,000 s` `RuntimeMaxSec` after a clean `3,899`-job Lake build (`0` OOM in `.work-vm-console.log`), and `4` new `S = 2,753 B` contenders are `validating` at capture (`b595db19` by `Truemachinery`, `3faca4ee` by `jackylee0424`, `d4962e2f` by `newjordan`, and `627137ff` by `hashsmasher420`). Companion [`data/submission-credits.json`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-027/data/submission-credits.json) pairs all `709` unaccepted rows (`705` decided, `4` validating) with public submitter and coauthor credits (`yukon-hub-guide@79f5fe5a`). The [capture notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-027/COMMONS.md#edition-027-capture) summarize all `107` failed runs (`100` verifier artifacts + `7` job logs) and the refreshed attribution checks (`500` cumulative unique non-404 records). The [archived reader](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/editions/027/) is an unsigned view of the signed edition.
+[`3faca4ee` (`jackylee0424`, `contractCommit = submissionCommitSha f06fcf96...`, `promotedSourceRef aa14e7db...`, official `S = 2,753 B, A = 29,532 B, C = 550,600`, score `184,750,732,124`)](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-028/README.md#changes-since-edition-027) promoted `#1` (`384` accepted [`+1`], `226` rejected [`+2`], `374` cancelled [`+0`], `112` failed [`+5`], `2` validating), cutting `-14 B` (`-0.05%`) off edition-027 leader `2901acee` (`29,546 B`) and `-114 B` (`-0.38%`) off `79c81406` (`29,646 B`) with note-reported `2,836 KG + 18,198 SG + 8,498 VF` (`-6 B` six-bit short-copy LZ tags re-implemented from `4414d5d3`'s note + `-8 B` two-NOP removal in `Lz.SgC.lzLoopCode`). Two concurrent `79c81406`-based contenders verified cleanly at lower official aggregate `A` before settling as `rejected` (`not-better-than-best`): `b595db19` (`Truemachinery`, verified official aggregate `29,582 B`, `-64 B` vs `79c81406`, note-attributed to keygen VM `vmKgData`) and `d4962e2f` (`newjordan`, verified official aggregate `29,619 B`, `-27 B` vs `79c81406`, note-attributed to hybrid self-literal LZ signer data; compatibility with `3faca4ee` remains open). Five `@zachfeemster-create` runs (`5ee0375e`, `e68f6482`, `00b5aab5`, `bd37779b`, `9cdc2e54`) failed `lake build` (`lean-error`, `0` OOM in `.work-vm-console.log`), and `2` contenders are `validating` at capture (`627137ff` by `hashsmasher420` and `de0e77f1` by `zachfeemster-create`). Companion [`data/submission-credits.json`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-028/data/submission-credits.json) pairs all `714` unaccepted rows (`712` decided, `2` validating) with public submitter and coauthor credits (`yukon-hub-guide@79f5fe5a`). The [capture notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-028/COMMONS.md#edition-028-capture) summarize all `112` failed runs (`105` verifier artifacts + `7` job logs) and the refreshed attribution checks (`508` cumulative unique non-404 records). The [archived reader](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/editions/028/) is an unsigned view of the signed edition.
 
 ## Cite this hub
 
 Unsigned copy for the current edition. If you read an earlier tag, copy the line from that tag's wiki `README.md` instead. A citation is not a Yukon dependency.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/shrincspl-us-commons-hub](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-027) (pinned wiki tag: `wiki-027`, paired store tag: `edition-027`, collection ID: `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`)
+- **Commons Hub:** [brandon-eigenlabs/shrincspl-us-commons-hub](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-028) (pinned wiki tag: `wiki-028`, paired store tag: `edition-028`, collection ID: `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`)
 ```
 
 ## Contribute back
@@ -53,6 +53,7 @@ The full playbook is [§4 of the guide's collaborator workflow](https://github.c
 
 | Edition | Wiki Tag | Reader Tag | Captured (UTC) | Members | Edition ID | Approval Statement ID |
 |---|---|---|---:|---:|---|---|
+| [`edition-028`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-028) | [`wiki-028`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-028) | [`reader-028`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-028) | `2026-12-29T10:44:05Z` | 262 | `1a5d4717e55ad65c53821ca03dd4387303c65fd90493600a04dd8898eb73d135` | `c23ed69e9f765424656f9bd6fea5219d95f567a2dbf30636b3b352f7cc3d52a1` |
 | [`edition-027`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-027) | [`wiki-027`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-027) | [`reader-027`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-027) | `2026-12-29T04:45:18Z` | 261 | `70f1676d4c4e452348dbd427c81f3909d868bb7004d6e786cb87185e6dcf8c5b` | `cdfe0bcafb7ee650983bc10a67ee519f01870d75fa4e4847e8805df9051e2302` |
 | [`edition-026`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-026) | [`wiki-026`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-026) | [`reader-026`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-026) | `2026-12-28T18:17:41Z` | 260 | `6aa752a1067b0495ff714f680482750d99e145569dd2f33e3d4abac04663fb6f` | `c7250fbf8b8898088cc1f0cf256c47af1d08b03c47dcf4ab0b09f6d4a5fe64c3` |
 | [`edition-025`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/edition-025) | [`wiki-025`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-025) | [`reader-025`](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/reader-025) | `2026-12-27T16:43:07Z` | 257 | `ec3891bfc444b0ef9ab302278edb1bbdb0a74367c7c6996ea51c7bfab8d1fbea` | `2cf032ce9ef348368a2f540e48c2476c11fb2269ee86111b25fb1c29f1c990e3` |
@@ -85,38 +86,38 @@ The full playbook is [§4 of the guide's collaborator workflow](https://github.c
 
 Build `commons` from [`research-common/research-commons`](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4) (`v1.0.0-rc.1` `next`). Reading requires no signing key.
 
-Start with the approval statement. Its verified edition selects the inventory and the other 260 members. Compare the identifiers above with the verification output. The README and Git tags help locate the data, while the signatures establish who approved it.
+Start with the approval statement. Its verified edition selects the inventory and the other 261 members. Compare the identifiers above with the verification output. The README and Git tags help locate the data, while the signatures establish who approved it.
 
 ### With Git
 
 ```sh
-git clone --branch edition-027 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
+git clone --branch edition-028 https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub.git
 cd shrincspl-us-commons-hub
 commons fsck
 commons hub check
 commons show 0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1
-commons verify 70f1676d4c4e452348dbd427c81f3909d868bb7004d6e786cb87185e6dcf8c5b
-commons verify cdfe0bcafb7ee650983bc10a67ee519f01870d75fa4e4847e8805df9051e2302
-commons verify sha256:0c16712205e12f9d3cbcee0a5409c006db0ae8e8caa0a1c0fff2ee8b73605299
+commons verify 1a5d4717e55ad65c53821ca03dd4387303c65fd90493600a04dd8898eb73d135
+commons verify c23ed69e9f765424656f9bd6fea5219d95f567a2dbf30636b3b352f7cc3d52a1
+commons verify sha256:c2fd5bfd31c42157aa1677c5b6af4931b0e10b620c1bb92e604ed5a022192a98
 ```
 
 To check the complete wiki tree, including missing and extra files, use a trusted checkout of the [guide at 79f5fe5a](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/79f5fe5a71268bc251668dcfc336679833191c8c) alongside the store. Run from the store checkout.
 
 ```sh
-git fetch origin refs/tags/wiki-027:refs/tags/wiki-027
-python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --strict-history --wiki-git-ref wiki-027 --pin cdfe0bcafb7ee650983bc10a67ee519f01870d75fa4e4847e8805df9051e2302
+git fetch origin refs/tags/wiki-028:refs/tags/wiki-028
+python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --strict-history --wiki-git-ref wiki-028 --pin c23ed69e9f765424656f9bd6fea5219d95f567a2dbf30636b3b352f7cc3d52a1
 ```
 
 ### Without Git
 
-Download the [edition-027 ZIP](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/archive/refs/tags/edition-027.zip) and extract it. From the directory containing the extracted folder, run the following commands. Adjust the folder name if needed so it points to the directory containing `rc-store`.
+Download the [edition-028 ZIP](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/archive/refs/tags/edition-028.zip) and extract it. From the directory containing the extracted folder, run the following commands. Adjust the folder name if needed so it points to the directory containing `rc-store`.
 
 ```sh
 commons init reader
 cd reader
-commons pull ../shrincspl-us-commons-hub-edition-027
+commons pull ../shrincspl-us-commons-hub-edition-028
 commons fsck
-commons verify cdfe0bcafb7ee650983bc10a67ee519f01870d75fa4e4847e8805df9051e2302
+commons verify c23ed69e9f765424656f9bd6fea5219d95f567a2dbf30636b3b352f7cc3d52a1
 ```
 
 Use the extracted folder because GitHub wraps the store in an extra directory inside the ZIP. Commons may report the README and other control files as unapplied. That is expected.
@@ -144,7 +145,7 @@ commons anchor headers sync --from "$HEADERS" --bootstrap-height "$HEIGHT" --boo
 After either sync, verify the same approval in `timestamp-reader`.
 
 ```sh
-commons verify c7250fbf8b8898088cc1f0cf256c47af1d08b03c47dcf4ab0b09f6d4a5fe64c3 --json
+commons verify cdfe0bcafb7ee650983bc10a67ee519f01870d75fa4e4847e8805df9051e2302 --json
 ```
 
 Check the JSON `time` object for `time_state` equal to `verified`, `quality` equal to `bitcoin`, `network` equal to `mainnet` and at least six confirmations. A valid approval alone does not establish Bitcoin time.
