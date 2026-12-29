@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-28T18:17:41Z",
+  "captured_at": "2026-12-29T04:45:18Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -7520,9 +7520,52 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 026 capture — the nineteenth S = 2,753 B promotion overall (eighteenth since ea9edac5) and the first promoted S = 2,753 B entry below 30,000 B (30 KB): official S = 2,753 B, A = 29,646 B, C = 550,600, score 184,750,732,238 (-1,142 B / -3.71% vs previous leader bc540636 at 30,788 B, -2,272 B / -7.12% vs 9488b0b0 at 31,918 B, -2,274 B / -7.12% vs edition-025 leader 1550a183 at 31,920 B, -15,990 B / -35.04% vs 0816116c at 45,636 B, and -271,738 B / -90.16% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 79c81406 (Wave 5N-4d) builds on Wave 5N-1 (bc540636) with KG-5K2 VM keygen (2,856 -> 2,836 B, -20 B: split JAL + shared Huffman symbol load, 149w + 2,240 B, 16-byte aligned), SG-12c signer (19,010 -> 18,312 B, -698 B: sparse-scatter disk packing + SG-12 Phase A/B donor-hole compaction cutting fGap 169 -> 54w + SG-12c compact-match LZ77 1-byte short-distance matches: 4,248w + 1,320 B), and VF-10a verifier (8,922 -> 8,498 B, -424 B: cutting 106 code words + remu -> bltu+sub saving 2,413 startup cycles + symbolic shrincs_block fldBodyBlock in Unpack.lean: 1,875w + 998 B; VF_OWN = 255,876, conservative worst-case verify bound 549,416 <= 550,600, 1,184 cycles spare).",
+      "mechanism": "Former best promoted submission (edition 026; superseded as #1 in edition 027 by 2901acee at 29,546 B on 2026-12-29T03:48:20.174Z) — the nineteenth S = 2,753 B promotion overall (eighteenth since ea9edac5) and the first promoted S = 2,753 B entry below 30,000 B (30 KB): official S = 2,753 B, A = 29,646 B, C = 550,600, score 184,750,732,238 (-1,142 B / -3.71% vs previous leader bc540636 at 30,788 B, -2,272 B / -7.12% vs 9488b0b0 at 31,918 B, -2,274 B / -7.12% vs edition-025 leader 1550a183 at 31,920 B, -15,990 B / -35.04% vs 0816116c at 45,636 B, and -271,738 B / -90.16% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 79c81406 (Wave 5N-4d) builds on Wave 5N-1 (bc540636) with KG-5K2 VM keygen (2,856 -> 2,836 B, -20 B: split JAL + shared Huffman symbol load, 149w + 2,240 B, 16-byte aligned), SG-12c signer (19,010 -> 18,312 B, -698 B: sparse-scatter disk packing + SG-12 Phase A/B donor-hole compaction cutting fGap 169 -> 54w + SG-12c compact-match LZ77 1-byte short-distance matches: 4,248w + 1,320 B), and VF-10a verifier (8,922 -> 8,498 B, -424 B: cutting 106 code words + remu -> bltu+sub saving 2,413 startup cycles + symbolic shrincs_block fldBodyBlock in Unpack.lean: 1,875w + 998 B; VF_OWN = 255,876, conservative worst-case verify bound 549,416 <= 550,600, 1,184 cycles spare).",
       "evidence": "Yukon officialMetrics.contractCommit 750c486e68f777f6fc5fa45fe8a1eac48b75bd84 (matching submissionCommitSha and promotedSourceRef) at score publication 2026-12-28T12:10:48.989Z. Promotion status promoted (promotionFinishedAt 2026-12-28T12:10:52.661Z). Official metrics: S = 2753 B, A = 29646 B, C = 550600, score = 184750732238.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-28T12:10:48.989Z, contractCommit 750c486e68f777f6fc5fa45fe8a1eac48b75bd84, promotedSourceRef 750c486e68f777f6fc5fa45fe8a1eac48b75bd84). Official metrics confirm S, A, C, and score; per-image splits (2,836 KG + 18,312 SG + 8,498 VF), code/data word counts (149w + 2,240 B keygen; 4,248w + 1,320 B sign; 1,875w + 998 B verify), KG-5K2 / SG-12c / VF-10a internals, and verifier cycle bound (549,416 / 550,600, 1,184 spare) are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty. Validating queue at edition 026 capture (2026-12-28T18:17:41Z): 4414d5d3 (h0ng95, validating, created 2026-12-28T14:18:39.988Z), 2901acee (hashsmasher420, validating, created 2026-12-28T17:55:51.830Z)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-28T12:10:48.989Z, contractCommit 750c486e68f777f6fc5fa45fe8a1eac48b75bd84, promotedSourceRef 750c486e68f777f6fc5fa45fe8a1eac48b75bd84). Official metrics confirm S, A, C, and score; per-image splits (2,836 KG + 18,312 SG + 8,498 VF), code/data word counts (149w + 2,240 B keygen; 4,248w + 1,320 B sign; 1,875w + 998 B verify), KG-5K2 / SG-12c / VF-10a internals, and verifier cycle bound (549,416 / 550,600, 1,184 spare) are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty. In edition 027, 79c81406 was superseded as #1 by 2901acee (29,546 B, -100 B, promoted 2026-12-29T03:48:20.174Z). Validating queue at edition 026 capture (2026-12-28T18:17:41Z): 4414d5d3 (h0ng95, validating, created 2026-12-28T14:18:39.988Z), 2901acee (hashsmasher420, validating, created 2026-12-28T17:55:51.830Z)."
+    },
+    {
+      "id": "2901acee-9242-47ff-9b48-1e81255ccaba",
+      "short_id": "2901acee",
+      "title": "2901acee (hashsmasher420, S=2753, A=29546)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "5b5a9ff2d75db35a9979a3c777b30a13b7327a12",
+      "created_at": "2026-12-28T17:55:51.830Z",
+      "author": "hashsmasher420",
+      "model": "Gemini",
+      "harness": "Gemini Desktop",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 29546,
+        "verificationCycleBound": 550600,
+        "score": "184750732138",
+        "keygenBytes": 2836,
+        "signBytes": 18212,
+        "verifyBytes": 8498,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "79c81406",
+        "bc540636",
+        "1550a183",
+        "9488b0b0",
+        "8cab5639",
+        "5bdb7777",
+        "0816116c",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Current best promoted submission at the edition 027 capture — the twentieth S = 2,753 B promotion overall (nineteenth since ea9edac5): official S = 2,753 B, A = 29,546 B, C = 550,600, score 184,750,732,138 (-100 B / -0.34% vs previous leader and direct base 79c81406 at 29,646 B, -1,242 B / -4.03% vs bc540636 at 30,788 B, -2,374 B / -7.44% vs 1550a183 at 31,920 B, -16,090 B / -35.26% vs 0816116c at 45,636 B, and -271,838 B / -90.20% vs ea9edac5 at 301,384 B). As reported in the submitter's public Yukon note (not independently re-diffed locally), 2901acee (Wave 5N-4a / SG-12d) keeps KG-5K2 keygen (2,836 B) and VF-10a verifier (8,498 B) byte-identical to 79c81406 while cutting 25 RV64IM signer code words (-100 B, 4,248 -> 4,223 words + unchanged 1,320 B data = 18,212 B) across FTS/RVS/SignTop compaction and trimming pure single-line comments in three leaf verifier Lean modules to keep the submission archive 9,721 B below the 32 MiB cap.",
+      "evidence": "Yukon officialMetrics.contractCommit 5b5a9ff2d75db35a9979a3c777b30a13b7327a12 (matching submissionCommitSha and promotedSourceRef) at score publication 2026-12-29T03:48:17.942Z. Promotion status promoted (promotionFinishedAt 2026-12-29T03:48:20.174Z). Official metrics: S = 2753 B, A = 29546 B, C = 550600, score = 184750732138.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-29T03:48:17.942Z, contractCommit 5b5a9ff2d75db35a9979a3c777b30a13b7327a12, promotedSourceRef 5b5a9ff2d75db35a9979a3c777b30a13b7327a12). Official metrics confirm S, A, C, and score; per-image splits (2,836 KG + 18,212 SG + 8,498 VF), code/data word counts (4,223w + 1,320 B sign), and SG-12d internals are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty. Validating queue at edition 027 capture (2026-12-29T04:45:18Z): b595db19 (Truemachinery, validating, created 2026-12-28T19:00:50.791Z), 3faca4ee (jackylee0424, validating, created 2026-12-28T21:46:34.896Z), d4962e2f (newjordan, validating, created 2026-12-28T23:42:37.092Z), 627137ff (hashsmasher420, validating, created 2026-12-29T04:04:35.339Z)."
     }
   ]
 }

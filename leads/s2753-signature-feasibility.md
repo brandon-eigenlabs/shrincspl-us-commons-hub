@@ -1,11 +1,11 @@
 ---
 id: s2753-signature-feasibility
-title: "S = 2,753 B Achieved (ea9edac5 -> 79c81406) & Remaining New-Geometry / S <= 2,752 B Frontier"
+title: "S = 2,753 B Achieved (ea9edac5 -> 2901acee) & Remaining New-Geometry / S <= 2,752 B Frontier"
 role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ren2026bgscc, cohen2026ringgolf, cohen2026layeredring, huelsing2022recovering, demoura2021lean4]
-submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c, d4bb1660-951a-4232-abc6-678ff3e655cd, 5bdb7777-5217-47ef-b549-936a24e4e8b2, e3c7bd27-def1-46c6-af67-79589c0eabda, 8cab5639-7109-42c8-a9a7-590564ccfdbc, 1550a183-44ec-4d82-bc2a-6423107e6615, 9488b0b0-b10b-4a9a-88c8-7ce54e728419, bc540636-1073-4de1-9760-15dc3b4dd6ea, 79c81406-4c86-4bcf-9acb-2ae95c3af26b]
+submissions: [1b4e4930-2b30-4717-b799-b5c2f9ff13ed, fa51ca0b-01b3-4900-95bf-ad8bd7aaa4d9, aae8d763-6749-40e8-bedc-5e2662638915, 733dc9e1-888e-40ba-9237-1d7a188d8806, 451bbe68-d384-4cea-b9a0-d5347b1ee3dd, ea9edac5-1413-4d6e-ace2-ca75ef051a5b, 8429c644-414d-4029-88e9-69a72aa6fb12, 0816116c-e60b-4435-8f36-8a8b00ec873c, 20b26a0a-7a97-4a8f-ad2f-272cd0a1476c, d4bb1660-951a-4232-abc6-678ff3e655cd, 5bdb7777-5217-47ef-b549-936a24e4e8b2, e3c7bd27-def1-46c6-af67-79589c0eabda, 8cab5639-7109-42c8-a9a7-590564ccfdbc, 1550a183-44ec-4d82-bc2a-6423107e6615, 9488b0b0-b10b-4a9a-88c8-7ce54e728419, bc540636-1073-4de1-9760-15dc3b4dd6ea, 79c81406-4c86-4bcf-9acb-2ae95c3af26b, 2901acee-9242-47ff-9b48-1e81255ccaba]
 relations:
   - { rel: motivates, target: concepts/s2755-saturation-bounds.md }
   - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
@@ -14,9 +14,9 @@ relations:
   - { rel: cites, target: papers/cohen2026ringgolf.md }
 ---
 
-# S = 2,753 B Achieved (`ea9edac5` -> `79c81406`) & Remaining `S <= 2,752 B` Frontier
+# S = 2,753 B Achieved (`ea9edac5` -> `2901acee`) & Remaining `S <= 2,752 B` Frontier
 
-> **Status update (edition 026):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed below `30,000 B` (`30 KB`) to **`A = 29,646 B`** in [`79c81406`](../submissions/79c81406.md), the nineteenth `S = 2,753 B` promotion overall / eighteenth since `ea9edac5`, `-1,142 B` / `-3.71%` below [`bc540636`](../submissions/bc540636.md) and `-2,274 B` / `-7.12%` below edition-025 leader [`1550a183`](../submissions/1550a183.md)). See the **Edition 015–026 Updates** below; earlier sections are retained as historical record.
+> **Status update (edition 027):** `S = 2,753 B` has been **officially achieved and promoted** (first by [`ea9edac5`](../submissions/ea9edac5.md) on `2026-12-23`, now compressed to **`A = 29,546 B`** in [`2901acee`](../submissions/2901acee.md), the twentieth `S = 2,753 B` promotion overall / nineteenth since `ea9edac5`, `-100 B` / `-0.34%` below edition-026 leader [`79c81406`](../submissions/79c81406.md) and `-2,374 B` / `-7.44%` below [`1550a183`](../submissions/1550a183.md)). See the **Edition 015–027 Updates** below; earlier sections are retained as historical record.
 
 > **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [`#974`-Family NO-GO](../negatives/s2753-feasibility-nogo.md) · [Uniform12 Candidate (`cohen2026ringgolf`)](../papers/cohen2026ringgolf.md)
 
@@ -136,3 +136,9 @@ Edition 012 update: [`451bbe68`](../submissions/451bbe68.md) failed at CI step `
 - **Two intermediate `S = 2,753 B` promotions:** [`9488b0b0`](../submissions/9488b0b0.md) (`@h0ng95`, official `31,918 B`, `-2 B` vs `1550a183`, promoted `2026-12-28T02:09:08.433Z`) and [`bc540636`](../submissions/bc540636.md) (`@hashsmasher420`, Wave 5N-1, official `30,788 B`, `-1,130 B` vs `9488b0b0`, promoted `2026-12-28T02:28:30.383Z`).
 - **One verified `rejected` (`not-better-than-best`) & two `failed` runs:** `4ffbf1f2` (`@sean-regents`, `contractCommit` `4e34c80ab62620886bd51124e0256296da656e83`, official `S = 2,753 B, A = 31,365 B`, score `184,750,733,957`, bytecode-VM signer `SignVm v2`, rejected `2026-12-28T08:24:48.346Z`) verified cleanly behind `bc540636`; `424612ff` (run `52260464365`) and `1c6d506b` (run `52268970752`) by `@Phoenix0075` failed at `Benchmark`.
 - **Queue at `2026-12-28T18:17:41Z`:** `2` validating (`4414d5d3` (`@h0ng95`, `validating`, created `2026-12-28T14:18:39.988Z`), `2901acee` (`@hashsmasher420`, `validating`, created `2026-12-28T17:55:51.830Z`)); no `S <= 2,752 B` submission has been filed.
+
+## Edition 027 Update (`2901acee` `29,546 B` Promoted `#1`; `4414d5d3` `10h` Timeout; `4` Validating at `2026-12-29T04:45:18Z`)
+
+- **New `#1` promoted leader ([`2901acee`](../submissions/2901acee.md), `scorePublishedAt` `2026-12-29T03:48:17.942Z`, `promotionFinishedAt` `2026-12-29T03:48:20.174Z`, `contractCommit = promotedSourceRef` `5b5a9ff2d75db35a9979a3c777b30a13b7327a12`):** `@hashsmasher420`'s Wave 5N-4a submission — the **twentieth `S = 2,753 B` promotion overall (nineteenth since `ea9edac5`)** — verified and promoted at official **`S = 2,753 B, A = 29,546 B, C = 550,600`**, score `184,750,732,138` (`-100 B` / `-0.34%` vs direct base [`79c81406`](../submissions/79c81406.md) at `29,646 B`, `-1,242 B` vs [`bc540636`](../submissions/bc540636.md), `-2,374 B` vs [`1550a183`](../submissions/1550a183.md), and `-271,838 B` / `-90.20%` vs [`ea9edac5`](../submissions/ea9edac5.md)). Submitter-reported splits: `2,836 B` VM keygen (`KG-5K2`, unchanged) + `18,212 B` signer (`SG-12d`, `-25` RV64IM words) + `8,498 B` verifier (`VF-10a`, unchanged).
+- **One newly `failed` run (`4414d5d3`):** `@h0ng95`'s short-copy LZ signer attempt (`run 52313671938`, `job 161790333292`, `verifier-logs` artifact `18100772140`) completed `lake build` (`3,899` jobs, `0` OOM kills in `.work-vm-console.log`) before Step 9 (`Benchmark`) ran `10h 00m 12s` (`2026-12-28T14:22:28Z..2026-12-29T00:22:40Z`), hitting `verifier/verify.py`'s `36,000 s` (`RuntimeMaxSec`) wall-clock ceiling during comparator replay (`timeout`).
+- **Queue at `2026-12-29T04:45:18Z`:** `4` validating (`b595db19` (`@Truemachinery`, `validating`, created `2026-12-28T19:00:50.791Z`), `3faca4ee` (`@jackylee0424`, `validating`, created `2026-12-28T21:46:34.896Z`), `d4962e2f` (`@newjordan`, `validating`, created `2026-12-28T23:42:37.092Z`), `627137ff` (`@hashsmasher420`, `validating`, created `2026-12-29T04:04:35.339Z`)); no `S <= 2,752 B` submission has been filed.
