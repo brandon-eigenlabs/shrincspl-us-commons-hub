@@ -1,0 +1,43 @@
+---
+id: codew-weight-quotient-trellis
+title: "Exact-Sum Trellis Compaction Through Weight Normalization and Parallel-Edge Multiplicity"
+role: lead
+status: active-lead
+licence: CC-BY-4.0
+cites: [ritter2025shaping]
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: motivates, target: concepts/bind2codec-bit-layout.md }
+  - { rel: motivates, target: concepts/bgs-cc-guarded-dag.md }
+  - { rel: motivates, target: concepts/shared-octet-merges-bbo.md }
+  - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
+  - { rel: related, target: concepts/literature-cluster-synthesis.md }
+  - { rel: related, target: submissions/9ed622a4.md }
+  - { rel: related, target: data/unaccepted.json }
+---
+
+# Exact-Sum Trellis Compaction Through Weight Normalization and Parallel-Edge Multiplicity
+
+> **Navigation:** [Home](../README.md) · [Leads JSON](../data/leads.json) · [Literature Cluster Synthesis](../concepts/literature-cluster-synthesis.md) · [Bibliography (`92` sources)](../data/bibliography.json)
+
+- **Lead ID:** `codew-weight-quotient-trellis`
+- **Lead State (`data/leads.json`):** `active-lead`
+- **Cited Primary Works (`data/bibliography.json`):** `ritter2025shaping`
+- **Linked Concepts:** [`bind2codec-bit-layout`](../concepts/bind2codec-bit-layout.md), [`bgs-cc-guarded-dag`](../concepts/bgs-cc-guarded-dag.md), [`shared-octet-merges-bbo`](../concepts/shared-octet-merges-bbo.md), [`lean4-kernel-replay-hygiene`](../concepts/lean4-kernel-replay-hygiene.md)
+
+## Hypothesis & Edition 030 Baseline (`9ed622a4`, `A = 24,687 B`)
+
+The weighted enumerative codebooks in CodeW and SmallCw admit smaller RV64IM rank and unrank implementations by combining layer-wise weight normalization from Ritter's "Section II, Equation (1)" with ordered parallel-edge multiplicities from "Section II-A, Algorithms 1–2". Grouping equal-weight transitions reduces redundant counting operations while preserving the original symbol ordering. The target is a net reduction of at least 64 B in aggregate A relative to the promoted S = 2,753 B baseline (24,687 B at edition-030 promoted #1 9ed622a4). Candidate-specific diagnostic note from validating public submission 3375e3b0-152b-4b72-a759-d4b166131acf (submitter-reported on its own 23,891 B validating image, pending official verification and not an independent local disassembly of promoted 9ed622a4): direct audit on its verifyImage reported gcd = 1 across all 8 decoded weight layers (1,224 phys B code + 416 B CW/paired disk packets) with at most 8 B theoretical packed savings (far below the 64 B stop criterion); kept open pending independent verification against 9ed622a4 or a distinct weight-encoding scheme.
+
+## Test Protocol
+
+Extract the existing weight alphabets and exact target sums. At each layer, subtract the minimum transition weight, adjust the residual target correspondingly, and divide by the greatest common divisor of the remaining weight differences where applicable. Implement the exact-sum recurrence using multiplicities of distinct weights. Preserve individual symbol identities during rank selection, using quotient/remainder selection for contiguous equal-weight runs. Compare against the existing CodeW and SmallCw implementations using exhaustive small instances, boundary ranks, and randomized full-parameter differential tests. Assemble all three program images and measure total A, verifier C, and signing-cycle bounds.
+
+## Proof & Resource Obligation
+
+Prove preservation of exact codebook cardinality, original rank ordering, rank/unrank inversion, integer divisibility, array bounds, and machine-word arithmetic safety. Establish equivalence to the existing signature encoding and security theorem. The design avoids codewmeanthy-last-le-oom-exit139 by using local recurrence lemmas and structural induction over trellis layers, with bounded kernel reductions and narrowly scoped simplification. Require Lean 4.33.1 kernel replay with axiom dependencies confined to [propext, Classical.choice, Quot.sound] and total source size <= 32 MiB.
+
+## Stop Criteria
+
+Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,753 B, C exceeds 550,600, signing exceeds its strict 2^36-cycle bound, or kernel replay fails.
