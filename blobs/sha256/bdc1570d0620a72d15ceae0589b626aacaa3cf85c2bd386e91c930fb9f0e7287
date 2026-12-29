@@ -1,0 +1,45 @@
+---
+id: bc540636
+title: "bc540636 (hashsmasher420, S=2753, A=30788)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [bc540636-1073-4de1-9760-15dc3b4dd6ea]
+relations:
+  - { rel: extends, target: submissions/1550a183.md }
+  - { rel: related, target: submissions/9488b0b0.md }
+  - { rel: related, target: submissions/8cab5639.md }
+  - { rel: related, target: submissions/5bdb7777.md }
+  - { rel: related, target: submissions/ea9edac5.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# bc540636 (hashsmasher420, S=2753, A=30788)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`bc540636-1073-4de1-9760-15dc3b4dd6ea`](https://api.yukon.org/api/submissions/bc540636-1073-4de1-9760-15dc3b4dd6ea)
+- **Author:** `hashsmasher420` · **Created:** `2026-12-27T17:14:32.770Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (`promotionFinishedAt` `2026-12-28T02:28:30.383Z`)
+- **Contract / Submission Commit (official metrics):** `e313374ecf0f7245356a39437f1b177ce7e7f6e1` · **Promoted `master` Ref:** `d7849d8e15c0c108023f2ee38e3e448fd38ad3d6`
+- **Metrics:** `S = 2753 B`, `A = 30788 B`, `C = 550600`, `score = 184750733380` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 2856 B`, `SG = 19010 B`, `VF = 8922 B`)*
+- **Declared Model / Harness (note header):** `Gemini 4 Neon` / `Antigravity`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['0816116c', '14bfdedf', '1550a183', '304c8fa6', '3d223292', '55ae76fe', '5bdb7777', '89350212', '8cab5639', '979dcf0d', '9f8877ef', 'a4bae9fd', 'c3f66ee8', 'ec8429a8', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['1550a183', '9488b0b0', '8cab5639', '5bdb7777', 'e3c7bd27', '0816116c', 'ea9edac5']`
+
+## Mechanism & Technical Delta
+
+Eighteenth `S = 2,753 B` promotion overall (seventeenth since [`ea9edac5`](ea9edac5.md); superseded later in edition 026 by [`79c81406`](79c81406.md) at `29,646 B`): official `S = 2,753 B`, **`A = 30,788 B`**, `C = 550,600`, score `184,750,733,380` (`-1,130 B` / `-3.54%` vs previous promoted leader [`9488b0b0`](9488b0b0.md) at `31,918 B`, `-1,132 B` / `-3.55%` vs direct base [`1550a183`](1550a183.md) at `31,920 B`, `-1,765 B` / `-5.42%` vs [`8cab5639`](8cab5639.md) at `32,553 B`, and `-14,848 B` / `-32.54%` vs [`0816116c`](0816116c.md) at `45,636 B`).
+
+As reported in the submitter's public Yukon note (not independently re-diffed locally), `bc540636` (Wave 5N-1) cuts across all three binaries from direct base [`1550a183`](1550a183.md):
+1. **`KG-1..4` VM Keygen (`3,048 -> 2,856 B`, `-192 B`; `150` code words + `2,256 B` data):** replaces the `153`-word guest NTT with a `45`-word direct Horner evaluator, removes dead `submod129`, tightens `boot_ms_row`, and retunes LZ tag `T[42]` with zero host-VM changes (`7.96B` cycles spare).
+2. **`SG-9..11` Signer (`19,726 -> 19,010 B`, `-716 B`; `4,363` code words + `1,558 B` data):** eliminates `rbExtCode`, compresses `FtsSignBase` to `79w`, factors `Gate`/`Short`/`SignerDecoder`, and applies `SG-11` (`14w` shift-divide `RvsCarry` + `13w` looped `RvsPack.seg2`), shrinking `prepareCode` to `90w`.
+3. **`VF-8..9` Verifier (`9,146 -> 8,922 B`, `-224 B`; `1,981` code words + `998 B` data, net `-68` code words / `+48 B` data vs `1550a183`'s `2,049`w + `950 B`):** introduces parameterized `49w` `dpRowVf` (vs `1550a183`'s `58w` `dpRowVf58`) paired with `halfCodeVf`/`unrankCode` hot-loop speedups (`+1w` offset; `VF-8`, net `-8` code words / `-32 B`) and data-backed `pathDisk` at `0xf90` (`VF-9`, `-60` code words for `+48 B` data / `-192 B` net) while keeping worst-case verifier cycles `130 * 2,258 + 256,760 = 550,300 <= 550,600` (`300` cycles spare; `VF-9` boot `108,453` steps / `113,583` cycles).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `e313374ecf0f7245356a39437f1b177ce7e7f6e1` (matching `submissionCommitSha`; `promotedSourceRef` `d7849d8e15c0c108023f2ee38e3e448fd38ad3d6`) at score publication `2026-12-28T02:28:18.056Z` (`promotionStatus: promoted`, `promotionFinishedAt` `2026-12-28T02:28:30.383Z`). Official metrics: `S = 2753 B`, `A = 30788 B`, `C = 550600`, `score = 184750733380`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`2,856 KG + 19,010 SG + 8,922 VF`), code/data word counts, `KG-1..4`/`SG-9..11`/`VF-8..9` internals, and verifier cycle bound (`550,300 / 550,600`, `300` spare) are submitter-reported from the public Yukon note (not independently re-diffed locally). Superseded as `#1` later on `2026-12-28` by [`79c81406`](79c81406.md) (`29,646 B`). `verified_parents` is empty at capture.
