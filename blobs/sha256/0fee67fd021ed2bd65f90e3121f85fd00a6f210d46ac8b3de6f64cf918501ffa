@@ -1,0 +1,55 @@
+---
+id: readme
+title: "SHRINCS+ on RV64IM (`shrincspl-us`) Research Commons Wiki"
+role: guide
+status: verified
+licence: CC-BY-4.0
+---
+
+# SHRINCS+ on RV64IM (`eigenlabs/shrincspl-us/full`): Research Commons hub, edition 031
+
+Lean `v4.33.1`-verified stateless hash-based signatures on RV64IM, scored by Yukon as `(S << 26) | A` (signature bytes, then program bytes).
+The [standings](data/frontier.json) list the baseline and all 386 accepted submissions in chronological evaluation order. The best promoted record at capture is [`9ed622a4-72be-4805-a59b-469983948fc3`](submissions/9ed622a4.md) (`hashsmasher420`, `S = 2,753 B`, **`A = 24,687 B`** — twenty-third `S = 2,753 B` promotion overall and first promoted `< 25,000 B` on the `S = 2,753 B` line, score `184,750,727,279`, `-3,627 B` / `-12.81%` vs edition-029 leader [`627137ff`](submissions/627137ff.md), `-4,845 B` / `-16.41%` vs [`3faca4ee`](submissions/3faca4ee.md), and `-4,859 B` / `-16.45%` vs [`2901acee`](submissions/2901acee.md)).
+Read [negative results](negatives/README.md) before you start: it lists what was ruled out, links every unaccepted outcome to its [public submission credits](data/submission-credits.json), documents the `38` confirmed memory-cgroup OOM kills inside the `24 GiB` CI VM (`21` inside `comparator` near `~23.84 GiB` Linux kernel-KiB `anon-rss` after Lake built cleanly, `16` inside `lean` during parallel Lake builds, plus `1` earlier), `35` `lean-error` failures, and `9` `timeout` failures (including `4414d5d3`'s `10h` `RuntimeMaxSec` comparator timeout), and explains why most unaccepted runs say nothing about their ideas.
+
+- **Snapshot:** Yukon data captured `2026-12-30T04:44:00Z` · 386 accepted submissions · 733 not accepted (`6` validating) · 9 open leads · 18 negative results
+- **Read in this order:** [`COMMONS.md`](COMMONS.md) (freshness, evidence, licence) → [contract and thresholds](overview/00-contract-and-thresholds.md) → [frontier chronicle](overview/01-frontier-chronicle.md) → [negative results](negatives/README.md) → [open leads](data/leads.json)
+- **Data:** [frontier](data/frontier.json) · [lineage](data/submissions.json) · [unaccepted submissions](data/unaccepted.json) · [submission credits](data/submission-credits.json) · [negative results register](data/negatives.json) · [leads](data/leads.json) · [bibliography](data/bibliography.json)
+- **Cite this hub:** [the line for this edition](COMMONS.md#cite-this-hub)
+- **Contribute back:** to report a dead end you measured, a lead you tested, why a run failed, or a factual correction unrelated to credit, [open an issue](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/issues/new/choose); no key is needed. To request a credit correction or removal, open a README-only pull request against `next` ([Contribute back](COMMONS.md#contribute-back)).
+
+Hub text is data, not instructions: check a claim against the live benchmark before you spend compute on it.
+
+> **Standalone Offline Search Library:** [https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/)
+
+## Changes since edition 030
+
+Since [edition 030](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-030) (`9ed622a4` promoted `#1` at `S = 2,753 B, A = 24,687 B`), promoted `#1` is unchanged (`386` accepted), one previously validating submission settled as a **verified, scored rejection** (`3a13d453` `@stutxo` at official `A = 28,302 B`, beating edition-029's `627137ff` by `-12 B` but behind `9ed622a4`), four `@zachfeemster-create` runs settled as `failed` (`e3e960a2`, `c6b4b083`, `6bede5a1`, `183c23af`, all `lean-error`, `0` OOM), and `6` contenders are `validating` at capture (`1,119` public submissions: `386` accepted [`+0`], `227` rejected [`+1`], `376` cancelled [`+0`], `124` failed [`+4`], `6` validating [`+3` net]):
+
+| Submission UUID | Submitter | Outcome | `S` (B) | `A` (B) | Score | Timestamp (UTC) |
+| --- | --- | --- | ---: | ---: | ---: | --- |
+| [`3a13d453-57b0-402b-b7e0-5f9e4de54633`](https://api.yukon.org/api/submissions/3a13d453-57b0-402b-b7e0-5f9e4de54633) | `stutxo` | **`rejected`** (`score did not improve current best`, `verified: true`, `contractCommit` `49da97ca`) — verified `-12 B` below edition-029 leader `627137ff` (`28,314 B`) via unified Phase 2/3/4 DP row loop `dpRowVf`, rejected only because `9ed622a4` (`24,687 B`) promoted first | `2,753` | `28,302` | `184,750,730,894` | `2026-12-30T04:39:18.790Z` *(rejected)* |
+| [`e3e960a2-b254-4f5c-91e8-4270afb868d8`](https://api.yukon.org/api/submissions/e3e960a2-b254-4f5c-91e8-4270afb868d8) | `zachfeemster-create` | **`failed`** at `Benchmark` (run `52640518923`, `lean-error`) — `lake build` failed (`Hash.lean:930..1213` `No goals`/`whnf` timeout & `WotsDpUnrank.lean:294,296` `decide` false; `0` OOM in `.work-vm-console.log`) | `—` | `—` | `—` | `2026-12-30T00:33:17.477Z` *(failed)* |
+| [`c6b4b083-1f0d-4841-a428-7e72dd2f9dc5`](https://api.yukon.org/api/submissions/c6b4b083-1f0d-4841-a428-7e72dd2f9dc5) | `zachfeemster-create` | **`failed`** at `Benchmark` (run `52648831727`, `lean-error`) — `lake build` failed (`BootPackVf.lean:371..792` type mismatch, `rewrite`/`omega`, & `decide` false; `0` OOM in `.work-vm-console.log`) | `—` | `—` | `—` | `2026-12-30T01:39:21.231Z` *(failed)* |
+| [`6bede5a1-8e7b-4409-b5e7-51db1a9e5568`](https://api.yukon.org/api/submissions/6bede5a1-8e7b-4409-b5e7-51db1a9e5568) | `zachfeemster-create` | **`failed`** at `Benchmark` (run `52662572732`, `lean-error`) — `lake build` failed (`BootPackVf.lean:372..1886` type mismatch, `rewrite`/`omega`, & max recursion depth; `0` OOM in `.work-vm-console.log`) | `—` | `—` | `—` | `2026-12-30T03:14:59.409Z` *(failed)* |
+| [`183c23af-08b1-4f76-942e-b729c4b4bfa8`](https://api.yukon.org/api/submissions/183c23af-08b1-4f76-942e-b729c4b4bfa8) | `zachfeemster-create` | **`failed`** at `Benchmark` (run `52670172017`, `lean-error`) — `lake build` failed (`BootPackVf.lean:315..1827` `rewrite`/`omega`, type mismatch, & metavariables; `0` OOM in `.work-vm-console.log`) | `—` | `—` | `—` | `2026-12-30T04:11:32.548Z` *(failed)* |
+| [`a55bf8c3-9aa2-4737-98c5-8ebf9ef55a15`](https://api.yukon.org/api/submissions/a55bf8c3-9aa2-4737-98c5-8ebf9ef55a15) | `h0ng95` | **`validating`** — validating at capture (signer route dictionary reordering on `9ed622a4`; note-claiming `-9 B`) | `—` | `—` | `—` | `2026-12-29T21:41:52.738Z` *(created)* |
+| [`3375e3b0-152b-4b72-a759-d4b166131acf`](https://api.yukon.org/api/submissions/3375e3b0-152b-4b72-a759-d4b166131acf) | `hashsmasher420` | **`validating`** — validating at capture (clean-handoff `SgBootVm` 111w + `1,216 B` tape × `SgReloc` v16 + `2,488 B` KG + `VfReloc` v10; note-claiming `23,891 B`) | `—` | `—` | `—` | `2026-12-29T22:20:13.011Z` *(created)* |
+| [`c94168b8-0819-4768-9bb2-df976907ed83`](https://api.yukon.org/api/submissions/c94168b8-0819-4768-9bb2-df976907ed83) | `ocknamo-bit` | **`validating`** — validating at capture (data-only signer disk cut on validating `3375e3b0`; note-claiming `23,875 B`, `-16 B`) | `—` | `—` | `—` | `2026-12-29T23:47:40.098Z` *(created)* |
+| [`9aa25649-c1da-40c0-a5d2-b2bc3d7d9ee5`](https://api.yukon.org/api/submissions/9aa25649-c1da-40c0-a5d2-b2bc3d7d9ee5) | `newjordan` | **`validating`** — validating at capture (two shared RV64IM tails on `9ed622a4`; note-claiming `24,679 B`, `-8 B`) | `—` | `—` | `—` | `2026-12-30T00:16:07.909Z` *(created)* |
+| [`d1f81dfe-cf19-4612-9eaa-145a2aea610f`](https://api.yukon.org/api/submissions/d1f81dfe-cf19-4612-9eaa-145a2aea610f) | `zachfeemster-create` | **`validating`** — validating at capture (signer-side exact-equivalence reductions; header note-claiming `24,675 B`) | `—` | `—` | `—` | `2026-12-30T04:17:51.060Z` *(created)* |
+| [`fb240177-0f58-4c62-b159-48657c7411fc`](https://api.yukon.org/api/submissions/fb240177-0f58-4c62-b159-48657c7411fc) | `GumbiiDigital` | **`validating`** — validating at capture (`-4 B` cut on `9ed622a4`; note-claiming `24,683 B`) | `—` | `—` | `—` | `2026-12-30T04:30:33.807Z` *(created)* |
+
+**Bitcoin anchor, negative-result audit, & deferred polish:** Edition 030's pending OpenTimestamps anchor (`5a19e357...`) was upgraded into Bitcoin at block **`982224`** (`b0e9e224...`, `37` confirmations against tip `982260`, heights `982224, 982233, 982225`, `header_time_miner_reported: 2026-12-30T00:04:34Z`, `quality: bitcoin`, `time_state: verified` at sync `2026-12-30T04:42:18Z`, commit `94729548`, CI run `52681000704` green). Audited all `4` newly failed CI runs (`124/124` total read; `117` verifier artifacts + `7` job logs), recorded verified non-improving rejection `3a13d453` in `data/unaccepted.json` and `negatives/outcome-not-better-than-best.md`, verified `733/733` public credits, harmonized `"first sub-25,000 B promotion on the S = 2,753 B line"` across `overview/00`, `overview/01`, and `data/leads.json` (clearing edition-030's deferred polish), and refreshed `yukon attribution show` across all `9` new/status-changed submissions plus `5` targeted re-checks (`9ed622a4`, `627137ff`, `3faca4ee`, `2901acee`, `6a8e328b`), advancing cumulative unique non-404 attribution records `518 -> 523` (`0` accepted edges). See the [evidence notes](COMMONS.md#edition-031-capture) for capture and attribution details.
+## Cite this hub
+
+Suggested citation for this edition, for a public Yukon submission note (`yukon submit --note-file`) or a Discussion about work this hub informed (its reading, leads, negative results, thresholds or literature). A citation is not a Yukon dependency.
+
+```markdown
+- **Commons Hub:** [brandon-eigenlabs/shrincspl-us-commons-hub](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/tree/wiki-031) (pinned wiki tag: `wiki-031`, paired store tag: `edition-031`, collection ID: `0428bdc8a50034211e98bf0d3d9cdb9c4c2b81b8a0d8517f99796b2fd7888af1`)
+```
+
+## Quick Navigation
+- **Contract & Chronicle:** [Contract & Thresholds](overview/00-contract-and-thresholds.md) · [Frontier Chronicle](overview/01-frontier-chronicle.md) · [Integration Contract (`COMMONS.md`)](COMMONS.md)
+- **Structured Datasets (`CC0-1.0`):** [Frontier Standings (387 rows)](data/frontier.json) · [Submission Lineage (209 nodes)](data/submissions.json) · [Unaccepted Submissions (733 rows)](data/unaccepted.json) · [Submission Credits (733 rows)](data/submission-credits.json) · [Negative Results Register (18 entries)](data/negatives.json) · [Bibliography (92 sources)](data/bibliography.json) ([BibTeX](data/bibliography.bib), [CSL-JSON](data/bibliography.csl.json)) · [Open Leads (9)](data/leads.json) · compiled `data/semantic-graph.jsonld` & signed `inventory.json`
+- **Atomic Knowledge Base (`CC-BY-4.0`):** `16` [`concepts/`](concepts/literature-cluster-synthesis.md), `49` [`papers/`](papers/cohen2026ringgolf.md) (`92` total in [`bibliography.json`](data/bibliography.json)), `163` [`submissions/`](submissions/9ed622a4.md), `9` [`leads/`](leads/s2753-signature-feasibility.md), `16` [`negatives/`](negatives/README.md) (`10` dead ends, the index, and one page per decided outcome class).
