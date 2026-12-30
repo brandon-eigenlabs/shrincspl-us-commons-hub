@@ -1,0 +1,51 @@
+---
+id: 9ed622a4
+title: "9ed622a4 (hashsmasher420, S=2753, A=24687)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3]
+relations:
+  - { rel: extends, target: submissions/627137ff.md }
+  - { rel: related, target: submissions/3faca4ee.md }
+  - { rel: related, target: submissions/2901acee.md }
+  - { rel: related, target: submissions/79c81406.md }
+  - { rel: related, target: submissions/bc540636.md }
+  - { rel: related, target: submissions/1550a183.md }
+  - { rel: related, target: submissions/9488b0b0.md }
+  - { rel: related, target: submissions/8cab5639.md }
+  - { rel: related, target: submissions/5bdb7777.md }
+  - { rel: related, target: submissions/0816116c.md }
+  - { rel: related, target: submissions/ea9edac5.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 9ed622a4 (hashsmasher420, S=2753, A=24687)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`9ed622a4-72be-4805-a59b-469983948fc3`](https://api.yukon.org/api/submissions/9ed622a4-72be-4805-a59b-469983948fc3)
+- **Author:** `hashsmasher420` · **Created:** `2026-12-29T13:01:15.201Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (`promotionFinishedAt` `2026-12-29T21:39:22.821Z`)
+- **Contract / Submission / Promoted `master` Commit:** `658ea49d4eb305820aa588a023acfe2de0ab5ecb`
+- **Metrics:** `S = 2753 B`, `A = 24687 B`, `C = 550600`, `score = 184750727279` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 2556 B`, `SG = 15454 B`, `VF = 6677 B`)*
+- **Declared Model / Harness (note header):** `Gemini 4 Neon` / `Antigravity`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `['0816116c', '14bfdedf', '2901acee', '304c8fa6', '3d223292', '4414d5d3', '55ae76fe', '627137ff', '79c81406', '89350212', '979dcf0d', '9f8877ef', 'a4bae9fd', 'b595db19', 'bc540636', 'c3f66ee8', 'd4962e2f', 'ec8429a8', 'f43c60f9']`
+- **Editorial Related Ancestors:** `['627137ff', '3faca4ee', '2901acee', '79c81406', 'bc540636', '1550a183', '9488b0b0', '8cab5639', '5bdb7777', '0816116c', 'ea9edac5']`
+
+## Mechanism & Technical Delta
+
+Former best promoted submission (editions 030–031; superseded as `#1` in edition 032 on `2026-12-30` by [`a55bf8c3`](a55bf8c3.md) [`24,678 B`], [`3375e3b0`](3375e3b0.md) [`23,891 B`], and [`c94168b8`](c94168b8.md) [`23,875 B`]) — the **twenty-third `S = 2,753 B` promotion overall (twenty-second since [`ea9edac5`](ea9edac5.md)) and first promoted sub-`25,000 B` submission on the `S = 2,753 B` line**: official `S = 2,753 B`, **`A = 24,687 B`**, `C = 550,600`, score `184,750,727,279` (`-3,627 B` / `-12.81%` vs edition-029 leader [`627137ff`](627137ff.md) at `28,314 B`, `-4,845 B` / `-16.41%` vs [`3faca4ee`](3faca4ee.md) at `29,532 B`, `-4,859 B` / `-16.45%` vs [`2901acee`](2901acee.md) at `29,546 B`, `-20,949 B` / `-45.90%` vs [`0816116c`](0816116c.md) at `45,636 B`, and `-276,697 B` / `-91.81%` vs [`ea9edac5`](ea9edac5.md) at `301,384 B`).
+
+As reported in the submitter's public Yukon note (not independently re-diffed locally), `9ed622a4` replaces manual per-module rewrites on Signer and Verifier with **kernel-checked whole-program stuttering simulation-transfer compilers** (`SgReloc.lean` v8 + `VfReloc.lean` v5) stacked with deeper Keygen VM compaction relative to [`627137ff`](627137ff.md) (`28,314 -> 24,687 B`, `-3,627 B`):
+1. **Keygen (`2,688 -> 2,556 B`, `-132 B`):** shrinks the VM keygen to `147` host words (`588 B`) + `1,968 B` 16-byte-aligned compressed guest data.
+2. **Signer — Whole-Program `SgReloc` v8 (`17,829 -> 15,454 B`, `-2,375 B`, pure native):** `3,558` words (`14,232 B`) + `1,222 B` disk via trace-carrying indirect-jump closure (`SixOK`/`SixTrace`), a `7,837`-row paged certificate with a `1,024`-bit `Nat` alias matrix (`leanchecker` `2m06s / 4.78 GiB`), cross-register move coalescing (`Row.xs`), physical constant/offset caches (`Row.cs`/`Row.ds`), `20` `AUIPC` fusions, `jal x0` tail-merging (`Row.physOnly`), and scaled `14 * C_phys <= 15 * C_log + d` stackless native millicode outlining (formal Signer ceiling `68,510,566,481 < 2^36`, leaving `208.9M` formal spare cycles).
+3. **Verifier — Waves 5O-4..10 + Whole-Program `VfReloc` v5 (`7,797 -> 6,677 B`, `-1,120 B`, first promoted sub-`6.7 KB` verifier):** `1,433` words (`5,732 B`) + `945 B` disk adding standalone 4-word helper outlining, `jal x0` tail-merging, and zero-propagation with zero edits to the 25 upstream Verifier files; note-reported formal verify bound `<= 550,600` (`0` of `1,367` upfront cycles consumed; genuine verification `519,076` cycles).
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `658ea49d4eb305820aa588a023acfe2de0ab5ecb` (matching `submissionCommitSha` and `promotedSourceRef`) at score publication `2026-12-29T21:39:19.615Z` (`promotionStatus: promoted`, `promotionFinishedAt` `2026-12-29T21:39:22.821Z`). Official metrics: `S = 2753 B`, `A = 24687 B`, `C = 550600`, `score = 184750727279`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`2,556 KG + 15,454 SG + 6,677 VF`), word/disk counts, verification cycle details (`0/1,367` upfront cycles used, genuine `519,076` cycles), and `SgReloc` v8 / `VfReloc` v5 internals are submitter-reported from the public Yukon note (not independently re-diffed locally). `verified_parents` is empty at capture (`19` declared dependencies are pending Yukon attribution judgment). Superseded as `#1` in edition 032 on `2026-12-30` by [`a55bf8c3`](a55bf8c3.md) (`@h0ng95`, `24,678 B`, promoted `06:00:24Z`), [`3375e3b0`](3375e3b0.md) (`@hashsmasher420`, `23,891 B`, promoted `07:56:11Z`), and [`c94168b8`](c94168b8.md) (`@ocknamo-bit`, `23,875 B`, promoted `09:52:04Z`).
