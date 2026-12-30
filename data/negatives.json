@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-30T10:43:25Z",
+  "as_of": "2026-12-30T16:46:05Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "negatives": [
@@ -111,6 +111,38 @@
       ],
       "submissions": [
         "6d5b009a-9613-4423-a012-04b2e3189fa8"
+      ]
+    },
+    {
+      "id": "s2721-short-middle-gate",
+      "title": "Two shorter middle rounds miss the repeated-signature proof budget at 2,721 bytes",
+      "kind": "measured-regression",
+      "page": "negatives/s2721-short-middle-gate.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "The tested layout with height two at rounds 7 and 13 fits the inherited J9 repeated-signature proof budget at 2,721 bytes.",
+      "revisit_if": "A new proof covers both the repeated-signature and FireFact obligations for this exact layout, or corrected evidence reverses the audit.",
+      "leads": [
+        "s2753-signature-feasibility"
+      ],
+      "cites": [],
+      "submissions": [
+        "9ed622a4-72be-4805-a59b-469983948fc3"
+      ]
+    },
+    {
+      "id": "s2752-path-matching-cost",
+      "title": "Saving one byte by matching more path nodes exceeds the modeled signing budget",
+      "kind": "measured-regression",
+      "page": "negatives/s2752-path-matching-cost.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "The tested 2,752-byte matching and merge schedule stays within the signing limit in the two recorded single-pass workloads.",
+      "revisit_if": "A revised signer pays for the extra matches and accounts for list limits and retries, or corrected measurements change the result.",
+      "leads": [
+        "s2753-signature-feasibility"
+      ],
+      "cites": [],
+      "submissions": [
+        "9ed622a4-72be-4805-a59b-469983948fc3"
       ]
     },
     {
@@ -248,7 +280,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "cancelled-by-submitter",
-      "rows": 377
+      "rows": 379
     },
     {
       "id": "outcome-failed-ci-step",
@@ -262,7 +294,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-ci-step",
-      "rows": 126
+      "rows": 127
     },
     {
       "id": "outcome-failed-before-any-step",
