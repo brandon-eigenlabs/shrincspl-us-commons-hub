@@ -11,28 +11,28 @@ The live reader is an unsigned presentation of selected fields from the paired e
 Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core and Chromium. Set CHROME to a local Chromium executable if needed.
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 30
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 31
 node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 030
+## Edition 031
 
-386 accepted submissions plus the baseline, 725 other outcomes (`3` validating; `9ed622a4` promoted `#1` at `S = 2,753 B, A = 24,687 B` — twenty-third `S = 2,753 B` promotion overall, first promoted `< 25,000 B` on the `S = 2,753 B` line, `-3,627 B` / `-12.81%` vs edition-029 leader `627137ff`, `-4,845 B` / `-16.41%` vs `3faca4ee`, and `-4,859 B` / `-16.45%` vs `2901acee`; `5` `@zachfeemster-create` runs [`c13394de`, `cd7f2541`, `f451da98`, `3b829fb5`, `bf8e7df3`] settled as `failed` `lean-error`, `0` OOM; `2` runs cancelled [`5cc0f7f8`, `f6c29c28`]; `3` contenders `validating` [`3a13d453`, `a55bf8c3`, `3375e3b0`]; `120` failed runs classified; all `10` edition-028/029 editorial OOM suffixes stripped from literal `failure_excerpt` strings), 163 selected studies, 92 grounded primary bibliography works (Domain C `5 -> 21`, `0` extra `papers/*.md` sprawl), 16 concept syntheses (including `literature-cluster-synthesis`), and 9 open leads. [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-030/COMMONS.md).
+386 accepted submissions plus the baseline, 733 other outcomes (`6` validating; `9ed622a4` remains promoted `#1` at `S = 2,753 B, A = 24,687 B`; `@stutxo`'s `3a13d453` passed full official verification at `S = 2,753 B, A = 28,302 B, C = 550,600`, score `184,750,730,894`, `-12 B` vs its `627137ff` base before settling `rejected` [`score did not improve current best`] because `9ed622a4` promoted while it validated; `4` `@zachfeemster-create` runs [`e3e960a2`, `c6b4b083`, `6bede5a1`, `183c23af`] settled as `failed` `lean-error`, `0` OOM; `6` contenders `validating` [`a55bf8c3`, `3375e3b0`, `c94168b8`, `9aa25649`, `d1f81dfe`, `fb240177`]; `124` failed runs classified; `edition-030` deferred `"on the S = 2,753 B line"` wording polish harmonized across `overview/00`, `overview/01`, and `data/leads.json`), 163 selected studies, 92 grounded primary bibliography works (`0` extra `papers/*.md` sprawl), 16 concept syntheses (including `literature-cluster-synthesis`), and 9 open leads. [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-031/COMMONS.md).
 
 ## Interactive SHRINCS+ Labs
 
 - **[`#budget`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#budget)** — **Score & Byte-Budget / Entropy-Coder Crossover Lab**
 - **[`#cycles`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#cycles)** — **`< 2^36` `HybRun` Cycle & `M_FTS` Salt-Retry Feasibility Lab**
 
-## Reproduce archived editions 001–029 offline
+## Reproduce archived editions 001–030 offline
 
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-029
-HUB="$PWD" DEST=build python3 src/build.py 29
-cmp build/index.html editions/029/index.html
+git switch --detach reader-030
+HUB="$PWD" DEST=build python3 src/build.py 30
+cmp build/index.html editions/030/index.html
 ```
 
 Use the corresponding number and reader tag to verify older editions.
