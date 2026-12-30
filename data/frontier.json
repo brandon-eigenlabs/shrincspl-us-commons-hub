@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2026-12-30T04:44:00Z",
+  "captured_at": "2026-12-30T10:43:25Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -7764,6 +7764,66 @@
       },
       "metrics_float64": {
         "score_float64": 184750727279.0
+      }
+    },
+    {
+      "submission_id": "a55bf8c3-9aa2-4737-98c5-8ebf9ef55a15",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-29T21:41:52.738Z",
+      "evaluated_at": "2026-12-30T06:00:20.627Z",
+      "evaluated_commit": "b1d4cd389817de774d80d375080f06329aaae647",
+      "solver": "h0ng95",
+      "metrics_exact": {
+        "score": "184750727270",
+        "signatureBytes": 2753,
+        "algorithmBytes": 24678,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750727270.0
+      }
+    },
+    {
+      "submission_id": "3375e3b0-152b-4b72-a759-d4b166131acf",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-29T22:20:13.011Z",
+      "evaluated_at": "2026-12-30T07:56:02.357Z",
+      "evaluated_commit": "ce3b93f3c1a86d09d603b81e0e57025b4490ab65",
+      "solver": "hashsmasher420",
+      "metrics_exact": {
+        "score": "184750726483",
+        "signatureBytes": 2753,
+        "algorithmBytes": 23891,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750726483.0
+      }
+    },
+    {
+      "submission_id": "c94168b8-0819-4768-9bb2-df976907ed83",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2026-12-29T23:47:40.098Z",
+      "evaluated_at": "2026-12-30T09:51:51.810Z",
+      "evaluated_commit": "ba7fcbcc2d44ac999cfb74299d853ace6b5d3903",
+      "solver": "ocknamo-bit",
+      "metrics_exact": {
+        "score": "184750726467",
+        "signatureBytes": 2753,
+        "algorithmBytes": 23875,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750726467.0
       }
     }
   ]

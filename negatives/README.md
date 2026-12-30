@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-30T04:44:00Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2026-12-30T10:43:25Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 10 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 733 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 224 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 736 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 225 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -68,13 +68,13 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
-| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 224 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
-| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 376 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 122 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 225 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
+| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 377 | No. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 126 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-6 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+3 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -92,8 +92,8 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- The Hub checked 124 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 124 logs from 2026-12-24T23:52:20Z to 2026-12-30T04:45:16Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
+- The Hub checked 128 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 128 logs from 2026-12-24T23:52:20Z to 2026-12-30T10:44:28Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- Latest failed-run log read on `2026-12-30 UTC` (`2026-12-30T04:45:16Z`; `+4` new failed runs in edition 031): `e3e960a2` (run `52640518923`, job `162900889853`), `c6b4b083` (run `52648831727`, job `162928793333`), `6bede5a1` (run `52662572732`, job `162974307260`), `183c23af` (run `52670172017`, job `162999275921`) — all four classified `lean-error` from `verify.log` (`lake build` Lean tactic, type, timeout, recursion, and metavariable failures in `Hash.lean`, `WotsDpUnrank.lean`, and `BootPackVf.lean`; `0` OOM confirmed in `.work-vm-console.log`, kept strictly outside literal quoted `failure_excerpt` strings). Edition 031 also adds verified non-improving rejection `3a13d453` (`@stutxo`, official `S = 2,753 B, A = 28,302 B, C = 550,600`, score `184,750,730,894`) to `outcome-not-better-than-best.md`. Earlier `2026-12-29 UTC` (`c13394de`, `cd7f2541`, `f451da98`, `3b829fb5`, `bf8e7df3`, `de0e77f1`, `fc31ad4b`, `ac30573c`, `5ee0375e`, `e68f6482`, `00b5aab5`, `bd37779b`, `9cdc2e54` `lean-error`; `4414d5d3` `10h` `timeout`, `0` OOM), `2026-12-28 UTC` (`424612ff`, `1c6d506b`), `2026-12-27 UTC` (`e2e8cce5`), `2026-12-26 UTC`, and `2026-12-25 UTC` reads remain intact.
+- Latest failed-run log read on `2026-12-30 UTC` (`2026-12-30T10:44:28Z`; `+4` new failed runs in edition 032): `d1f81dfe` (run `52677829431`, job `163024405995`), `0933867a` (run `52688009753`, job `163057715883`), `177c5804` (run `52699228199`, job `163094337945`), `70a6f9d7` (run `52708242921`, job `163123832936`) — all four classified `lean-error` from `verify.log` (`lake build` Lean tactic, type, kernel application, parse, and metavariable failures in `BootPackVf.lean` and `SgReloc.lean`; `0` OOM confirmed in `.work-vm-console.log`, kept strictly outside literal quoted `failure_excerpt` strings). Edition 032 also adds verified non-improving rejection `9aa25649` (`@newjordan`, official `S = 2,753 B, A = 24,679 B, C = 550,600`, score `184,750,727,271`) to `outcome-not-better-than-best.md` and cancelled run `d1f501c6` (`@ocknamo-bit`) to `outcome-cancelled-by-submitter.md`. Earlier `2026-12-30 UTC` (`e3e960a2`, `c6b4b083`, `6bede5a1`, `183c23af` `lean-error`; `3a13d453` verified rejection), `2026-12-29 UTC`, `2026-12-28 UTC`, `2026-12-27 UTC`, `2026-12-26 UTC`, and `2026-12-25 UTC` reads remain intact.
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.

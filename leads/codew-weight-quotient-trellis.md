@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ritter2025shaping]
-submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf]
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83]
 relations:
   - { rel: bounds, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: concepts/bind2codec-bit-layout.md }
@@ -14,6 +14,8 @@ relations:
   - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
   - { rel: related, target: concepts/literature-cluster-synthesis.md }
   - { rel: related, target: submissions/9ed622a4.md }
+  - { rel: related, target: submissions/3375e3b0.md }
+  - { rel: related, target: submissions/c94168b8.md }
   - { rel: related, target: data/unaccepted.json }
 ---
 
@@ -26,9 +28,9 @@ relations:
 - **Cited Primary Works (`data/bibliography.json`):** `ritter2025shaping`
 - **Linked Concepts:** [`bind2codec-bit-layout`](../concepts/bind2codec-bit-layout.md), [`bgs-cc-guarded-dag`](../concepts/bgs-cc-guarded-dag.md), [`shared-octet-merges-bbo`](../concepts/shared-octet-merges-bbo.md), [`lean4-kernel-replay-hygiene`](../concepts/lean4-kernel-replay-hygiene.md)
 
-## Hypothesis & Edition 030 Baseline (`9ed622a4`, `A = 24,687 B`)
+## Hypothesis & Active Edition 032 Baseline (`c94168b8`, `A = 23,875 B`)
 
-The weighted enumerative codebooks in CodeW and SmallCw admit smaller RV64IM rank and unrank implementations by combining layer-wise weight normalization from Ritter's "Section II, Equation (1)" with ordered parallel-edge multiplicities from "Section II-A, Algorithms 1–2". Grouping equal-weight transitions reduces redundant counting operations while preserving the original symbol ordering. The target is a net reduction of at least 64 B in aggregate A relative to the promoted S = 2,753 B baseline (24,687 B at edition-030 promoted #1 9ed622a4). Candidate-specific diagnostic note from validating public submission 3375e3b0-152b-4b72-a759-d4b166131acf (submitter-reported on its own 23,891 B validating image, pending official verification and not an independent local disassembly of promoted 9ed622a4): direct audit on its verifyImage reported gcd = 1 across all 8 decoded weight layers (1,224 phys B code + 416 B CW/paired disk packets) with at most 8 B theoretical packed savings (far below the 64 B stop criterion); kept open pending independent verification against 9ed622a4 or a distinct weight-encoding scheme.
+The weighted enumerative codebooks in CodeW and SmallCw admit smaller RV64IM rank and unrank implementations by combining layer-wise weight normalization from Ritter's "Section II, Equation (1)" with ordered parallel-edge multiplicities from "Section II-A, Algorithms 1–2". Grouping equal-weight transitions reduces redundant counting operations while preserving the original symbol ordering. The target is a net reduction of at least 64 B in aggregate A relative to the active promoted S = 2,753 B baseline (23,875 B at edition-032 promoted #1 c94168b8, <= 23,811 B; originally calibrated against edition-030 9ed622a4 at 24,687 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by data-only c94168b8 at 23,875 B with unchanged 6,637 B verifier; submitter-reported diagnostic from its public note, not an independent local disassembly): direct audit on its verifyImage reported gcd = 1 across all 8 decoded weight layers (1,224 phys B code + 416 B CW/paired disk packets) with at most 8 B theoretical packed savings (far below the 64 B stop criterion); kept open pending independent verification or a distinct weight-encoding scheme.
 
 ## Test Protocol
 
@@ -40,4 +42,4 @@ Prove preservation of exact codebook cardinality, original rank ordering, rank/u
 
 ## Stop Criteria
 
-Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,753 B, C exceeds 550,600, signing exceeds its strict 2^36-cycle bound, or kernel replay fails.
+Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 23,811 B against edition-032 c94168b8; historically <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,753 B, C exceeds 550,600, signing exceeds its strict 2^36-cycle bound, or kernel replay fails.

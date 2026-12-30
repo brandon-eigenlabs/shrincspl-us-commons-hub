@@ -5,7 +5,7 @@ role: lead
 status: benchmark-ready
 licence: CC-BY-4.0
 cites: [xu2026outlining, yuan2025outlining]
-submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf]
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83]
 relations:
   - { rel: bounds, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
@@ -13,6 +13,8 @@ relations:
   - { rel: motivates, target: concepts/lean4-kernel-replay-hygiene.md }
   - { rel: related, target: concepts/literature-cluster-synthesis.md }
   - { rel: related, target: submissions/9ed622a4.md }
+  - { rel: related, target: submissions/3375e3b0.md }
+  - { rel: related, target: submissions/c94168b8.md }
   - { rel: related, target: data/unaccepted.json }
 ---
 
@@ -25,9 +27,9 @@ relations:
 - **Cited Primary Works (`data/bibliography.json`):** `xu2026outlining`, `yuan2025outlining`
 - **Linked Concepts:** [`rv64im-superoptimization-catalog`](../concepts/rv64im-superoptimization-catalog.md), [`harvard-kgvm-sgvm-architecture`](../concepts/harvard-kgvm-sgvm-architecture.md), [`lean4-kernel-replay-hygiene`](../concepts/lean4-kernel-replay-hygiene.md)
 
-## Hypothesis & Edition 030 Baseline (`9ed622a4`, `A = 24,687 B`)
+## Hypothesis & Active Edition 032 Baseline (`c94168b8`, `A = 23,875 B`)
 
-The expanded link-register and call-distance model in Xu's "Abstract & Target-Aware RISC-V Cost Model Evaluation (93 Embedded Benchmarks)" and Yuan et al. (2025) motivates stackless extraction of repeated native RV64IM sequences. Edition-030 promoted #1 9ed622a4 (A = 24,687 B, -3,627 B vs 627137ff) already deployed stackless millicode outlining inside SgReloc v8 and VfReloc v5; this lead tracks whether remaining liveness-compatible native sequences across keygen, signer, and cold/upfront verifier setup paths (including shorter L = 3..5 cold helpers spending unused upfront verifier cycles while keeping the hot verifier hash loop inline) can yield at least 128 B additional net reduction below 9ed622a4 (<= 24,559 B). Candidate-specific diagnostic note from validating public submission 3375e3b0-152b-4b72-a759-d4b166131acf (submitter-reported on its own 23,891 B validating image, pending official verification and not an independent local disassembly of promoted 9ed622a4): residual L = 6..12 straight-line scans on its Signer/Verifier found zero additional profitable helpers, pointing toward shorter L = 3..5 cold helpers and tail-jump sequences as the main residual target.
+The expanded link-register and call-distance model in Xu's "Abstract & Target-Aware RISC-V Cost Model Evaluation (93 Embedded Benchmarks)" and Yuan et al. (2025) motivates stackless extraction of repeated native RV64IM sequences. Edition-030 promoted #1 9ed622a4 (A = 24,687 B, -3,627 B vs 627137ff) already deployed stackless millicode outlining inside SgReloc v8 and VfReloc v5; this lead tracks whether remaining liveness-compatible native sequences across keygen, signer, and cold/upfront verifier setup paths (including shorter L = 3..5 cold helpers spending unused upfront verifier cycles while keeping the hot verifier hash loop inline) can yield at least 128 B additional net reduction below the active promoted baseline c94168b8 (23,875 B, target <= 23,747 B; originally calibrated against edition-030 9ed622a4 at 24,687 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by data-only c94168b8 at 23,875 B with identical 3,082w signer and 6,637 B verifier code; submitter-reported diagnostic from its public note, not an independent local disassembly): residual L = 6..12 straight-line scans on its Signer/Verifier found zero additional profitable helpers, pointing toward shorter L = 3..5 cold helpers and tail-jump sequences as the main residual target.
 
 ## Test Protocol
 
@@ -39,4 +41,4 @@ Prove extracted-block equivalence over live registers, memory, stack state, prog
 
 ## Stop Criteria
 
-Terminate candidate extraction when no remaining liveness-compatible sequence yields positive assembled savings. Reject the prototype if net savings in aggregate A fall below 128 B relative to the target baseline (<= 24,559 B against edition-030 9ed622a4), any accepted helper requires unaccounted stack spills, the signing or keygen resource contract fails, S exceeds 2,753 B, C exceeds 550,600, or foundational machine-code equivalence cannot be established.
+Terminate candidate extraction when no remaining liveness-compatible sequence yields positive assembled savings. Reject the prototype if net savings in aggregate A fall below 128 B relative to the target baseline (<= 23,747 B against edition-032 c94168b8; historically <= 24,559 B against edition-030 9ed622a4), any accepted helper requires unaccounted stack spills, the signing or keygen resource contract fails, S exceeds 2,753 B, C exceeds 550,600, or foundational machine-code equivalence cannot be established.

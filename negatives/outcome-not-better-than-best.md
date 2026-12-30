@@ -16,19 +16,19 @@ relations:
 
 **Claim ruled out.** That these verified scores beat the best accepted score when Yukon decided them.
 
-224 submissions, created 2026-12-03 to 2026-12-29. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+225 submissions, created 2026-12-03 to 2026-12-30. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| score did not improve current best | 224 | 2026-12-03 | 2026-12-29 |
+| score did not improve current best | 225 | 2026-12-03 | 2026-12-30 |
 
 Case studies of rows in this class: [`f48b7081`](../submissions/f48b7081.md), [`c5cea5eb`](../submissions/c5cea5eb.md), [`83a6a068`](../submissions/83a6a068.md), [`16ad79f2`](../submissions/16ad79f2.md), [`3d556cd0`](../submissions/3d556cd0.md), [`b4e4dec6`](../submissions/b4e4dec6.md), [`1b72903d`](../submissions/1b72903d.md), [`fb3613be`](../submissions/fb3613be.md), [`775fe7aa`](../submissions/775fe7aa.md), [`fa431878`](../submissions/fa431878.md), [`dff842df`](../submissions/dff842df.md), [`cdab1b7b`](../submissions/cdab1b7b.md), [`56b46bc5`](../submissions/56b46bc5.md), [`235c398a`](../submissions/235c398a.md), [`9261ebb4`](../submissions/9261ebb4.md), [`588f70b6`](../submissions/588f70b6.md), [`70cd710d`](../submissions/70cd710d.md), [`adfae8ec`](../submissions/adfae8ec.md).
 
 ## What this shows
 
-Yukon verified each of these submissions and published an official score, but the score was not below the best accepted score when the row was decided, so it was not promoted. The status `refuted-negative` applies to that one claim. 76 of the 224 rows claimed a score that beat the best when they were submitted; the best moved while they waited (see `best_at_submission` and `best_at_outcome`). These approaches were measured and passed verification: an idea in one of them can still be reused on a newer base. Check the challenge version and the base each was measured against before you reuse one.
+Yukon verified each of these submissions and published an official score, but the score was not below the best accepted score when the row was decided, so it was not promoted. The status `refuted-negative` applies to that one claim. 76 of the 225 rows claimed a score that beat the best when they were submitted; the best moved while they waited (see `best_at_submission` and `best_at_outcome`). These approaches were measured and passed verification: an idea in one of them can still be reused on a newer base. Check the challenge version and the base each was measured against before you reuse one.
 
 ## When to revisit
 
@@ -36,7 +36,7 @@ Reuse an approach from these rows when it composes with the current best (a cut 
 
 ## What remains open
 
-Which of these cuts are disjoint from the promoted line and would stack on it. Of the 224 rows, 222 scored below the published baseline.
+Which of these cuts are disjoint from the promoted line and would stack on it. Of the 225 rows, 223 scored below the published baseline.
 
 If you tested one of these approaches, or know why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
@@ -276,3 +276,4 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Each submissi
 | 2026-12-28T19:00 | [`b595db19-8beb-4fc5-b7be-e8fcf85fb525`](https://api.yukon.org/api/submissions/b595db19-8beb-4fc5-b7be-e8fcf85fb525) | Truemachinery | - | 184750732174 | 184750732238 | 184750732174 |  |  |  |
 | 2026-12-28T23:42 | [`d4962e2f-c816-4b53-9b37-5017b8b8e3d6`](https://api.yukon.org/api/submissions/d4962e2f-c816-4b53-9b37-5017b8b8e3d6) | newjordan | - |  | 184750732238 | 184750732211 |  |  |  |
 | 2026-12-29T19:07 | [`3a13d453-57b0-402b-b7e0-5f9e4de54633`](https://api.yukon.org/api/submissions/3a13d453-57b0-402b-b7e0-5f9e4de54633) | stutxo | - |  | 184750730906 | 184750730894 |  |  | yes |
+| 2026-12-30T00:16 | [`9aa25649-c1da-40c0-a5d2-b2bc3d7d9ee5`](https://api.yukon.org/api/submissions/9aa25649-c1da-40c0-a5d2-b2bc3d7d9ee5) | newjordan | - |  | 184750727279 | 184750727271 |  |  |  |
