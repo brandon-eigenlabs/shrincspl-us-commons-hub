@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ritter2025shaping]
-submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83, dc727805-0d21-4b3f-aa9a-54e4767a7bc4, d9916584-24fa-4605-9904-af085e1603a3, 5db344de-6415-49c4-8fb7-550a337309ad, 660909c8-3006-4ddc-92c1-97e517296dec, dd813227-f58e-4a34-b7cc-6f5ca8f19b38, 34f76a52-2651-4f3f-ae11-f2f0e1e40eeb]
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83, dc727805-0d21-4b3f-aa9a-54e4767a7bc4, d9916584-24fa-4605-9904-af085e1603a3, 5db344de-6415-49c4-8fb7-550a337309ad, 660909c8-3006-4ddc-92c1-97e517296dec, dd813227-f58e-4a34-b7cc-6f5ca8f19b38, 34f76a52-2651-4f3f-ae11-f2f0e1e40eeb, 219e7f7e-74e5-4247-8ba1-b7e5d4d23124]
 relations:
   - { rel: bounds, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: concepts/bind2codec-bit-layout.md }
@@ -22,6 +22,7 @@ relations:
   - { rel: related, target: submissions/660909c8.md }
   - { rel: related, target: submissions/dd813227.md }
   - { rel: related, target: submissions/34f76a52.md }
+  - { rel: related, target: submissions/219e7f7e.md }
   - { rel: related, target: data/unaccepted.json }
 ---
 
@@ -34,9 +35,9 @@ relations:
 - **Cited Primary Works (`data/bibliography.json`):** `ritter2025shaping`
 - **Linked Concepts:** [`bind2codec-bit-layout`](../concepts/bind2codec-bit-layout.md), [`bgs-cc-guarded-dag`](../concepts/bgs-cc-guarded-dag.md), [`shared-octet-merges-bbo`](../concepts/shared-octet-merges-bbo.md), [`lean4-kernel-replay-hygiene`](../concepts/lean4-kernel-replay-hygiene.md)
 
-## Hypothesis & Active Edition 037 Baseline (`34f76a52`, `A = 23,497 B`)
+## Hypothesis & Active Edition 038 Baseline (`219e7f7e`, `A = 23,491 B`)
 
-The weighted enumerative codebooks in CodeW and SmallCw admit smaller RV64IM rank and unrank implementations by combining layer-wise weight normalization from Ritter's "Section II, Equation (1)" with ordered parallel-edge multiplicities from "Section II-A, Algorithms 1–2". Grouping equal-weight transitions reduces redundant counting operations while preserving the original symbol ordering. The target is a net reduction of at least 64 B in aggregate A relative to the active promoted S = 2,753 B baseline (23,497 B at edition-037 promoted #1 34f76a52, <= 23,433 B; historically <= 23,595 B against edition-036 660909c8 at 23,659 B, <= 23,615 B against edition-035 d9916584 at 23,679 B, <= 23,631 B against edition-034 dc727805 at 23,695 B, <= 23,811 B against edition-032 c94168b8 at 23,875 B, and <= 24,623 B against edition-030 9ed622a4 at 24,687 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by c94168b8 at 23,875 B, whose public note reports a data-only signer-disk change with unchanged 6,637 B verifier; submitter-reported diagnostic from 3375e3b0's public note, not an independent local disassembly): direct audit on its verifyImage reported gcd = 1 across all 8 decoded weight layers (1,224 phys B code + 416 B CW/paired disk packets) with at most 8 B theoretical packed savings (far below the 64 B stop criterion); kept open pending independent verification or a distinct weight-encoding scheme.
+The weighted enumerative codebooks in CodeW and SmallCw admit smaller RV64IM rank and unrank implementations by combining layer-wise weight normalization from Ritter's "Section II, Equation (1)" with ordered parallel-edge multiplicities from "Section II-A, Algorithms 1–2". Grouping equal-weight transitions reduces redundant counting operations while preserving the original symbol ordering. The target is a net reduction of at least 64 B in aggregate A relative to the active promoted S = 2,753 B baseline (23,491 B at edition-038 promoted #1 219e7f7e, <= 23,427 B; historically <= 23,433 B against edition-037 34f76a52 at 23,497 B, <= 23,595 B against edition-036 660909c8 at 23,659 B, <= 23,615 B against edition-035 d9916584 at 23,679 B, <= 23,631 B against edition-034 dc727805 at 23,695 B, <= 23,811 B against edition-032 c94168b8 at 23,875 B, and <= 24,623 B against edition-030 9ed622a4 at 24,687 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by c94168b8 at 23,875 B, whose public note reports a data-only signer-disk change with unchanged 6,637 B verifier; submitter-reported diagnostic from 3375e3b0's public note, not an independent local disassembly): direct audit on its verifyImage reported gcd = 1 across all 8 decoded weight layers (1,224 phys B code + 416 B CW/paired disk packets) with at most 8 B theoretical packed savings (far below the 64 B stop criterion); kept open pending independent verification or a distinct weight-encoding scheme.
 
 ## Test Protocol
 
@@ -48,7 +49,7 @@ Prove preservation of exact codebook cardinality, original rank ordering, rank/u
 
 ## Stop Criteria
 
-Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 23,433 B against edition-037 34f76a52; historically <= 23,595 B against edition-036 660909c8, <= 23,615 B against edition-035 d9916584, <= 23,631 B against edition-034 dc727805, <= 23,811 B against edition-032 c94168b8, and <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,753 B, C exceeds 550,600, signing exceeds its strict 2^36-cycle bound, or kernel replay fails.
+Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 23,427 B against edition-038 219e7f7e; historically <= 23,433 B against edition-037 34f76a52, <= 23,595 B against edition-036 660909c8, <= 23,615 B against edition-035 d9916584, <= 23,631 B against edition-034 dc727805, <= 23,811 B against edition-032 c94168b8, and <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,753 B, C exceeds 550,600, signing exceeds its strict 2^36-cycle bound, or kernel replay fails.
 
 > **Edition 034 standing note (`2026-12-30T22:44:30Z`):** Active thresholds above are rebased onto promoted `#1` [`dc727805`](../submissions/dc727805.md) (`23,695 B`, submitter-reported `2,436 B` KG [`117w` code + `1,968 B` data] / `14,678 B` SG [`107w` host + `1,200 B` tape + `2,957w` suffix + `1,222 B` disk] / `6,581 B` VF [`1,409w` code + `945 B` disk]); earlier `3375e3b0` / `c94168b8` diagnostics above remain historical pending fresh disassembly on `dc727805`.
 
@@ -57,3 +58,5 @@ Reject if normalized reachable-state counts or repeated-weight multiplicities pr
 > **Edition 036 standing note (`2026-12-31T10:43:56Z`):** Active thresholds above are rebased onto promoted `#1` [`660909c8`](../submissions/660909c8.md) (`23,659 B`, submitter-reported `2,436 B` KG / `14,650 B` SG [`3,061w` + `2,406 B`] / `6,573 B` VF [`1,407w` + `945 B`]); earlier `3375e3b0` / `c94168b8` diagnostics above remain historical pending fresh disassembly on `660909c8`.
 
 > **Edition 037 standing note (`2026-12-31T16:44:52Z`):** Active thresholds above are rebased onto promoted `#1` [`34f76a52`](../submissions/34f76a52.md) (`23,497 B`, submitter-reported `2,436 B` KG / `14,496 B` SG [`3,025w` + `1,200 B` tape + `1,196 B` disk] / `6,565 B` VF [`1,405w` + `945 B`]); earlier diagnostics above remain historical pending fresh disassembly on `34f76a52`.
+
+> **Edition 038 standing note (`2026-12-31T22:44:50Z`):** Active thresholds above are rebased onto promoted `#1` [`219e7f7e`](../submissions/219e7f7e.md) (`23,491 B`, submitter-reported `2,436 B` KG / `14,490 B` SG [`3,025w` + `1,200 B` tape + `1,190 B` disk] / `6,565 B` VF [`1,405w` + `945 B`]); earlier diagnostics above remain historical pending fresh disassembly on `219e7f7e`.
