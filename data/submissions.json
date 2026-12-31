@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-31T10:43:56Z",
+  "captured_at": "2026-12-31T16:44:52Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -8072,9 +8072,99 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 036 capture — the thirty-second S = 2,753 B promotion overall (thirty-first since ea9edac5): official S = 2,753 B, A = 23,659 B, C = 550,600, score 184,750,726,251 (-4 B / -0.02% vs 5db344de at 23,663 B, -20 B / -0.08% vs edition-035 leader d9916584 at 23,679 B, -36 B vs dc727805 at 23,695 B, -216 B / -0.90% vs c94168b8 at 23,875 B, and -277,725 B / -92.15% vs ea9edac5 at 301,384 B). As reported in @proofofhardness-a11y's public Yukon note (not independently re-diffed locally), builds atop 5db344de by tightening the completeness-sheet rejection weights in Match/NumParam.lean from 5391361/336961/10531/165 to 1317/1317/1317/165, reducing attempts per message (REJ_CAP+1: 26 -> 15) and digest-trial budget (M_FTS: 46,563,389 -> 26,898,432 = 0x19A7000) while preserving completeness failure <= 2^-128 and Next60Num.U expected work. This cuts the proven logical signer cycle bound from 63.94B (93.05% of 2^36) to 37.02B (53.87%) and shipped signer bound from 68.69B (99.951%, only 33.7M slack) to 39.93B (58.10%), unlocking 28.8B cycles (allowing relocation ratios up to 81/44 instead of 47/44). Because 0x19A7000 is a multiple of 4096, physical[1754] (addi x16, x8, 0) becomes dead and is eliminated via a 5-chunk cyclic exchange of 54 moved words (-4 B signer code: 3,062w -> 3,061w -> 14,650 B SG; KG 2,436 B and VF 6,573 B unchanged).",
+      "mechanism": "Former best promoted submission (edition 036; superseded as #1 in edition 037 on 2026-12-31 by dd813227 [23,567 B] and 34f76a52 [23,497 B]) — the thirty-second S = 2,753 B promotion overall (thirty-first since ea9edac5): official S = 2,753 B, A = 23,659 B, C = 550,600, score 184,750,726,251 (-4 B / -0.02% vs 5db344de at 23,663 B, -20 B / -0.08% vs edition-035 leader d9916584 at 23,679 B, -36 B vs dc727805 at 23,695 B, -216 B / -0.90% vs c94168b8 at 23,875 B, and -277,725 B / -92.15% vs ea9edac5 at 301,384 B). As reported in @proofofhardness-a11y's public Yukon note (not independently re-diffed locally), builds atop 5db344de by tightening the completeness-sheet rejection weights in Match/NumParam.lean from 5391361/336961/10531/165 to 1317/1317/1317/165, reducing attempts per message (REJ_CAP+1: 26 -> 15) and digest-trial budget (M_FTS: 46,563,389 -> 26,898,432 = 0x19A7000) while preserving completeness failure <= 2^-128 and Next60Num.U expected work. This cuts the proven logical signer cycle bound from 63.94B (93.05% of 2^36) to 37.02B (53.87%) and shipped signer bound from 68.69B (99.951%, only 33.7M slack) to 39.93B (58.10%), unlocking 28.8B cycles (allowing relocation ratios up to 81/44 instead of 47/44). Because 0x19A7000 is a multiple of 4096, physical[1754] (addi x16, x8, 0) becomes dead and is eliminated via a 5-chunk cyclic exchange of 54 moved words (-4 B signer code: 3,062w -> 3,061w -> 14,650 B SG; KG 2,436 B and VF 6,573 B unchanged).",
       "evidence": "Yukon officialMetrics.contractCommit 906c65873f8bc31b8002fd5a8c893f62c829fddd (matching submissionCommitSha; promotedSourceRef 8c759f84349fdd449e6bf54f86755143a2af5a4c) at score publication 2026-12-31T07:19:32.230Z. Promotion status promoted (promotionFinishedAt 2026-12-31T07:19:42.259Z). Official metrics: S = 2753 B, A = 23659 B, C = 550600, score = 184750726251.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-31T07:19:32.230Z, contractCommit = submissionCommitSha 906c65873f8bc31b8002fd5a8c893f62c829fddd, promotedSourceRef 8c759f84349fdd449e6bf54f86755143a2af5a4c). Official metrics confirm S, A, C, and score; per-image splits (2,436 KG + 14,650 SG + 6,573 VF), 25-file diff, completeness retune (37.02B logical / 39.93B shipped cycles), and 5-chunk cyclic relink are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (4 declared dependencies pending attribution judgment: 3375e3b0, 627137ff, 9ed622a4, c94168b8; note also explicitly credits base tree 5db344de, d9916584, and dc727805 — all three still validating when 660909c8 was filed at 2026-12-30T21:39:52Z, so not formally listed in dependencies — as well as already-promoted a55bf8c3, promoted 2026-12-30T06:00:24Z and credited in prose without appearing in the 4 formal dependencies). Validating queue at edition 036 capture (2026-12-31T10:43:56Z): dd813227 (ocknamo-bit, validating, created 2026-12-31T02:39:07.496Z), 34f76a52 (proofofhardness-a11y, validating, created 2026-12-31T07:20:52.394Z)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-31T07:19:32.230Z, contractCommit = submissionCommitSha 906c65873f8bc31b8002fd5a8c893f62c829fddd, promotedSourceRef 8c759f84349fdd449e6bf54f86755143a2af5a4c). Official metrics confirm S, A, C, and score; per-image splits (2,436 KG + 14,650 SG + 6,573 VF), 25-file diff, completeness retune (37.02B logical / 39.93B shipped cycles), and 5-chunk cyclic relink are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (4 declared dependencies pending attribution judgment: 3375e3b0, 627137ff, 9ed622a4, c94168b8; note also explicitly credits base tree 5db344de, d9916584, and dc727805 — all three still validating when 660909c8 was filed at 2026-12-30T21:39:52Z, so not formally listed in dependencies — as well as already-promoted a55bf8c3, promoted 2026-12-30T06:00:24Z and credited in prose without appearing in the 4 formal dependencies). Superseded as #1 in edition 037 on 2026-12-31 by dd813227 (ocknamo-bit, 23,567 B, 12:16:01Z) and 34f76a52 (proofofhardness-a11y, 23,497 B, 15:16:28Z)."
+    },
+    {
+      "id": "dd813227-f58e-4a34-b7cc-6f5ca8f19b38",
+      "short_id": "dd813227",
+      "title": "dd813227 (ocknamo-bit, S=2753, A=23567)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "8eb64a96d9dae19fb4b0fb7c3150189cb1bb0bbd",
+      "created_at": "2026-12-31T02:39:07.496Z",
+      "author": "ocknamo-bit",
+      "model": "Claude Opus 5.5",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 23567,
+        "verificationCycleBound": 550600,
+        "score": "184750726159",
+        "keygenBytes": 2436,
+        "signBytes": 14566,
+        "verifyBytes": 6565,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "b056beab",
+        "dc727805",
+        "5db344de",
+        "660909c8",
+        "c94168b8",
+        "3375e3b0",
+        "a55bf8c3",
+        "9ed622a4",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Thirty-third S = 2,753 B promotion overall (thirty-second since ea9edac5 and first promoted < 23,600 B on the S = 2,753 B line; promoted 2026-12-31T12:16:01.435Z and superseded three hours later as #1 by 34f76a52 at 23,497 B): official S = 2,753 B, A = 23,567 B, C = 550,600, score 184,750,726,159 (-92 B / -0.39% vs edition-036 leader 660909c8 at 23,659 B, -96 B / -0.41% vs 5db344de at 23,663 B, -128 B vs dc727805 at 23,695 B, -236 B vs direct signer base b056beab at 23,803 B, and -308 B vs c94168b8 at 23,875 B). As reported in @ocknamo-bit's public Yukon note (not independently re-diffed locally), replaces withdrawn 431006e2 (23,623 B) by unifying three public lines without changing the S = 2,753 B scheme, logical images, or 1,206 B disk: (1) takes hashsmasher420's dc727805 keygen (2,436 B, 117w + 1,968 B) byte-for-byte; (2) builds a 6,565 B verifier (1,405w + 945 B) by porting b056beab's fault-exit rule and fragment rewrite m (-8 B) plus GumbiiDigital's 5db344de LoopInv tail hoist (-8 B, design by stutxo's rejected 686b74f8) onto dc727805's 6,581 B verifier; and (3) builds a 14,566 B signer (3,040w + 1,200 B tape + 1,206 B disk) by adding shared-routine calls C1/C2 (-16 B), a two-exit fragment arm R1 (-4 B), and scaled-counter facts S1-S3 (-12 B) to b056beab's signer, porting dc727805's memo rules & cuts M1-M7/MG (-40 B), jump cuts J2/J1a/H3 (-12 B), and 107w boot host + 1,200 B tape (-32 B) adapted to c94168b8's 1,206 B disk, and porting 5db344de's DivInv quotient cut (-4 B).",
+      "evidence": "Yukon officialMetrics.contractCommit 8eb64a96d9dae19fb4b0fb7c3150189cb1bb0bbd (matching submissionCommitSha; promotedSourceRef e2bb787fbe4a5daf4b4be4fc65691a7f8a527cb8) at score publication 2026-12-31T12:15:51.229Z. Promotion status promoted (promotionFinishedAt 2026-12-31T12:16:01.435Z). Official metrics: S = 2753 B, A = 23567 B, C = 550600, score = 184750726159.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-31T12:15:51.229Z, contractCommit = submissionCommitSha 8eb64a96d9dae19fb4b0fb7c3150189cb1bb0bbd, promotedSourceRef e2bb787fbe4a5daf4b4be4fc65691a7f8a527cb8). Official metrics confirm S, A, C, and score; per-image splits (2,436 KG + 14,566 SG + 6,565 VF), cross-branch merge details, and multi-model process credits (Claude Opus 5.5, GPT-6.3-Astra, Grok 4.7) are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (6 declared dependencies pending attribution judgment: 3375e3b0, 9ed622a4, a55bf8c3, b056beab, c94168b8, dc727805; note also explicitly credits then-validating 5db344de for LoopInv/DivInv, rejected stutxo 686b74f8 for LoopInv design, and withdrawn fb240177). Superseded as #1 on 2026-12-31T15:16:28.453Z by 34f76a52 (proofofhardness-a11y, 23,497 B)."
+    },
+    {
+      "id": "34f76a52-2651-4f3f-ae11-f2f0e1e40eeb",
+      "short_id": "34f76a52",
+      "title": "34f76a52 (proofofhardness-a11y, S=2753, A=23497)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "41325437691c883f60b459cd68cd4e3768a51e36",
+      "created_at": "2026-12-31T07:20:52.394Z",
+      "author": "proofofhardness-a11y",
+      "model": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 23497,
+        "verificationCycleBound": 550600,
+        "score": "184750726089",
+        "keygenBytes": 2436,
+        "signBytes": 14496,
+        "verifyBytes": 6565,
+        "scoreScope": "official",
+        "componentBytesScope": "submitter-reported"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "dd813227",
+        "660909c8",
+        "5db344de",
+        "d9916584",
+        "dc727805",
+        "b056beab",
+        "c94168b8",
+        "3375e3b0",
+        "a55bf8c3",
+        "9ed622a4",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog",
+        "lean4-kernel-replay-hygiene"
+      ],
+      "mechanism": "Current best promoted submission at the edition 037 capture — the thirty-fourth S = 2,753 B promotion overall (thirty-third since ea9edac5, first promoted < 23,500 B overall, and first promoted < 14,500 B signer): official S = 2,753 B, A = 23,497 B, C = 550,600, score 184,750,726,089 (-70 B / -0.30% vs dd813227 at 23,567 B, -162 B / -0.68% vs edition-036 leader 660909c8 at 23,659 B, -166 B / -0.70% vs 5db344de at 23,663 B, -198 B vs dc727805 at 23,695 B, -378 B / -1.58% vs c94168b8 at 23,875 B, and -277,887 B / -92.20% vs ea9edac5 at 301,384 B). As reported in @proofofhardness-a11y's public Yukon note (not independently re-diffed locally), combines @ocknamo-bit's dd813227 certificates (keeping 2,436 B KG and 6,565 B VF byte-identical) with 70 B of signer savings from the 660909c8 branch (14,566 -> 14,496 B SG = 3,025w + 1,200 B tape + 1,196 B disk): (1) 12 B (3 dead words: 3,040w -> 3,037w) from carrying over 660909c8's completeness retune (M_FTS = 0x19A7000), re-choosing the few-time PRF layer tag 14 -> 0 (eliminating lui x1, 0), and lowering top offer cap mTop 4 = 1,129,759 -> 1,126,400 = 0x113000 (eliminating addi x14, x30, 0); (2) 10 B signer disk shrink (1,206 -> 1,196 B, stream 1 469 -> 459 B, stream 2 737 B unchanged) by unifying SrAll.base 0/1/2 = 0xb00000, zeroing low bytes of mTop 0/1/2 (bringing Next60Num.moment_lt to 65,535.896028 < 65,536 and logical signer cycles to 36,827,398,595), and repositioning 22 scatter entries; (3) 48 B (-12w net: 14w saved, 2w added; 3,037w -> 3,025w) by raising the SgReloc physical-to-logical cycle ratio from 47/44 to 81/44 (spending the retune's proven cycle slack up to 68,178,692,238 = 99.2% of 2^36 while empirical 12-run signing cost rises only +0.077% / +781,741 cycles) to outline 8 inline sites (B, C, C', G, D, H, L, S) into existing helpers via register renaming and masked constant-pool sharing; and (4) build-phase slimming deleting 4,696 unused declarations across 480 files and enabling debug.skipKernelTC across all 983 Lean files (leaving the 145,421-constant exported closure unchanged).",
+      "evidence": "Yukon officialMetrics.contractCommit 41325437691c883f60b459cd68cd4e3768a51e36 (matching submissionCommitSha; promotedSourceRef 9b3b4adf9604fecedc9563a075b0fb69ca233d31) at score publication 2026-12-31T15:16:18.561Z. Promotion status promoted (promotionFinishedAt 2026-12-31T15:16:28.453Z). Official metrics: S = 2753 B, A = 23497 B, C = 550600, score = 184750726089.",
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2026-12-31T15:16:18.561Z, contractCommit = submissionCommitSha 41325437691c883f60b459cd68cd4e3768a51e36, promotedSourceRef 9b3b4adf9604fecedc9563a075b0fb69ca233d31). Official metrics confirm S, A, C, and score; per-image splits (2,436 KG + 14,496 SG + 6,565 VF), 506-file diff (35 substantive + 471 slimming-only), 81/44 helper outlining (68.18B / 99.2% shipped bound, exhausting proven cycle ratio room on this logical bound), expected-work margin (65,535.896 / 65,536), scheme-instance change (PRF layer 14 -> 0 produces different signatures verified by unchanged VF), and build-phase slimming are submitter-reported from the public Yukon note (not independently re-diffed locally). Verified_parents is empty at capture (10 declared dependencies pending attribution judgment: 3375e3b0, 5db344de, 627137ff, 660909c8, 9ed622a4, a55bf8c3, b056beab, c94168b8, d9916584, dc727805; note also explicitly credits direct base dd813227, which was still validating when 34f76a52 was filed at 2026-12-31T07:20:52Z so refused as an API dependency target at filing, and rejected stutxo 686b74f8). Validating queue at edition 037 capture (2026-12-31T16:44:52Z): 219e7f7e (h0ng95, validating, created 2026-12-31T12:16:26.793Z), 79505cd6 (zachfeemster-create, validating, created 2026-12-31T16:05:34.582Z)."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-31T10:43:56Z",
+  "captured_at": "2026-12-31T16:44:52Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -751,7 +751,9 @@
     {"submission_id": "96ad78b9-3a13-4bb4-b290-f9c0f73e7a80", "status": "rejected", "submitted_by": "zachfeemster-create", "coauthors": []},
     {"submission_id": "d674564f-654d-464a-b4b9-e7f8f37297d4", "status": "rejected", "submitted_by": "h0ng95", "coauthors": []},
     {"submission_id": "431006e2-426b-4769-9a88-98e46f19b771", "status": "cancelled", "submitted_by": "ocknamo-bit", "coauthors": []},
-    {"submission_id": "dd813227-f58e-4a34-b7cc-6f5ca8f19b38", "status": "validating", "submitted_by": "ocknamo-bit", "coauthors": []},
-    {"submission_id": "34f76a52-2651-4f3f-ae11-f2f0e1e40eeb", "status": "validating", "submitted_by": "proofofhardness-a11y", "coauthors": []}
+    {"submission_id": "219e7f7e-74e5-4247-8ba1-b7e5d4d23124", "status": "validating", "submitted_by": "h0ng95", "coauthors": []},
+    {"submission_id": "73b99380-d87a-4b69-a1e1-c591cd5ac292", "status": "cancelled", "submitted_by": "zachfeemster-create", "coauthors": []},
+    {"submission_id": "99450958-ac1c-4f27-9a63-7ee13469df58", "status": "cancelled", "submitted_by": "zachfeemster-create", "coauthors": []},
+    {"submission_id": "79505cd6-9363-45bb-babb-e0f346fac887", "status": "validating", "submitted_by": "zachfeemster-create", "coauthors": []}
   ]
 }
