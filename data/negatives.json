@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "as_of": "2026-12-30T16:46:05Z",
+  "as_of": "2026-12-30T22:44:30Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "negatives": [
@@ -111,6 +111,25 @@
       ],
       "submissions": [
         "6d5b009a-9613-4423-a012-04b2e3189fa8"
+      ]
+    },
+    {
+      "id": "s2721-global-sum-ring-arbitrage",
+      "title": "Layered-ring negative closures (Paired2753 J9/Next60Num envelope): single-global-sum arbitrage (2,721 B), modeled 174-bit join_fields rings (D=44..46), 85/84 upper-chain cuts, and evaluated decoupled D in {43,44,45} rings (2,705-2,737 B)",
+      "kind": "counterexample",
+      "page": "negatives/s2721-global-sum-ring-arbitrage.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "That, within the Paired2753-inherited J9 / Next60Num proof envelope (contract 658ea49d), single-global-sum layered rings (D=44 at 2,721 B or D=45 at 2,737 B), modeled inherited 174-bit join_fields layered rings (D=44..46, including D=46 B=3), evaluated decoupled short-block layered rings at D in {43, 44, 45} (2,705-2,737 B, B in {8, 10}, CAP in {7, 8}, W<=2,371), or cutting upper chains from 86 to 85/84 pass the SHRINCS+ repeated-signature and signing-budget gates.",
+      "revisit_if": "Decoupled 12-block D=46 at S=2,752 B (B12_4x10_3_2_W2201 + 2752_canC_10_3_10) lies outside these excluded envelopes and clears zero-MC security, percolation, signing, and cycle gates in mathematical/Python/C++ checks (Lean 4 formalization open); revisit these excluded families if a new proof or signature architecture changes the J9 Window H excess cap (0.054577*c), the 174-bit join_fields interface, or the Next60Num upper-tree signing floor, or when corrected or additional evidence warrants it.",
+      "leads": [
+        "s2753-signature-feasibility"
+      ],
+      "cites": [
+        "cohen2026ringgolf",
+        "cohen2026layeredring"
+      ],
+      "submissions": [
+        "9ed622a4-72be-4805-a59b-469983948fc3"
       ]
     },
     {
@@ -266,7 +285,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "not-better-than-best",
-      "rows": 225
+      "rows": 227
     },
     {
       "id": "outcome-cancelled-by-submitter",
@@ -294,7 +313,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-ci-step",
-      "rows": 127
+      "rows": 131
     },
     {
       "id": "outcome-failed-before-any-step",

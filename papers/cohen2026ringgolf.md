@@ -9,6 +9,7 @@ relations:
   - { rel: extends, target: papers/cohen2026layeredring.md }
   - { rel: motivates, target: leads/s2753-signature-feasibility.md }
   - { rel: related, target: negatives/s2753-feasibility-nogo.md }
+  - { rel: related, target: negatives/s2721-global-sum-ring-arbitrage.md }
   - { rel: cites, target: concepts/s2755-saturation-bounds.md }
   - { rel: cites, target: concepts/bgs-cc-guarded-dag.md }
   - { rel: cites, target: concepts/unsenttab60-moment-hulls.md }
@@ -60,3 +61,7 @@ As of commit `79c52b08` (`2026-12-18T20:45:58Z`), the formalization is **not yet
 ## Reusable Negative Proof-Compression Result (`docs/BLOCK_STATE.md`)
 
 `docs/BLOCK_STATE.md` documents a sharp reusable negative result for symbolic proof compression of layered-ring coverage bounds: bounding the `b = 6` thinning rate `rate_b(k, e, l, s, h)` by per-`(e, l, s, h)` constants **fails by 27–34 orders of magnitude** (`5.8e27` to `4.1e34`). Any viable symbolic compression (`block_le` / `row_le`) must therefore bound `rate_b` itself rather than replacing it with state-indexed constants.
+
+## Edition 034 Sub-`2,753 B` Layered-Ring Audit Cross-Link
+
+A local zero-Monte-Carlo security and signing-budget audit (evaluated inside the `Paired2753` `J9` / `Next60Num` proof envelope at contract `658ea49d`; recorded in [`negatives/s2721-global-sum-ring-arbitrage.md`](../negatives/s2721-global-sum-ring-arbitrage.md)) explains why `Uniform12`'s **short local fixed-sum blocks** are structurally essential: collapsing to one global sum (`D = 44`, `2,721 B`) breaks at `q = 2` by `14,659×`, the modeled inherited `174`-bit `join_fields` layered rings (`D = 44..46`, including `D = 46, B = 3`) fail via heavy tails, and the evaluated decoupled `D in {43, 44, 45}` (`2,705`–`2,737 B`, `B in {8, 10}`, `CAP in {7, 8}`, `W <= 2,371`) short-block rings breach the Window `H` `signedBand.excess` barrier. Conversely, decoupling `256`-bit `H_msg` decoding with **`12` short local blocks at `D = 46` (`B12_4x10_3_2_W2201`, `S = 2,752 B`)** clears all zero-MC security, percolation, signing, and standalone cycle gates in mathematical and Python/C++ verification (not yet formalized in Lean 4 or built into a live Yukon submission; see [`leads/s2753-signature-feasibility.md`](../leads/s2753-signature-feasibility.md)).

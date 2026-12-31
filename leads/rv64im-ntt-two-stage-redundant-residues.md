@@ -5,7 +5,7 @@ role: lead
 status: proof-obligation
 licence: CC-BY-4.0
 cites: [harvey2014butterfly, zhang2025rvntt, huang2022plantard]
-submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83]
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83, dc727805-0d21-4b3f-aa9a-54e4767a7bc4]
 relations:
   - { rel: bounds, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: concepts/rv64im-superoptimization-catalog.md }
@@ -15,6 +15,7 @@ relations:
   - { rel: related, target: submissions/9ed622a4.md }
   - { rel: related, target: submissions/3375e3b0.md }
   - { rel: related, target: submissions/c94168b8.md }
+  - { rel: related, target: submissions/dc727805.md }
   - { rel: related, target: data/unaccepted.json }
 ---
 
@@ -27,9 +28,9 @@ relations:
 - **Cited Primary Works (`data/bibliography.json`):** `harvey2014butterfly`, `zhang2025rvntt`, `huang2022plantard`
 - **Linked Concepts:** [`rv64im-superoptimization-catalog`](../concepts/rv64im-superoptimization-catalog.md), [`signer-cycle-budget-mfts`](../concepts/signer-cycle-budget-mfts.md), [`lean4-kernel-replay-hygiene`](../concepts/lean4-kernel-replay-hygiene.md)
 
-## Hypothesis & Active Edition 032 Baseline (`c94168b8`, `A = 23,875 B`)
+## Hypothesis & Active Edition 034 Baseline (`dc727805`, `A = 23,695 B`)
 
-Harvey's "Section 3, Algorithm 3 and Theorem 2" and Zhang et al.'s "Section 5, Dilithium NTT on RV64IM" motivate a compact two-stage NTT kernel that retains bounded redundant residues between consecutive signer butterfly stages. Combining the stage loops and eliminating intermediate canonicalization may reduce native signer size by at least 96 B while decreasing worst-case signing cycles. Against edition-032 promoted #1 c94168b8 (A = 23,875 B; originally calibrated against edition-030 9ed622a4 at 24,687 B), target net savings are >= 96 B (<= 23,779 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by c94168b8 at 23,875 B, whose public note reports a data-only signer-disk change with unchanged 3,082w native signer code; submitter-reported diagnostic from 3375e3b0's public note, not an independent local disassembly): all 69 logical NTT words (276 B at 0x1210-0x1320: 45 butterfly + 24 column-product) execute post-0x1474 inside its native Signer suffix (startup table gen has 0 native rows), setting a submitter-reported 276 B upper scope ceiling on NttRun.lean rewrites pending independent disassembly.
+Harvey's "Section 3, Algorithm 3 and Theorem 2" and Zhang et al.'s "Section 5, Dilithium NTT on RV64IM" motivate a compact two-stage NTT kernel that retains bounded redundant residues between consecutive signer butterfly stages. Combining the stage loops and eliminating intermediate canonicalization may reduce native signer size by at least 96 B while decreasing worst-case signing cycles. Against edition-034 promoted #1 dc727805 (A = 23,695 B; historically calibrated against edition-032 c94168b8 at 23,875 B and edition-030 9ed622a4 at 24,687 B), target net savings are >= 96 B (<= 23,599 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by c94168b8 at 23,875 B, whose public note reports a data-only signer-disk change with unchanged 3,082w native signer code; submitter-reported diagnostic from 3375e3b0's public note, not an independent local disassembly): all 69 logical NTT words (276 B at 0x1210-0x1320: 45 butterfly + 24 column-product) execute post-0x1474 inside its native Signer suffix (startup table gen has 0 native rows), setting a submitter-reported 276 B upper scope ceiling on NttRun.lean rewrites pending independent disassembly.
 
 ## Test Protocol
 
@@ -41,4 +42,6 @@ Prove modular congruence, redundant-residue bounds at every stage boundary, unsi
 
 ## Stop Criteria
 
-Reject arithmetic variants whose modulus-specific range inequalities cannot be proved. Reject the integrated prototype if additional twiddle constants or register spills reduce net savings below 96 B (<= 23,779 B against edition-032 c94168b8; historically <= 24,591 B against edition-030 9ed622a4), worst-case signing cycles fail to improve, signing reaches 2^36 cycles, S exceeds 2,753 B, C exceeds 550,600, or the complete proof fails kernel replay.
+Reject arithmetic variants whose modulus-specific range inequalities cannot be proved. Reject the integrated prototype if additional twiddle constants or register spills reduce net savings below 96 B (<= 23,599 B against edition-034 dc727805; historically <= 23,779 B against edition-032 c94168b8 and <= 24,591 B against edition-030 9ed622a4), worst-case signing cycles fail to improve, signing reaches 2^36 cycles, S exceeds 2,753 B, C exceeds 550,600, or the complete proof fails kernel replay.
+
+> **Edition 034 standing note (`2026-12-30T22:44:30Z`):** Active thresholds above are rebased onto promoted `#1` [`dc727805`](../submissions/dc727805.md) (`23,695 B`, submitter-reported `2,436 B` KG [`117w` code + `1,968 B` data] / `14,678 B` SG [`107w` host + `1,200 B` tape + `2,957w` suffix + `1,222 B` disk] / `6,581 B` VF [`1,409w` code + `945 B` disk]); earlier `3375e3b0` / `c94168b8` diagnostics above remain historical pending fresh disassembly on `dc727805`.

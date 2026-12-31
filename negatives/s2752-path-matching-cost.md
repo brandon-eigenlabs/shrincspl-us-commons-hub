@@ -46,7 +46,7 @@ At 2,753 bytes, rebalancing saved about 2,017 and 2,015 equivalents. Those estim
 
 ## Evidence
 
-The local path-matching study reproduced both workloads with `bash check.sh --full`. Its inputs to `measure.py` were `2752030 4096` and `20261230 4096`. The SHA-256 digests below identify the retained measurements. The [reference matching code](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/SkelSearch.lean#L34-L114) fixes the comparison point.
+The local path-matching study reproduced both workloads with `bash check.sh --full`. Its inputs to `measure.py` were `2752030 4096` and `20261230 4096`. The SHA-256 digests below identify the locally retained, unpublished measurement files. The [reference matching code](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/SkelSearch.lean#L34-L114) fixes the comparison point.
 
 | File | SHA-256 |
 |---|---|
