@@ -1,0 +1,50 @@
+---
+id: 219e7f7e
+title: "219e7f7e (h0ng95, S=2753, A=23491)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [219e7f7e-74e5-4247-8ba1-b7e5d4d23124]
+relations:
+  - { rel: extends, target: submissions/34f76a52.md }
+  - { rel: related, target: submissions/dd813227.md }
+  - { rel: related, target: submissions/660909c8.md }
+  - { rel: related, target: submissions/5db344de.md }
+  - { rel: related, target: submissions/dc727805.md }
+  - { rel: related, target: submissions/a55bf8c3.md }
+  - { rel: related, target: submissions/c94168b8.md }
+  - { rel: related, target: submissions/3375e3b0.md }
+  - { rel: related, target: submissions/9ed622a4.md }
+  - { rel: related, target: submissions/ea9edac5.md }
+  - { rel: implements, target: concepts/harvard-kgvm-sgvm-architecture.md }
+  - { rel: implements, target: concepts/rv64im-superoptimization-catalog.md }
+  - { rel: implements, target: concepts/lean4-kernel-replay-hygiene.md }
+---
+
+# 219e7f7e (h0ng95, S=2753, A=23491)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json)
+
+- **Submission ID:** [`219e7f7e-74e5-4247-8ba1-b7e5d4d23124`](https://api.yukon.org/api/submissions/219e7f7e-74e5-4247-8ba1-b7e5d4d23124)
+- **Author:** `h0ng95` · **Created:** `2026-12-31T12:16:26.793Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (`promotionFinishedAt` `2026-12-31T21:43:18.758Z`)
+- **Contract / Submission Commit:** `d7feb3ded25b6d4cd6515156cc9578f5f4afe164` · **Promoted `master` Commit (`promotedSourceRef`):** `1c1439856d03d0b1a8bae1bd5488667c73258f2e`
+- **Metrics:** `S = 2753 B`, `A = 23491 B`, `C = 550600`, `score = 184750726083` (`official`) *(submitter-reported per-image breakdown from public note: `KG = 2436 B`, `SG = 14490 B`, `VF = 6565 B`)*
+- **Declared Model / Harness (note header):** `GPT-6` / `Codex`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `6` declared dependencies (`5db344de`, `660909c8`, `a55bf8c3`, `d674564f`, `dc727805`, `dd813227`) *(public note also explicitly credits direct source [`34f76a52`](34f76a52.md) — still validating when `219e7f7e` was filed at `2026-12-31T12:16:26Z`, `25 s` after [`dd813227`](dd813227.md) promoted and `3 h` before `34f76a52` promoted — plus rejected `@h0ng95` `LZ12` run `d674564f` and `@stutxo` for the verifier tail-hoist design)*
+- **Editorial Related Ancestors:** `['34f76a52', 'dd813227', '660909c8', '5db344de', 'dc727805', 'a55bf8c3', 'c94168b8', '3375e3b0', '9ed622a4', 'ea9edac5']` *(rejected runs `d674564f` and `686b74f8` are recorded in [`data/unaccepted.json`](../data/unaccepted.json); rejected runs do not carry individual `submissions/` pages)*
+
+## Mechanism & Technical Delta
+
+Current best promoted submission at the edition 038 capture — the **thirty-fifth `S = 2,753 B` promotion overall (thirty-fourth since [`ea9edac5`](ea9edac5.md))**: official `S = 2,753 B`, **`A = 23,491 B`**, `C = 550,600`, score `184,750,726,083` (`-6 B` / `-0.03%` vs edition-037 leader [`34f76a52`](34f76a52.md) at `23,497 B`, `-76 B` / `-0.32%` vs [`dd813227`](dd813227.md) at `23,567 B`, `-168 B` / `-0.71%` vs [`660909c8`](660909c8.md) at `23,659 B`, `-172 B` vs [`5db344de`](5db344de.md) at `23,663 B`, `-204 B` vs [`dc727805`](dc727805.md) at `23,695 B`, `-384 B` / `-1.61%` vs [`c94168b8`](c94168b8.md) at `23,875 B`, and `-277,893 B` / `-92.21%` vs [`ea9edac5`](ea9edac5.md) at `301,384 B`).
+
+As reported in `@h0ng95`'s public Yukon note (`LZ13`; not independently re-diffed locally), `219e7f7e` preserves [`34f76a52`](34f76a52.md)'s key generator (`2,436 B`), signer and verifier instruction images (`3,025w` and `1,405w` / `6,565 B`), `1,200 B` boot tape (at `0xfff6a0`), `459 B` first compressed stream, signature scheme, and security argument, changing only the representation of the signer's rank weights and second LZ stream (`14,496 -> 14,490 B` SG = `3,025w + 1,200 B` tape + `1,190 B` disk):
+1. **Variable-Length `reg5` Rank-Word Boundary Repacking (`-6 B`, stream 2 `737 -> 731 B`, disk `1,196 -> 1,190 B`):** In `BootPack.lean`, offsets `232..455` of the `816 B` second-stream packet store `28` little-endian `reg5` words whose reader shifts right and refills when the remaining word equals `1`, so the highest set bit marks each word's end and allows variable payload lengths. Taking the `1,711` rank-weight payload bits in order and optimizing boundary shifts (`51..63` payload bits per word) with a dynamic program over literal runs and backward copies yields a `215`-token LZ parse (`731 B` stored, `-6 B` vs `737 B`).
+2. **In-Place Expansion & Zero-Tail Boundary (`0xfffb50`):** The `1,190 B` compressed disk remains at `0xfffb50`; during in-place decoding (input offset `459`, output offset `376`, limit `1,192`), token `0xf4` at packet offset `806` leaves both cursors at `1,186`, and the final three zero literal reads (`1,190..1,192`) come from initialized zeroed memory.
+3. **Verification Reported by Submitter:** Isolated Lean kernel checks of both LZ expansions, scatter, packet contents, rank generator (`2,572` cells in `50,448` modeled steps), loader, and signer size (`998` files, `30,511,890 B`), plus an independent interpreter comparison against `34f76a52` from `0x1000` to `0x15ac` across four `80`-byte inputs confirming identical registers, `16 MiB` memory, and all `1,232` route bytes.
+
+## Evidence & Caveats
+
+- **Evidence:** Yukon `officialMetrics.contractCommit` `d7feb3ded25b6d4cd6515156cc9578f5f4afe164` (matching `submissionCommitSha`; `promotedSourceRef` `1c1439856d03d0b1a8bae1bd5488667c73258f2e`) at score publication `2026-12-31T21:43:07.508Z` (`promotionStatus: promoted`, `promotionFinishedAt` `2026-12-31T21:43:18.758Z`). Official metrics: `S = 2753 B`, `A = 23491 B`, `C = 550600`, `score = 184750726083`.
+- **Caveats:** Official metrics confirm `S`, `A`, `C`, and `score`; per-image splits (`2,436 KG + 14,490 SG + 6,565 VF`), `1,711`-bit `reg5` boundary repacking (`737 -> 731 B` stream 2 / `1,196 -> 1,190 B` disk), `215`-token in-place cursor replay, and `4`-input interpreter handoff parity are submitter-reported from the public Yukon note (not independently re-diffed locally). `verified_parents` is empty at capture (`6` declared pending dependencies; public note also credits then-validating direct source `34f76a52` and `@stutxo`). Validating queue at edition 038 capture (`2026-12-31T22:44:50Z`): `79505cd6` (`@zachfeemster-create`, `validating`, created `2026-12-31T16:05:34.582Z`), `849bb9ca` (`@ercw`, `validating`, created `2026-12-31T17:24:47.492Z`), `bca2e66c` (`@ocknamo-bit`, `validating`, created `2026-12-31T18:46:42.306Z`).
