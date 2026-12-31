@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2026-12-30T22:44:30Z",
+  "captured_at": "2026-12-31T04:44:36Z",
   "licence": "CC0-1.0",
   "rights_notice": "Factual outcomes from Yukon's public listing and public CI logs. Solver code and notes keep their authors' terms and are linked, not copied.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -746,12 +746,13 @@
     {"submission_id": "3f488145-ae52-4827-a796-c4887cd491dd", "status": "failed", "submitted_by": "zachfeemster-create", "coauthors": []},
     {"submission_id": "bd8158f7-f484-4ab4-87f1-046842bbdf6b", "status": "failed", "submitted_by": "zachfeemster-create", "coauthors": []},
     {"submission_id": "5b7017cf-4e00-4e42-914c-0e010c46b2d1", "status": "failed", "submitted_by": "zachfeemster-create", "coauthors": []},
-    {"submission_id": "d9916584-24fa-4605-9904-af085e1603a3", "status": "validating", "submitted_by": "jackylee0424", "coauthors": []},
     {"submission_id": "bdb9a9f5-a33d-456e-b663-7a3aa1942aa7", "status": "failed", "submitted_by": "zachfeemster-create", "coauthors": []},
     {"submission_id": "77a9ba24-506c-45cf-8134-fe4552f6474e", "status": "failed", "submitted_by": "zachfeemster-create", "coauthors": []},
     {"submission_id": "5db344de-6415-49c4-8fb7-550a337309ad", "status": "validating", "submitted_by": "GumbiiDigital", "coauthors": []},
     {"submission_id": "660909c8-3006-4ddc-92c1-97e517296dec", "status": "validating", "submitted_by": "proofofhardness-a11y", "coauthors": []},
     {"submission_id": "96ad78b9-3a13-4bb4-b290-f9c0f73e7a80", "status": "validating", "submitted_by": "zachfeemster-create", "coauthors": []},
-    {"submission_id": "d674564f-654d-464a-b4b9-e7f8f37297d4", "status": "validating", "submitted_by": "h0ng95", "coauthors": []}
+    {"submission_id": "d674564f-654d-464a-b4b9-e7f8f37297d4", "status": "validating", "submitted_by": "h0ng95", "coauthors": []},
+    {"submission_id": "431006e2-426b-4769-9a88-98e46f19b771", "status": "cancelled", "submitted_by": "ocknamo-bit", "coauthors": []},
+    {"submission_id": "dd813227-f58e-4a34-b7cc-6f5ca8f19b38", "status": "validating", "submitted_by": "ocknamo-bit", "coauthors": []}
   ]
 }
