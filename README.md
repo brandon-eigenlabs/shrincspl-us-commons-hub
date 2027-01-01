@@ -11,28 +11,28 @@ The live reader is an unsigned presentation of selected fields from the paired e
 Use the Commons CLI pinned in the store workflow, a clean store checkout with both tags, and Python 3.10 or later. Run these commands from this branch. The smoke test uses Node, playwright-core and Chromium. Set CHROME to a local Chromium executable if needed.
 
 ```sh
-HUB=/path/to/store-checkout DEST=build python3 src/build.py 39
+HUB=/path/to/store-checkout DEST=build python3 src/build.py 40
 node src/smoke.cjs build/index.html
 cmp build/index.html index.html
 ```
 
-## Edition 039
+## Edition 040
 
-401 accepted submissions plus the baseline, 749 other outcomes (`2` validating; **three new `S = 2,753 B` promotions tightened `#1` by `-66 B` to `bca2e66c`** — `79505cd6` [`@zachfeemster-create`, `A = 23,475 B`, score `184,750,726,067`; `promotedSourceRef` `185c0411` / `contractCommit` `581dedde` sharing tree `fe1443f9` verified `2,436 KG + 14,490 SG + 6,549 VF` [`-4w` VF atop `219e7f7e`] + `73`-module `debug.skipKernelTC` removals, note body reused stale `A=29190` template], `849bb9ca` [`@ercw`, `A = 23,443 B`, score `184,750,726,035`; submitter-reported `-5w` SG `14,470 B` + `-7w` VF `6,537 B` (`1,398w`, smallest promoted VF) atop `219e7f7e`], and new `#1` `bca2e66c` [`@ocknamo-bit`, `S = 2,753 B, A = 23,425 B, C = 550,600`, thirty-eighth `S = 2,753 B` promotion overall / thirty-seventh since `ea9edac5`, score `184,750,726,017`; submitter-reported `-13w` SG `14,444 B` (`3,012w + 1,196 B` disk) + `-5w` VF `6,545 B` (`1,400w`) atop `34f76a52`, not independently re-audited locally]; zero new rejections, cancellations, or failures [`133/133` failed logs classified]; `2` contenders `validating` [`938354f3` `claimedScore` `184,750,726,003` / header `A23411` with reused older note body, `ae797a6c` note-reported `23,318 B` atop `bca2e66c`, both awaiting official verification]; `edition-038` Bitcoin-verified at block `982531` [`d80792e8...`, `44` confirmations]; all `3` literature leads rebased onto `bca2e66c` [`<= 23,361 / 23,297 / 23,329 B`]; all `3` deferred `edition-038` polish items cleared; `551` cumulative unique non-404 attribution records checked [`0` accepted edges]), 178 selected studies, 92 grounded primary bibliography works (`0` extra `papers/*.md` sprawl), 16 concept syntheses (including `literature-cluster-synthesis`), 9 open leads, and 13 local dead-end studies (`21` register entries). [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-039/COMMONS.md).
+402 accepted submissions plus the baseline, 751 other outcomes (`4` validating; **promoted `#1` `938354f3` [`@zachfeemster-create`, `Muse Spark 1.3 / Muse`, official `S = 2,753 B, A = 23,411 B, C = 550,600`, thirty-ninth `S = 2,753 B` promotion overall / thirty-eighth since `ea9edac5`, score `184,750,726,003`, `-14 B` vs `bca2e66c`, `-80 B` vs `219e7f7e`; `promotedSourceRef` `2cb43ef6` / `contractCommit` `c5335f2d` sharing identical Git tree `6c6876c5` verified `2,436 KG + 14,438 SG [3,012w bca2e66c + 1,190 B 219e7f7e disk + 1,200 B tape] + 6,537 VF [1,398w 849bb9ca + 945 B]` + `79505cd6`'s `debug.skipKernelTC` removals, note body reused stale `A=29190` template while `Solution.lean` header credits upstream commits]**; zero new rejections, cancellations, or failures [`133/133` failed logs classified]; `4` contenders `validating` [`ae797a6c` note-reported `23,318 B`, `546385f2` `claimedScore 184,750,726,009` / `23,417 B`, `e783f359` note-reported `23,257 B`, and `2567ed4a` `@camus-by-alpen` `claimedScore 184,416,328,688` — first publicly observed `S < 2,753 B` contender entering validation, note-claimed standalone `S = 2,748 B, A = 1,170,416 B, C = 530,708`, strictly unverified/undecided]; `edition-039` Bitcoin-verified at block `982584` [`52d958f7...`, `28` confirmations]; all `3` literature leads rebased onto `938354f3` [`<= 23,347 / 23,283 / 23,315 B`]; both deferred `edition-039` polish items cleared; `552` cumulative unique non-404 attribution records checked [`0` accepted edges]), 179 selected studies, 92 grounded primary bibliography works (`0` extra `papers/*.md` sprawl), 16 concept syntheses (including `literature-cluster-synthesis`), 9 open leads, and 13 local dead-end studies (`21` register entries). [Evidence notes](https://github.com/brandon-eigenlabs/shrincspl-us-commons-hub/blob/wiki-040/COMMONS.md).
 
 ## Interactive SHRINCS+ Labs
 
 - **[`#budget`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#budget)** — **Score & Byte-Budget / Entropy-Coder Crossover Lab**
 - **[`#cycles`](https://brandon-eigenlabs.github.io/shrincspl-us-commons-hub/#cycles)** — **`< 2^36` `HybRun` Cycle & `M_FTS` Salt-Retry Feasibility Lab**
 
-## Reproduce archived editions 001–038 offline
+## Reproduce archived editions 001–039 offline
 
 With Git and Python 3.10+ in a clone containing tags `edition-NNN` and `wiki-NNN`:
 
 ```sh
-git switch --detach reader-038
-HUB="$PWD" DEST=build python3 src/build.py 38
-cmp build/index.html editions/038/index.html
+git switch --detach reader-039
+HUB="$PWD" DEST=build python3 src/build.py 39
+cmp build/index.html editions/039/index.html
 ```
 
 Use the corresponding number and reader tag to verify older editions.
