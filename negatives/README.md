@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2027-01-01T04:45:03Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2027-01-01T10:44:33Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 13 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 749 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 229 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 751 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 229 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -77,7 +77,7 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-2 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+4 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -97,6 +97,6 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
 - The Hub checked 133 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 133 logs from 2026-12-24T23:52:20Z to 2026-12-30T22:45:42Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- Edition 039 capture (`2027-01-01T04:45:03Z`): `0` new failed runs (`133/133` failed-run logs read; latest log read `2026-12-30T22:45:42Z` on `2026-12-30 UTC` covering `bd8158f7`, `5b7017cf`, `bdb9a9f5`, `77a9ba24`, all `lean-error` with `0` OOM in `.work-vm-console.log`), `0` new rejections (`232`), `0` new submitter cancellations (`382`), and `2` undecided `validating` rows (`938354f3`, `ae797a6c`; prior validating `79505cd6`, `849bb9ca`, and `bca2e66c` all promoted). Earlier `2026-12-25`–`12-31 UTC` reads and all `13` local dead-end pages remain intact.
+- Edition 040 capture (`2027-01-01T10:44:33Z`): `0` new failed runs (`133/133` failed-run logs read; latest log read `2026-12-30T22:45:42Z` on `2026-12-30 UTC` covering `bd8158f7`, `5b7017cf`, `bdb9a9f5`, `77a9ba24`, all `lean-error` with `0` OOM in `.work-vm-console.log`), `0` new rejections (`232`), `0` new submitter cancellations (`382`), and `4` undecided `validating` rows (`ae797a6c`, `546385f2`, `e783f359`, `2567ed4a`; prior validating `938354f3` promoted as `#1`). Earlier `2026-12-25`–`12-31 UTC` reads and all `13` local dead-end pages remain intact.
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.

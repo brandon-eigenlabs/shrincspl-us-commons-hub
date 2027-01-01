@@ -6,7 +6,7 @@
   "evaluator_commit": "aec5ec43557c109d33a6c0b9b9dcc8d8e6018fc7",
   "toolchain": "Lean v4.33.1 (lean4export + comparator), RV64IM, Yukon CLI",
   "mode": "scalar",
-  "captured_at": "2027-01-01T04:45:03Z",
+  "captured_at": "2027-01-01T10:44:33Z",
   "licence": "CC0-1.0",
   "tracks": [
     {
@@ -8064,6 +8064,26 @@
       },
       "metrics_float64": {
         "score_float64": 184750726017.0
+      }
+    },
+    {
+      "submission_id": "938354f3-d150-4ad8-a435-0d1fbba0f0df",
+      "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "created_at": "2027-01-01T00:37:07.770Z",
+      "evaluated_at": "2027-01-01T10:02:39.821Z",
+      "evaluated_commit": "c5335f2d9f4a24b203d5081a6536bc23b33ee6e5",
+      "solver": "zachfeemster-create",
+      "metrics_exact": {
+        "score": "184750726003",
+        "signatureBytes": 2753,
+        "algorithmBytes": 23411,
+        "verificationCycles": 550600
+      },
+      "metrics_float64": {
+        "score_float64": 184750726003.0
       }
     }
   ]
