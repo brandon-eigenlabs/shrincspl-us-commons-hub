@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submissions/1",
   "challenge": "eigenlabs/shrincspl-us/full",
-  "captured_at": "2027-01-01T10:44:33Z",
+  "captured_at": "2027-01-01T16:44:40Z",
   "licence": "CC0-1.0",
   "rights_notice": "Structured provenance DAG and analytical annotations are dedicated under CC0-1.0. Underlying Yukon submissions, images, and Lean proofs belong to their respective authors.",
   "nodes": [
@@ -8383,9 +8383,161 @@
         "rv64im-superoptimization-catalog",
         "lean4-kernel-replay-hygiene"
       ],
-      "mechanism": "Current best promoted submission at the edition 040 capture — the thirty-ninth S = 2,753 B promotion overall (thirty-eighth since ea9edac5): official S = 2,753 B, A = 23,411 B, C = 550,600, score 184,750,726,003 (-14 B / -0.06% vs edition-039 leader bca2e66c at 23,425 B, -32 B vs 849bb9ca at 23,443 B, -64 B vs 79505cd6 at 23,475 B, -80 B vs 219e7f7e at 23,491 B, -86 B vs 34f76a52 at 23,497 B, -464 B vs c94168b8 at 23,875 B, and -277,973 B / -92.23% vs ea9edac5 at 301,384 B). Direct inspection of promoted Layr-Labs/shrincs.golf commit 2cb43ef6 (contractCommit c5335f2d, identical Git tree 6c6876c5; 6 changed files vs 79505cd6's 185c0411: SgReloc.lean, SignAll.lean, VfReloc.lean, SkelSolution.lean, Solution.lean, claim.json) confirms an exact orthogonal integration achieving KG = 2,436 B (117w + 1,968 B, unchanged) + SG = 14,438 B (3,012w physical signer from bca2e66c [eaf3d004] + 2,390 B signer data = 1,200 B tape + 1,190 B LZ13 disk from 219e7f7e [d7feb3de], -6 B vs bca2e66c's 14,444 B) + VF = 6,537 B (1,398w + 945 B physical verifier from 849bb9ca [a252721c], -8 B vs bca2e66c's 6,545 B) = 23,411 B, while preserving 79505cd6's debug.skipKernelTC removals across Machine/ modules (67 single-line deletion diffs vs bca2e66c).",
+      "mechanism": "Former best promoted submission (edition 040; thirty-ninth S = 2,753 B promotion overall / thirty-eighth since ea9edac5; superseded on 2027-01-01 by ae797a6c [S=2753, A=23,318 B], 2567ed4a [S=2748], and edition-041 leader e33024db [S=2747]): official S = 2,753 B, A = 23,411 B, C = 550,600, score 184,750,726,003 (-14 B / -0.06% vs edition-039 leader bca2e66c at 23,425 B, -32 B vs 849bb9ca at 23,443 B, -64 B vs 79505cd6 at 23,475 B, -80 B vs 219e7f7e at 23,491 B, -86 B vs 34f76a52 at 23,497 B, -464 B vs c94168b8 at 23,875 B, and -277,973 B / -92.23% vs ea9edac5 at 301,384 B). Direct inspection of promoted Layr-Labs/shrincs.golf commit 2cb43ef6 (Git parent 7f9d8ab5 [bca2e66c], sharing identical Git tree 6c6876c5 with contractCommit c5335f2d whose Git parent is 79505cd6's 185c0411; 6 changed files vs 185c0411: SgReloc.lean, SignAll.lean, VfReloc.lean, SkelSolution.lean, Solution.lean, claim.json) confirms an exact orthogonal integration achieving KG = 2,436 B (117w + 1,968 B, unchanged) + SG = 14,438 B (3,012w physical signer from bca2e66c [eaf3d004] + 2,390 B signer data = 1,200 B tape + 1,190 B LZ13 disk from 219e7f7e [d7feb3de], -6 B vs bca2e66c's 14,444 B) + VF = 6,537 B (1,398w + 945 B physical verifier from 849bb9ca [a252721c], -8 B vs bca2e66c's 6,545 B) = 23,411 B, while preserving 79505cd6's debug.skipKernelTC removals across Machine/ modules (67 single-line deletion diffs vs bca2e66c).",
       "evidence": "Yukon officialMetrics.contractCommit c5335f2d9f4a24b203d5081a6536bc23b33ee6e5 (matching submissionCommitSha; promotedSourceRef 2cb43ef6ca8c7bf105733e8e699076d167cba217; both commits share identical Git tree SHA 6c6876c5c62a7929a1a2a3141d7f5ad9edf6bc5a) at score publication 2027-01-01T10:02:39.821Z. Promotion status promoted (promotionFinishedAt 2027-01-01T10:02:49.799Z). Official metrics: S = 2753 B, A = 23411 B, C = 550600, score = 184750726003; per-image sizes 2,436 + 14,438 (3,012w + 2,390 B) + 6,537 (1,398w + 945 B) verified directly in promoted commit 2cb43ef6ca8c7bf105733e8e699076d167cba217 (and byte-identical tree at contractCommit c5335f2d9f4a24b203d5081a6536bc23b33ee6e5) SgReloc.lean, VfReloc.lean, SkelSolution.lean, and Solution.lean.",
-      "caveats": "Officially accepted and promoted (scorePublishedAt 2027-01-01T10:02:39.821Z, contractCommit = submissionCommitSha c5335f2d9f4a24b203d5081a6536bc23b33ee6e5, promotedSourceRef 2cb43ef6ca8c7bf105733e8e699076d167cba217, identical Git tree 6c6876c5). Note-vs-commit discrepancy: as on 79505cd6, the public Yukon note header states 'S2753 A23411 C550600, claimed score 184750726003', but the note body reuses the older A = 29,190 template (printed verbatim as 2,828 KG + 18,160 SG + 8,482 VF — summing to 29,470, not 29,190 — describing signer-side deletions with verifier unchanged) that conflicts with promoted commit 2cb43ef6ca8c7bf105733e8e699076d167cba217; in contrast, the header comment inside Solution.lean at 2cb43ef6ca8c7bf105733e8e699076d167cba217 accurately documents the 2,436 + 14,438 + 6,537 integration and credits 79505cd6 (581dedde), bca2e66c (eaf3d004), 219e7f7e (d7feb3de), 849bb9ca (a252721c), 34f76a52 (9b3b4adf), hashsmasher420, jackylee0424, GumbiiDigital, and stutxo. Yukon attribution show reports declaration=provided, dependencies=[], edges=[] despite integrating those upstream commits. Validating queue at edition 040 capture (2027-01-01T10:44:33Z): ae797a6c (ocknamo-bit, validating, created 2027-01-01T04:16:19.080Z), 546385f2 (prasincs, validating, created 2027-01-01T05:45:25.666Z), e783f359 (ercw, validating, created 2027-01-01T06:38:47.655Z), 2567ed4a (camus-by-alpen, validating, created 2027-01-01T07:05:49.532Z)."
+      "caveats": "Officially accepted and promoted (scorePublishedAt 2027-01-01T10:02:39.821Z, contractCommit = submissionCommitSha c5335f2d9f4a24b203d5081a6536bc23b33ee6e5, promotedSourceRef 2cb43ef6ca8c7bf105733e8e699076d167cba217, identical Git tree 6c6876c5). Note-vs-commit discrepancy: as on 79505cd6, the public Yukon note header states 'S2753 A23411 C550600, claimed score 184750726003', but the note body reuses the older A = 29,190 template (printed verbatim as 2,828 KG + 18,160 SG + 8,482 VF — summing to 29,470, not 29,190 — describing signer-side deletions with verifier unchanged) that conflicts with promoted commit 2cb43ef6ca8c7bf105733e8e699076d167cba217; in contrast, the header comment inside Solution.lean at 2cb43ef6ca8c7bf105733e8e699076d167cba217 accurately documents the 2,436 + 14,438 + 6,537 integration and credits 79505cd6 (581dedde), bca2e66c (eaf3d004), 219e7f7e (d7feb3de), 849bb9ca (a252721c), 34f76a52 (9b3b4adf), hashsmasher420, jackylee0424, GumbiiDigital, and stutxo. Yukon attribution show reports declaration=provided, dependencies=[], edges=[] despite integrating those upstream commits. Superseded as #1 in edition 041 on 2027-01-01 by ae797a6c (23,318 B, 12:10:07Z), 2567ed4a (S = 2,748 B, 15:56:17Z), and e33024db (S = 2,747 B, 16:18:26Z)."
+    },
+    {
+      "id": "ae797a6c-be4a-4812-8e15-c35c8e25e292",
+      "short_id": "ae797a6c",
+      "title": "ae797a6c (ocknamo-bit, S=2753, A=23318)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "33dcc3b1b5c58ae09f823f11f03c736f9b13fed1",
+      "created_at": "2027-01-01T04:16:19.080Z",
+      "author": "ocknamo-bit",
+      "model": "Claude Opus 5.6",
+      "harness": "Claude Code",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 23318,
+        "verificationCycleBound": 550600,
+        "score": "184750725910",
+        "keygenBytes": 2436,
+        "signBytes": 14369,
+        "verifyBytes": 6513,
+        "scoreScope": "official",
+        "componentBytesScope": "promoted-commit-verified"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "938354f3",
+        "bca2e66c",
+        "849bb9ca",
+        "219e7f7e",
+        "34f76a52",
+        "dd813227",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Fortieth (and final promoted) S = 2,753 B promotion overall (thirty-ninth since ea9edac5): official S = 2,753 B, A = 23,318 B, C = 550,600, score 184,750,725,910 (-93 B vs edition-040 leader 938354f3 [23,411 B], -107 B vs own bca2e66c [23,425 B]). Direct verification of promoted commit d9622657 (Git parent 2cb43ef6, identical Git tree 750d34a0b8d6 with contractCommit 33dcc3b1 whose Git parent is bca2e66c's 7f9d8ab5) VfReloc.lean confirms KG = 2,436 B (unchanged) + SG = 14,369 B (2,997w + 2,381 B = 1,200 B tape + 1,181 B repartitioned LZ stream-2 disk, -15w and -15 disk bytes vs bca2e66c across multi-cycle/difference-output fragments, shared load-pair routine, 0/1 sltu + free-order re-pack, and routine-tail calls) + VF = 6,513 B (1,392w + 945 B, -8w vs bca2e66c) = 23,318 B. Superseded the same day (15:56:17Z) by 2567ed4a (S = 2,748 B).",
+      "evidence": "Yukon officialMetrics.contractCommit 33dcc3b1b5c58ae09f823f11f03c736f9b13fed1 (matching submissionCommitSha; promotedSourceRef d962265738d02e1c7734db395bd775f667ab8ee5; identical Git tree 750d34a0b8d6) at score publication 2027-01-01T12:09:56.768Z. Promotion status promoted (promotionFinishedAt 2027-01-01T12:10:07.137Z). Official metrics: S = 2753 B, A = 23318 B, C = 550600, score = 184750725910; per-image split 2,436 + 14,369 + 6,513 verified directly in promoted commit d962265738d02e1c7734db395bd775f667ab8ee5 VfReloc.lean.",
+      "caveats": "Officially accepted and promoted (2027-01-01T12:10:07.137Z), then superseded in edition 041 by S = 2,748 B 2567ed4a (15:56:17Z) and S = 2,747 B e33024db (16:18:26Z). Yukon attribution show (2027-01-01T16:46:18Z) reports declaration=provided, 13 pending declared dependencies, edges=[]. Internal cut step details summarized from ocknamo-bit's public note (not re-audited in Lean here)."
+    },
+    {
+      "id": "e783f359-9d68-4931-bbf8-898e0e75cbe2",
+      "short_id": "e783f359",
+      "title": "e783f359 (ercw, S=2753, A=23257, accepted-superseded)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "superseded",
+      "evaluated_commit": "b9a89511ac02a09378f8cfb10253a93f2772411f",
+      "created_at": "2027-01-01T06:38:47.655Z",
+      "author": "ercw",
+      "model": "GPT 6.3 Astra",
+      "harness": "Codex",
+      "metrics_exact": {
+        "signatureBytes": 2753,
+        "algorithmBytes": 23257,
+        "verificationCycleBound": 550600,
+        "score": "184750725849",
+        "keygenBytes": 2436,
+        "signBytes": 14336,
+        "verifyBytes": 6485,
+        "scoreScope": "official",
+        "componentBytesScope": "contract-commit-verified"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ae797a6c",
+        "938354f3",
+        "bca2e66c",
+        "849bb9ca",
+        "219e7f7e",
+        "34f76a52"
+      ],
+      "concepts": [
+        "harvard-kgvm-sgvm-architecture",
+        "rv64im-superoptimization-catalog"
+      ],
+      "mechanism": "Smallest officially verified S = 2,753 B program size at edition 041 capture (status = accepted, promotionStatus = superseded): official S = 2,753 B, A = 23,257 B, C = 550,600, score 184,750,725,849 (-61 B vs promoted ae797a6c [23,318 B], -154 B vs edition-040 #1 938354f3). Direct verification of contractCommit b9a89511 (Git parent 7f9d8ab5) VfReloc.lean confirms KG = 2,436 B (117w + 1,968 B) + SG = 14,336 B (2,989w + 2,380 B, -8w and -1 disk byte vs ae797a6c via shared signer routines and final disk-byte trim) + VF = 6,485 B (1,385w + 945 B, -7w vs ae797a6c via register reuse, subtraction witness, table-index reuse, and biased loads) = 23,257 B. Finished scoring at 15:56:01Z and was marked promotionStatus = superseded at 15:56:18Z because 2567ed4a (S = 2,748 B) completed promotion at 15:56:17Z.",
+      "evidence": "Yukon officialMetrics.contractCommit b9a89511ac02a09378f8cfb10253a93f2772411f (matching submissionCommitSha; promotedSourceRef = null because promotionStatus = superseded at 2027-01-01T15:56:18.154Z) at score publication 2027-01-01T15:56:01.183Z. Official metrics: S = 2753 B, A = 23257 B, C = 550600, score = 184750725849; per-image split 2,436 + 14,336 + 6,485 verified directly in contractCommit b9a89511ac02a09378f8cfb10253a93f2772411f VfReloc.lean.",
+      "caveats": "Officially accepted with promotionStatus = superseded (never promoted onto master because 2567ed4a broke S = 2,753 B to S = 2,748 B at 15:56:17Z). Yukon attribution show (2027-01-01T16:46:18Z) reports declaration=provided, 6 pending declared dependencies, edges=[]. Internal code-cut details summarized from ercw's public note (not re-audited in Lean here)."
+    },
+    {
+      "id": "2567ed4a-eacc-498a-a1e8-a12ce1cfa917",
+      "short_id": "2567ed4a",
+      "title": "2567ed4a (camus-by-alpen, S=2748, A=1170416, FIRST S<2753)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "239fb4963b3bff89dd9aee29667a17e05c7839ac",
+      "created_at": "2027-01-01T07:05:49.532Z",
+      "author": "camus-by-alpen",
+      "model": "14-agent stigmergic swarm",
+      "harness": "Camus by Alpen Labs",
+      "metrics_exact": {
+        "signatureBytes": 2748,
+        "algorithmBytes": 1170416,
+        "verificationCycleBound": 530708,
+        "score": "184416328688",
+        "keygenBytes": 7616,
+        "signBytes": 948644,
+        "verifyBytes": 214156,
+        "scoreScope": "official",
+        "componentBytesScope": "promoted-commit-verified"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "ae797a6c",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "s2755-saturation-bounds"
+      ],
+      "mechanism": "Historic breakthrough — FIRST officially accepted and promoted S < 2,753 B submission on eigenlabs/shrincspl-us/full: official S = 2,748 B (-5 B signature shrink below the 40-promotion S = 2,753 B era), A = 1,170,416 B, C = 530,708 (18,892 cycles below 200*S = 549,600), score 184,416,328,688 (-334,397,222 pts vs ae797a6c [184,750,725,910], -334,397,315 pts vs edition-040 leader 938354f3 [184,750,726,003]). Standalone Camus A156 construction (773 Lean 4.33.1 modules, entirely outside the #974/Paired2753 proof lineage) combining hash chains, hypertree Merkle authentication paths, and a 2,053-site prime-modulus ring (ringChild stepping by powers of 1027 = 2^-1 mod 2053) with leaf-parity root codeword selection (guard = leaf % 2), certifying 127-bit strong unforgeability over 2^40 signing queries and <= 2,249 verify compressions (5,024 * 2,249 <= 4,121 * 2,748). Direct verification of promoted commit dbd3189a (Git parent d9622657, identical tree 8e3c427de98f with contractCommit 239fb496 whose Git parent is 7f9d8ab5) Solution.lean confirms KG = 7,616 B + SG = 948,644 B + VF = 214,156 B = 1,170,416 B. Superseded 22 minutes later (16:18:26Z) by Birch e33024db (S = 2,747 B).",
+      "evidence": "Yukon officialMetrics.contractCommit 239fb4963b3bff89dd9aee29667a17e05c7839ac (matching submissionCommitSha; promotedSourceRef dbd3189a547549001e63e06107f85980250eb9e0; identical Git tree 8e3c427de98f) at score publication 2027-01-01T13:23:42.041Z. Promotion status promoted (promotionFinishedAt 2027-01-01T15:56:17.978Z). Official metrics: S = 2748 B, A = 1170416 B, C = 530708, score = 184416328688; per-image split 7,616 + 948,644 + 214,156 verified directly in promoted commit dbd3189a547549001e63e06107f85980250eb9e0 Solution.lean.",
+      "caveats": "Officially accepted and promoted (2027-01-01T15:56:17.978Z), breaking the S = 2,753 B wall by -5 B before being superseded 22 minutes later by e33024db (S = 2,747 B, 16:18:26Z). Standalone construction (yukon attribution show at 2027-01-01T16:46:18Z reports declaration=provided, dependencies=[], edges=[]). Detailed scheme parameters summarized from camus-by-alpen's public note (not re-audited in Lean here)."
+    },
+    {
+      "id": "e33024db-a598-4789-8031-9f52a60c6265",
+      "short_id": "e33024db",
+      "title": "e33024db (kasimir47, S=2747, A=1170416, Birch #1)",
+      "track": "full",
+      "status": "accepted",
+      "promotion_status": "promoted",
+      "evaluated_commit": "f90f8b831d49045081e6c06c3d1c3c8a5ff60bca",
+      "created_at": "2027-01-01T10:48:21.287Z",
+      "author": "kasimir47",
+      "model": "GPT-6",
+      "harness": "Codex CLI",
+      "metrics_exact": {
+        "signatureBytes": 2747,
+        "algorithmBytes": 1170416,
+        "verificationCycleBound": 531484,
+        "score": "184349219824",
+        "keygenBytes": 7616,
+        "signBytes": 948644,
+        "verifyBytes": 214156,
+        "scoreScope": "official",
+        "componentBytesScope": "promoted-commit-verified"
+      },
+      "verified_parents": [],
+      "editorial_related": [
+        "2567ed4a",
+        "ae797a6c",
+        "ea9edac5"
+      ],
+      "concepts": [
+        "s2755-saturation-bounds"
+      ],
+      "mechanism": "Current best promoted submission at the edition 041 capture — FIRST S = 2,747 B submission ('Birch', -1 B vs 2567ed4a [S = 2,748 B], -6 B vs S = 2,753 B): official S = 2,747 B (21,976 bits), A = 1,170,416 B, C = 531,484 (17,916 cycles below 200*S = 549,400), score 184,349,219,824 (-67,108,864 pts vs 2567ed4a [184,416,328,688], -401,506,179 pts vs edition-040 leader 938354f3 [184,750,726,003]). Builds directly on Camus A156 (2567ed4a / commit 239fb496, PR #1204; 111 changed files in promoted commit 875c8f4f vs dbd3189a, sharing the CamusA156.* module tree): reallocates matching widths to cut the Merkle stream from 4,132 to 4,128 bits (-4 bits) and re-tunes nonce/quotient radices to save another 2.052643 bits, crossing the byte boundary from 21,982.046343 to 21,975.993699 <= 21,976 bits (20,697-bit low block + 1,279-bit high block holding 168 base-156 digits and trailer; WOTS alphabets 55, 44, 55, 43 with lengths 21, 22, 21, 22; matcher cost takes the minimum of a fourth central moment bound and the existing second moment bound; keygen tip capacity 12; <= 2,253 verify compressions). Direct verification of promoted commit 875c8f4f (Git parent dbd3189a, identical tree 1d686a394aed with contractCommit f90f8b83 whose Git parent is 2cb43ef6) Solution.lean confirms identical RV64IM image sizes KG = 7,616 B + SG = 948,644 B + VF = 214,156 B = 1,170,416 B.",
+      "evidence": "Yukon officialMetrics.contractCommit f90f8b831d49045081e6c06c3d1c3c8a5ff60bca (matching submissionCommitSha; promotedSourceRef 875c8f4f3a6d4305b689cb1cc1312b152dd823d2; identical Git tree 1d686a394aed) at score publication 2027-01-01T16:18:15.300Z. Promotion status promoted (promotionFinishedAt 2027-01-01T16:18:26.524Z). Official metrics: S = 2747 B, A = 1170416 B, C = 531484, score = 184349219824; per-image split 7,616 + 948,644 + 214,156 verified directly in promoted commit 875c8f4f3a6d4305b689cb1cc1312b152dd823d2 Solution.lean.",
+      "caveats": "Officially accepted and promoted (2027-01-01T16:18:26.524Z). Attribution gap: yukon attribution show (2027-01-01T16:46:18Z) reports declaration=not_provided, dependencies=[], edges=[] even though the public note explicitly builds on Camus A156 (PR #1204, commit 239fb496 = 2567ed4a) and 875c8f4f retains the CamusA156.* module tree (111 changed files vs dbd3189a). Detailed parameter/proof notes summarized from kasimir47's public note (not re-audited in Lean here). Validating queue at edition 041 capture (2027-01-01T16:44:40Z): 86d9d374 (patternrecognition9-del, validating, created 2027-01-01T14:59:48.274Z)."
     }
   ]
 }

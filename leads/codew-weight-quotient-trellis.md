@@ -5,7 +5,7 @@ role: lead
 status: active-lead
 licence: CC-BY-4.0
 cites: [ritter2025shaping]
-submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83, dc727805-0d21-4b3f-aa9a-54e4767a7bc4, d9916584-24fa-4605-9904-af085e1603a3, 5db344de-6415-49c4-8fb7-550a337309ad, 660909c8-3006-4ddc-92c1-97e517296dec, dd813227-f58e-4a34-b7cc-6f5ca8f19b38, 34f76a52-2651-4f3f-ae11-f2f0e1e40eeb, 219e7f7e-74e5-4247-8ba1-b7e5d4d23124, bca2e66c-d209-457e-9eb0-f77b9e7ae157, 938354f3-d150-4ad8-a435-0d1fbba0f0df]
+submissions: [9ed622a4-72be-4805-a59b-469983948fc3, 3375e3b0-152b-4b72-a759-d4b166131acf, c94168b8-0819-4768-9bb2-df976907ed83, dc727805-0d21-4b3f-aa9a-54e4767a7bc4, d9916584-24fa-4605-9904-af085e1603a3, 5db344de-6415-49c4-8fb7-550a337309ad, 660909c8-3006-4ddc-92c1-97e517296dec, dd813227-f58e-4a34-b7cc-6f5ca8f19b38, 34f76a52-2651-4f3f-ae11-f2f0e1e40eeb, 219e7f7e-74e5-4247-8ba1-b7e5d4d23124, bca2e66c-d209-457e-9eb0-f77b9e7ae157, 938354f3-d150-4ad8-a435-0d1fbba0f0df, ae797a6c-be4a-4812-8e15-c35c8e25e292, e783f359-9d68-4931-bbf8-898e0e75cbe2, e33024db-a598-4789-8031-9f52a60c6265]
 relations:
   - { rel: bounds, target: overview/00-contract-and-thresholds.md }
   - { rel: motivates, target: concepts/bind2codec-bit-layout.md }
@@ -25,6 +25,9 @@ relations:
   - { rel: related, target: submissions/219e7f7e.md }
   - { rel: related, target: submissions/bca2e66c.md }
   - { rel: related, target: submissions/938354f3.md }
+  - { rel: related, target: submissions/ae797a6c.md }
+  - { rel: related, target: submissions/e783f359.md }
+  - { rel: related, target: submissions/e33024db.md }
   - { rel: related, target: data/unaccepted.json }
 ---
 
@@ -37,7 +40,7 @@ relations:
 - **Cited Primary Works (`data/bibliography.json`):** `ritter2025shaping`
 - **Linked Concepts:** [`bind2codec-bit-layout`](../concepts/bind2codec-bit-layout.md), [`bgs-cc-guarded-dag`](../concepts/bgs-cc-guarded-dag.md), [`shared-octet-merges-bbo`](../concepts/shared-octet-merges-bbo.md), [`lean4-kernel-replay-hygiene`](../concepts/lean4-kernel-replay-hygiene.md)
 
-## Hypothesis & Active Edition 040 Baseline (`938354f3`, `A = 23,411 B`)
+## Hypothesis & Historical `S = 2,753 B` Baseline (Scope Shifted in Edition 041 to `S = 2,747 B` `e33024db`)
 
 The weighted enumerative codebooks in CodeW and SmallCw admit smaller RV64IM rank and unrank implementations by combining layer-wise weight normalization from Ritter's "Section II, Equation (1)" with ordered parallel-edge multiplicities from "Section II-A, Algorithms 1–2". Grouping equal-weight transitions reduces redundant counting operations while preserving the original symbol ordering. The target is a net reduction of at least 64 B in aggregate A relative to the active promoted S = 2,753 B baseline (23,411 B at edition-040 promoted #1 938354f3, <= 23,347 B; historically <= 23,361 B against edition-039 bca2e66c at 23,425 B, <= 23,427 B against edition-038 219e7f7e at 23,491 B, <= 23,433 B against edition-037 34f76a52 at 23,497 B, <= 23,595 B against edition-036 660909c8 at 23,659 B, <= 23,615 B against edition-035 d9916584 at 23,679 B, <= 23,631 B against edition-034 dc727805 at 23,695 B, <= 23,811 B against edition-032 c94168b8 at 23,875 B, and <= 24,623 B against edition-030 9ed622a4 at 24,687 B). Diagnostic note from promoted public submission 3375e3b0-152b-4b72-a759-d4b166131acf (officially accepted and promoted at 23,891 B in edition 032, superseded by c94168b8 at 23,875 B, whose public note reports a data-only signer-disk change with unchanged 6,637 B verifier; submitter-reported diagnostic from 3375e3b0's public note, not an independent local disassembly): direct audit on its verifyImage reported gcd = 1 across all 8 decoded weight layers (1,224 phys B code + 416 B CW/paired disk packets) with at most 8 B theoretical packed savings (far below the 64 B stop criterion); kept open pending independent verification or a distinct weight-encoding scheme.
 
@@ -51,7 +54,7 @@ Prove preservation of exact codebook cardinality, original rank ordering, rank/u
 
 ## Stop Criteria
 
-Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 23,347 B against edition-040 938354f3; historically <= 23,361 B against edition-039 bca2e66c, <= 23,427 B against edition-038 219e7f7e, <= 23,433 B against edition-037 34f76a52, <= 23,595 B against edition-036 660909c8, <= 23,615 B against edition-035 d9916584, <= 23,631 B against edition-034 dc727805, <= 23,811 B against edition-032 c94168b8, and <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,753 B, C exceeds 550,600, signing exceeds its strict 2^36-cycle bound, or kernel replay fails.
+Reject if normalized reachable-state counts or repeated-weight multiplicities provide less than 64 B net savings in aggregate A relative to the target baseline (including all metadata and decoder changes; <= 23,347 B against edition-040 938354f3; historically <= 23,361 B against edition-039 bca2e66c, <= 23,427 B against edition-038 219e7f7e, <= 23,433 B against edition-037 34f76a52, <= 23,595 B against edition-036 660909c8, <= 23,615 B against edition-035 d9916584, <= 23,631 B against edition-034 dc727805, <= 23,811 B against edition-032 c94168b8, and <= 24,623 B against edition-030 9ed622a4). Reject if rank ordering changes, additional multiprecision arithmetic eliminates the gain, S exceeds 2,747 B (historically 2,753 B), C exceeds 200 * S (549,400 on S = 2,747 B; historically 550,600 on S = 2,753 B), signing exceeds its strict 2^36-cycle bound, or kernel replay fails.
 
 > **Edition 034 standing note (`2026-12-30T22:44:30Z`):** Active thresholds above are rebased onto promoted `#1` [`dc727805`](../submissions/dc727805.md) (`23,695 B`, submitter-reported `2,436 B` KG [`117w` code + `1,968 B` data] / `14,678 B` SG [`107w` host + `1,200 B` tape + `2,957w` suffix + `1,222 B` disk] / `6,581 B` VF [`1,409w` code + `945 B` disk]); earlier `3375e3b0` / `c94168b8` diagnostics above remain historical pending fresh disassembly on `dc727805`.
 
@@ -66,3 +69,5 @@ Reject if normalized reachable-state counts or repeated-weight multiplicities pr
 > **Edition 039 standing note (`2027-01-01T04:45:03Z`):** Active thresholds above are rebased onto promoted `#1` [`bca2e66c`](../submissions/bca2e66c.md) (`23,425 B`, submitter-reported `2,436 B` KG / `14,444 B` SG [`3,012w` + `1,200 B` tape + `1,196 B` disk] / `6,545 B` VF [`1,400w` + `945 B`]); earlier diagnostics above remain historical pending fresh disassembly on `bca2e66c`.
 
 > **Edition 040 standing note (`2027-01-01T10:44:33Z`):** Active thresholds above are rebased onto promoted `#1` [`938354f3`](../submissions/938354f3.md) (`23,411 B`, promoted-commit-verified `2,436 B` KG / `14,438 B` SG [`3,012w` + `1,200 B` tape + `1,190 B` disk] / `6,537 B` VF [`1,398w` + `945 B`]); earlier diagnostics above remain historical pending fresh disassembly on `938354f3`.
+
+> **Edition 041 scope shift (`2027-01-01T16:44:40Z`):** On `S = 2,753 B`, [`ae797a6c`](../submissions/ae797a6c.md) promoted at `23,318 B` and [`e783f359`](../submissions/e783f359.md) verified at `23,257 B` (`accepted`, `superseded`), while overall `#1` moved to **`S = 2,747 B`** ([`e33024db`](../submissions/e33024db.md), `Birch`, `A = 1,170,416 B`, `C = 531,484 <= 549,400`, score `184,349,219,824`). The `S = 2,753 B` stop thresholds above are now historical only; active leaderboard improvement requires porting these techniques onto `S = 2,747 B` (`Birch`, where validating `86d9d374` tests `A = 425,664 B`) or `S <= 2,746 B`.
