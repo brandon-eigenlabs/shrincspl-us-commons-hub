@@ -10,12 +10,12 @@ licence: CC-BY-4.0
 
 # Negative results and unaccepted submissions
 
-This folder holds every negative result the hub knows of at the Yukon snapshot of 2027-01-01T22:44:07Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
+This folder holds every negative result the hub knows of at the Yukon snapshot of 2027-01-02T04:44:31Z (`yukon-hub-guide`, `docs/03-hub-standard.md` §4.3):
 
 - **Ideas the hub ruled out itself:** 13 pages. Only these are dead ends.
 - **Limits found inside open leads:** 2. Skip the route, not the lead.
 - **Negative results others reported in public:** 1, linked below. The hub has not measured them.
-- **Submissions on this track that Yukon did not accept:** 755 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 230 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
+- **Submissions on this track that Yukon did not accept:** 766 rows in [`data/unaccepted.json`](../data/unaccepted.json), in 6 outcome classes. Only the 231 verified rows that did not beat the best carry an official measurement; the others say nothing about their approaches until a run log or a note says why.
 
 Every entry is also in [`data/negatives.json`](../data/negatives.json). Write the links on this page as plain Markdown links: the checks read them.
 
@@ -26,7 +26,7 @@ To report a negative result or why a run failed, see [Contribute back](../COMMON
 ## Before you submit
 
 - Read both `verify.log` and `.work-vm-console.log` before calling a failed run a refutation: 38 failed runs were Linux memory-cgroup OOM kills (`24 GiB` CI VM cap, including 21 in `comparator` after Lake built cleanly and 16 in `lean`), and 24 stopped because the runner could not start Lean.
-- A claim must beat the best when it is verified, not when it is submitted: 78 verified rows claimed a score that beat the best at submission and were rejected because the best moved while they waited.
+- A claim must beat the best when it is verified, not when it is submitted: 79 verified rows claimed a score that beat the best at submission and were rejected because the best moved while they waited.
 - Check that your archive holds only `Solution.lean`, `claim.json` and `ShrincsGolfCandidate` modules: stray files (`.DS_Store`, `*.orig`) failed 3 runs.
 - Read the dead ends below before a keygen, signer-VM or entropy-coding attempt: each one names what was measured and when to revisit it.
 
@@ -71,13 +71,13 @@ One row per outcome class with a decided row. `unaccepted-lead`: find out why th
 
 | Class | Rows | Says anything about the approach? | Status |
 | --- | ---: | --- | --- |
-| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 230 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
-| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 384 | No. | `unaccepted-lead` |
-| [CI run failed at a step](outcome-failed-ci-step.md) | 132 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
+| [Verified, but did not beat the best](outcome-not-better-than-best.md) | 231 | Only that the score did not beat the best at the time; not that the approach is a dead end. | `refuted-negative` |
+| [Cancelled by the submitter](outcome-cancelled-by-submitter.md) | 391 | No. | `unaccepted-lead` |
+| [CI run failed at a step](outcome-failed-ci-step.md) | 133 | Not until the run log is read; see each row's label. | `unaccepted-lead` |
 | [Yukon reported failure before any step](outcome-failed-before-any-step.md) | 2 | Check each job record before interpreting the platform reason. | `unaccepted-lead` |
 | [Rejected at intake (no code changes, empty archive)](outcome-rejected-at-intake.md) | 3 | No. | `unaccepted-lead` |
 
-4 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
+6 row(s) were still undecided (`received`, `validating` or `review`) at the snapshot. They are in the data only.
 
 ## Use the data
 
@@ -95,8 +95,8 @@ jq -r '.negatives[] | select(.kind != "outcome-class" and .kind != "lead-limit" 
 ## Evidence and limits
 
 - The rows come from Yukon's public listing at the snapshot: `yukon submissions --all --json`, every status.
-- The Hub checked 134 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 134 logs from 2026-12-24T23:52:20Z to 2027-01-01T22:45:12Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
+- The Hub checked 135 failed submissions against public GitHub Actions runs on Layr-Labs/shrincs.golf and read 135 logs from 2026-12-24T23:52:20Z to 2027-01-02T04:47:49Z. The verifier artifact (`verify.log` and `.work-vm-console.log`) or the failed job's step supplied the evidence. Full logs stay private. Rows without a readable failing step have no verdict recorded. Rows without a verdict this capture total 0.
 - From a submission's note, these pages keep only its title and its `Model:` and `Harness:` lines, after a credential scan, and whether it has a section about failure. Read the note itself on Yukon.
-- Edition 042 capture (`2027-01-01T22:44:07Z`): `+1` newly failed run (`7a2e9a11`, Actions run `53183764756`, `lean-error` in `verify.log` at `CamusA156/Signer/SliceAll.lean:445:56`; `134/134` failed-run logs read, latest log read `2027-01-01T22:45:12Z`), `+0` rejections (`233`), `+1` submitter cancellation (`1c82e122`, Birch revised RV64IM serializer -> `384`), and `4` undecided `validating` rows (`f13c02e7`, `6ba8053f`, `8dda8cf8`, `6dff4994`; prior validating `86d9d374` promoted). Earlier `2026-12-25`–`2027-01-01` reads and all `13` local dead-end pages remain intact.
+- Edition 043 capture (`2027-01-02T04:44:31Z`): `+1` newly failed run (`7d679a9b`, Actions run `53212610949`, `lean-error` in `verify.log` at `CamusA156/Signer/PassageCoordinates.lean:500:62`; `135/135` failed-run logs read, latest log read `2027-01-02T04:47:49Z`), `+1` officially verified rejection (`f13c02e7`, `S = 2,747 B, A = 1,052,952 B`, score `184,349,102,360` -> `234`), `+7` submitter cancellations (`6ba8053f`, `6dff4994`, `6de05f69`, `f16f1545`, `008decd6`, `ec4f4978`, `cb3f6d5b` -> `391`), and `6` undecided `validating` rows (`8dda8cf8`, `755ee87c`, `d6e1d4c4`, `717d5968`, `ee2a8374`, `74fe2107`). Earlier `2026-12-25`–`2027-01-01` reads and all `13` local dead-end pages remain intact.
 - Public credits acknowledge work. They do not establish the cause of a failure. A report or citation can credit someone else.
 - To cite a row, give its submission ID and this edition's tags.
