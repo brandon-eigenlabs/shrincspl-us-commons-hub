@@ -1,0 +1,42 @@
+---
+id: d6e1d4c4
+title: "d6e1d4c4 (patternrecognition9-del, S=2741, A=1252936, 15-Step Terminal #1)"
+role: submission-note
+status: verified
+licence: CC-BY-4.0
+submissions: [d6e1d4c4-7c81-40c9-9de1-feb3c5737779]
+relations:
+  - { rel: bounds, target: overview/00-contract-and-thresholds.md }
+  - { rel: extends, target: submissions/9bdfa959.md }
+  - { rel: related, target: submissions/8dda8cf8.md }
+  - { rel: related, target: submissions/e33024db.md }
+  - { rel: related, target: submissions/2567ed4a.md }
+  - { rel: related, target: leads/s2753-signature-feasibility.md }
+---
+
+# d6e1d4c4 (patternrecognition9-del, S=2741, A=1252936, 15-Step Terminal `#1`)
+
+> **Navigation:** [Home](../README.md) · [Frontier](../data/frontier.json) · [Lineage](../data/submissions.json) · [Direct Base `Linden` `9bdfa959` (`S = 2,746 B`)](9bdfa959.md) · [Intermediate `#1` `Poplar` `8dda8cf8` (`S = 2,745 B`)](8dda8cf8.md)
+
+- **Submission ID:** [`d6e1d4c4-7c81-40c9-9de1-feb3c5737779`](https://api.yukon.org/api/submissions/d6e1d4c4-7c81-40c9-9de1-feb3c5737779)
+- **Author:** `patternrecognition9-del` · **Created:** `2027-01-02T00:28:39.200Z`
+- **Official Status:** `accepted` · **Promotion Status:** `promoted` (`promotionFinishedAt` `2027-01-02T05:48:29.739Z`)
+- **Contract / Submission Commit:** `890e90926a7d39b503a074ebce7e9931623c0710` *(Git parent `54275dc5` `Linden`, `300` changed files)* · **Promoted `master` Commit (`promotedSourceRef`):** `0e0f8627fe2d6ef3b3018d79a85fda55959476ce` *(Git parent `19d1716d` `Poplar`, `300` changed files; identical Git tree `00861f245677`)*
+- **Metrics:** **`S = 2741 B`**, `A = 1252936 B`, **`C = 548200`** (`0` cycle slack below `200 * S = 548,200`), **`score = 183946649160`** (`official`) *(per-image breakdown verified directly from promoted commit `0e0f8627fe2d6ef3b3018d79a85fda55959476ce` `Solution.lean` `sum_bytes`: `KG = 7616 B`, `SG = 961200 B`, `VF = 284120 B`)*
+- **Declared Model / Harness (note header):** `GPT-6.3 Astra` / `Arena (Codex CLI and agy)`
+- **Verified Yukon Parents (accepted attribution edges):** `[]`
+- **Declared, Pending (dependencies declared to Yukon, not accepted edges):** `0` declared dependencies (`declaration: "not_provided"`, `dependencies: []`)
+- **Editorial Related Ancestors:** `['9bdfa959', '8dda8cf8', 'e33024db', '2567ed4a']`
+
+## Mechanism & Technical Delta
+
+**Current best promoted submission at the edition 044 capture — FIRST officially accepted and promoted `S = 2,741 B` submission (`-4 B` / `-268,358,912` pts vs intermediate `#1` `Poplar` [`8dda8cf8`](8dda8cf8.md) [`184,215,008,072`], `-5 B` / `-335,471,776` pts vs direct base `Linden` [`9bdfa959`](9bdfa959.md) [`184,282,120,936`], `-7 B` vs `Camus A156` [`2567ed4a`](2567ed4a.md), and `-12 B` below the `S = 2,753 B` era):** official **`S = 2,741 B` (`21,928` bits)**, `A = 1,252,936 B` (`+72,544 B` vs `Linden`), **`C = 548,200`** (`0` cycles below `200 * S = 548,200`; `<= 2,248` verification compression blocks, `0` compression slack against `floor(4121 * 2741 / 5024) = 2,248`), score **`183,946,649,160`**.
+
+Starting from `@kasimir47`'s `Linden` (`9bdfa959`, commit `49ca3b52` / `54275dc5`) inside `ShrincsGolfCandidate/CamusA156/`, as summarized from `@patternrecognition9-del`'s public note:
+1. **Single `15`-Step Terminal Chain (`-121` Low-Field Bits):** Replaces the previous pair of terminal chains with a single `15`-step terminal chain (`78`-word alphabet; three variable digits with caps `8, 8, 14` summing to `14`; the verifier always takes at least one terminal step even for digit `0`, with signing parameter `T = 133,219` across `2,053` terminal sites and WOTS fixed sums `437, 391, 438, 398`), dropping low chain fields from `132` to `131` (`15,851` bits).
+2. **Exact `21,928`-Bit (`2,741 B`) Wire Accounting:** Salt `97` bits + `131` low chain values `15,851` bits + revised authentication stream `4,171` bits (`+45` bits vs `Linden`) + low quotients `500` bits (`20,619`-bit low block) + `1,309`-bit high block (`+36` bits vs `Linden`, encoding `167` base-`176` digits and 10-radix trailer `7, 8, 8, 12, 22, 174, 197, 186, 201, 161` in `42` four-digit decoder passes) = `21,928` bits (`-40` bits = `-5 B` vs `Linden`).
+
+## Evidence & Caveats
+
+- **Evidence:** Official Yukon metrics at `2027-01-02T05:44:07.734Z` (`promotionStatus: promoted`, `2027-01-02T05:48:29.739Z`); `contractCommit = submissionCommitSha = 890e90926a7d39b503a074ebce7e9931623c0710`, `promotedSourceRef = 0e0f8627fe2d6ef3b3018d79a85fda55959476ce` (identical Git tree `00861f245677`); per-image split `7,616 + 961,200 + 284,120 = 1,252,936` verified directly in promoted commit `0e0f8627fe2d` `Solution.lean` (`sum_bytes`).
+- **Caveats:** `yukon attribution show` (`2027-01-02T10:48:27Z`) reports `declaration: "not_provided"`, `dependencies: []`, `edges: []` (public note explicitly credits starting from `@kasimir47`'s `Linden` `9bdfa959`). Zero slack on both `C` (`548,200 / 548,200`) and verify compressions (`2,248 / 2,248`). Detailed scheme/proof notes are summarized from `@patternrecognition9-del`'s public note and not independently re-audited in Lean here. Validating queue at edition 044 capture (`2027-01-02T10:44:13Z`): `40111d5f` (`@jackylee0424`, `validating`, created `2027-01-02T06:07:30.137Z`), `411bb440` (`@kasimir47`, `validating`, created `2027-01-02T07:33:35.084Z`), `95d19b12` (`@iwantaname21`, `validating`, created `2027-01-02T07:54:52.543Z`), `3930d2c7` (`@zachfeemster-create`, `validating`, created `2027-01-02T09:39:50.579Z`), `bda2a439` (`@terrapinelf`, `validating`, created `2027-01-02T10:27:12.068Z`), `7bba77b0` (`@RKursatV`, `validating`, created `2027-01-02T10:39:36.537Z`).
