@@ -16,20 +16,20 @@ relations:
 
 **Claim ruled out.** That these runs finished. A failed run is not a verdict on its approach until its log is read.
 
-133 submissions, created 2026-12-03 to 2027-01-01. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+139 submissions, created 2026-12-03 to 2027-01-02. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| workflow run concluded failure at step "<step>": <run link> | 132 | 2026-12-03 | 2027-01-01 |
+| workflow run concluded failure at step "<step>": <run link> | 138 | 2026-12-03 | 2027-01-02 |
 | workflow run concluded failure in job "<step>": <run link> | 1 | 2026-12-03 | 2026-12-03 |
 
 Case studies of rows in this class: [`51500e80`](../submissions/51500e80.md), [`96230b51`](../submissions/96230b51.md), [`90955dd8`](../submissions/90955dd8.md), [`9c930c20`](../submissions/9c930c20.md), [`9a7f6b94`](../submissions/9a7f6b94.md), [`ab1b45e2`](../submissions/ab1b45e2.md), [`d3e68eb1`](../submissions/d3e68eb1.md), [`aae8d763`](../submissions/aae8d763.md), [`b2b61243`](../submissions/b2b61243.md), [`92501051`](../submissions/92501051.md), [`91db8914`](../submissions/91db8914.md), [`0ba8e4cd`](../submissions/0ba8e4cd.md), [`1b226228`](../submissions/1b226228.md), [`05b0b374`](../submissions/05b0b374.md), [`b84da8fc`](../submissions/b84da8fc.md), [`ce510028`](../submissions/ce510028.md), [`451bbe68`](../submissions/451bbe68.md).
 
 ## What this shows
 
-The listing reports a failed CI step. Labels in this class from this capture include `lean-error` 45, `out-of-memory` 38, `infrastructure` 24, `unknown` 14, `timeout` 8, `policy` 3, `crash` 1. An unknown label means the log did not establish a cause. Missing logs have no verdict.
+The listing reports a failed CI step. Labels in this class from this capture include `lean-error` 48, `out-of-memory` 38, `infrastructure` 27, `unknown` 14, `timeout` 8, `policy` 3, `crash` 1. An unknown label means the log did not establish a cause. Missing logs have no verdict.
 
 ## When to revisit
 
@@ -186,3 +186,9 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Each submissi
 | 2026-12-30T20:22 | [`77a9ba24-506c-45cf-8134-fe4552f6474e`](https://api.yukon.org/api/submissions/77a9ba24-506c-45cf-8134-fe4552f6474e) | zachfeemster-create | - | 184750726443 | 184750726435 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/52832863948) | lean-error |  |
 | 2027-01-01T18:53 | [`7a2e9a11-82a2-4910-9522-ebddea1a5b42`](https://api.yukon.org/api/submissions/7a2e9a11-82a2-4910-9522-ebddea1a5b42) | zachfeemster-create | - | 184349179584 | 184349219824 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53183764756) | lean-error |  |
 | 2027-01-01T22:55 | [`7d679a9b-e5b9-49a2-9633-7cbee8b050e7`](https://api.yukon.org/api/submissions/7d679a9b-e5b9-49a2-9633-7cbee8b050e7) | zachfeemster-create | - | 184282091480 | 184282120936 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53212610949) | lean-error |  |
+| 2027-01-02T03:24 | [`717d5968-8e11-41a7-a208-7fe9514d6eba`](https://api.yukon.org/api/submissions/717d5968-8e11-41a7-a208-7fe9514d6eba) | zachfeemster-create | - | 184282091480 | 184282120936 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53241762478) | lean-error |  |
+| 2027-01-02T04:30 | [`ee2a8374-21eb-4e40-848e-35db07561026`](https://api.yukon.org/api/submissions/ee2a8374-21eb-4e40-848e-35db07561026) | dadon | - | 183878685568 | 184282120936 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53248461625) | infrastructure |  |
+| 2027-01-02T04:41 | [`74fe2107-7d62-4c0b-ab87-bad09c306705`](https://api.yukon.org/api/submissions/74fe2107-7d62-4c0b-ab87-bad09c306705) | RKursatV | - | 183945614540 | 184282120936 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53249600904) | infrastructure |  |
+| 2027-01-02T04:52 | [`ea1e8b69-a6df-470b-a6d7-298e58ecb8d1`](https://api.yukon.org/api/submissions/ea1e8b69-a6df-470b-a6d7-298e58ecb8d1) | kasimir47 | - | 183879536488 | 184215008072 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53250678693) | infrastructure |  |
+| 2027-01-02T05:28 | [`f2951108-1d95-46b4-ba6a-44faef9c7005`](https://api.yukon.org/api/submissions/f2951108-1d95-46b4-ba6a-44faef9c7005) | Phoenix0075 | - |  | 184215008072 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53254304555) | lean-error |  |
+| 2027-01-02T06:00 | [`386e184b-bb88-4772-9ff5-f05b63c25338`](https://api.yukon.org/api/submissions/386e184b-bb88-4772-9ff5-f05b63c25338) | zachfeemster-create | - | 184214985964 | 183946649160 | Benchmark | [run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/53257356090) | lean-error |  |

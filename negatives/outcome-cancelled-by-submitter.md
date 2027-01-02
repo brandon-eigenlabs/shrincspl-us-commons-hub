@@ -16,19 +16,19 @@ relations:
 
 **Claim ruled out.** That these runs finished; there is no recorded official verification for these runs.
 
-391 submissions, created 2026-12-03 to 2027-01-02. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
+395 submissions, created 2026-12-03 to 2027-01-02. [Submission credits](../data/submission-credits.json) come from the public listing. The outcome describes the run. To report why one of these runs failed, see [Contribute back](../COMMONS.md#contribute-back).
 
 ## Evidence
 
 | What Yukon reported | Rows | First created | Last created |
 | --- | ---: | --- | --- |
-| cancelled by submitter | 391 | 2026-12-03 | 2027-01-02 |
+| cancelled by submitter | 395 | 2026-12-03 | 2027-01-02 |
 
 Case studies of rows in this class: [`fbacfd10`](../submissions/fbacfd10.md), [`af0327b7`](../submissions/af0327b7.md), [`4fb0a7a7`](../submissions/4fb0a7a7.md), [`b8ec7f0c`](../submissions/b8ec7f0c.md), [`4812213d`](../submissions/4812213d.md), [`d28afac2`](../submissions/d28afac2.md), [`522d2220`](../submissions/522d2220.md), [`96a72da5`](../submissions/96a72da5.md), [`77a6697d`](../submissions/77a6697d.md), [`036d2e8c`](../submissions/036d2e8c.md), [`bb31b5ca`](../submissions/bb31b5ca.md), [`1e20225f`](../submissions/1e20225f.md), [`b9562a43`](../submissions/b9562a43.md), [`bf67ca9b`](../submissions/bf67ca9b.md), [`0d5b95f6`](../submissions/0d5b95f6.md), [`bf23501b`](../submissions/bf23501b.md), [`e77a13d0`](../submissions/e77a13d0.md), [`331a77cb`](../submissions/331a77cb.md), [`755cb9c1`](../submissions/755cb9c1.md), [`fcd2b2cd`](../submissions/fcd2b2cd.md), [`af164d33`](../submissions/af164d33.md), [`484e3190`](../submissions/484e3190.md).
 
 ## What this shows
 
-The submitter withdrew each of these before Yukon decided it, so none carries a verdict. Minutes from creation to cancellation: median 29, 62 within 10 minutes, 9 after 6 hours. A cancellation within minutes is usually a resubmission (a fixed note, a dependency file, or a rebased tree); a cancellation after hours probably followed a newer, better entry or a queue that had moved past the claim, but Yukon does not record why, and `minutes_to_outcome` is the only evidence.
+The submitter withdrew each of these before Yukon decided it, so none carries a verdict. Minutes from creation to cancellation: median 28, 63 within 10 minutes, 9 after 6 hours. Yukon does not record why a submitter withdrew a run, so elapsed time (`minutes_to_outcome`) is the only observable timing signal (early withdrawals can occur for quick fixes or resubmissions and late ones after queue movement, without establishing either cause).
 
 ## When to revisit
 
@@ -443,3 +443,7 @@ Scores are Yukon's packed scores (`S << 26 | A`; lower is better). Each submissi
 | 2027-01-01T23:56 | [`008decd6-65bb-42af-84c2-f819c3b54216`](https://api.yukon.org/api/submissions/008decd6-65bb-42af-84c2-f819c3b54216) | RKursatV | - | 184214508116 | 184282120936 |  |  |  |  |
 | 2027-01-02T00:08 | [`ec4f4978-cdbe-4db6-ba8d-06698bf33f02`](https://api.yukon.org/api/submissions/ec4f4978-cdbe-4db6-ba8d-06698bf33f02) | RKursatV | - | 184214219540 | 184282120936 |  |  |  |  |
 | 2027-01-02T01:55 | [`cb3f6d5b-27cc-4b21-ab56-29359b606897`](https://api.yukon.org/api/submissions/cb3f6d5b-27cc-4b21-ab56-29359b606897) | RKursatV | - | 183945796336 | 184282120936 |  |  |  |  |
+| 2027-01-02T05:50 | [`34f59e5b-7110-4c7b-9c9f-1fed47a37cea`](https://api.yukon.org/api/submissions/34f59e5b-7110-4c7b-9c9f-1fed47a37cea) | zachfeemster-create | - | 184214985960 | 183946649160 |  |  |  |  |
+| 2027-01-02T06:19 | [`61b6b834-363d-4e6b-ad0d-af24fcbf18ed`](https://api.yukon.org/api/submissions/61b6b834-363d-4e6b-ad0d-af24fcbf18ed) | RKursatV | - | 183878504108 | 183946649160 |  |  |  |  |
+| 2027-01-02T06:38 | [`758eb6f1-4c21-49de-b355-44c412d58487`](https://api.yukon.org/api/submissions/758eb6f1-4c21-49de-b355-44c412d58487) | RKursatV | - | 183878495028 | 183946649160 |  |  |  |  |
+| 2027-01-02T09:28 | [`7234039b-da25-476f-9be8-388f0f885306`](https://api.yukon.org/api/submissions/7234039b-da25-476f-9be8-388f0f885306) | zachfeemster-create | - | 183946604536 | 183946649160 |  |  |  |  |
